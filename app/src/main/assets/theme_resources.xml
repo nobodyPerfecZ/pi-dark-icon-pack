@@ -28,6 +28,8 @@
     <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />
     <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" image="ic_linkedin" />
     <AppIcon name="com.discord/com.discord.app.AppActivity$Main" image="ic_discord" />
+    <AppIcon name="com.behance.behance/com.behance.behance.ui.LaunchActivity" image="ic_behance" />
+    <AppIcon name="com.vkontakte.android/com.vkontakte.android.MainActivity" image="ic_vk" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
@@ -42,6 +44,8 @@
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity" image="ic_netflix" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity" image="ic_twitch" />
     <AppIcon name="com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity" image="ic_podcasts" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.MainActivity" image="ic_soundcloud" />
+    <AppIcon name="com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity" image="ic_vimeo" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
