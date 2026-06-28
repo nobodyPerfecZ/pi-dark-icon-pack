@@ -336,14 +336,17 @@ icons = {
     <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#D6DDF7" opacity="0.7"/>""",
 
     # 61. Bison
-    "ic_bison": """<path d="M 64 64 L 80 52 L 96 68 L 112 52 L 128 64 L 116 104 L 96 128 L 76 104 Z" fill="#D6DDF7"/>
-    <path d="M 52 76 C 44 76 40 64 48 56 C 56 48 64 60 64 60 L 58 70 Z" fill="#D6DDF7"/>
-    <path d="M 140 76 C 148 76 152 64 144 56 C 136 48 128 60 128 60 L 134 70 Z" fill="#D6DDF7"/>
-    <circle cx="84" cy="80" r="4" fill="#313133"/>
-    <circle cx="108" cy="80" r="4" fill="#313133"/>""",
+    "ic_bison": """<path d="M 52 72 Q 44 48 64 52 Q 76 56 76 68" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 140 72 Q 148 48 128 52 Q 116 56 116 68" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 76 68 C 84 44 108 44 116 68 C 124 92 120 120 108 136 C 96 148 84 136 84 136 C 72 120 68 92 76 68 Z" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M 80 104 C 84 104 108 104 112 104 C 116 116 104 120 96 120 C 88 120 76 116 80 104 Z" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="84" cy="88" r="4" fill="#D6DDF7"/>
+    <circle cx="108" cy="88" r="4" fill="#D6DDF7"/>
+    <path d="M 88 128 Q 96 136 104 128" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>""",
 
     # 62. Trade Republic
-    "ic_trade_republic": """<path d="M 52 68 C 52 60 60 52 68 52 L 124 52 C 132 52 140 60 140 68 C 140 76 132 84 124 84 L 84 84 L 84 124 C 84 132 76 140 68 140 C 60 140 52 132 52 124 Z" fill="#D6DDF7"/>""",
+    "ic_trade_republic": """<path d="M 52 84 L 84 76 L 112 88 L 140 80" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>
+    <path d="M 52 116 L 84 108 L 112 120 L 140 112" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>""",
 
     # 63. Blitzer.de PRO
     "ic_blitzer_de_pro": """<path d="M 64 72 L 96 44 L 128 72" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
