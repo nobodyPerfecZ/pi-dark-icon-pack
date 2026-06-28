@@ -336,18 +336,20 @@ icons = {
     <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#D6DDF7" opacity="0.7"/>""",
 
     # 61. Bison
-    "ic_bison": """<path d="M 48 80 C 30 55 40 38 40 38 C 55 45 68 55 74 60" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 144 80 C 162 55 152 38 152 38 C 137 45 124 55 118 60" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 74 60 C 70 45 80 38 88 40 C 96 32 108 36 106 46 C 114 42 122 48 118 60" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 48 80 C 42 90 50 96 56 90 C 60 86 64 82 68 80" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 144 80 C 150 90 142 96 136 90 C 132 86 128 82 124 80" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 68 80 C 58 92 56 104 58 116 L 66 126 L 58 132 L 76 150 L 86 140 L 96 156 L 106 140 L 116 150 L 134 132 L 126 126 L 134 116 C 136 104 134 92 124 80" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <path d="M 68 84 C 76 86 84 96 86 118 M 124 84 C 116 86 108 96 106 118" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 78 118 L 114 118 L 114 128 C 108 128 104 120 96 120 C 88 120 84 128 78 128 Z" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <circle cx="74" cy="100" r="4" fill="#D6DDF7"/>
-    <circle cx="118" cy="100" r="4" fill="#D6DDF7"/>
-    <path d="M 66 92 C 70 88 76 90 78 94 M 126 92 C 122 88 116 90 114 94" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 84 136 C 88 144 104 144 108 136" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_bison": """<g transform="translate(24, 24) scale(0.75)">
+        <path d="M 48 80 C 30 55 40 38 40 38 C 55 45 68 55 74 60" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 144 80 C 162 55 152 38 152 38 C 137 45 124 55 118 60" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 74 60 C 70 45 80 38 88 40 C 96 32 108 36 106 46 C 114 42 122 48 118 60" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 48 80 C 42 90 50 96 56 90 C 60 86 64 82 68 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 144 80 C 150 90 142 96 136 90 C 132 86 128 82 124 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 68 80 C 58 92 56 104 58 116 L 66 126 L 58 132 L 76 150 L 86 140 L 96 156 L 106 140 L 116 150 L 134 132 L 126 126 L 134 116 C 136 104 134 92 124 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>
+        <path d="M 68 84 C 76 86 84 96 86 118 M 124 84 C 116 86 108 96 106 118" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 78 118 L 114 118 L 114 128 C 108 128 104 120 96 120 C 88 120 84 128 78 128 Z" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>
+        <circle cx="74" cy="100" r="5" fill="#D6DDF7"/>
+        <circle cx="118" cy="100" r="5" fill="#D6DDF7"/>
+        <path d="M 66 92 C 70 88 76 90 78 94 M 126 92 C 122 88 116 90 114 94" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 84 136 C 88 144 104 144 108 136" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    </g>""",
 
     # 62. Trade Republic
     "ic_trade_republic": """<path d="M 52 84 L 84 76 L 112 88 L 140 80" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>
