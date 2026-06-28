@@ -73,12 +73,21 @@
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.ebay.mobile/com.ebay.mobile.activities.MainActivity}" drawable="ic_ebay" />
     <item component="ComponentInfo{com.target.coins/com.target.coins.MainActivity}" drawable="ic_banking" />
+    <item component="ComponentInfo{de.bisonapp/de.bisonapp.MainActivity}" drawable="ic_bison" />
+    <item component="ComponentInfo{de.bisonapp/de.bisonapp.ui.main.MainActivity}" drawable="ic_bison" />
+    <item component="ComponentInfo{de.bisonapp/de.bisonapp.ui.MainActivity}" drawable="ic_bison" />
+    <item component="ComponentInfo{de.traderepublic.app/de.traderepublic.app.MainActivity}" drawable="ic_trade_republic" />
+    <item component="ComponentInfo{de.traderepublic.app/de.traderepublic.app.ui.MainActivity}" drawable="ic_trade_republic" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_authenticator" />
     <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="ic_bitwarden" />
     <item component="ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="ic_shazam" />
+    <item component="ComponentInfo{de.blitzer.plus/de.blitzer.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
+    <item component="ComponentInfo{de.blitzer.plus/de.blitzer.plus.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
+    <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.MainActivity}" drawable="ic_dott" />
+    <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

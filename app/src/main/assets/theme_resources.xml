@@ -70,12 +70,21 @@
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin" image="ic_paypal" />
     <AppIcon name="com.ebay.mobile/com.ebay.mobile.activities.MainActivity" image="ic_ebay" />
     <AppIcon name="com.target.coins/com.target.coins.MainActivity" image="ic_banking" />
+    <AppIcon name="de.bisonapp/de.bisonapp.MainActivity" image="ic_bison" />
+    <AppIcon name="de.bisonapp/de.bisonapp.ui.main.MainActivity" image="ic_bison" />
+    <AppIcon name="de.bisonapp/de.bisonapp.ui.MainActivity" image="ic_bison" />
+    <AppIcon name="de.traderepublic.app/de.traderepublic.app.MainActivity" image="ic_trade_republic" />
+    <AppIcon name="de.traderepublic.app/de.traderepublic.app.ui.MainActivity" image="ic_trade_republic" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_authenticator" />
     <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />
     <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.SplashActivity" image="ic_shazam" />
+    <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
+    <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
+    <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

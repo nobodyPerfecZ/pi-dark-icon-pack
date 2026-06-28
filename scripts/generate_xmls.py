@@ -74,13 +74,22 @@ categories = {
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin"),
         ("ic_ebay", "com.ebay.mobile/com.ebay.mobile.activities.MainActivity"),
-        ("ic_banking", "com.target.coins/com.target.coins.MainActivity")
+        ("ic_banking", "com.target.coins/com.target.coins.MainActivity"),
+        ("ic_bison", "de.bisonapp/de.bisonapp.MainActivity"),
+        ("ic_bison", "de.bisonapp/de.bisonapp.ui.main.MainActivity"),
+        ("ic_bison", "de.bisonapp/de.bisonapp.ui.MainActivity"),
+        ("ic_trade_republic", "de.traderepublic.app/de.traderepublic.app.MainActivity"),
+        ("ic_trade_republic", "de.traderepublic.app/de.traderepublic.app.ui.MainActivity")
     ],
     "Tools": [
         ("ic_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
         ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"),
-        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity")
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity"),
+        ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
+        ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.plus.activity.SplashScreen"),
+        ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
+        ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity")
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
