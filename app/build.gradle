@@ -37,11 +37,7 @@ base {
     archivesName = "${parent.name}-${android.defaultConfig.versionCode}"
 }
 
-java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(17)
-    }
-}
+
 
 dependencies {
     /*
