@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen -->
+    <color name="splashColor">#FFF</color>
+    <!-- Shortcut Icons -->
+    <color name="shortcutIconBackground">#6495ED</color>
+    <color name="shortcutIconForeground">#FFF</color>
+
+    <color name="colorPrimary">#6495ED</color>
+    <color name="colorPrimaryDark">#4A7BD4</color>
+    <color name="colorAccent">#6495ED</color>
+</resources>
