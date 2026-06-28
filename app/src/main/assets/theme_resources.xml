@@ -19,6 +19,13 @@
     <AppIcon name="com.google.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
     <AppIcon name="com.google.android.calculator/com.android.calculator2.Calculator" image="ic_calculator" />
 
+    <!-- Lifestyle -->
+    <AppIcon name="com.airbnb.android/com.airbnb.android.MainActivity" image="ic_airbnb" />
+
+    <!-- Education -->
+    <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
+    <AppIcon name="org.brilliant.android/org.brilliant.android.MainActivity" image="ic_brilliant" />
+
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />
@@ -46,6 +53,8 @@
     <AppIcon name="com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity" image="ic_podcasts" />
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.MainActivity" image="ic_soundcloud" />
     <AppIcon name="com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity" image="ic_vimeo" />
+    <AppIcon name="de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity" image="ic_ard_mediathek" />
+    <AppIcon name="com.audible.application/com.audible.application.SplashActivity" image="ic_audible" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -57,6 +66,15 @@
     <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" image="ic_camera" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity" image="ic_gallery" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.MainActivity" image="ic_airbnb" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.poseidon.sdk.MainActivity" image="ic_alibaba" />
+    <AppIcon name="com.corporatebenefits.app/com.corporatebenefits.app.MainActivity" image="ic_benefits" />
+    <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
+    <AppIcon name="org.brilliant.android/org.brilliant.android.MainActivity" image="ic_brilliant" />
+    <AppIcon name="de.bzst.iban/de.bzst.iban.MainActivity" image="ic_bzst_iban" />
+    <AppIcon name="de.bahn.bahnbonus/de.bahn.bahnbonus.MainActivity" image="ic_bahnbonus" />
+    <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
     <AppIcon name="com.android.calendar/com.android.calendar.AllInOneActivity" image="ic_calendar_system" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.Launcher" image="ic_weather" />
     <AppIcon name="com.android.settings/com.android.settings.Settings$FlashlightActivity" image="ic_flashlight" />

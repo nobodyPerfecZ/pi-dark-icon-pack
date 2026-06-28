@@ -24,6 +24,13 @@ categories = {
         ("ic_clock", "com.google.android.deskclock/com.android.deskclock.DeskClock"),
         ("ic_calculator", "com.google.android.calculator/com.android.calculator2.Calculator")
     ],
+    "Lifestyle": [
+        ("ic_airbnb", "com.airbnb.android/com.airbnb.android.MainActivity")
+    ],
+    "Education": [
+        ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
+        ("ic_brilliant", "org.brilliant.android/org.brilliant.android.MainActivity")
+    ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity"),
@@ -50,7 +57,9 @@ categories = {
         ("ic_twitch", "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"),
         ("ic_podcasts", "com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity"),
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.MainActivity"),
-        ("ic_vimeo", "com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity")
+        ("ic_vimeo", "com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity"),
+        ("ic_ard_mediathek", "de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity"),
+        ("ic_audible", "com.audible.application/com.audible.application.SplashActivity")
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
@@ -62,6 +71,15 @@ categories = {
         ("ic_camera", "com.google.android.GoogleCamera/com.android.camera.CameraLauncher"),
         ("ic_gallery", "com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity"),
         ("ic_contacts_system", "com.android.contacts/com.android.contacts.activities.PeopleActivity"),
+        ("ic_airbnb", "com.airbnb.android/com.airbnb.android.MainActivity"),
+        ("ic_aliexpress", "com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity"),
+        ("ic_alibaba", "com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.poseidon.sdk.MainActivity"),
+        ("ic_benefits", "com.corporatebenefits.app/com.corporatebenefits.app.MainActivity"),
+        ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
+        ("ic_brilliant", "org.brilliant.android/org.brilliant.android.MainActivity"),
+        ("ic_bzst_iban", "de.bzst.iban/de.bzst.iban.MainActivity"),
+        ("ic_bahnbonus", "de.bahn.bahnbonus/de.bahn.bahnbonus.MainActivity"),
+        ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
         ("ic_calendar_system", "com.android.calendar/com.android.calendar.AllInOneActivity"),
         ("ic_weather", "com.sec.android.app.shealth/com.sec.android.app.shealth.Launcher"),
         ("ic_flashlight", "com.android.settings/com.android.settings.Settings$FlashlightActivity"),
