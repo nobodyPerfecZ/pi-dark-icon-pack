@@ -450,11 +450,10 @@ icons = {
     </g>""",
     
     # 75. AusweisApp
-    "ic_ausweisapp": """<rect x="48" y="60" width="96" height="72" rx="12" fill="none" stroke="#D6DDF7" stroke-width="12"/>
-    <circle cx="76" cy="90" r="12" fill="#D6DDF7"/>
-    <rect x="100" y="80" width="28" height="8" rx="4" fill="#D6DDF7"/>
-    <rect x="100" y="96" width="28" height="8" rx="4" fill="#D6DDF7"/>
-    <path d="M 60 120 C 60 108 92 108 92 120" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linecap="round"/>""",
+    "ic_ausweisapp": """<g transform="translate(96, 96) scale(1.12) translate(-66.89, -67)" fill="#D6DDF7">
+        <path d="M62.33 98.62C46.85 96.41 34.94 83.1 34.94 67s11.91-29.41 27.39-31.62V18.07C37.32 20.37 17.74 41.4 17.74 67s19.59 46.63 44.59 48.93z"/>
+        <path d="M71.48 18.07v17.32C86.95 37.62 98.84 50.92 98.84 67S86.95 96.39 71.48 98.61v17.32c24.99-2.32 44.56-23.33 44.56-48.93S96.47 20.39 71.48 18.07Z"/>
+    </g>""",
     
     # 76. Brilliant
     "ic_brilliant": """<path d="M 52 52 L 100 52 L 100 100 Z" fill="#D6DDF7"/>
