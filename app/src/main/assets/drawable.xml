@@ -2,18 +2,84 @@
 <resources>
     <version>1</version>
 
-    <category title="Group 1" />
-    <item drawable="icon_1" />
-    <item drawable="icon_2" />
-    <item drawable="icon_3" />
-    <item drawable="icon_4" />
-    <item drawable="icon_5" />
+    <category title="Google" />
+    <item drawable="ic_chrome" />
+    <item drawable="ic_gmail" />
+    <item drawable="ic_google_maps" />
+    <item drawable="ic_youtube" />
+    <item drawable="ic_play_store" />
+    <item drawable="ic_google_photos" />
+    <item drawable="ic_google_drive" />
+    <item drawable="ic_google_calendar" />
+    <item drawable="ic_google_keep" />
+    <item drawable="ic_google_messages" />
+    <item drawable="ic_phone" />
+    <item drawable="ic_contacts" />
+    <item drawable="ic_files" />
+    <item drawable="ic_clock" />
+    <item drawable="ic_calculator" />
 
-    <category title="Group 2" />
-    <item drawable="icon_6" />
-    <item drawable="icon_7" />
-    <item drawable="icon_8" />
-    <item drawable="icon_9" />
-    <item drawable="icon_10" />
+    <category title="Social" />
+    <item drawable="ic_instagram" />
+    <item drawable="ic_facebook" />
+    <item drawable="ic_twitter" />
+    <item drawable="ic_tiktok" />
+    <item drawable="ic_snapchat" />
+    <item drawable="ic_reddit" />
+    <item drawable="ic_linkedin" />
+    <item drawable="ic_discord" />
+
+    <category title="Messaging" />
+    <item drawable="ic_whatsapp" />
+    <item drawable="ic_telegram" />
+    <item drawable="ic_signal" />
+    <item drawable="ic_messenger" />
+    <item drawable="ic_slack" />
+
+    <category title="Media" />
+    <item drawable="ic_spotify" />
+    <item drawable="ic_youtube_music" />
+    <item drawable="ic_netflix" />
+    <item drawable="ic_twitch" />
+    <item drawable="ic_podcasts" />
+
+    <category title="Browsers" />
+    <item drawable="ic_firefox" />
+    <item drawable="ic_brave" />
+    <item drawable="ic_samsung_internet" />
+
+    <category title="System" />
+    <item drawable="ic_settings" />
+    <item drawable="ic_camera" />
+    <item drawable="ic_gallery" />
+    <item drawable="ic_contacts_system" />
+    <item drawable="ic_calendar_system" />
+    <item drawable="ic_weather" />
+    <item drawable="ic_flashlight" />
+    <item drawable="ic_recorder" />
+
+    <category title="Productivity" />
+    <item drawable="ic_outlook" />
+    <item drawable="ic_teams" />
+    <item drawable="ic_notion" />
+    <item drawable="ic_todoist" />
+    <item drawable="ic_onenote" />
+
+    <category title="Shopping" />
+    <item drawable="ic_amazon" />
+    <item drawable="ic_paypal" />
+    <item drawable="ic_ebay" />
+    <item drawable="ic_banking" />
+
+    <category title="Tools" />
+    <item drawable="ic_authenticator" />
+    <item drawable="ic_bitwarden" />
+    <item drawable="ic_uber" />
+    <item drawable="ic_shazam" />
+
+    <category title="Launchers" />
+    <item drawable="ic_nova_launcher" />
+    <item drawable="ic_lawnchair" />
+    <item drawable="ic_niagara" />
 
 </resources>
