@@ -333,7 +333,28 @@ icons = {
 
     # 60. Niagara
     "ic_niagara": """<path d="M 52 52 Q 96 112 140 52 L 140 76 Q 96 136 52 76 Z" fill="#D6DDF7"/>
-    <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#D6DDF7" opacity="0.7"/>"""
+    <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#D6DDF7" opacity="0.7"/>""",
+
+    # 61. Bison
+    "ic_bison": """<path d="M 64 64 L 80 52 L 96 68 L 112 52 L 128 64 L 116 104 L 96 128 L 76 104 Z" fill="#D6DDF7"/>
+    <path d="M 52 76 C 44 76 40 64 48 56 C 56 48 64 60 64 60 L 58 70 Z" fill="#D6DDF7"/>
+    <path d="M 140 76 C 148 76 152 64 144 56 C 136 48 128 60 128 60 L 134 70 Z" fill="#D6DDF7"/>
+    <circle cx="84" cy="80" r="4" fill="#313133"/>
+    <circle cx="108" cy="80" r="4" fill="#313133"/>""",
+
+    # 62. Trade Republic
+    "ic_trade_republic": """<path d="M 52 68 C 52 60 60 52 68 52 L 124 52 C 132 52 140 60 140 68 C 140 76 132 84 124 84 L 84 84 L 84 124 C 84 132 76 140 68 140 C 60 140 52 132 52 124 Z" fill="#D6DDF7"/>""",
+
+    # 63. Blitzer.de PRO
+    "ic_blitzer_de_pro": """<path d="M 64 72 L 96 44 L 128 72" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 64 100 L 96 72 L 128 100" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 64 128 L 96 100 L 128 128" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>""",
+
+    # 64. Dott
+    "ic_dott": """<circle cx="80" cy="108" r="28" fill="#D6DDF7"/>
+    <circle cx="80" cy="108" r="14" fill="#313133"/>
+    <rect x="94" y="52" width="14" height="60" rx="7" fill="#D6DDF7"/>
+    <rect x="80" y="52" width="28" height="12" rx="6" fill="#D6DDF7"/>"""
 }
 
 # Write each SVG out to directory
@@ -343,4 +364,4 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 60 SVG icons successfully generated!")
+print("All 64 SVG icons successfully generated!")
