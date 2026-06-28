@@ -76,7 +76,7 @@ An Android icon pack app called **"Nobody Dark Icon Pack"** built on the CandyBa
 ```
 nobody-dark/
 ├── app/
-│   ├── build.gradle.kts
+│   ├── build.gradle
 │   └── src/main/
 │       ├── AndroidManifest.xml
 │       ├── java/com/nobodyperfecz/nobodydark/
@@ -95,10 +95,10 @@ nobody-dark/
 │               └── appfilter.xml
 ├── icons/
 │   └── svg/                             # Source SVG files
+├── build.gradle                         # Root Gradle config
+├── settings.gradle                      # JitPack + module setup
 ├── scripts/
 │   └── convert-icons.sh
-├── build.gradle.kts
-├── settings.gradle.kts
 └── gradle/wrapper/
 ```
 
@@ -106,8 +106,8 @@ nobody-dark/
 
 ### Library
 
-- **CandyBar version:** 3.22.2
-- **Source:** JitPack (`com.github.zixpo:candybar:3.22.2`)
+- **CandyBar version:** 3.23.0
+- **Source:** JitPack (`com.github.zixpo:candybar:3.23.0`)
 - **Base project:** Clone from `zixpo/candybar-sample`, then customize
 
 ### Dashboard Theming
