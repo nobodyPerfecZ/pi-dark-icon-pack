@@ -19,6 +19,13 @@
     <item drawable="ic_clock" />
     <item drawable="ic_calculator" />
 
+    <category title="Lifestyle" />
+    <item drawable="ic_airbnb" />
+
+    <category title="Education" />
+    <item drawable="ic_ankidroid" />
+    <item drawable="ic_brilliant" />
+
     <category title="Social" />
     <item drawable="ic_instagram" />
     <item drawable="ic_facebook" />
@@ -46,6 +53,8 @@
     <item drawable="ic_podcasts" />
     <item drawable="ic_soundcloud" />
     <item drawable="ic_vimeo" />
+    <item drawable="ic_ard_mediathek" />
+    <item drawable="ic_audible" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
@@ -57,6 +66,15 @@
     <item drawable="ic_camera" />
     <item drawable="ic_gallery" />
     <item drawable="ic_contacts_system" />
+    <item drawable="ic_airbnb" />
+    <item drawable="ic_aliexpress" />
+    <item drawable="ic_alibaba" />
+    <item drawable="ic_benefits" />
+    <item drawable="ic_ankidroid" />
+    <item drawable="ic_brilliant" />
+    <item drawable="ic_bzst_iban" />
+    <item drawable="ic_bahnbonus" />
+    <item drawable="ic_ausweisapp" />
     <item drawable="ic_calendar_system" />
     <item drawable="ic_weather" />
     <item drawable="ic_flashlight" />

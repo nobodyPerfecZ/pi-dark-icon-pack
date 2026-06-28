@@ -22,6 +22,13 @@
     <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="ic_calculator" />
 
+    <!-- Lifestyle -->
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}" drawable="ic_airbnb" />
+
+    <!-- Education -->
+    <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />
+    <item component="ComponentInfo{org.brilliant.android/org.brilliant.android.MainActivity}" drawable="ic_brilliant" />
+
     <!-- Social -->
     <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}" drawable="ic_instagram" />
     <item component="ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity}" drawable="ic_facebook" />
@@ -49,6 +56,8 @@
     <item component="ComponentInfo{com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity}" drawable="ic_podcasts" />
     <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.MainActivity}" drawable="ic_soundcloud" />
     <item component="ComponentInfo{com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity}" drawable="ic_vimeo" />
+    <item component="ComponentInfo{de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity}" drawable="ic_ard_mediathek" />
+    <item component="ComponentInfo{com.audible.application/com.audible.application.SplashActivity}" drawable="ic_audible" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
@@ -60,6 +69,15 @@
     <item component="ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}" drawable="ic_camera" />
     <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity}" drawable="ic_gallery" />
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_system" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity}" drawable="ic_aliexpress" />
+    <item component="ComponentInfo{com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.poseidon.sdk.MainActivity}" drawable="ic_alibaba" />
+    <item component="ComponentInfo{com.corporatebenefits.app/com.corporatebenefits.app.MainActivity}" drawable="ic_benefits" />
+    <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />
+    <item component="ComponentInfo{org.brilliant.android/org.brilliant.android.MainActivity}" drawable="ic_brilliant" />
+    <item component="ComponentInfo{de.bzst.iban/de.bzst.iban.MainActivity}" drawable="ic_bzst_iban" />
+    <item component="ComponentInfo{de.bahn.bahnbonus/de.bahn.bahnbonus.MainActivity}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity}" drawable="ic_ausweisapp" />
     <item component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_system" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.Launcher}" drawable="ic_weather" />
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings$FlashlightActivity}" drawable="ic_flashlight" />
