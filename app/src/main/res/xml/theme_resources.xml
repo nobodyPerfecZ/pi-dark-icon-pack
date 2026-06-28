@@ -30,6 +30,9 @@
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.MainActivity" image="ic_claude" />
     <AppIcon name="com.google.android.apps.bard/com.google.android.apps.bard.MainActivity" image="ic_gemini" />
     <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.MainActivity" image="ic_openai" />
+    <AppIcon name="ai.mistral.chat/ai.mistral.chat.MainActivity" image="ic_mistral" />
+    <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity" image="ic_notebooklm" />
+    <AppIcon name="ai.x.grok/ai.x.grok.MainActivity" image="ic_grok" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />

@@ -30,6 +30,9 @@
     <item drawable="ic_claude" />
     <item drawable="ic_gemini" />
     <item drawable="ic_openai" />
+    <item drawable="ic_mistral" />
+    <item drawable="ic_notebooklm" />
+    <item drawable="ic_grok" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />

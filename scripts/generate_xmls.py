@@ -34,7 +34,10 @@ categories = {
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.MainActivity"),
         ("ic_gemini", "com.google.android.apps.bard/com.google.android.apps.bard.MainActivity"),
-        ("ic_openai", "com.openai.chatgpt/com.openai.chatgpt.MainActivity")
+        ("ic_openai", "com.openai.chatgpt/com.openai.chatgpt.MainActivity"),
+        ("ic_mistral", "ai.mistral.chat/ai.mistral.chat.MainActivity"),
+        ("ic_notebooklm", "com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity"),
+        ("ic_grok", "ai.x.grok/ai.x.grok.MainActivity")
     ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
