@@ -7,333 +7,333 @@ os.makedirs(svg_dir, exist_ok=True)
 # Helper to generate full SVG with the dark circle background and the glyph
 def make_svg(glyph_content):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
-    <circle cx="96" cy="96" r="84" fill="#1A1A1A"/>
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
     {glyph_content}
 </svg>"""
 
 icons = {
     # 1. Chrome
-    "ic_chrome": """<circle cx="96" cy="96" r="34" fill="none" stroke="#6495ED" stroke-width="8"/>
-    <circle cx="96" cy="96" r="14" fill="#6495ED"/>
-    <path d="M 96 62 L 130 62 M 113 111 L 96 82 M 79 111 L 96 128" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>""",
+    "ic_chrome": """<circle cx="96" cy="96" r="34" fill="none" stroke="#D6DDF7" stroke-width="8"/>
+    <circle cx="96" cy="96" r="14" fill="#D6DDF7"/>
+    <path d="M 96 62 L 130 62 M 113 111 L 96 82 M 79 111 L 96 128" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>""",
 
     # 2. Gmail
-    "ic_gmail": """<rect x="52" y="60" width="88" height="72" rx="16" fill="#6495ED"/>
-    <path d="M 52 70 L 96 102 L 140 70" fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 52 124 L 96 92 L 140 124" fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>""",
+    "ic_gmail": """<rect x="52" y="60" width="88" height="72" rx="16" fill="#D6DDF7"/>
+    <path d="M 52 70 L 96 102 L 140 70" fill="none" stroke="#313133" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 52 124 L 96 92 L 140 124" fill="none" stroke="#313133" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>""",
 
     # 3. Google Maps
-    "ic_google_maps": """<path d="M 96 44 C 72 44 52 64 52 88 C 52 116 96 156 96 156 C 96 156 140 116 140 88 C 140 64 120 44 96 44 Z" fill="#6495ED"/>
-    <circle cx="96" cy="84" r="16" fill="#1A1A1A"/>""",
+    "ic_google_maps": """<path d="M 96 44 C 72 44 52 64 52 88 C 52 116 96 156 96 156 C 96 156 140 116 140 88 C 140 64 120 44 96 44 Z" fill="#D6DDF7"/>
+    <circle cx="96" cy="84" r="16" fill="#313133"/>""",
 
     # 4. YouTube
-    "ic_youtube": """<rect x="46" y="56" width="100" height="80" rx="24" fill="#6495ED"/>
-    <path d="M 86 78 L 86 114 L 116 96 Z" fill="#1A1A1A"/>""",
+    "ic_youtube": """<rect x="46" y="56" width="100" height="80" rx="24" fill="#D6DDF7"/>
+    <path d="M 86 78 L 86 114 L 116 96 Z" fill="#313133"/>""",
 
     # 5. Play Store
-    "ic_play_store": """<path d="M 64 48 C 64 42 71 39 76 42 L 140 84 Q 146 88 140 92 L 76 134 C 71 137 64 134 64 128 Z" fill="#6495ED"/>""",
+    "ic_play_store": """<path d="M 64 48 C 64 42 71 39 76 42 L 140 84 Q 146 88 140 92 L 76 134 C 71 137 64 134 64 128 Z" fill="#D6DDF7"/>""",
 
     # 6. Google Photos
-    "ic_google_photos": """<path d="M 96 44 A 20 20 0 0 1 116 64 L 116 80 L 96 80 Z" fill="#6495ED"/>
-    <path d="M 116 96 A 20 20 0 0 1 136 116 L 116 116 L 116 96 Z" fill="#6495ED"/>
-    <path d="M 96 112 A 20 20 0 0 1 76 132 L 76 116 L 96 116 Z" fill="#6495ED"/>
-    <path d="M 76 60 A 20 20 0 0 1 56 80 L 76 80 L 76 60 Z" fill="#6495ED"/>
-    <circle cx="96" cy="96" r="8" fill="#6495ED"/>""",
+    "ic_google_photos": """<path d="M 96 44 A 20 20 0 0 1 116 64 L 116 80 L 96 80 Z" fill="#D6DDF7"/>
+    <path d="M 116 96 A 20 20 0 0 1 136 116 L 116 116 L 116 96 Z" fill="#D6DDF7"/>
+    <path d="M 96 112 A 20 20 0 0 1 76 132 L 76 116 L 96 116 Z" fill="#D6DDF7"/>
+    <path d="M 76 60 A 20 20 0 0 1 56 80 L 76 80 L 76 60 Z" fill="#D6DDF7"/>
+    <circle cx="96" cy="96" r="8" fill="#D6DDF7"/>""",
 
     # 7. Google Drive
-    "ic_google_drive": """<polygon points="96,44 144,128 116,144 68,60" fill="#6495ED"/>
-    <polygon points="96,44 48,128 76,144 124,60" fill="#6495ED" opacity="0.8"/>
-    <polygon points="48,128 144,128 130,104 62,104" fill="#6495ED" opacity="0.6"/>""",
+    "ic_google_drive": """<polygon points="96,44 144,128 116,144 68,60" fill="#D6DDF7"/>
+    <polygon points="96,44 48,128 76,144 124,60" fill="#D6DDF7" opacity="0.8"/>
+    <polygon points="48,128 144,128 130,104 62,104" fill="#D6DDF7" opacity="0.6"/>""",
 
     # 8. Google Calendar
-    "ic_google_calendar": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <rect x="64" y="44" width="12" height="16" rx="6" fill="#1A1A1A"/>
-    <rect x="116" y="44" width="12" height="16" rx="6" fill="#1A1A1A"/>
-    <circle cx="78" cy="80" r="8" fill="#1A1A1A"/>
-    <circle cx="114" cy="80" r="8" fill="#1A1A1A"/>
-    <circle cx="78" cy="112" r="8" fill="#1A1A1A"/>
-    <circle cx="114" cy="112" r="8" fill="#1A1A1A"/>""",
+    "ic_google_calendar": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <rect x="64" y="44" width="12" height="16" rx="6" fill="#313133"/>
+    <rect x="116" y="44" width="12" height="16" rx="6" fill="#313133"/>
+    <circle cx="78" cy="80" r="8" fill="#313133"/>
+    <circle cx="114" cy="80" r="8" fill="#313133"/>
+    <circle cx="78" cy="112" r="8" fill="#313133"/>
+    <circle cx="114" cy="112" r="8" fill="#313133"/>""",
 
     # 9. Google Keep
-    "ic_google_keep": """<rect x="56" y="52" width="80" height="88" rx="16" fill="#6495ED"/>
-    <circle cx="96" cy="86" r="22" fill="#1A1A1A"/>
-    <rect x="88" y="102" width="16" height="8" rx="4" fill="#1A1A1A"/>
-    <rect x="91" y="112" width="10" height="4" rx="2" fill="#1A1A1A"/>""",
+    "ic_google_keep": """<rect x="56" y="52" width="80" height="88" rx="16" fill="#D6DDF7"/>
+    <circle cx="96" cy="86" r="22" fill="#313133"/>
+    <rect x="88" y="102" width="16" height="8" rx="4" fill="#313133"/>
+    <rect x="91" y="112" width="10" height="4" rx="2" fill="#313133"/>""",
 
     # 10. Google Messages
-    "ic_google_messages": """<path d="M 96 48 C 68 48 46 68 46 92 C 46 104 52 115 62 122 L 54 144 Q 53 146 56 145 L 80 134 C 85 135 91 136 96 136 C 124 136 146 116 146 92 C 146 68 124 48 96 48 Z" fill="#6495ED"/>
-    <circle cx="78" cy="92" r="8" fill="#1A1A1A"/>
-    <circle cx="114" cy="92" r="8" fill="#1A1A1A"/>""",
+    "ic_google_messages": """<path d="M 96 48 C 68 48 46 68 46 92 C 46 104 52 115 62 122 L 54 144 Q 53 146 56 145 L 80 134 C 85 135 91 136 96 136 C 124 136 146 116 146 92 C 146 68 124 48 96 48 Z" fill="#D6DDF7"/>
+    <circle cx="78" cy="92" r="8" fill="#313133"/>
+    <circle cx="114" cy="92" r="8" fill="#313133"/>""",
 
     # 11. Phone
-    "ic_phone": """<path d="M 64 52 C 58 52 52 58 52 64 C 52 108 84 140 128 140 C 134 140 140 134 140 128 L 126 104 C 124 100 118 100 114 104 L 106 112 C 92 104 84 96 76 82 L 84 74 C 88 70 88 64 84 60 Z" fill="#6495ED"/>""",
+    "ic_phone": """<path d="M 64 52 C 58 52 52 58 52 64 C 52 108 84 140 128 140 C 134 140 140 134 140 128 L 126 104 C 124 100 118 100 114 104 L 106 112 C 92 104 84 96 76 82 L 84 74 C 88 70 88 64 84 60 Z" fill="#D6DDF7"/>""",
 
     # 12. Contacts
-    "ic_contacts": """<circle cx="96" cy="74" r="22" fill="#6495ED"/>
-    <path d="M 52 136 C 52 110 72 98 96 98 C 120 98 140 110 140 136 Z" fill="#6495ED"/>""",
+    "ic_contacts": """<circle cx="96" cy="74" r="22" fill="#D6DDF7"/>
+    <path d="M 52 136 C 52 110 72 98 96 98 C 120 98 140 110 140 136 Z" fill="#D6DDF7"/>""",
 
     # 13. Files
-    "ic_files": """<path d="M 52 56 C 52 50 58 48 64 48 L 88 48 L 100 60 L 132 60 C 138 60 140 64 140 70 L 140 128 C 140 134 138 136 132 136 L 52 136 C 46 136 44 134 44 128 Z" fill="#6495ED"/>""",
+    "ic_files": """<path d="M 52 56 C 52 50 58 48 64 48 L 88 48 L 100 60 L 132 60 C 138 60 140 64 140 70 L 140 128 C 140 134 138 136 132 136 L 52 136 C 46 136 44 134 44 128 Z" fill="#D6DDF7"/>""",
 
     # 14. Clock
-    "ic_clock": """<circle cx="96" cy="96" r="44" stroke="#6495ED" stroke-width="10" fill="none"/>
-    <path d="M 96 96 L 96 68 M 96 96 L 118 96" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>""",
+    "ic_clock": """<circle cx="96" cy="96" r="44" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <path d="M 96 96 L 96 68 M 96 96 L 118 96" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>""",
 
     # 15. Calculator
-    "ic_calculator": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <line x1="72" y1="78" x2="88" y2="78" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <line x1="80" y1="70" x2="80" y2="86" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <line x1="108" y1="78" x2="124" y2="78" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <line x1="72" y1="110" x2="88" y2="110" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <line x1="72" y1="118" x2="88" y2="118" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="116" cy="114" r="8" fill="#1A1A1A"/>""",
+    "ic_calculator": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <line x1="72" y1="78" x2="88" y2="78" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <line x1="80" y1="70" x2="80" y2="86" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <line x1="108" y1="78" x2="124" y2="78" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <line x1="72" y1="110" x2="88" y2="110" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <line x1="72" y1="118" x2="88" y2="118" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="116" cy="114" r="8" fill="#313133"/>""",
 
     # 16. Instagram
-    "ic_instagram": """<rect x="52" y="52" width="88" height="88" rx="24" stroke="#6495ED" stroke-width="10" fill="none"/>
-    <circle cx="96" cy="96" r="22" stroke="#6495ED" stroke-width="8" fill="none"/>
-    <circle cx="118" cy="74" r="6" fill="#6495ED"/>""",
+    "ic_instagram": """<rect x="52" y="52" width="88" height="88" rx="24" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <circle cx="96" cy="96" r="22" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <circle cx="118" cy="74" r="6" fill="#D6DDF7"/>""",
 
     # 17. Facebook
-    "ic_facebook": """<path d="M 112 144 L 112 104 L 124 104 L 128 88 L 112 88 L 112 76 C 112 70 114 66 122 66 L 130 66 L 130 50 C 126 50 118 48 110 48 C 94 48 84 58 84 76 L 84 88 L 68 88 L 68 104 L 84 104 L 84 144 Z" fill="#6495ED"/>""",
+    "ic_facebook": """<path d="M 112 144 L 112 104 L 124 104 L 128 88 L 112 88 L 112 76 C 112 70 114 66 122 66 L 130 66 L 130 50 C 126 50 118 48 110 48 C 94 48 84 58 84 76 L 84 88 L 68 88 L 68 104 L 84 104 L 84 144 Z" fill="#D6DDF7"/>""",
 
     # 18. Twitter
-    "ic_twitter": """<path d="M144 68 C140 70 136 71 131 72 C136 69 139 65 141 60 C136 63 131 65 125 66 C120 61 114 58 107 58 C93 58 82 69 82 83 C82 85 82 87 83 89 C62 88 44 78 32 63 C30 67 29 71 29 76 C29 85 33 93 40 97 C36 97 33 96 30 94 C30 106 38 116 50 119 C48 119 46 120 43 120 C42 120 40 120 38 119 C41 129 50 136 61 136 C52 143 41 147 29 147 C27 147 25 147 23 147 C35 154 48 158 63 158 C111 158 137 118 137 84 C137 83 137 81 137 80 C142 76 146 72 149 68 Z" fill="#6495ED"/>""",
+    "ic_twitter": """<path d="M144 68 C140 70 136 71 131 72 C136 69 139 65 141 60 C136 63 131 65 125 66 C120 61 114 58 107 58 C93 58 82 69 82 83 C82 85 82 87 83 89 C62 88 44 78 32 63 C30 67 29 71 29 76 C29 85 33 93 40 97 C36 97 33 96 30 94 C30 106 38 116 50 119 C48 119 46 120 43 120 C42 120 40 120 38 119 C41 129 50 136 61 136 C52 143 41 147 29 147 C27 147 25 147 23 147 C35 154 48 158 63 158 C111 158 137 118 137 84 C137 83 137 81 137 80 C142 76 146 72 149 68 Z" fill="#D6DDF7"/>""",
 
     # 19. Tiktok
-    "ic_tiktok": """<path d="M 124 52 C 114 52 106 60 106 70 L 106 112 C 106 122 98 130 88 130 C 78 130 70 122 70 112 C 70 102 78 94 88 94 L 88 78 C 69 78 54 93 54 112 C 54 131 69 146 88 146 C 107 146 122 131 122 112 L 122 76 C 130 82 138 86 146 86 L 146 70 C 136 70 128 62 124 52 Z" fill="#6495ED"/>""",
+    "ic_tiktok": """<path d="M 124 52 C 114 52 106 60 106 70 L 106 112 C 106 122 98 130 88 130 C 78 130 70 122 70 112 C 70 102 78 94 88 94 L 88 78 C 69 78 54 93 54 112 C 54 131 69 146 88 146 C 107 146 122 131 122 112 L 122 76 C 130 82 138 86 146 86 L 146 70 C 136 70 128 62 124 52 Z" fill="#D6DDF7"/>""",
 
     # 20. Snapchat
-    "ic_snapchat": """<path d="M 96 48 C 76 48 60 62 60 84 C 60 92 64 99 70 104 C 68 106 64 108 58 108 C 54 108 52 112 54 115 C 58 122 68 124 74 122 C 78 128 86 132 96 132 C 106 132 114 128 118 122 C 124 124 134 122 138 115 C 140 112 138 108 134 108 C 128 108 124 106 122 104 C 128 99 132 92 132 84 C 132 62 116 48 96 48 Z" fill="#6495ED"/>""",
+    "ic_snapchat": """<path d="M 96 48 C 76 48 60 62 60 84 C 60 92 64 99 70 104 C 68 106 64 108 58 108 C 54 108 52 112 54 115 C 58 122 68 124 74 122 C 78 128 86 132 96 132 C 106 132 114 128 118 122 C 124 124 134 122 138 115 C 140 112 138 108 134 108 C 128 108 124 106 122 104 C 128 99 132 92 132 84 C 132 62 116 48 96 48 Z" fill="#D6DDF7"/>""",
 
     # 21. Reddit
-    "ic_reddit": """<circle cx="96" cy="96" r="30" fill="#6495ED"/>
-    <circle cx="80" cy="96" r="6" fill="#1A1A1A"/>
-    <circle cx="112" cy="96" r="6" fill="#1A1A1A"/>
-    <path d="M 80 112 Q 96 124 112 112" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <circle cx="70" cy="96" r="8" fill="#6495ED"/>
-    <circle cx="122" cy="96" r="8" fill="#6495ED"/>
-    <line x1="96" y1="66" x2="114" y2="48" stroke="#6495ED" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="114" cy="48" r="6" fill="#6495ED"/>""",
+    "ic_reddit": """<circle cx="96" cy="96" r="30" fill="#D6DDF7"/>
+    <circle cx="80" cy="96" r="6" fill="#313133"/>
+    <circle cx="112" cy="96" r="6" fill="#313133"/>
+    <path d="M 80 112 Q 96 124 112 112" stroke="#313133" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="70" cy="96" r="8" fill="#D6DDF7"/>
+    <circle cx="122" cy="96" r="8" fill="#D6DDF7"/>
+    <line x1="96" y1="66" x2="114" y2="48" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="114" cy="48" r="6" fill="#D6DDF7"/>""",
 
     # 22. Linkedin
-    "ic_linkedin": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <rect x="66" y="80" width="12" height="42" fill="#1A1A1A"/>
-    <circle cx="72" cy="68" r="7" fill="#1A1A1A"/>
-    <path d="M 92 122 L 92 98 C 92 90 98 84 106 84 C 114 84 118 90 118 98 L 118 122" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round" fill="none"/>
-    <rect x="92" y="80" width="12" height="42" fill="#1A1A1A"/>""",
+    "ic_linkedin": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <rect x="66" y="80" width="12" height="42" fill="#313133"/>
+    <circle cx="72" cy="68" r="7" fill="#313133"/>
+    <path d="M 92 122 L 92 98 C 92 90 98 84 106 84 C 114 84 118 90 118 98 L 118 122" stroke="#313133" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <rect x="92" y="80" width="12" height="42" fill="#313133"/>""",
 
     # 23. Discord
-    "ic_discord": """<path d="M 125 56 C 114 51 103 48 91 48 L 89 48 C 77 48 66 51 55 56 C 41 62 30 72 26 86 C 22 100 24 116 30 130 C 37 136 49 140 61 142 L 66 132 C 55 129 46 123 38 116 L 40 114 C 54 122 70 126 86 126 L 90 126 L 94 126 C 110 126 126 122 140 114 L 142 116 C 134 123 125 129 114 132 L 119 142 C 131 140 143 136 150 130 C 156 116 158 100 154 86 C 150 72 139 62 125 56 Z" fill="#6495ED"/>
-    <circle cx="70" cy="88" r="8" fill="#1A1A1A"/>
-    <circle cx="122" cy="88" r="8" fill="#1A1A1A"/>""",
+    "ic_discord": """<path d="M 125 56 C 114 51 103 48 91 48 L 89 48 C 77 48 66 51 55 56 C 41 62 30 72 26 86 C 22 100 24 116 30 130 C 37 136 49 140 61 142 L 66 132 C 55 129 46 123 38 116 L 40 114 C 54 122 70 126 86 126 L 90 126 L 94 126 C 110 126 126 122 140 114 L 142 116 C 134 123 125 129 114 132 L 119 142 C 131 140 143 136 150 130 C 156 116 158 100 154 86 C 150 72 139 62 125 56 Z" fill="#D6DDF7"/>
+    <circle cx="70" cy="88" r="8" fill="#313133"/>
+    <circle cx="122" cy="88" r="8" fill="#313133"/>""",
 
     # 24. Whatsapp
-    "ic_whatsapp": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 104 49 113 54 121 L 46 148 L 74 140 C 81 143 88 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#6495ED"/>
-    <path d="M 76 76 C 72 76 68 80 68 84 C 68 112 88 132 116 132 C 120 132 124 128 124 124 L 118 110 C 116 106 110 106 106 110 L 102 114 C 92 108 88 104 82 94 L 86 90 C 90 86 90 80 86 78 Z" fill="#1A1A1A"/>""",
+    "ic_whatsapp": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 104 49 113 54 121 L 46 148 L 74 140 C 81 143 88 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#D6DDF7"/>
+    <path d="M 76 76 C 72 76 68 80 68 84 C 68 112 88 132 116 132 C 120 132 124 128 124 124 L 118 110 C 116 106 110 106 106 110 L 102 114 C 92 108 88 104 82 94 L 86 90 C 90 86 90 80 86 78 Z" fill="#313133"/>""",
 
     # 25. Telegram
-    "ic_telegram": """<path d="M 44 92 L 142 44 L 122 144 L 94 116 L 82 132 L 80 110 L 122 68 L 70 100 Z" fill="#6495ED"/>""",
+    "ic_telegram": """<path d="M 44 92 L 142 44 L 122 144 L 94 116 L 82 132 L 80 110 L 122 68 L 70 100 Z" fill="#D6DDF7"/>""",
 
     # 26. Signal
-    "ic_signal": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 110 54 124 66 132 L 60 148 L 78 142 Q 87 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#6495ED"/>
-    <path d="M 76 96 A 14 14 0 0 1 106 86" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 68 96 A 24 24 0 0 1 116 76" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_signal": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 110 54 124 66 132 L 60 148 L 78 142 Q 87 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#D6DDF7"/>
+    <path d="M 76 96 A 14 14 0 0 1 106 86" fill="none" stroke="#313133" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 68 96 A 24 24 0 0 1 116 76" fill="none" stroke="#313133" stroke-width="6" stroke-linecap="round"/>""",
 
     # 27. Messenger
-    "ic_messenger": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 108 52 120 62 128 L 56 148 L 78 140 C 84 142 90 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#6495ED"/>
-    <path d="M 76 110 L 102 86 L 118 104 L 116 78 L 90 102 L 74 84 Z" fill="#1A1A1A"/>""",
+    "ic_messenger": """<path d="M 96 44 C 68 44 46 66 46 94 C 46 108 52 120 62 128 L 56 148 L 78 140 C 84 142 90 144 96 144 C 124 144 146 122 146 94 C 146 66 124 44 96 44 Z" fill="#D6DDF7"/>
+    <path d="M 76 110 L 102 86 L 118 104 L 116 78 L 90 102 L 74 84 Z" fill="#313133"/>""",
 
     # 28. Slack
-    "ic_slack": """<path d="M 74 52 C 74 46 80 40 86 40 C 92 40 98 46 98 52 L 98 98 L 74 98 Z" fill="#6495ED"/>
-    <path d="M 118 74 C 124 74 130 80 130 86 C 130 92 124 98 118 98 L 72 98 L 72 74 Z" fill="#6495ED" opacity="0.9"/>
-    <path d="M 118 118 C 118 124 112 130 106 130 C 100 130 94 124 94 118 L 94 72 L 118 72 Z" fill="#6495ED" opacity="0.8"/>
-    <path d="M 74 118 C 68 118 62 112 62 106 C 62 100 68 94 74 94 L 120 94 L 120 118 Z" fill="#6495ED" opacity="0.7"/>""",
+    "ic_slack": """<path d="M 74 52 C 74 46 80 40 86 40 C 92 40 98 46 98 52 L 98 98 L 74 98 Z" fill="#D6DDF7"/>
+    <path d="M 118 74 C 124 74 130 80 130 86 C 130 92 124 98 118 98 L 72 98 L 72 74 Z" fill="#D6DDF7" opacity="0.9"/>
+    <path d="M 118 118 C 118 124 112 130 106 130 C 100 130 94 124 94 118 L 94 72 L 118 72 Z" fill="#D6DDF7" opacity="0.8"/>
+    <path d="M 74 118 C 68 118 62 112 62 106 C 62 100 68 94 74 94 L 120 94 L 120 118 Z" fill="#D6DDF7" opacity="0.7"/>""",
 
     # 29. Spotify
-    "ic_spotify": """<circle cx="96" cy="96" r="50" fill="#6495ED"/>
-    <path d="M 68 84 Q 96 70 124 84" fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-    <path d="M 72 98 Q 96 86 120 98" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 78 112 Q 96 102 114 112" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>""",
+    "ic_spotify": """<circle cx="96" cy="96" r="50" fill="#D6DDF7"/>
+    <path d="M 68 84 Q 96 70 124 84" fill="none" stroke="#313133" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 72 98 Q 96 86 120 98" fill="none" stroke="#313133" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 78 112 Q 96 102 114 112" fill="none" stroke="#313133" stroke-width="5" stroke-linecap="round"/>""",
 
     # 30. Youtube Music
-    "ic_youtube_music": """<circle cx="96" cy="96" r="48" stroke="#6495ED" stroke-width="8" fill="none"/>
-    <circle cx="96" cy="96" r="32" stroke="#6495ED" stroke-width="6" fill="none"/>
-    <path d="M 88 84 L 88 108 L 108 96 Z" fill="#6495ED"/>""",
+    "ic_youtube_music": """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <circle cx="96" cy="96" r="32" stroke="#D6DDF7" stroke-width="6" fill="none"/>
+    <path d="M 88 84 L 88 108 L 108 96 Z" fill="#D6DDF7"/>""",
 
     # 31. Netflix
-    "ic_netflix": """<path d="M 64 50 L 80 50 L 80 142 L 64 142 Z" fill="#6495ED"/>
-    <path d="M 112 50 L 128 50 L 128 142 L 112 142 Z" fill="#6495ED"/>
-    <path d="M 64 50 L 128 142 L 112 142 L 64 50 Z" fill="#6495ED" opacity="0.8"/>""",
+    "ic_netflix": """<path d="M 64 50 L 80 50 L 80 142 L 64 142 Z" fill="#D6DDF7"/>
+    <path d="M 112 50 L 128 50 L 128 142 L 112 142 Z" fill="#D6DDF7"/>
+    <path d="M 64 50 L 128 142 L 112 142 L 64 50 Z" fill="#D6DDF7" opacity="0.8"/>""",
 
     # 32. Twitch
-    "ic_twitch": """<path d="M 52 48 L 132 48 L 144 60 L 144 116 L 116 116 L 104 128 L 92 128 L 92 116 L 52 116 Z" fill="#6495ED"/>
-    <rect x="76" y="68" width="10" height="24" rx="2" fill="#1A1A1A"/>
-    <rect x="104" y="68" width="10" height="24" rx="2" fill="#1A1A1A"/>""",
+    "ic_twitch": """<path d="M 52 48 L 132 48 L 144 60 L 144 116 L 116 116 L 104 128 L 92 128 L 92 116 L 52 116 Z" fill="#D6DDF7"/>
+    <rect x="76" y="68" width="10" height="24" rx="2" fill="#313133"/>
+    <rect x="104" y="68" width="10" height="24" rx="2" fill="#313133"/>""",
 
     # 33. Podcasts
-    "ic_podcasts": """<circle cx="96" cy="96" r="14" fill="#6495ED"/>
-    <path d="M 96 116 L 96 142" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <path d="M 76 110 A 28 28 0 0 1 76 82" fill="none" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <path d="M 116 110 A 28 28 0 0 0 116 82" fill="none" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <path d="M 60 120 A 48 48 0 0 1 60 72" fill="none" stroke="#6495ED" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 132 120 A 48 48 0 0 0 132 72" fill="none" stroke="#6495ED" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_podcasts": """<circle cx="96" cy="96" r="14" fill="#D6DDF7"/>
+    <path d="M 96 116 L 96 142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 76 110 A 28 28 0 0 1 76 82" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 116 110 A 28 28 0 0 0 116 82" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 60 120 A 48 48 0 0 1 60 72" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 132 120 A 48 48 0 0 0 132 72" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>""",
 
     # 34. Firefox
-    "ic_firefox": """<circle cx="96" cy="96" r="48" fill="#6495ED"/>
-    <path d="M 96 48 C 69 48 48 69 48 96 C 48 123 69 144 96 144 C 112 144 126 136 134 124 C 122 126 110 120 102 112 C 94 104 96 92 102 84 C 108 76 118 78 122 70 C 124 66 122 60 116 56 C 110 52 104 48 96 48 Z" fill="#1A1A1A"/>
-    <path d="M 122 70 Q 138 90 126 112" fill="none" stroke="#6495ED" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_firefox": """<circle cx="96" cy="96" r="48" fill="#D6DDF7"/>
+    <path d="M 96 48 C 69 48 48 69 48 96 C 48 123 69 144 96 144 C 112 144 126 136 134 124 C 122 126 110 120 102 112 C 94 104 96 92 102 84 C 108 76 118 78 122 70 C 124 66 122 60 116 56 C 110 52 104 48 96 48 Z" fill="#313133"/>
+    <path d="M 122 70 Q 138 90 126 112" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>""",
 
     # 35. Brave
-    "ic_brave": """<path d="M 96 46 L 118 64 L 132 60 L 126 84 L 134 106 L 118 102 L 96 146 L 74 102 L 58 106 L 66 84 L 60 60 L 74 64 Z" fill="#6495ED"/>
-    <circle cx="82" cy="80" r="6" fill="#1A1A1A"/>
-    <circle cx="110" cy="80" r="6" fill="#1A1A1A"/>
-    <path d="M 80 100 Q 96 112 112 100" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" fill="none"/>""",
+    "ic_brave": """<path d="M 96 46 L 118 64 L 132 60 L 126 84 L 134 106 L 118 102 L 96 146 L 74 102 L 58 106 L 66 84 L 60 60 L 74 64 Z" fill="#D6DDF7"/>
+    <circle cx="82" cy="80" r="6" fill="#313133"/>
+    <circle cx="110" cy="80" r="6" fill="#313133"/>
+    <path d="M 80 100 Q 96 112 112 100" stroke="#313133" stroke-width="5" stroke-linecap="round" fill="none"/>""",
 
     # 36. Samsung Internet
-    "ic_samsung_internet": """<circle cx="96" cy="96" r="32" fill="#6495ED"/>
-    <ellipse cx="96" cy="96" rx="52" ry="12" fill="none" stroke="#6495ED" stroke-width="8" transform="rotate(-30, 96, 96)"/>""",
+    "ic_samsung_internet": """<circle cx="96" cy="96" r="32" fill="#D6DDF7"/>
+    <ellipse cx="96" cy="96" rx="52" ry="12" fill="none" stroke="#D6DDF7" stroke-width="8" transform="rotate(-30, 96, 96)"/>""",
 
     # 37. Settings
-    "ic_settings": """<circle cx="96" cy="96" r="30" fill="#6495ED"/>
-    <circle cx="96" cy="96" r="14" fill="#1A1A1A"/>
+    "ic_settings": """<circle cx="96" cy="96" r="30" fill="#D6DDF7"/>
+    <circle cx="96" cy="96" r="14" fill="#313133"/>
     <!-- Gear teeth circles -->
-    <circle cx="96" cy="54" r="10" fill="#6495ED"/>
-    <circle cx="96" cy="138" r="10" fill="#6495ED"/>
-    <circle cx="54" cy="96" r="10" fill="#6495ED"/>
-    <circle cx="138" cy="96" r="10" fill="#6495ED"/>
-    <circle cx="66" cy="66" r="10" fill="#6495ED"/>
-    <circle cx="126" cy="126" r="10" fill="#6495ED"/>
-    <circle cx="66" cy="126" r="10" fill="#6495ED"/>
-    <circle cx="126" cy="66" r="10" fill="#6495ED"/>""",
+    <circle cx="96" cy="54" r="10" fill="#D6DDF7"/>
+    <circle cx="96" cy="138" r="10" fill="#D6DDF7"/>
+    <circle cx="54" cy="96" r="10" fill="#D6DDF7"/>
+    <circle cx="138" cy="96" r="10" fill="#D6DDF7"/>
+    <circle cx="66" cy="66" r="10" fill="#D6DDF7"/>
+    <circle cx="126" cy="126" r="10" fill="#D6DDF7"/>
+    <circle cx="66" cy="126" r="10" fill="#D6DDF7"/>
+    <circle cx="126" cy="66" r="10" fill="#D6DDF7"/>""",
 
     # 38. Camera
-    "ic_camera": """<rect x="52" y="66" width="88" height="60" rx="16" fill="#6495ED"/>
-    <rect x="80" y="58" width="32" height="12" rx="6" fill="#6495ED"/>
-    <circle cx="96" cy="96" r="20" fill="#1A1A1A"/>
-    <circle cx="96" cy="96" r="8" fill="#6495ED"/>
-    <circle cx="124" cy="78" r="4" fill="#1A1A1A"/>""",
+    "ic_camera": """<rect x="52" y="66" width="88" height="60" rx="16" fill="#D6DDF7"/>
+    <rect x="80" y="58" width="32" height="12" rx="6" fill="#D6DDF7"/>
+    <circle cx="96" cy="96" r="20" fill="#313133"/>
+    <circle cx="96" cy="96" r="8" fill="#D6DDF7"/>
+    <circle cx="124" cy="78" r="4" fill="#313133"/>""",
 
     # 39. Gallery
-    "ic_gallery": """<rect x="52" y="56" width="88" height="80" rx="16" fill="#6495ED"/>
-    <path d="M 52 110 L 76 90 L 106 120 L 122 106 L 140 124 L 140 136 L 52 136 Z" fill="#1A1A1A"/>
-    <circle cx="76" cy="80" r="8" fill="#1A1A1A"/>""",
+    "ic_gallery": """<rect x="52" y="56" width="88" height="80" rx="16" fill="#D6DDF7"/>
+    <path d="M 52 110 L 76 90 L 106 120 L 122 106 L 140 124 L 140 136 L 52 136 Z" fill="#313133"/>
+    <circle cx="76" cy="80" r="8" fill="#313133"/>""",
 
     # 40. Contacts System
-    "ic_contacts_system": """<circle cx="82" cy="74" r="16" fill="#6495ED"/>
-    <path d="M 48 126 C 48 106 64 96 82 96 C 100 96 116 106 116 126 Z" fill="#6495ED"/>
-    <circle cx="114" cy="80" r="12" fill="#6495ED" opacity="0.7"/>
-    <path d="M 96 126 C 96 112 108 106 120 106 C 132 106 144 112 144 126 Z" fill="#6495ED" opacity="0.7"/>""",
+    "ic_contacts_system": """<circle cx="82" cy="74" r="16" fill="#D6DDF7"/>
+    <path d="M 48 126 C 48 106 64 96 82 96 C 100 96 116 106 116 126 Z" fill="#D6DDF7"/>
+    <circle cx="114" cy="80" r="12" fill="#D6DDF7" opacity="0.7"/>
+    <path d="M 96 126 C 96 112 108 106 120 106 C 132 106 144 112 144 126 Z" fill="#D6DDF7" opacity="0.7"/>""",
 
     # 41. Calendar System
-    "ic_calendar_system": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
+    "ic_calendar_system": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
     <rect x="52" y="52" width="88" height="24" rx="20" fill="#4A7BD4"/>
-    <rect x="70" y="44" width="8" height="18" rx="4" fill="#6495ED"/>
-    <rect x="114" y="44" width="8" height="18" rx="4" fill="#6495ED"/>
-    <circle cx="72" cy="94" r="6" fill="#1A1A1A"/>
-    <circle cx="96" cy="94" r="6" fill="#1A1A1A"/>
-    <circle cx="120" cy="94" r="6" fill="#1A1A1A"/>
-    <circle cx="72" cy="116" r="6" fill="#1A1A1A"/>
-    <circle cx="96" cy="116" r="6" fill="#1A1A1A"/>
-    <circle cx="120" cy="116" r="6" fill="#1A1A1A"/>""",
+    <rect x="70" y="44" width="8" height="18" rx="4" fill="#D6DDF7"/>
+    <rect x="114" y="44" width="8" height="18" rx="4" fill="#D6DDF7"/>
+    <circle cx="72" cy="94" r="6" fill="#313133"/>
+    <circle cx="96" cy="94" r="6" fill="#313133"/>
+    <circle cx="120" cy="94" r="6" fill="#313133"/>
+    <circle cx="72" cy="116" r="6" fill="#313133"/>
+    <circle cx="96" cy="116" r="6" fill="#313133"/>
+    <circle cx="120" cy="116" r="6" fill="#313133"/>""",
 
     # 42. Weather
-    "ic_weather": """<circle cx="110" cy="80" r="24" fill="#6495ED"/>
-    <path d="M 72 120 C 62 120 54 112 54 102 C 54 94 60 86 68 84 C 72 70 84 62 98 62 C 112 62 122 72 126 84 C 134 86 138 94 138 102 C 138 112 130 120 120 120 Z" fill="#6495ED"/>
-    <path d="M 72 120 C 62 120 54 112 54 102 C 54 94 60 86 68 84 C 72 70 84 62 98 62 L 98 84 L 126 84 C 134 86 138 94 138 102 C 138 112 130 120 120 120 Z" fill="#1A1A1A" opacity="0.3"/>""",
+    "ic_weather": """<circle cx="110" cy="80" r="24" fill="#D6DDF7"/>
+    <path d="M 72 120 C 62 120 54 112 54 102 C 54 94 60 86 68 84 C 72 70 84 62 98 62 C 112 62 122 72 126 84 C 134 86 138 94 138 102 C 138 112 130 120 120 120 Z" fill="#D6DDF7"/>
+    <path d="M 72 120 C 62 120 54 112 54 102 C 54 94 60 86 68 84 C 72 70 84 62 98 62 L 98 84 L 126 84 C 134 86 138 94 138 102 C 138 112 130 120 120 120 Z" fill="#313133" opacity="0.3"/>""",
 
     # 43. Flashlight
-    "ic_flashlight": """<path d="M 80 50 L 112 50 L 112 74 L 102 94 L 102 136 C 102 140 90 140 90 136 L 90 94 L 80 74 Z" fill="#6495ED"/>
-    <rect x="91" y="98" width="10" height="16" rx="4" fill="#1A1A1A"/>
-    <circle cx="96" cy="104" r="3" fill="#6495ED"/>""",
+    "ic_flashlight": """<path d="M 80 50 L 112 50 L 112 74 L 102 94 L 102 136 C 102 140 90 140 90 136 L 90 94 L 80 74 Z" fill="#D6DDF7"/>
+    <rect x="91" y="98" width="10" height="16" rx="4" fill="#313133"/>
+    <circle cx="96" cy="104" r="3" fill="#D6DDF7"/>""",
 
     # 44. Recorder
-    "ic_recorder": """<rect x="80" y="52" width="32" height="64" rx="16" stroke="#6495ED" stroke-width="8" fill="none"/>
-    <path d="M 64 80 L 64 96 C 64 114 78 124 96 124 C 114 124 128 114 128 96 L 128 80" fill="none" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <line x1="96" y1="124" x2="96" y2="142" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <line x1="76" y1="142" x2="116" y2="142" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>""",
+    "ic_recorder": """<rect x="80" y="52" width="32" height="64" rx="16" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <path d="M 64 80 L 64 96 C 64 114 78 124 96 124 C 114 124 128 114 128 96 L 128 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <line x1="96" y1="124" x2="96" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <line x1="76" y1="142" x2="116" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>""",
 
     # 45. Outlook
-    "ic_outlook": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <circle cx="96" cy="96" r="24" fill="#1A1A1A"/>
-    <path d="M 86 84 L 106 84 L 106 108 L 86 108 Z" fill="#6495ED"/>
-    <path d="M 80 96 L 96 82 L 112 96" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_outlook": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <circle cx="96" cy="96" r="24" fill="#313133"/>
+    <path d="M 86 84 L 106 84 L 106 108 L 86 108 Z" fill="#D6DDF7"/>
+    <path d="M 80 96 L 96 82 L 112 96" fill="none" stroke="#313133" stroke-width="6" stroke-linecap="round"/>""",
 
     # 46. Teams
-    "ic_teams": """<circle cx="80" cy="70" r="16" fill="#6495ED"/>
-    <path d="M 52 126 C 52 108 64 98 80 98 C 96 98 108 108 108 126 Z" fill="#6495ED"/>
-    <circle cx="112" cy="76" r="12" fill="#6495ED" opacity="0.8"/>
-    <path d="M 96 126 C 96 114 104 108 112 108 C 120 108 128 114 128 126 Z" fill="#6495ED" opacity="0.8"/>""",
+    "ic_teams": """<circle cx="80" cy="70" r="16" fill="#D6DDF7"/>
+    <path d="M 52 126 C 52 108 64 98 80 98 C 96 98 108 108 108 126 Z" fill="#D6DDF7"/>
+    <circle cx="112" cy="76" r="12" fill="#D6DDF7" opacity="0.8"/>
+    <path d="M 96 126 C 96 114 104 108 112 108 C 120 108 128 114 128 126 Z" fill="#D6DDF7" opacity="0.8"/>""",
 
     # 47. Notion
-    "ic_notion": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <path d="M 68 70 L 68 122 L 78 122 L 78 90 L 106 122 L 116 122 L 116 70 L 106 70 L 106 102 L 78 70 Z" fill="#1A1A1A"/>""",
+    "ic_notion": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <path d="M 68 70 L 68 122 L 78 122 L 78 90 L 106 122 L 116 122 L 116 70 L 106 70 L 106 102 L 78 70 Z" fill="#313133"/>""",
 
     # 48. Todoist
-    "ic_todoist": """<path d="M 52 64 L 64 52 L 96 84 L 128 52 L 140 64 L 96 108 Z" fill="#6495ED"/>
-    <path d="M 52 96 L 64 84 L 96 116 L 128 84 L 140 96 L 96 140 Z" fill="#6495ED" opacity="0.8"/>""",
+    "ic_todoist": """<path d="M 52 64 L 64 52 L 96 84 L 128 52 L 140 64 L 96 108 Z" fill="#D6DDF7"/>
+    <path d="M 52 96 L 64 84 L 96 116 L 128 84 L 140 96 L 96 140 Z" fill="#D6DDF7" opacity="0.8"/>""",
 
     # 49. Onenote
-    "ic_onenote": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <path d="M 52 52 L 96 52 L 96 140 L 52 140 Z" fill="#1A1A1A" opacity="0.3"/>
-    <path d="M 76 76 L 76 116 L 86 116 L 86 96 L 106 116 L 116 116 L 116 76 L 106 76 L 106 96 L 86 76 Z" fill="#1A1A1A"/>""",
+    "ic_onenote": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <path d="M 52 52 L 96 52 L 96 140 L 52 140 Z" fill="#313133" opacity="0.3"/>
+    <path d="M 76 76 L 76 116 L 86 116 L 86 96 L 106 116 L 116 116 L 116 76 L 106 76 L 106 96 L 86 76 Z" fill="#313133"/>""",
 
     # 50. Amazon
-    "ic_amazon": """<path d="M 96 56 C 82 56 72 64 72 76 C 72 88 82 92 96 92 L 116 92 L 116 76 C 116 64 108 56 96 56 Z M 96 70 C 100 70 104 74 104 78 L 104 84 L 96 84 C 92 84 88 80 88 76 C 88 72 92 70 96 70 Z" fill="#6495ED"/>
-    <path d="M 64 116 Q 96 136 128 116" fill="none" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <path d="M 120 110 L 128 116 L 122 124" fill="none" stroke="#6495ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>""",
+    "ic_amazon": """<path d="M 96 56 C 82 56 72 64 72 76 C 72 88 82 92 96 92 L 116 92 L 116 76 C 116 64 108 56 96 56 Z M 96 70 C 100 70 104 74 104 78 L 104 84 L 96 84 C 92 84 88 80 88 76 C 88 72 92 70 96 70 Z" fill="#D6DDF7"/>
+    <path d="M 64 116 Q 96 136 128 116" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 120 110 L 128 116 L 122 124" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>""",
 
     # 51. Paypal
-    "ic_paypal": """<path d="M 68 44 L 104 44 C 120 44 130 52 126 68 C 122 84 110 94 94 94 L 80 94 L 68 144 L 52 144 L 68 44 Z" fill="#6495ED"/>
-    <path d="M 84 64 L 120 64 C 136 64 146 72 142 88 C 138 104 126 114 110 114 L 96 114 L 84 164 L 68 164 L 84 64 Z" fill="#6495ED" opacity="0.8"/>""",
+    "ic_paypal": """<path d="M 68 44 L 104 44 C 120 44 130 52 126 68 C 122 84 110 94 94 94 L 80 94 L 68 144 L 52 144 L 68 44 Z" fill="#D6DDF7"/>
+    <path d="M 84 64 L 120 64 C 136 64 146 72 142 88 C 138 104 126 114 110 114 L 96 114 L 84 164 L 68 164 L 84 64 Z" fill="#D6DDF7" opacity="0.8"/>""",
 
     # 52. Ebay
-    "ic_ebay": """<rect x="52" y="60" width="88" height="72" rx="16" fill="#6495ED"/>
-    <text x="96" y="106" font-family="sans-serif" font-weight="bold" font-size="36" fill="#1A1A1A" text-anchor="middle">ebay</text>""",
+    "ic_ebay": """<rect x="52" y="60" width="88" height="72" rx="16" fill="#D6DDF7"/>
+    <text x="96" y="106" font-family="sans-serif" font-weight="bold" font-size="36" fill="#313133" text-anchor="middle">ebay</text>""",
 
     # 53. Banking
-    "ic_banking": """<polygon points="96,44 48,72 144,72" fill="#6495ED"/>
-    <rect x="56" y="80" width="12" height="40" rx="4" fill="#6495ED"/>
-    <rect x="80" y="80" width="12" height="40" rx="4" fill="#6495ED"/>
-    <rect x="104" y="80" width="12" height="40" rx="4" fill="#6495ED"/>
-    <rect x="128" y="80" width="12" height="40" rx="4" fill="#6495ED"/>
-    <rect x="44" y="124" width="104" height="12" rx="4" fill="#6495ED"/>""",
+    "ic_banking": """<polygon points="96,44 48,72 144,72" fill="#D6DDF7"/>
+    <rect x="56" y="80" width="12" height="40" rx="4" fill="#D6DDF7"/>
+    <rect x="80" y="80" width="12" height="40" rx="4" fill="#D6DDF7"/>
+    <rect x="104" y="80" width="12" height="40" rx="4" fill="#D6DDF7"/>
+    <rect x="128" y="80" width="12" height="40" rx="4" fill="#D6DDF7"/>
+    <rect x="44" y="124" width="104" height="12" rx="4" fill="#D6DDF7"/>""",
 
     # 54. Authenticator
-    "ic_authenticator": """<circle cx="96" cy="96" r="48" stroke="#6495ED" stroke-width="10" fill="none"/>
-    <path d="M 96 48 L 96 64 M 96 128 L 96 144 M 48 96 L 64 96 M 128 96 L 144 96" stroke="#6495ED" stroke-width="10" stroke-linecap="round"/>
-    <path d="M 96 96 L 96 68 L 120 96 Z" fill="#6495ED"/>""",
+    "ic_authenticator": """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <path d="M 96 48 L 96 64 M 96 128 L 96 144 M 48 96 L 64 96 M 128 96 L 144 96" stroke="#D6DDF7" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 96 96 L 96 68 L 120 96 Z" fill="#D6DDF7"/>""",
 
     # 55. Bitwarden
-    "ic_bitwarden": """<path d="M 96 44 C 96 44 136 50 136 84 C 136 118 96 148 96 148 C 96 148 56 118 56 84 C 56 50 96 44 96 44 Z" fill="#6495ED"/>
-    <rect x="88" y="74" width="16" height="24" rx="8" fill="#1A1A1A"/>
-    <circle cx="96" cy="80" r="4" fill="#6495ED"/>
-    <path d="M 96 84 L 96 92" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>""",
+    "ic_bitwarden": """<path d="M 96 44 C 96 44 136 50 136 84 C 136 118 96 148 96 148 C 96 148 56 118 56 84 C 56 50 96 44 96 44 Z" fill="#D6DDF7"/>
+    <rect x="88" y="74" width="16" height="24" rx="8" fill="#313133"/>
+    <circle cx="96" cy="80" r="4" fill="#D6DDF7"/>
+    <path d="M 96 84 L 96 92" stroke="#313133" stroke-width="6" stroke-linecap="round"/>""",
 
     # 56. Uber
-    "ic_uber": """<circle cx="96" cy="96" r="48" stroke="#6495ED" stroke-width="12" fill="none"/>
-    <rect x="90" y="64" width="12" height="64" rx="6" fill="#6495ED"/>""",
+    "ic_uber": """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="12" fill="none"/>
+    <rect x="90" y="64" width="12" height="64" rx="6" fill="#D6DDF7"/>""",
 
     # 57. Shazam
-    "ic_shazam": """<circle cx="96" cy="96" r="48" fill="#6495ED"/>
-    <circle cx="86" cy="96" r="18" fill="#1A1A1A"/>
-    <circle cx="106" cy="96" r="18" fill="#1A1A1A"/>
-    <circle cx="86" cy="96" r="10" fill="#6495ED"/>
-    <circle cx="106" cy="96" r="10" fill="#6495ED"/>
-    <line x1="86" y1="96" x2="106" y2="96" stroke="#1A1A1A" stroke-width="16"/>""",
+    "ic_shazam": """<circle cx="96" cy="96" r="48" fill="#D6DDF7"/>
+    <circle cx="86" cy="96" r="18" fill="#313133"/>
+    <circle cx="106" cy="96" r="18" fill="#313133"/>
+    <circle cx="86" cy="96" r="10" fill="#D6DDF7"/>
+    <circle cx="106" cy="96" r="10" fill="#D6DDF7"/>
+    <line x1="86" y1="96" x2="106" y2="96" stroke="#313133" stroke-width="16"/>""",
 
     # 58. Nova Launcher
-    "ic_nova_launcher": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#6495ED"/>
-    <path d="M 96 64 L 68 88 L 68 124 L 124 124 L 124 88 Z" fill="#1A1A1A"/>
-    <circle cx="96" cy="96" r="12" fill="#6495ED"/>""",
+    "ic_nova_launcher": """<rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
+    <path d="M 96 64 L 68 88 L 68 124 L 124 124 L 124 88 Z" fill="#313133"/>
+    <circle cx="96" cy="96" r="12" fill="#D6DDF7"/>""",
 
     # 59. Lawnchair
-    "ic_lawnchair": """<path d="M 52 136 L 140 136 L 120 72 L 72 72 Z" fill="#6495ED"/>
-    <line x1="60" y1="136" x2="68" y2="52" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>
-    <line x1="132" y1="136" x2="124" y2="52" stroke="#6495ED" stroke-width="8" stroke-linecap="round"/>""",
+    "ic_lawnchair": """<path d="M 52 136 L 140 136 L 120 72 L 72 72 Z" fill="#D6DDF7"/>
+    <line x1="60" y1="136" x2="68" y2="52" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <line x1="132" y1="136" x2="124" y2="52" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>""",
 
     # 60. Niagara
-    "ic_niagara": """<path d="M 52 52 Q 96 112 140 52 L 140 76 Q 96 136 52 76 Z" fill="#6495ED"/>
-    <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#6495ED" opacity="0.7"/>"""
+    "ic_niagara": """<path d="M 52 52 Q 96 112 140 52 L 140 76 Q 96 136 52 76 Z" fill="#D6DDF7"/>
+    <path d="M 52 92 Q 96 152 140 92 L 140 104 Q 96 164 52 104 Z" fill="#D6DDF7" opacity="0.7"/>"""
 }
 
 # Write each SVG out to directory
