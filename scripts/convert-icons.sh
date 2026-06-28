@@ -42,10 +42,10 @@ for svg_file in "$SVG_DIR"/*.svg; do
 
     if inkscape -w 192 -h 192 "$svg_file" -o "$png_file" &>/dev/null; then
         echo "  ✓ $filename"
-        ((converted++))
+        converted=$((converted + 1))
     else
         echo "  ✗ $filename (conversion failed)"
-        ((failed++))
+        failed=$((failed + 1))
     fi
 done
 
