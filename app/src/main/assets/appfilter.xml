@@ -31,6 +31,8 @@
     <item component="ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.StartActivity}" drawable="ic_reddit" />
     <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}" drawable="ic_linkedin" />
     <item component="ComponentInfo{com.discord/com.discord.app.AppActivity$Main}" drawable="ic_discord" />
+    <item component="ComponentInfo{com.behance.behance/com.behance.behance.ui.LaunchActivity}" drawable="ic_behance" />
+    <item component="ComponentInfo{com.vkontakte.android/com.vkontakte.android.MainActivity}" drawable="ic_vk" />
 
     <!-- Messaging -->
     <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
@@ -45,6 +47,8 @@
     <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity}" drawable="ic_netflix" />
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}" drawable="ic_twitch" />
     <item component="ComponentInfo{com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity}" drawable="ic_podcasts" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.MainActivity}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity}" drawable="ic_vimeo" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />

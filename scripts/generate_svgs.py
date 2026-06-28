@@ -354,7 +354,29 @@ icons = {
     "ic_dott": """<circle cx="80" cy="108" r="28" fill="#D6DDF7"/>
     <circle cx="80" cy="108" r="14" fill="#313133"/>
     <rect x="94" y="52" width="14" height="60" rx="7" fill="#D6DDF7"/>
-    <rect x="80" y="52" width="28" height="12" rx="6" fill="#D6DDF7"/>"""
+    <rect x="80" y="52" width="28" height="12" rx="6" fill="#D6DDF7"/>""",
+
+    # 65. Behance
+    "ic_behance": """<path d="M 50 60 L 50 132" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 50 60 L 76 60 C 90 60 90 96 76 96 L 50 96" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 50 96 L 80 96 C 96 96 96 132 80 132 L 50 132" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 116 C 104 140 144 140 144 116 C 144 92 104 92 104 116" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="104" y1="116" x2="144" y2="116" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round"/>
+    <line x1="112" y1="72" x2="136" y2="72" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round"/>""",
+
+    # 66. VK
+    "ic_vk": """<path d="M 48 72 L 72 128 L 88 128 L 104 96 C 104 96 112 116 120 124 C 128 132 140 132 140 132 L 144 132 L 124 108 L 144 72 L 128 72 L 112 100 L 104 72 Z" fill="#D6DDF7" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>""",
+
+    # 67. SoundCloud
+    "ic_soundcloud": """<rect x="44" y="96" width="6" height="24" rx="3" fill="#D6DDF7"/>
+    <rect x="54" y="88" width="6" height="32" rx="3" fill="#D6DDF7"/>
+    <rect x="64" y="76" width="6" height="44" rx="3" fill="#D6DDF7"/>
+    <rect x="74" y="84" width="6" height="36" rx="3" fill="#D6DDF7"/>
+    <rect x="84" y="72" width="6" height="48" rx="3" fill="#D6DDF7"/>
+    <path d="M 94 120 L 94 84 C 94 68 116 64 124 76 C 132 68 152 76 148 96 C 156 100 156 120 144 120 Z" fill="#D6DDF7"/>""",
+
+    # 68. Vimeo
+    "ic_vimeo": """<path d="M 48 84 Q 60 76 68 88 Q 80 120 84 120 Q 92 120 120 64 Q 140 56 144 76 Q 136 104 124 120 Q 104 144 84 144 Q 64 144 56 108 Q 52 108 44 116 Z" fill="#D6DDF7" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>"""
 }
 
 # Write each SVG out to directory
@@ -364,4 +386,4 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 64 SVG icons successfully generated!")
+print("All 68 SVG icons successfully generated!")

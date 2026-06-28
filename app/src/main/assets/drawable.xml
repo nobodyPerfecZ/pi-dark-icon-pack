@@ -28,6 +28,8 @@
     <item drawable="ic_reddit" />
     <item drawable="ic_linkedin" />
     <item drawable="ic_discord" />
+    <item drawable="ic_behance" />
+    <item drawable="ic_vk" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
@@ -42,6 +44,8 @@
     <item drawable="ic_netflix" />
     <item drawable="ic_twitch" />
     <item drawable="ic_podcasts" />
+    <item drawable="ic_soundcloud" />
+    <item drawable="ic_vimeo" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />

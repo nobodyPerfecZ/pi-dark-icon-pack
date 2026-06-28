@@ -32,7 +32,9 @@ categories = {
         ("ic_snapchat", "com.snapchat.android/com.snap.mushroom.MainActivity"),
         ("ic_reddit", "com.reddit.frontpage/com.reddit.frontpage.StartActivity"),
         ("ic_linkedin", "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"),
-        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main")
+        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main"),
+        ("ic_behance", "com.behance.behance/com.behance.behance.ui.LaunchActivity"),
+        ("ic_vk", "com.vkontakte.android/com.vkontakte.android.MainActivity")
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
@@ -46,7 +48,9 @@ categories = {
         ("ic_youtube_music", "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"),
         ("ic_twitch", "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"),
-        ("ic_podcasts", "com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity")
+        ("ic_podcasts", "com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity"),
+        ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.MainActivity"),
+        ("ic_vimeo", "com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity")
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
