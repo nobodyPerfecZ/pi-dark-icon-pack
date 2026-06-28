@@ -462,7 +462,7 @@ icons = {
     </g>""",
     
     # 81. Gemini
-    "ic_gemini": """<path d="M 96 32 C 96 72 72 96 32 96 C 72 96 96 120 96 160 C 96 120 120 96 160 96 C 120 96 96 72 96 32 Z" fill="none" stroke="#D6DDF7" stroke-width="12" stroke-linejoin="round"/>""",
+    "ic_gemini": """<path d="M 96 32 C 96 72 72 96 32 96 C 72 96 96 120 96 160 C 96 120 120 96 160 96 C 120 96 96 72 96 32 Z" fill="#D6DDF7"/>""",
     
     # 82. OpenAI
     "ic_openai": """<g transform="translate(32, 32) scale(0.4)" fill="#D6DDF7">
