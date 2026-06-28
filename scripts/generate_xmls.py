@@ -31,6 +31,11 @@ categories = {
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
         ("ic_brilliant", "org.brilliant.android/org.brilliant.android.MainActivity")
     ],
+    "AI": [
+        ("ic_claude", "com.anthropic.claude/com.anthropic.claude.MainActivity"),
+        ("ic_gemini", "com.google.android.apps.bard/com.google.android.apps.bard.MainActivity"),
+        ("ic_openai", "com.openai.chatgpt/com.openai.chatgpt.MainActivity")
+    ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity"),

@@ -26,6 +26,11 @@
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
     <AppIcon name="org.brilliant.android/org.brilliant.android.MainActivity" image="ic_brilliant" />
 
+    <!-- AI -->
+    <AppIcon name="com.anthropic.claude/com.anthropic.claude.MainActivity" image="ic_claude" />
+    <AppIcon name="com.google.android.apps.bard/com.google.android.apps.bard.MainActivity" image="ic_gemini" />
+    <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.MainActivity" image="ic_openai" />
+
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />

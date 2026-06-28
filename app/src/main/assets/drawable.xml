@@ -26,6 +26,11 @@
     <item drawable="ic_ankidroid" />
     <item drawable="ic_brilliant" />
 
+    <category title="AI" />
+    <item drawable="ic_claude" />
+    <item drawable="ic_gemini" />
+    <item drawable="ic_openai" />
+
     <category title="Social" />
     <item drawable="ic_instagram" />
     <item drawable="ic_facebook" />
