@@ -103,6 +103,8 @@ categories = {
         ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity"),
         ("ic_hbo_max", "com.wbd.stream/com.wbd.stream.MainActivity"),
         ("ic_hbo_max", "com.wbd.stream/com.wbd.stream.SplashActivity"),
+        ("ic_disney_plus", "com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity"),
+        ("ic_disney_plus", "com.disney.disneyplus/com.disney.disneyplus.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.SplashActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity")
     ],

@@ -101,6 +101,8 @@
     <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity}" drawable="ic_magentatv" />
     <item component="ComponentInfo{com.wbd.stream/com.wbd.stream.MainActivity}" drawable="ic_hbo_max" />
     <item component="ComponentInfo{com.wbd.stream/com.wbd.stream.SplashActivity}" drawable="ic_hbo_max" />
+    <item component="ComponentInfo{com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity}" drawable="ic_disney_plus" />
+    <item component="ComponentInfo{com.disney.disneyplus/com.disney.disneyplus.MainActivity}" drawable="ic_disney_plus" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.SplashActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity}" drawable="ic_capcut" />
 

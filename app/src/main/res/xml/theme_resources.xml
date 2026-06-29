@@ -98,6 +98,8 @@
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity" image="ic_magentatv" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.MainActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.SplashActivity" image="ic_hbo_max" />
+    <AppIcon name="com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity" image="ic_disney_plus" />
+    <AppIcon name="com.disney.disneyplus/com.disney.disneyplus.MainActivity" image="ic_disney_plus" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.SplashActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity" image="ic_capcut" />
 
