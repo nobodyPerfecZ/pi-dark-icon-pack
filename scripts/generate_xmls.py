@@ -171,6 +171,8 @@ categories = {
         ("ic_netto_plus", "com.valuephone.vpnetto/com.valuephone.android.MainActivity"),
         ("ic_temu", "com.einnovation.temu/com.einnovation.temu.MainActivity"),
         ("ic_temu", "com.einnovation.temu/com.einnovation.temu.HomeActivity"),
+        ("ic_otto", "de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity"),
+        ("ic_otto", "de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity"),
         ("ic_s_pushtan", "com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity"),
         ("ic_too_good_to_go", "com.app.tgtg/com.app.tgtg.activities.MainActivity"),

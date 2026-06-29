@@ -166,6 +166,8 @@
     <AppIcon name="com.valuephone.vpnetto/com.valuephone.android.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.einnovation.temu/com.einnovation.temu.MainActivity" image="ic_temu" />
     <AppIcon name="com.einnovation.temu/com.einnovation.temu.HomeActivity" image="ic_temu" />
+    <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity" image="ic_otto" />
+    <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.MainActivity" image="ic_too_good_to_go" />

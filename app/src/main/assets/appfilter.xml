@@ -169,6 +169,8 @@
     <item component="ComponentInfo{com.valuephone.vpnetto/com.valuephone.android.MainActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.MainActivity}" drawable="ic_temu" />
     <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.HomeActivity}" drawable="ic_temu" />
+    <item component="ComponentInfo{de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity}" drawable="ic_otto" />
+    <item component="ComponentInfo{de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity}" drawable="ic_otto" />
     <item component="ComponentInfo{com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity}" drawable="ic_sparkasse" />
     <item component="ComponentInfo{com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity}" drawable="ic_s_pushtan" />
     <item component="ComponentInfo{com.app.tgtg/com.app.tgtg.activities.MainActivity}" drawable="ic_too_good_to_go" />
