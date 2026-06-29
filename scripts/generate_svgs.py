@@ -997,6 +997,13 @@ icons = {
         <path d="M 361.0 87.0 L 368.0 89.0 L 368.0 96.0 L 362.0 118.0 L 324.0 314.0 L 307.0 368.0 L 298.0 385.0 L 285.0 402.0 L 269.0 415.0 L 252.0 423.0 L 237.0 426.0 L 224.0 426.0 L 205.0 422.0 L 195.0 416.0 L 187.0 405.0 L 173.0 344.0 L 159.0 257.0 L 151.0 177.0 L 151.0 129.0 L 155.0 121.0 L 162.0 114.0 L 170.0 109.0 L 186.0 104.0 L 202.0 103.0 L 215.0 105.0 L 224.0 109.0 L 233.0 119.0 L 238.0 139.0 L 238.0 182.0 L 244.0 263.0 L 251.0 348.0 L 253.0 362.0 L 255.0 363.0 L 268.0 323.0 L 301.0 182.0 L 316.0 135.0 L 331.0 106.0 L 343.0 101.0 L 360.0 88.0 Z "/>
     </g>""",
 
+    # Google Authenticator (6-arm asterisk mark)
+    "ic_google_authenticator": """<g fill="#D6DDF7">
+        <rect x="34" y="86" width="124" height="21" rx="10.5" transform="rotate(0 96 96)"/>
+        <rect x="34" y="86" width="124" height="21" rx="10.5" transform="rotate(60 96 96)"/>
+        <rect x="34" y="86" width="124" height="21" rx="10.5" transform="rotate(120 96 96)"/>
+    </g>""",
+
 }
 
 # Write each SVG out to directory
@@ -1006,5 +1013,5 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 130 SVG icons successfully generated!")
+print("All 131 SVG icons successfully generated!")
 

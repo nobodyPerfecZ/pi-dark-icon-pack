@@ -177,7 +177,7 @@
     <item component="ComponentInfo{de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity}" drawable="ic_finanzfluss" />
 
     <!-- Tools -->
-    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_authenticator" />
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_github" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.SplashScreenActivity}" drawable="ic_github" />
     <item component="ComponentInfo{com.ledger.live/com.ledger.live.MainActivity}" drawable="ic_ledger" />

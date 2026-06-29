@@ -179,7 +179,7 @@ categories = {
         ("ic_finanzfluss", "de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity")
     ],
     "Tools": [
-        ("ic_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
+        ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.SplashScreenActivity"),
         ("ic_ledger", "com.ledger.live/com.ledger.live.MainActivity"),

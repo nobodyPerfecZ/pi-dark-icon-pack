@@ -174,7 +174,7 @@
     <item drawable="ic_finanzfluss" />
 
     <category title="Tools" />
-    <item drawable="ic_authenticator" />
+    <item drawable="ic_google_authenticator" />
     <item drawable="ic_github" />
     <item drawable="ic_github" />
     <item drawable="ic_ledger" />
