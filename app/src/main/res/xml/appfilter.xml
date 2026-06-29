@@ -153,6 +153,8 @@
     <item component="ComponentInfo{de.rossmann.app.android/de.rossmann.app.android.MainActivity}" drawable="ic_rossmann" />
     <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.MainActivity}" drawable="ic_action" />
     <item component="ComponentInfo{de.edeka.genuss/de.edeka.genuss.MainActivity}" drawable="ic_edeka" />
+    <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.MainActivity}" drawable="ic_temu" />
+    <item component="ComponentInfo{com.einnovation.temu/com.einnovation.temu.HomeActivity}" drawable="ic_temu" />
     <item component="ComponentInfo{com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity}" drawable="ic_sparkasse" />
     <item component="ComponentInfo{com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity}" drawable="ic_s_pushtan" />
     <item component="ComponentInfo{com.app.tgtg/com.app.tgtg.activities.MainActivity}" drawable="ic_too_good_to_go" />
