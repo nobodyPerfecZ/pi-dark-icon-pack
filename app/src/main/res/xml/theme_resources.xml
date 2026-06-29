@@ -68,6 +68,8 @@
     <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />
     <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" image="ic_linkedin" />
     <AppIcon name="com.discord/com.discord.app.AppActivity$Main" image="ic_discord" />
+    <AppIcon name="com.pinterest/com.pinterest.activity.PinterestActivity" image="ic_pinterest" />
+    <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />

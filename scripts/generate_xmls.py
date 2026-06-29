@@ -72,7 +72,9 @@ categories = {
         ("ic_snapchat", "com.snapchat.android/com.snap.mushroom.MainActivity"),
         ("ic_reddit", "com.reddit.frontpage/com.reddit.frontpage.StartActivity"),
         ("ic_linkedin", "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"),
-        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main")
+        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main"),
+        ("ic_pinterest", "com.pinterest/com.pinterest.activity.PinterestActivity"),
+        ("ic_pinterest", "com.pinterest/com.pinterest.activity.MainActivity")
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
