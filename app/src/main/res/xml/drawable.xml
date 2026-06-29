@@ -136,6 +136,8 @@
     <category title="Shopping" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
+    <item drawable="ic_klarna" />
+    <item drawable="ic_klarna" />
     <item drawable="ic_ebay" />
     <item drawable="ic_expert" />
     <item drawable="ic_expert" />

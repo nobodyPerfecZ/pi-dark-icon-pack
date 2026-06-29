@@ -141,6 +141,8 @@ categories = {
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin"),
+        ("ic_klarna", "com.myklarnamobile/com.myklarnamobile.MainActivity"),
+        ("ic_klarna", "com.myklarnamobile/com.myklarnamobile.ui.MainActivity"),
         ("ic_ebay", "com.ebay.mobile/com.ebay.mobile.activities.MainActivity"),
         ("ic_expert", "de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity"),
         ("ic_expert", "de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity"),

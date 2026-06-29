@@ -136,6 +136,8 @@
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin" image="ic_paypal" />
+    <AppIcon name="com.myklarnamobile/com.myklarnamobile.MainActivity" image="ic_klarna" />
+    <AppIcon name="com.myklarnamobile/com.myklarnamobile.ui.MainActivity" image="ic_klarna" />
     <AppIcon name="com.ebay.mobile/com.ebay.mobile.activities.MainActivity" image="ic_ebay" />
     <AppIcon name="de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_expert" />
     <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity" image="ic_expert" />

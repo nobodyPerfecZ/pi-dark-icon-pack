@@ -139,6 +139,8 @@
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.ActivityLogin}" drawable="ic_paypal" />
+    <item component="ComponentInfo{com.myklarnamobile/com.myklarnamobile.MainActivity}" drawable="ic_klarna" />
+    <item component="ComponentInfo{com.myklarnamobile/com.myklarnamobile.ui.MainActivity}" drawable="ic_klarna" />
     <item component="ComponentInfo{com.ebay.mobile/com.ebay.mobile.activities.MainActivity}" drawable="ic_ebay" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity}" drawable="ic_expert" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity}" drawable="ic_expert" />

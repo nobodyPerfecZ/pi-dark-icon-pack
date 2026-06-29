@@ -1004,6 +1004,11 @@ icons = {
         <rect x="34" y="86" width="124" height="21" rx="10.5" transform="rotate(120 96 96)"/>
     </g>""",
 
+    # Klarna (traced custom "K" mark)
+    "ic_klarna": """<g transform="translate(96, 96) scale(0.3475) translate(-264.0, -255.5)" fill="#D6DDF7" fill-rule="evenodd">
+        <path d="M 122.0 93.0 L 194.0 93.0 L 195.0 255.0 L 239.0 224.0 L 258.0 206.0 L 277.0 183.0 L 291.0 160.0 L 298.0 144.0 L 305.0 119.0 L 307.0 93.0 L 377.0 93.0 L 373.0 137.0 L 365.0 165.0 L 354.0 190.0 L 340.0 213.0 L 324.0 233.0 L 289.0 264.0 L 406.0 418.0 L 317.0 418.0 L 196.0 257.0 L 194.0 258.0 L 194.0 418.0 L 122.0 418.0 L 122.0 94.0 Z "/>
+    </g>""",
+
 }
 
 # Write each SVG out to directory
@@ -1013,5 +1018,5 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 131 SVG icons successfully generated!")
+print("All 132 SVG icons successfully generated!")
 
