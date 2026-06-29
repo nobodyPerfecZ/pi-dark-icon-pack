@@ -73,6 +73,8 @@
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
+    <item drawable="ic_whatsapp_business" />
+    <item drawable="ic_whatsapp_business" />
     <item drawable="ic_telegram" />
     <item drawable="ic_signal" />
 

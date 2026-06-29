@@ -76,6 +76,8 @@
 
     <!-- Messaging -->
     <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
+    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.Main}" drawable="ic_whatsapp_business" />
+    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.w4b.Main}" drawable="ic_whatsapp_business" />
     <item component="ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}" drawable="ic_telegram" />
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity}" drawable="ic_signal" />
 

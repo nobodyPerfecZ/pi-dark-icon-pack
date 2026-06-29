@@ -73,6 +73,8 @@
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
+    <AppIcon name="com.whatsapp.w4b/com.whatsapp.Main" image="ic_whatsapp_business" />
+    <AppIcon name="com.whatsapp.w4b/com.whatsapp.w4b.Main" image="ic_whatsapp_business" />
     <AppIcon name="org.telegram.messenger/org.telegram.ui.LaunchActivity" image="ic_telegram" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity" image="ic_signal" />
 

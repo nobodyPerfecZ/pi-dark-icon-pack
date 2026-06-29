@@ -78,6 +78,8 @@ categories = {
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
+        ("ic_whatsapp_business", "com.whatsapp.w4b/com.whatsapp.Main"),
+        ("ic_whatsapp_business", "com.whatsapp.w4b/com.whatsapp.w4b.Main"),
         ("ic_telegram", "org.telegram.messenger/org.telegram.ui.LaunchActivity"),
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity")
     ],
