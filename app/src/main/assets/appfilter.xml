@@ -213,6 +213,9 @@
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.plus.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
+    <item component="ComponentInfo{ee.mtakso.client/ee.mtakso.client.activity.SplashHomeActivity}" drawable="ic_bolt" />
+    <item component="ComponentInfo{ee.mtakso.client/ee.mtakso.client.activity.SplashActivity}" drawable="ic_bolt" />
+    <item component="ComponentInfo{ee.mtakso.client/ee.mtakso.client.activity.MainActivity}" drawable="ic_bolt" />
     <item component="ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{com.ubercab/com.ubercab.UberActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{net.easypark.android/net.easypark.android.MainActivity}" drawable="ic_easypark" />

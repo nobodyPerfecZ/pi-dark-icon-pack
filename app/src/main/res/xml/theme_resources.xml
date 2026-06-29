@@ -210,6 +210,9 @@
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
+    <AppIcon name="ee.mtakso.client/ee.mtakso.client.activity.SplashHomeActivity" image="ic_bolt" />
+    <AppIcon name="ee.mtakso.client/ee.mtakso.client.activity.SplashActivity" image="ic_bolt" />
+    <AppIcon name="ee.mtakso.client/ee.mtakso.client.activity.MainActivity" image="ic_bolt" />
     <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
     <AppIcon name="com.ubercab/com.ubercab.UberActivity" image="ic_uber" />
     <AppIcon name="net.easypark.android/net.easypark.android.MainActivity" image="ic_easypark" />
