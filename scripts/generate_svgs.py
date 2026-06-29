@@ -958,6 +958,9 @@ icons = {
        id="path150"
        style="fill:#313133;stroke-width:0.264583" /></g></g>""",
 
+    # Uber (white "Uber" wordmark, matching the app icon)
+    "ic_uber": """<text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="60" fill="#D6DDF7" text-anchor="middle">Uber</text>""",
+
 }
 
 # Write each SVG out to directory
@@ -967,5 +970,5 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 122 SVG icons successfully generated!")
+print("All 123 SVG icons successfully generated!")
 

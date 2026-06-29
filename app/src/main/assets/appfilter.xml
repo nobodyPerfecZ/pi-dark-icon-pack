@@ -181,6 +181,8 @@
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.plus.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
+    <item component="ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}" drawable="ic_uber" />
+    <item component="ComponentInfo{com.ubercab/com.ubercab.UberActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.MainActivity}" drawable="ic_cleancar" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.ui.MainActivity}" drawable="ic_cleancar" />
     <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />

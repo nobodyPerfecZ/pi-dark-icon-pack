@@ -178,6 +178,8 @@
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
+    <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
+    <AppIcon name="com.ubercab/com.ubercab.UberActivity" image="ic_uber" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.MainActivity" image="ic_cleancar" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.ui.MainActivity" image="ic_cleancar" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
