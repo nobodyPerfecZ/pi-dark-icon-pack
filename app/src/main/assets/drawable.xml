@@ -176,6 +176,7 @@
     <item drawable="ic_dott" />
     <item drawable="ic_cleancar" />
     <item drawable="ic_cleancar" />
+    <item drawable="ic_meta_ai" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

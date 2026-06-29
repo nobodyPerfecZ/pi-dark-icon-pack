@@ -176,6 +176,7 @@
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.MainActivity" image="ic_cleancar" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.ui.MainActivity" image="ic_cleancar" />
+    <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

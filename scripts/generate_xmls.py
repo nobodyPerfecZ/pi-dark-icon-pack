@@ -180,7 +180,8 @@ categories = {
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity"),
         ("ic_cleancar", "de.cleancar.app/de.cleancar.app.MainActivity"),
-        ("ic_cleancar", "de.cleancar.app/de.cleancar.app.ui.MainActivity")
+        ("ic_cleancar", "de.cleancar.app/de.cleancar.app.ui.MainActivity"),
+        ("ic_meta_ai", "com.meta.ai/com.meta.ai.MainActivity")
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

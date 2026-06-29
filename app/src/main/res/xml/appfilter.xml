@@ -179,6 +179,7 @@
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.MainActivity}" drawable="ic_cleancar" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.ui.MainActivity}" drawable="ic_cleancar" />
+    <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

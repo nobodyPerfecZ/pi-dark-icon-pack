@@ -484,7 +484,30 @@ icons = {
         <path d="M92 50 C66 54 46 78 46 108 C46 140 70 162 96 162 C124 162 148 138 148 108 C148 90 142 76 152 48 C130 56 118 64 110 74 C104 60 100 52 92 50 Z" fill="#D6DDF7"/>
         <!-- Swoosh notch (dark) between tip and body -->
         <path d="M152 48 C134 56 120 64 112 76 C124 66 140 60 152 48 Z" fill="#313133"/>
-    </g>"""""
+    </g>""",
+
+    # 93. Meta AI
+    "ic_meta_ai": """<clipPath id="left-half">
+      <rect x="0" y="0" width="400" height="800"/>
+    </clipPath>
+    <g transform="translate(96, 96) scale(0.14) translate(-407, -392)">
+      <!-- Path 6 -->
+      <path d="M502 172C502 213 480 243 439 243C370 243 303 157 303 87C303 47 325 15 367 15C436 15 502 101 502 172Z" fill="#D6DDF7"/>
+      <!-- Path 5 -->
+      <path d="M596 356C550 356 525 310 525 261C525 195 570 109 632 109C678 109 702 157 702 205C702 269 659 356 596 356Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 4 -->
+      <path d="M785 439C785 505 695 555 627 555C575 555 542 525 542 486C542 422 630 371 700 371C751 371 785 398 785 439Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 3 -->
+      <path d="M553 742C482 742 398 680 398 614C398 571 434 550 476 550C548 550 633 613 633 677C633 719 596 742 553 742Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 2 -->
+      <path d="M365 660C365 712 338 769 290 769C234 769 194 691 194 626C194 573 221 518 269 518C327 518 365 599 365 660Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 1 -->
+      <path d="M95 567C55 567 29 540 29 499C29 429 105 349 175 349C216 349 240 376 240 416C240 488 164 567 95 567Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 0 -->
+      <path d="M197 313C131 313 63 277 63 225C63 177 120 145 182 145C248 145 316 181 316 234C316 284 256 313 197 313Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+      <!-- Path 6 (again, clipped to left half, to overlap Path 0) -->
+      <path clip-path="url(#left-half)" d="M502 172C502 213 480 243 439 243C370 243 303 157 303 87C303 47 325 15 367 15C436 15 502 101 502 172Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+    </g>""",
 
 }
 
