@@ -91,6 +91,8 @@ categories = {
         ("ic_crunchyroll", "com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.MainActivity"),
         ("ic_wikipedia", "org.wikipedia/org.wikipedia.main.MainActivity"),
         ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity"),
+        ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.MainActivity"),
+        ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.SplashActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity")
     ],

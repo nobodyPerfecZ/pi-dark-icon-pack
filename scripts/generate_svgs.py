@@ -966,6 +966,12 @@ icons = {
         <path d="M 237.0 101.0 L 274.0 101.0 L 304.0 105.0 L 327.0 112.0 L 351.0 126.0 L 369.0 147.0 L 377.0 166.0 L 379.0 176.0 L 378.0 212.0 L 373.0 228.0 L 365.0 243.0 L 352.0 258.0 L 337.0 269.0 L 304.0 282.0 L 183.0 307.0 L 182.0 325.0 L 184.0 334.0 L 193.0 346.0 L 203.0 352.0 L 235.0 359.0 L 274.0 359.0 L 329.0 349.0 L 342.0 350.0 L 348.0 353.0 L 358.0 366.0 L 359.0 379.0 L 354.0 390.0 L 341.0 399.0 L 293.0 408.0 L 273.0 410.0 L 218.0 408.0 L 192.0 402.0 L 170.0 392.0 L 148.0 373.0 L 137.0 354.0 L 132.0 335.0 L 132.0 176.0 L 137.0 157.0 L 148.0 138.0 L 170.0 119.0 L 199.0 107.0 L 218.0 103.0 L 236.0 102.0 Z M 235.0 153.0 L 284.0 154.0 L 308.0 160.0 L 318.0 166.0 L 324.0 173.0 L 328.0 186.0 L 327.0 201.0 L 321.0 215.0 L 311.0 224.0 L 298.0 230.0 L 183.0 254.0 L 183.0 186.0 L 187.0 173.0 L 193.0 166.0 L 203.0 160.0 L 221.0 155.0 L 234.0 154.0 Z"/>
     </g>""",
 
+    # MagentaTV (stacked wordmark, matching the app icon)
+    "ic_magentatv": """<g fill="#D6DDF7" font-family="Arial,Helvetica,sans-serif" font-weight="bold" text-anchor="middle">
+        <text x="96" y="92" font-size="30">MAGENTA</text>
+        <text x="96" y="128" font-size="30">TV</text>
+    </g>""",
+
 }
 
 # Write each SVG out to directory
@@ -975,5 +981,5 @@ for name, content in icons.items():
         f.write(make_svg(content))
     print(f"Created {name}.svg")
 
-print("All 124 SVG icons successfully generated!")
+print("All 125 SVG icons successfully generated!")
 

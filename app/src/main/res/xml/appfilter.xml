@@ -89,6 +89,8 @@
     <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.MainActivity}" drawable="ic_crunchyroll" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.main.MainActivity}" drawable="ic_wikipedia" />
     <item component="ComponentInfo{com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity}" drawable="ic_zdf" />
+    <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.MainActivity}" drawable="ic_magentatv" />
+    <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity}" drawable="ic_magentatv" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.SplashActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity}" drawable="ic_capcut" />
 
