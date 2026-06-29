@@ -132,6 +132,8 @@ categories = {
         ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity"),
         ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
+        ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
+        ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),
         ("ic_recorder", "com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity"),
         ("ic_uestra", "de.gvh.app/de.gvh.app.MainActivity")
     ],

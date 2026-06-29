@@ -130,6 +130,8 @@
     <item component="ComponentInfo{de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity}" drawable="ic_meinmagenta" />
     <item component="ComponentInfo{de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity}" drawable="ic_meinmagenta" />
     <item component="ComponentInfo{com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity}" drawable="ic_ausweisapp" />
+    <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity}" drawable="ic_nina" />
+    <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity}" drawable="ic_recorder" />
     <item component="ComponentInfo{de.gvh.app/de.gvh.app.MainActivity}" drawable="ic_uestra" />
 
