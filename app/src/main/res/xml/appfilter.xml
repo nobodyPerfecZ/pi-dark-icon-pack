@@ -133,6 +133,8 @@
     <item component="ComponentInfo{de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity}" drawable="ic_meinelster" />
     <item component="ComponentInfo{de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity}" drawable="ic_meinmagenta" />
     <item component="ComponentInfo{de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity}" drawable="ic_meinmagenta" />
+    <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity}" drawable="ic_elstersecure" />
+    <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.MainActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity}" drawable="ic_ausweisapp" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />

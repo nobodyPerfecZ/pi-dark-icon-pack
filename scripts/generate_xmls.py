@@ -135,6 +135,8 @@ categories = {
         ("ic_meinelster", "de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity"),
         ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity"),
         ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity"),
+        ("ic_elstersecure", "de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity"),
+        ("ic_elstersecure", "de.elster.elstersecure.app/de.elster.elstersecure.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),

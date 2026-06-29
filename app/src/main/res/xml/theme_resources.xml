@@ -130,6 +130,8 @@
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity" image="ic_meinmagenta" />
     <AppIcon name="de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity" image="ic_meinmagenta" />
+    <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity" image="ic_elstersecure" />
+    <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
