@@ -96,6 +96,8 @@
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity" image="ic_zdf" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.MainActivity" image="ic_magentatv" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity" image="ic_magentatv" />
+    <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity" image="ic_joyn" />
+    <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.view.SplashScreenActivity" image="ic_joyn" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.MainActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.SplashActivity" image="ic_hbo_max" />
     <AppIcon name="com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity" image="ic_disney_plus" />

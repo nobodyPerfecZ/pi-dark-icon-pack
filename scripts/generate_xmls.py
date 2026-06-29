@@ -101,6 +101,8 @@ categories = {
         ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity"),
         ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.MainActivity"),
         ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.mobile.ui.MainActivity"),
+        ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity"),
+        ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.view.SplashScreenActivity"),
         ("ic_hbo_max", "com.wbd.stream/com.wbd.stream.MainActivity"),
         ("ic_hbo_max", "com.wbd.stream/com.wbd.stream.SplashActivity"),
         ("ic_disney_plus", "com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity"),
