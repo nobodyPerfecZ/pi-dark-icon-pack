@@ -32,6 +32,8 @@ categories = {
     ],
     "Lifestyle": [
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.MainActivity"),
+        ("ic_booking", "com.booking/com.booking.startup.HomeActivity"),
+        ("ic_booking", "com.booking/com.booking.MainActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.app.MainActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.MainActivity"),
         ("ic_doctolib", "fr.doctolib.www/fr.doctolib.www.MainActivity"),

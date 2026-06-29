@@ -30,6 +30,8 @@
 
     <!-- Lifestyle -->
     <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivity}" drawable="ic_booking" />
+    <item component="ComponentInfo{com.booking/com.booking.MainActivity}" drawable="ic_booking" />
     <item component="ComponentInfo{de.pixelhouse/de.pixelhouse.chefkoch.app.MainActivity}" drawable="ic_chefkoch" />
     <item component="ComponentInfo{de.pixelhouse/de.pixelhouse.MainActivity}" drawable="ic_chefkoch" />
     <item component="ComponentInfo{fr.doctolib.www/fr.doctolib.www.MainActivity}" drawable="ic_doctolib" />
