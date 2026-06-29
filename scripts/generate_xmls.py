@@ -90,7 +90,9 @@ categories = {
         ("ic_crunchyroll", "com.crunchyroll.crunchyroid/com.ellation.crunchyroll.presentation.main.MainActivity"),
         ("ic_crunchyroll", "com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.MainActivity"),
         ("ic_wikipedia", "org.wikipedia/org.wikipedia.main.MainActivity"),
-        ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity")
+        ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity"),
+        ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.SplashActivity"),
+        ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity")
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

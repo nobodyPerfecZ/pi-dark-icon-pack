@@ -86,6 +86,8 @@
     <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.MainActivity" image="ic_crunchyroll" />
     <AppIcon name="org.wikipedia/org.wikipedia.main.MainActivity" image="ic_wikipedia" />
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity" image="ic_zdf" />
+    <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.SplashActivity" image="ic_capcut" />
+    <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity" image="ic_capcut" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
