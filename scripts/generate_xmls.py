@@ -26,9 +26,7 @@ categories = {
         ("ic_google_messages", "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity"),
         ("ic_phone", "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity"),
         ("ic_contacts", "com.google.android.contacts/com.android.contacts.activities.PeopleActivity"),
-        ("ic_files", "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"),
         ("ic_clock", "com.google.android.deskclock/com.android.deskclock.DeskClock"),
-        ("ic_calculator", "com.google.android.calculator/com.android.calculator2.Calculator"),
         ("ic_google_translate", "com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity")
     ],
@@ -72,25 +70,19 @@ categories = {
         ("ic_snapchat", "com.snapchat.android/com.snap.mushroom.MainActivity"),
         ("ic_reddit", "com.reddit.frontpage/com.reddit.frontpage.StartActivity"),
         ("ic_linkedin", "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity"),
-        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main"),
-        ("ic_behance", "com.behance.behance/com.behance.behance.ui.LaunchActivity"),
-        ("ic_vk", "com.vkontakte.android/com.vkontakte.android.MainActivity")
+        ("ic_discord", "com.discord/com.discord.app.AppActivity$Main")
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
         ("ic_telegram", "org.telegram.messenger/org.telegram.ui.LaunchActivity"),
-        ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity"),
-        ("ic_messenger", "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"),
-        ("ic_slack", "com.Slack/com.Slack.ui.HomeActivity")
+        ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity")
     ],
     "Media": [
         ("ic_spotify", "com.spotify.music/com.spotify.music.SpotifyMainActivity"),
         ("ic_youtube_music", "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"),
         ("ic_twitch", "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"),
-        ("ic_podcasts", "com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity"),
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.MainActivity"),
-        ("ic_vimeo", "com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity"),
         ("ic_ard_mediathek", "de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity"),
         ("ic_audible", "com.audible.application/com.audible.application.SplashActivity"),
         ("ic_prime_video", "com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity"),
@@ -102,8 +94,7 @@ categories = {
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
-        ("ic_brave", "com.brave.browser/com.google.android.apps.chrome.Main"),
-        ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity")
+        ("ic_brave", "com.brave.browser/com.google.android.apps.chrome.Main")
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),
@@ -128,23 +119,16 @@ categories = {
         ("ic_gboard", "com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity"),
         ("ic_geraet_finden", "com.google.android.apps.adm/com.google.android.apps.adm.MainActivity"),
         ("ic_microg", "com.google.android.gms/org.microg.gms.ui.SettingsActivity"),
-        ("ic_galaxy_store", "com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.Main"),
         ("ic_meinelster", "de.elster.elsterapp.release/de.elster.elsterapp.MainActivity"),
         ("ic_meinelster", "de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
-        ("ic_calendar_system", "com.android.calendar/com.android.calendar.AllInOneActivity"),
-        ("ic_weather", "com.sec.android.app.shealth/com.sec.android.app.shealth.Launcher"),
-        ("ic_flashlight", "com.android.settings/com.android.settings.Settings$FlashlightActivity"),
         ("ic_recorder", "com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity"),
         ("ic_uestra", "de.gvh.app/de.gvh.app.MainActivity")
     ],
     "Productivity": [
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"),
         ("ic_teams", "com.microsoft.teams/com.microsoft.teams.splash.SplashActivity"),
-        ("ic_notion", "notion.id/notion.id.MainActivity"),
-        ("ic_todoist", "com.todoist/com.todoist.activity.HomeActivity"),
-        ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.MainActivity"),
-        ("ic_zotero", "org.zotero.android/org.zotero.android.MainActivity")
+        ("ic_notion", "notion.id/notion.id.MainActivity")
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
@@ -168,7 +152,6 @@ categories = {
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity"),
         ("ic_s_pushtan", "com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity"),
         ("ic_too_good_to_go", "com.app.tgtg/com.app.tgtg.activities.MainActivity"),
-        ("ic_banking", "com.target.coins/com.target.coins.MainActivity"),
         ("ic_bison", "de.bisonapp/de.bisonapp.MainActivity"),
         ("ic_bison", "de.bisonapp/de.bisonapp.ui.main.MainActivity"),
         ("ic_bison", "de.bisonapp/de.bisonapp.ui.MainActivity"),
@@ -181,7 +164,6 @@ categories = {
     ],
     "Tools": [
         ("ic_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
-        ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.SplashScreenActivity"),
         ("ic_ledger", "com.ledger.live/com.ledger.live.MainActivity"),
@@ -193,8 +175,6 @@ categories = {
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.MainActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
-        ("ic_uber", "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"),
-        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.plus.activity.SplashScreen"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
@@ -205,9 +185,7 @@ categories = {
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
         ("ic_nova_launcher_prime", "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.NovaLauncher"),
-        ("ic_nova_launcher_prime", "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.PrimeActivity"),
-        ("ic_lawnchair", "ch.deletescape.lawnchair.plah/ch.deletescape.lawnchair.Launcher"),
-        ("ic_niagara", "bitpit.launcher/bitpit.launcher.ui.LauncherActivity")
+        ("ic_nova_launcher_prime", "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.PrimeActivity")
     ]
 }
 

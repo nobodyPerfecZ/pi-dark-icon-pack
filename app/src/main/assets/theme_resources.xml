@@ -21,9 +21,7 @@
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" image="ic_phone" />
     <AppIcon name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
-    <AppIcon name="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" image="ic_files" />
     <AppIcon name="com.google.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
-    <AppIcon name="com.google.android.calculator/com.android.calculator2.Calculator" image="ic_calculator" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity" image="ic_google_wallet" />
 
@@ -68,24 +66,18 @@
     <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />
     <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" image="ic_linkedin" />
     <AppIcon name="com.discord/com.discord.app.AppActivity$Main" image="ic_discord" />
-    <AppIcon name="com.behance.behance/com.behance.behance.ui.LaunchActivity" image="ic_behance" />
-    <AppIcon name="com.vkontakte.android/com.vkontakte.android.MainActivity" image="ic_vk" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
     <AppIcon name="org.telegram.messenger/org.telegram.ui.LaunchActivity" image="ic_telegram" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity" image="ic_signal" />
-    <AppIcon name="com.facebook.orca/com.facebook.orca.auth.StartScreenActivity" image="ic_messenger" />
-    <AppIcon name="com.Slack/com.Slack.ui.HomeActivity" image="ic_slack" />
 
     <!-- Media -->
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />
     <AppIcon name="com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_youtube_music" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity" image="ic_netflix" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity" image="ic_twitch" />
-    <AppIcon name="com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.MainActivity" image="ic_podcasts" />
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.MainActivity" image="ic_soundcloud" />
-    <AppIcon name="com.vimeo.android.videoapp/com.vimeo.android.videoapp.activity.MainActivity" image="ic_vimeo" />
     <AppIcon name="de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity" image="ic_ard_mediathek" />
     <AppIcon name="com.audible.application/com.audible.application.SplashActivity" image="ic_audible" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
@@ -98,7 +90,6 @@
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="com.brave.browser/com.google.android.apps.chrome.Main" image="ic_brave" />
-    <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
@@ -123,13 +114,9 @@
     <AppIcon name="com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity" image="ic_gboard" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.MainActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
-    <AppIcon name="com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.Main" image="ic_galaxy_store" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity" image="ic_meinelster" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
-    <AppIcon name="com.android.calendar/com.android.calendar.AllInOneActivity" image="ic_calendar_system" />
-    <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.Launcher" image="ic_weather" />
-    <AppIcon name="com.android.settings/com.android.settings.Settings$FlashlightActivity" image="ic_flashlight" />
     <AppIcon name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity" image="ic_recorder" />
     <AppIcon name="de.gvh.app/de.gvh.app.MainActivity" image="ic_uestra" />
 
@@ -137,9 +124,6 @@
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
     <AppIcon name="com.microsoft.teams/com.microsoft.teams.splash.SplashActivity" image="ic_teams" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
-    <AppIcon name="com.todoist/com.todoist.activity.HomeActivity" image="ic_todoist" />
-    <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.MainActivity" image="ic_onenote" />
-    <AppIcon name="org.zotero.android/org.zotero.android.MainActivity" image="ic_zotero" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
@@ -163,7 +147,6 @@
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.MainActivity" image="ic_too_good_to_go" />
-    <AppIcon name="com.target.coins/com.target.coins.MainActivity" image="ic_banking" />
     <AppIcon name="de.bisonapp/de.bisonapp.MainActivity" image="ic_bison" />
     <AppIcon name="de.bisonapp/de.bisonapp.ui.main.MainActivity" image="ic_bison" />
     <AppIcon name="de.bisonapp/de.bisonapp.ui.MainActivity" image="ic_bison" />
@@ -176,7 +159,6 @@
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_authenticator" />
-    <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />
     <AppIcon name="com.github.android/com.github.android.activities.MainActivity" image="ic_github" />
     <AppIcon name="com.github.android/com.github.android.activities.SplashScreenActivity" image="ic_github" />
     <AppIcon name="com.ledger.live/com.ledger.live.MainActivity" image="ic_ledger" />
@@ -188,8 +170,6 @@
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.MainActivity" image="ic_fritz_smart_home" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
-    <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
-    <AppIcon name="com.shazam.android/com.shazam.android.activities.SplashActivity" image="ic_shazam" />
     <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
@@ -201,7 +181,5 @@
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher_prime" />
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.PrimeActivity" image="ic_nova_launcher_prime" />
-    <AppIcon name="ch.deletescape.lawnchair.plah/ch.deletescape.lawnchair.Launcher" image="ic_lawnchair" />
-    <AppIcon name="bitpit.launcher/bitpit.launcher.ui.LauncherActivity" image="ic_niagara" />
 
 </Theme>

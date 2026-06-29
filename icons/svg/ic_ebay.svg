@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <rect x="52" y="60" width="88" height="72" rx="16" fill="#D6DDF7"/>
-    <text x="96" y="106" font-family="sans-serif" font-weight="bold" font-size="36" fill="#313133" text-anchor="middle">ebay</text>
+    <text x="96" y="111" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">ebay</text>
 </svg>

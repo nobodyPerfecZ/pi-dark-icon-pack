@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g fill="#D6DDF7">
-        <circle cx="70" cy="58" r="13"/>
-        <circle cx="122" cy="58" r="13"/>
-        <path d="M50 96 C50 70 66 56 96 56 C126 56 142 70 142 96 C142 126 124 152 96 152 C68 152 50 126 50 96 Z"/>
+    <!-- head: petal ears with a dip, wide muzzle, central mouth lobe -->
+    <path d="M96 64 C91 55 81 49 72 49 C64 45 57 44 53 50 C49 58 47 70 46 86 C45 116 46 138 56 149 C66 156 74 157 82 157 C88 157 89 164 96 164 C103 164 104 157 110 157 C118 157 126 156 136 149 C146 138 147 116 146 86 C145 70 143 58 139 50 C135 44 128 45 120 49 C111 49 101 55 96 64 Z" fill="#D6DDF7"/>
+    <!-- chin / lower jaw, separated by a gap -->
+    <ellipse cx="96" cy="171" rx="14" ry="4.5" fill="#D6DDF7"/>
+    <!-- soft content closed eyes -->
+    <g fill="none" stroke="#313133" stroke-width="5.5" stroke-linecap="round">
+        <path d="M73.68 76.31 A8.5 8.5 0 0 0 86.32 76.31" transform="rotate(-13 80 82)"/>
+        <path d="M105.68 76.31 A8.5 8.5 0 0 0 118.32 76.31" transform="rotate(13 112 82)"/>
     </g>
+    <!-- rounded nostrils, wide apart on the cheeks -->
     <g fill="#313133">
-        <ellipse cx="77" cy="90" rx="6" ry="8"/>
-        <ellipse cx="115" cy="90" rx="6" ry="8"/>
-        <ellipse cx="82" cy="124" rx="6" ry="9"/>
-        <ellipse cx="110" cy="124" rx="6" ry="9"/>
+        <ellipse cx="73" cy="116" rx="7" ry="9.5" transform="rotate(22 73 116)"/>
+        <ellipse cx="119" cy="116" rx="7" ry="9.5" transform="rotate(-22 119 116)"/>
     </g>
 </svg>
