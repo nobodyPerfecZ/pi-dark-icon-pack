@@ -185,6 +185,8 @@ categories = {
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.presidio.app.core.root.RootActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.UberActivity"),
+        ("ic_easypark", "net.easypark.android/net.easypark.android.MainActivity"),
+        ("ic_easypark", "net.easypark.android/net.easypark.android.ui.main.MainActivity"),
         ("ic_cleancar", "de.cleancar.app/de.cleancar.app.MainActivity"),
         ("ic_cleancar", "de.cleancar.app/de.cleancar.app.ui.MainActivity"),
         ("ic_meta_ai", "com.meta.ai/com.meta.ai.MainActivity")

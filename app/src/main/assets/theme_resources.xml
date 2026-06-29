@@ -180,6 +180,8 @@
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
     <AppIcon name="com.ubercab/com.ubercab.UberActivity" image="ic_uber" />
+    <AppIcon name="net.easypark.android/net.easypark.android.MainActivity" image="ic_easypark" />
+    <AppIcon name="net.easypark.android/net.easypark.android.ui.main.MainActivity" image="ic_easypark" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.MainActivity" image="ic_cleancar" />
     <AppIcon name="de.cleancar.app/de.cleancar.app.ui.MainActivity" image="ic_cleancar" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
