@@ -146,6 +146,8 @@
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.kaufland.MainActivity}" drawable="ic_kaufland" />
     <item component="ComponentInfo{com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.home.HomeActivity}" drawable="ic_kleinanzeigen" />
     <item component="ComponentInfo{com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.MainActivity}" drawable="ic_kleinanzeigen" />
+    <item component="ComponentInfo{fr.vinted/fr.vinted.MainActivity}" drawable="ic_vinted" />
+    <item component="ComponentInfo{fr.vinted/fr.vinted.ui.MainActivity}" drawable="ic_vinted" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.media.markt/com.media.markt.MainActivity}" drawable="ic_mediamarkt" />
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity}" drawable="ic_mydealz" />

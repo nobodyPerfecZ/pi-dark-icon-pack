@@ -143,6 +143,8 @@
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.MainActivity" image="ic_kaufland" />
     <AppIcon name="com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.home.HomeActivity" image="ic_kleinanzeigen" />
     <AppIcon name="com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.MainActivity" image="ic_kleinanzeigen" />
+    <AppIcon name="fr.vinted/fr.vinted.MainActivity" image="ic_vinted" />
+    <AppIcon name="fr.vinted/fr.vinted.ui.MainActivity" image="ic_vinted" />
     <AppIcon name="com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity" image="ic_lidl_plus" />
     <AppIcon name="com.media.markt/com.media.markt.MainActivity" image="ic_mediamarkt" />
     <AppIcon name="com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity" image="ic_mydealz" />

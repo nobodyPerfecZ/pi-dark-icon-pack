@@ -148,6 +148,8 @@ categories = {
         ("ic_kaufland", "com.kaufland.Kaufland/com.kaufland.kaufland.MainActivity"),
         ("ic_kleinanzeigen", "com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.home.HomeActivity"),
         ("ic_kleinanzeigen", "com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.MainActivity"),
+        ("ic_vinted", "fr.vinted/fr.vinted.MainActivity"),
+        ("ic_vinted", "fr.vinted/fr.vinted.ui.MainActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity"),
