@@ -148,6 +148,8 @@
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
+    <item drawable="ic_indeed" />
+    <item drawable="ic_indeed" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />

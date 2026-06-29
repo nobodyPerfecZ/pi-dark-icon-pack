@@ -148,6 +148,8 @@
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
     <AppIcon name="com.microsoft.teams/com.microsoft.teams.splash.SplashActivity" image="ic_teams" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
+    <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
+    <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.ui.MainActivity" image="ic_indeed" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

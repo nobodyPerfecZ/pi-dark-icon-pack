@@ -151,6 +151,8 @@
     <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_outlook" />
     <item component="ComponentInfo{com.microsoft.teams/com.microsoft.teams.splash.SplashActivity}" drawable="ic_teams" />
     <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
+    <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
+    <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.ui.MainActivity}" drawable="ic_indeed" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

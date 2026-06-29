@@ -152,7 +152,9 @@ categories = {
     "Productivity": [
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"),
         ("ic_teams", "com.microsoft.teams/com.microsoft.teams.splash.SplashActivity"),
-        ("ic_notion", "notion.id/notion.id.MainActivity")
+        ("ic_notion", "notion.id/notion.id.MainActivity"),
+        ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
+        ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.ui.MainActivity")
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
