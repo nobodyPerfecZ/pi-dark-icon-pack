@@ -108,11 +108,14 @@
     <AppIcon name="com.airbnb.android/com.airbnb.android.MainActivity" image="ic_airbnb" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.poseidon.sdk.MainActivity" image="ic_alibaba" />
+    <AppIcon name="de.corporatebenefits.app/de.corporatebenefits.app.MainActivity" image="ic_benefits" />
     <AppIcon name="com.corporatebenefits.app/com.corporatebenefits.app.MainActivity" image="ic_benefits" />
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
     <AppIcon name="org.brilliant.android/org.brilliant.android.MainActivity" image="ic_brilliant" />
-    <AppIcon name="de.bzst.iban/de.bzst.iban.MainActivity" image="ic_bzst_iban" />
-    <AppIcon name="de.bahn.bahnbonus/de.bahn.bahnbonus.MainActivity" image="ic_bahnbonus" />
+    <AppIcon name="de.bzst.app/de.bzst.app.MainActivity" image="ic_bzst_iban" />
+    <AppIcon name="de.bzst.app/de.bzst.iban.MainActivity" image="ic_bzst_iban" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.MainActivity" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/de.bahn.bahnbonus.MainActivity" image="ic_bahnbonus" />
     <AppIcon name="de.hafas.android.db/de.hafas.android.db.Main" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.hafas.android.db.MainActivity" image="ic_db_navigator" />
     <AppIcon name="de.flixbus.app/de.flixbus.app.MainActivity" image="ic_flixbus" />

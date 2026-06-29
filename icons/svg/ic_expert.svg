@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <clipPath id="star">
+        <path d="M96 44 L51 122 L141 122 Z M96 148 L51 70 L141 70 Z"/>
+    </clipPath>
+    <g clip-path="url(#star)" fill="#D6DDF7">
+        <rect x="46" y="44" width="100" height="6"/>
+        <rect x="46" y="54" width="100" height="6"/>
+        <rect x="46" y="64" width="100" height="6"/>
+        <rect x="46" y="74" width="100" height="6"/>
+        <rect x="46" y="84" width="100" height="6"/>
+        <rect x="46" y="94" width="100" height="6"/>
+        <rect x="46" y="104" width="100" height="6"/>
+        <rect x="46" y="114" width="100" height="6"/>
+        <rect x="46" y="124" width="100" height="6"/>
+        <rect x="46" y="134" width="100" height="6"/>
+        <rect x="46" y="144" width="100" height="6"/>
+    </g>
+    <polygon points="126,96 111,70 81,70 66,96 81,122 111,122" fill="#313133"/>
+    <circle cx="96" cy="96" r="66" fill="none" stroke="#D6DDF7" stroke-width="4"/>
+</svg>

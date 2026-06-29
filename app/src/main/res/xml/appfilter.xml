@@ -111,11 +111,14 @@
     <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}" drawable="ic_airbnb" />
     <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity}" drawable="ic_aliexpress" />
     <item component="ComponentInfo{com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.poseidon.sdk.MainActivity}" drawable="ic_alibaba" />
+    <item component="ComponentInfo{de.corporatebenefits.app/de.corporatebenefits.app.MainActivity}" drawable="ic_benefits" />
     <item component="ComponentInfo{com.corporatebenefits.app/com.corporatebenefits.app.MainActivity}" drawable="ic_benefits" />
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />
     <item component="ComponentInfo{org.brilliant.android/org.brilliant.android.MainActivity}" drawable="ic_brilliant" />
-    <item component="ComponentInfo{de.bzst.iban/de.bzst.iban.MainActivity}" drawable="ic_bzst_iban" />
-    <item component="ComponentInfo{de.bahn.bahnbonus/de.bahn.bahnbonus.MainActivity}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{de.bzst.app/de.bzst.app.MainActivity}" drawable="ic_bzst_iban" />
+    <item component="ComponentInfo{de.bzst.app/de.bzst.iban.MainActivity}" drawable="ic_bzst_iban" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.MainActivity}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/de.bahn.bahnbonus.MainActivity}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.android.db.Main}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.android.db.MainActivity}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.flixbus.app/de.flixbus.app.MainActivity}" drawable="ic_flixbus" />

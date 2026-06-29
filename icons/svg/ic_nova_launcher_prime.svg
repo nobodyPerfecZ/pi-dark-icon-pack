@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <polygon points="96,38 130,60 130,120 96,142 62,120 62,60" fill="#D6DDF7"/>
+    <g fill="#313133">
+        <path d="M78 88 L96 72 L114 88 L108 88 L108 104 L84 104 L84 88 Z"/>
+        <text x="96" y="126" font-family="sans-serif" font-weight="bold" font-size="15" text-anchor="middle">PRIME</text>
+    </g>
+</svg>

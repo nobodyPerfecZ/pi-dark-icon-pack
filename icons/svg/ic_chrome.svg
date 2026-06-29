@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <circle cx="96" cy="96" r="34" fill="none" stroke="#D6DDF7" stroke-width="8"/>
+    <!-- combined colour disc -->
+    <circle cx="96" cy="96" r="54" fill="#D6DDF7"/>
+    <!-- three dark seams at 120 deg: down, upper-left, upper-right -->
+    <g stroke="#313133" stroke-width="9" stroke-linecap="round">
+        <line x1="96" y1="96" x2="96" y2="150"/>
+        <line x1="96" y1="96" x2="49.2" y2="69"/>
+        <line x1="96" y1="96" x2="142.8" y2="69"/>
+    </g>
+    <!-- hub: blue centre (dark) with white ring, plus bright centre dot -->
+    <circle cx="96" cy="96" r="22" fill="#313133"/>
     <circle cx="96" cy="96" r="14" fill="#D6DDF7"/>
-    <path d="M 96 62 L 130 62 M 113 111 L 96 82 M 79 111 L 96 128" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
 </svg>

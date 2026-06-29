@@ -1,26 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    
-    <!-- Left Horn -->
-    <path d="M 68 76 C 50 76 40 66 40 52 C 40 44 48 38 56 38 C 56 46 54 54 68 64 Z" fill="#D6DDF7"/>
-    <!-- Right Horn -->
-    <path d="M 124 76 C 142 76 152 66 152 52 C 152 44 144 38 136 38 C 136 46 138 54 124 64 Z" fill="#D6DDF7"/>
-    <!-- Top Hair (Mane) -->
-    <path d="M 68 76 C 68 66 72 58 76 52 C 80 46 86 48 90 52 C 94 44 100 44 104 52 C 108 48 114 46 118 52 C 122 58 124 66 124 76" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Horns -->
+    <path d="M74 76 C56 72 46 58 49 44 C53 56 66 64 82 68 Z" fill="#D6DDF7"/>
+    <path d="M118 76 C136 72 146 58 143 44 C139 56 126 64 110 68 Z" fill="#D6DDF7"/>
     <!-- Ears -->
-    <path d="M 68 78 C 54 80 46 92 52 96 C 58 100 68 92 74 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 124 78 C 138 80 146 92 140 96 C 134 100 124 92 118 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Outer Face (Cheeks / Beard) -->
-    <path d="M 70 84 C 64 100 60 114 66 124 L 60 130 L 72 142 L 76 152 L 86 144 L 96 160 L 106 144 L 116 152 L 120 142 L 132 130 L 126 124 C 132 114 128 100 122 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <!-- Face Inner Lines -->
-    <path d="M 76 86 C 84 90 88 102 88 120 M 116 86 C 108 90 104 102 104 120" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
-    <!-- Snout -->
-    <path d="M 80 120 L 112 120 C 118 120 118 132 110 132 C 104 132 102 126 96 126 C 90 126 88 132 82 132 C 74 132 74 120 80 120 Z" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <!-- Eyes -->
-    <circle cx="78" cy="112" r="5" fill="#D6DDF7"/>
-    <circle cx="114" cy="112" r="5" fill="#D6DDF7"/>
-    <!-- Eyebrows -->
-    <path d="M 72 104 C 76 100 82 102 84 106 M 120 104 C 116 100 110 102 108 106" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/>
-    <!-- Smile -->
-    <path d="M 82 142 C 86 148 106 148 110 142" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M72 82 C60 82 55 92 63 95 C68 93 72 87 74 82 Z" fill="#D6DDF7"/>
+    <path d="M120 82 C132 82 137 92 129 95 C124 93 120 87 118 82 Z" fill="#D6DDF7"/>
+    <!-- Head with mane top -->
+    <path d="M78 74 C80 60 86 58 90 67 C92 58 100 58 102 67 C106 58 112 60 114 74 C125 78 129 96 124 113 C121 130 110 143 96 149 C82 143 71 130 68 113 C63 96 67 78 78 74 Z" fill="#D6DDF7"/>
+    <!-- Eyes + nostrils -->
+    <g fill="#313133">
+        <ellipse cx="83" cy="106" rx="5" ry="6"/>
+        <ellipse cx="109" cy="106" rx="5" ry="6"/>
+        <ellipse cx="88" cy="127" rx="4.5" ry="6"/>
+        <ellipse cx="104" cy="127" rx="4.5" ry="6"/>
+    </g>
+    <!-- Brows + smile -->
+    <g fill="none" stroke="#313133" stroke-width="4" stroke-linecap="round">
+        <path d="M75 99 C79 95 86 96 88 101"/>
+        <path d="M117 99 C113 95 106 96 104 101"/>
+        <path d="M85 137 C91 144 101 144 107 137"/>
+    </g>
 </svg>

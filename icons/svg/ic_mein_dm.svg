@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <text x="96" y="108" font-family="sans-serif" font-weight="bold" font-size="62" fill="#D6DDF7" text-anchor="middle">dm</text>
+    <!-- ribbon swoosh -->
+    <path d="M48 122 C70 113 90 130 112 123 C127 118 138 122 146 120 L146 134 C138 136 127 132 112 137 C90 144 70 127 48 136 Z" fill="#D6DDF7"/>
+</svg>

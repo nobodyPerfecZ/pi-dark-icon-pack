@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <!-- Blue water-drop / leaf body (filled), with swoosh tip at top-right -->
+    <path d="M92 50 C66 54 46 78 46 108 C46 140 70 162 96 162 C124 162 148 138 148 108 C148 90 142 76 152 48 C130 56 118 64 110 74 C104 60 100 52 92 50 Z" fill="#D6DDF7"/>
+    <!-- Swoosh notch (dark) between tip and body -->
+    <path d="M152 48 C134 56 120 64 112 76 C124 66 140 60 152 48 Z" fill="#313133"/>
+    <!-- clean car wordmark (knocked out) -->
+    <text x="92" y="108" font-family="sans-serif" font-weight="normal" font-style="italic" font-size="27" fill="#313133" text-anchor="middle">clean</text>
+    <text x="92" y="140" font-family="sans-serif" font-weight="bold" font-style="italic" font-size="40" fill="#313133" text-anchor="middle">car</text>
+</svg>

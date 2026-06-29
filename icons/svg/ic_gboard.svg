@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <rect x="40" y="86" width="112" height="58" rx="10" fill="#D6DDF7"/>
+    <g fill="#313133">
+        <rect x="50" y="96" width="11" height="11" rx="2"/>
+        <rect x="67" y="96" width="11" height="11" rx="2"/>
+        <rect x="84" y="96" width="11" height="11" rx="2"/>
+        <rect x="101" y="96" width="11" height="11" rx="2"/>
+        <rect x="118" y="96" width="11" height="11" rx="2"/>
+        <rect x="50" y="112" width="11" height="11" rx="2"/>
+        <rect x="67" y="112" width="11" height="11" rx="2"/>
+        <rect x="84" y="112" width="11" height="11" rx="2"/>
+        <rect x="101" y="112" width="11" height="11" rx="2"/>
+        <rect x="118" y="112" width="11" height="11" rx="2"/>
+        <rect x="64" y="128" width="64" height="9" rx="3"/>
+    </g>
+    <path d="M104 38 h44 a8 8 0 0 1 8 8 v26 a8 8 0 0 1 -8 8 h-30 l-10 10 v-10 h-4 a8 8 0 0 1 -8 -8 v-26 a8 8 0 0 1 8 -8 Z" fill="#D6DDF7"/>
+    <path d="M138 53 h-9 a6 6 0 1 0 5.6 8 h-5.6 v-3.4 h9 a8 8 0 1 1 -2 -5.3 z" fill="#313133"/>
+</svg>

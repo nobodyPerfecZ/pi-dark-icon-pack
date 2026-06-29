@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <!-- Crown -->
-    <g transform="translate(96, 54) scale(2.8) translate(-12, -12)" fill="#D6DDF7">
-        <path d="M5 16L3 5L8.5 10L12 4L15.5 10L21 5L19 16H5 M19 19c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z" />
+    <!-- DB logo -->
+    <rect x="66" y="28" width="60" height="40" rx="10" fill="none" stroke="#D6DDF7" stroke-width="6"/>
+    <g fill="#D6DDF7" fill-rule="evenodd">
+        <path d="M76 36 H85 C91 36 93 41 93 47 C93 53 91 58 85 58 H76 Z M82 41 H85 C88 41 89 44 89 47 C89 50 88 53 85 53 H82 Z"/>
+        <path d="M97 36 H107 C111 36 113 39 113 42 C113 45 111 46 109 47 C112 47.5 114 49 114 52 C114 56 111 58 107 58 H97 Z M102 40 H106 C108 40 108 44 106 44 H102 Z M102 50 H107 C109 50 109 54 107 54 H102 Z"/>
     </g>
-    <!-- DB Logo -->
-    <g transform="translate(96, 116) scale(1.4) translate(-96, -48)" fill="#D6DDF7">
-        <rect x="66" y="28" width="60" height="40" rx="10" fill="none" stroke="#D6DDF7" stroke-width="6"/>
-        <g fill="#D6DDF7" fill-rule="evenodd">
-            <path d="M76 36 H85 C91 36 93 41 93 47 C93 53 91 58 85 58 H76 Z M82 41 H85 C88 41 89 44 89 47 C89 50 88 53 85 53 H82 Z"/>
-            <path d="M97 36 H107 C111 36 113 39 113 42 C113 45 111 46 109 47 C112 47.5 114 49 114 52 C114 56 111 58 107 58 H97 Z M102 40 H106 C108 40 108 44 106 44 H102 Z M102 50 H107 C109 50 109 54 107 54 H102 Z"/>
-        </g>
+    <!-- Bonus dots -->
+    <g fill="#D6DDF7">
+        <circle cx="78" cy="108" r="16"/>
+        <circle cx="116" cy="128" r="20"/>
+        <circle cx="95" cy="158" r="11"/>
     </g>
 </svg>
