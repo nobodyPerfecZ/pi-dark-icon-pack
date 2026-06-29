@@ -43,6 +43,8 @@
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.wearable.home.HomeActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.wearable.MainActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.MainActivity}" drawable="ic_aok" />
+    <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.MainActivity}" drawable="ic_lieferando" />
+    <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity}" drawable="ic_lieferando" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />

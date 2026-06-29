@@ -44,7 +44,9 @@ categories = {
         ("ic_gwh_home", "com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.home.HomeActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.MainActivity"),
-        ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity")
+        ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity"),
+        ("ic_lieferando", "com.yopeso.lieferando/com.yopeso.lieferando.MainActivity"),
+        ("ic_lieferando", "com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity")
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),

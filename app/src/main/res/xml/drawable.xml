@@ -40,6 +40,8 @@
     <item drawable="ic_mi_fitness" />
     <item drawable="ic_mi_fitness" />
     <item drawable="ic_aok" />
+    <item drawable="ic_lieferando" />
+    <item drawable="ic_lieferando" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />

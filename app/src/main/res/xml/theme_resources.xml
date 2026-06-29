@@ -40,6 +40,8 @@
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.home.HomeActivity" image="ic_mi_fitness" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.MainActivity" image="ic_mi_fitness" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
+    <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.MainActivity" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
