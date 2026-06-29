@@ -150,6 +150,8 @@
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.MainActivity" image="ic_rossmann" />
     <AppIcon name="com.action.consumerapp/com.action.consumerapp.MainActivity" image="ic_action" />
     <AppIcon name="de.edeka.genuss/de.edeka.genuss.MainActivity" image="ic_edeka" />
+    <AppIcon name="com.valuephone.vpnetto/com.valuephone.vpnetto.MainActivity" image="ic_netto_plus" />
+    <AppIcon name="com.valuephone.vpnetto/com.valuephone.android.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.einnovation.temu/com.einnovation.temu.MainActivity" image="ic_temu" />
     <AppIcon name="com.einnovation.temu/com.einnovation.temu.HomeActivity" image="ic_temu" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity" image="ic_sparkasse" />

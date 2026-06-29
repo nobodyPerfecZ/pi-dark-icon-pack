@@ -155,6 +155,8 @@ categories = {
         ("ic_rossmann", "de.rossmann.app.android/de.rossmann.app.android.MainActivity"),
         ("ic_action", "com.action.consumerapp/com.action.consumerapp.MainActivity"),
         ("ic_edeka", "de.edeka.genuss/de.edeka.genuss.MainActivity"),
+        ("ic_netto_plus", "com.valuephone.vpnetto/com.valuephone.vpnetto.MainActivity"),
+        ("ic_netto_plus", "com.valuephone.vpnetto/com.valuephone.android.MainActivity"),
         ("ic_temu", "com.einnovation.temu/com.einnovation.temu.MainActivity"),
         ("ic_temu", "com.einnovation.temu/com.einnovation.temu.HomeActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity"),
