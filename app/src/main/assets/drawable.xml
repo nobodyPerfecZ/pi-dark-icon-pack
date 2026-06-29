@@ -60,7 +60,7 @@
     <category title="Social" />
     <item drawable="ic_instagram" />
     <item drawable="ic_facebook" />
-    <item drawable="ic_twitter" />
+    <item drawable="ic_x" />
     <item drawable="ic_tiktok" />
     <item drawable="ic_snapchat" />
     <item drawable="ic_reddit" />

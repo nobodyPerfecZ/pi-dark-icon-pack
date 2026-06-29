@@ -60,7 +60,7 @@
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />
-    <AppIcon name="com.twitter.android/com.twitter.app.main.MainActivity" image="ic_twitter" />
+    <AppIcon name="com.twitter.android/com.twitter.app.main.MainActivity" image="ic_x" />
     <AppIcon name="com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity" image="ic_tiktok" />
     <AppIcon name="com.snapchat.android/com.snap.mushroom.MainActivity" image="ic_snapchat" />
     <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />

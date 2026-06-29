@@ -65,7 +65,7 @@ categories = {
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity"),
-        ("ic_twitter", "com.twitter.android/com.twitter.app.main.MainActivity"),
+        ("ic_x", "com.twitter.android/com.twitter.app.main.MainActivity"),
         ("ic_tiktok", "com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity"),
         ("ic_snapchat", "com.snapchat.android/com.snap.mushroom.MainActivity"),
         ("ic_reddit", "com.reddit.frontpage/com.reddit.frontpage.StartActivity"),
