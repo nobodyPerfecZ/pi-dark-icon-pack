@@ -124,6 +124,8 @@
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity" image="ic_meinelster" />
+    <AppIcon name="de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity" image="ic_meinmagenta" />
+    <AppIcon name="de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity" image="ic_meinmagenta" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
     <AppIcon name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity" image="ic_recorder" />
     <AppIcon name="de.gvh.app/de.gvh.app.MainActivity" image="ic_uestra" />

@@ -129,6 +129,8 @@ categories = {
         ("ic_microg", "com.google.android.gms/org.microg.gms.ui.SettingsActivity"),
         ("ic_meinelster", "de.elster.elsterapp.release/de.elster.elsterapp.MainActivity"),
         ("ic_meinelster", "de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity"),
+        ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.MainActivity"),
+        ("ic_meinmagenta", "de.telekom.android.customercenter/de.telekom.android.customercenter.ui.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
         ("ic_recorder", "com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity"),
         ("ic_uestra", "de.gvh.app/de.gvh.app.MainActivity")
