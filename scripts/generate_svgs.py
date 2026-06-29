@@ -958,8 +958,8 @@ icons = {
        id="path150"
        style="fill:#313133;stroke-width:0.264583" /></g></g>""",
 
-    # Bolt (monochrome lightning bolt, matching the app icon)
-    "ic_bolt": """<path fill="#D6DDF7" d="M 76 35 L 80 32 L 112 32 L 116 37 L 102 80 L 132 80 L 135 86 L 79 158 L 72 155 L 87 108 L 60 108 L 56 103 Z"/>""",
+    # Bolt (white "Bolt" wordmark, matching the app icon)
+    "ic_bolt": """<text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">Bolt</text>""",
 
     # Uber (white "Uber" wordmark, matching the app icon)
     "ic_uber": """<text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="60" fill="#D6DDF7" text-anchor="middle">Uber</text>""",
