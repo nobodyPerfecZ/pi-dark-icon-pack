@@ -222,6 +222,8 @@
     <item component="ComponentInfo{net.easypark.android/net.easypark.android.ui.main.MainActivity}" drawable="ic_easypark" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.MainActivity}" drawable="ic_cleancar" />
     <item component="ComponentInfo{de.cleancar.app/de.cleancar.app.ui.MainActivity}" drawable="ic_cleancar" />
+    <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.Launcher}" drawable="ic_amazon_alexa" />
+    <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />
 
     <!-- Launchers -->

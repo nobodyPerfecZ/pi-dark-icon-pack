@@ -219,6 +219,8 @@
     <item drawable="ic_easypark" />
     <item drawable="ic_cleancar" />
     <item drawable="ic_cleancar" />
+    <item drawable="ic_amazon_alexa" />
+    <item drawable="ic_amazon_alexa" />
     <item drawable="ic_meta_ai" />
 
     <category title="Launchers" />
