@@ -151,6 +151,7 @@ categories = {
         ("ic_penny", "de.penny.app/de.penny.app.ui.MainActivity"),
         ("ic_rewe", "de.rewe.app.mobile/de.rewe.app.mobile.MainActivity"),
         ("ic_rossmann", "de.rossmann.app.android/de.rossmann.app.android.MainActivity"),
+        ("ic_action", "com.action.consumerapp/com.action.consumerapp.MainActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity"),
         ("ic_s_pushtan", "com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity"),
         ("ic_too_good_to_go", "com.app.tgtg/com.app.tgtg.activities.MainActivity"),

@@ -146,6 +146,7 @@
     <AppIcon name="de.penny.app/de.penny.app.ui.MainActivity" image="ic_penny" />
     <AppIcon name="de.rewe.app.mobile/de.rewe.app.mobile.MainActivity" image="ic_rewe" />
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.MainActivity" image="ic_rossmann" />
+    <AppIcon name="com.action.consumerapp/com.action.consumerapp.MainActivity" image="ic_action" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.MainActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.MainActivity" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.MainActivity" image="ic_too_good_to_go" />
