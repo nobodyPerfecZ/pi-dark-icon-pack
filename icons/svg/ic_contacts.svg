@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g transform="translate(95.5, 93.5) scale(1.02) translate(-95.5, -93.5)">
-    <circle cx="96" cy="74" r="22" fill="#D6DDF7"/>
-    <path d="M 52 136 C 52 110 72 98 96 98 C 120 98 140 110 140 136 Z" fill="#D6DDF7"/>
-    </g>
+    <g transform="translate(95.5, 93.5) scale(1.02) translate(-95.5, -93.5)"><circle cx="96" cy="74" r="22" fill="#D6DDF7"/>
+    <path d="M 52 136 C 52 110 72 98 96 98 C 120 98 140 110 140 136 Z" fill="#D6DDF7"/></g>
 </svg>

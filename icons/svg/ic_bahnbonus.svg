@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g transform="translate(98.5, 97.0) scale(0.6972) translate(-98.5, -97.0)">
-    <!-- DB logo -->
+    <g transform="translate(98.5, 97.0) scale(0.6972) translate(-98.5, -97.0)"><!-- DB logo -->
     <rect x="66" y="28" width="60" height="40" rx="10" fill="none" stroke="#D6DDF7" stroke-width="4"/>
     <g fill="#D6DDF7" fill-rule="evenodd">
         <path d="M76 36 H85 C91 36 93 41 93 47 C93 53 91 58 85 58 H76 Z M82 41 H85 C88 41 89 44 89 47 C89 50 88 53 85 53 H82 Z"/>
@@ -12,6 +11,5 @@
         <circle cx="78" cy="108" r="16"/>
         <circle cx="116" cy="128" r="20"/>
         <circle cx="95" cy="158" r="11"/>
-    </g>
-    </g>
+    </g></g>
 </svg>

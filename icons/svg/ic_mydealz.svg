@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g transform="translate(96.0, 93.0) scale(0.6689) translate(-96.0, -93.0)">
-    <!-- mydealz dino mascot -->
+    <g transform="translate(96.0, 93.0) scale(0.6689) translate(-96.0, -93.0)"><!-- mydealz dino mascot -->
     <g fill="#D6DDF7">
         <!-- back spikes -->
         <path d="M62 46 L53 34 L50 49 Z"/>
@@ -29,6 +28,5 @@
     <g fill="#313133">
         <circle cx="150" cy="93" r="2.8"/>
         <circle cx="161" cy="97" r="3.2"/>
-    </g>
-    </g>
+    </g></g>
 </svg>

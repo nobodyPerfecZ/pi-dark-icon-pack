@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 import os
 
-xml_dir = "/home/dennis/Projekte/android/nobody-dark/app/src/main/res/xml"
-assets_dir = "/home/dennis/Projekte/android/nobody-dark/app/src/main/assets"
+script_dir = os.path.dirname(os.path.abspath(__file__))
+xml_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "res", "xml"))
+assets_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "assets"))
 os.makedirs(xml_dir, exist_ok=True)
 os.makedirs(assets_dir, exist_ok=True)
 

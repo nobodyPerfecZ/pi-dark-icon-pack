@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <!-- body -->
     <rect x="54" y="44" width="84" height="104" rx="14" fill="#D6DDF7"/>
-    <!-- display -->
     <rect x="64" y="54" width="64" height="20" rx="5" fill="#313133"/>
-    <!-- buttons 3x3 -->
     <g fill="#313133">
         <rect x="67" y="86" width="14" height="14" rx="3"/>
         <rect x="89" y="86" width="14" height="14" rx="3"/>

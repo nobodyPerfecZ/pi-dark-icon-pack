@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 import os
 
-svg_dir = "/home/dennis/Projekte/android/nobody-dark/icons/svg"
+script_dir = os.path.dirname(os.path.abspath(__file__))
+svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
 os.makedirs(svg_dir, exist_ok=True)
 
 # Helper to generate full SVG with the dark circle background and the glyph
@@ -420,10 +421,21 @@ icons = {
     </g></g>""",
     
     # 78. benefits (corporate benefits "CB" monogram)
-    "ic_benefits": """<g fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round">
-        <path d="M 92 72 A 26 26 0 1 0 92 120"/>
-        <path d="M 116 56 L 116 140"/>
-        <circle cx="124" cy="116" r="20"/>
+    "ic_benefits": """<g>
+        <!-- C shape (light blue/grey) -->
+        <path d="M 100 142 A 46 46 0 0 1 100 50 Z" fill="#D6DDF7" opacity="0.8"/>
+        
+        <!-- B shape (darker blue/grey) -->
+        <path d="M86 66 L116 66 C131 66 138 74 138 85 C138 94 132 100 124 102 C133 104 142 110 142 122 C142 135 133 146 117 146 L86 146 Z" fill="#D6DDF7" opacity="0.5"/>
+        
+        <!-- Holes of B -->
+        <g fill="#313133">
+            <path d="M100 80 L114 80 C120 80 120 90 114 90 L100 90 Z"/>
+            <path d="M100 108 L116 108 C122 108 122 120 116 120 L100 120 Z"/>
+        </g>
+        
+        <!-- Overlap darkening rectangle -->
+        <rect x="86" y="66" width="14" height="76" fill="#313133" opacity="0.6"/>
     </g>""",
     
     # 79. BZST IBAN+

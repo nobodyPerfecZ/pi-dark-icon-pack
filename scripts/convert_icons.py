@@ -9,8 +9,9 @@ except ImportError:
     print("Error: cairosvg not found. Please run within the virtual environment.")
     sys.exit(1)
 
-svg_dir = "/home/dennis/Projekte/android/nobody-dark/icons/svg"
-out_dir = "/home/dennis/Projekte/android/nobody-dark/app/src/main/res/drawable-nodpi"
+script_dir = os.path.dirname(os.path.abspath(__file__))
+svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
+out_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "res", "drawable-nodpi"))
 os.makedirs(out_dir, exist_ok=True)
 
 svg_files = sorted(glob.glob(os.path.join(svg_dir, "*.svg")))

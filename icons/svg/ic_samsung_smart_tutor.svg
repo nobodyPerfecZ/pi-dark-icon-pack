@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     <g transform="translate(0, -14)">
-        <!-- headband -->
         <path d="M 56 104 A 40 40 0 0 1 136 104" fill="none" stroke="#D6DDF7" stroke-width="9" stroke-linecap="round"/>
-        <!-- ear cups -->
         <rect x="48" y="100" width="16" height="40" rx="8" fill="#D6DDF7"/>
         <rect x="128" y="100" width="16" height="40" rx="8" fill="#D6DDF7"/>
-        <!-- mic boom -->
         <path d="M 56 140 L 56 148 Q 56 156 68 156 L 88 156" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linecap="round"/>
-        <!-- mic tip -->
         <circle cx="94" cy="156" r="6" fill="#D6DDF7"/>
     </g>
 </svg>
