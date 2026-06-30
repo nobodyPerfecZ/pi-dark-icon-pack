@@ -1081,6 +1081,38 @@ icons = {
     <rect x="52" y="58" width="88" height="66" rx="10" fill="#D6DDF7"/>
     <path d="M 70 112 C 78 72, 91 72, 95 106 C 99 78, 113 78, 117 104" stroke="#313133" stroke-width="11" stroke-linecap="round" fill="none"/>""",
 
+    # Samsung Smart Tutor (support headset)
+    "ic_samsung_smart_tutor": """<g transform="translate(0, -14)">
+        <path d="M 56 104 A 40 40 0 0 1 136 104" fill="none" stroke="#D6DDF7" stroke-width="9" stroke-linecap="round"/>
+        <rect x="48" y="100" width="16" height="40" rx="8" fill="#D6DDF7"/>
+        <rect x="128" y="100" width="16" height="40" rx="8" fill="#D6DDF7"/>
+        <path d="M 56 140 L 56 148 Q 56 156 68 156 L 88 156" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="94" cy="156" r="6" fill="#D6DDF7"/>
+    </g>""",
+
+    # Samsung Calculator (body with display and button grid)
+    "ic_samsung_calculator": """<rect x="54" y="44" width="84" height="104" rx="14" fill="#D6DDF7"/>
+    <rect x="64" y="54" width="64" height="20" rx="5" fill="#313133"/>
+    <g fill="#313133">
+        <rect x="67" y="86" width="14" height="14" rx="3"/>
+        <rect x="89" y="86" width="14" height="14" rx="3"/>
+        <rect x="111" y="86" width="14" height="14" rx="3"/>
+        <rect x="67" y="106" width="14" height="14" rx="3"/>
+        <rect x="89" y="106" width="14" height="14" rx="3"/>
+        <rect x="111" y="106" width="14" height="14" rx="3"/>
+        <rect x="67" y="126" width="14" height="14" rx="3"/>
+        <rect x="89" y="126" width="14" height="14" rx="3"/>
+        <rect x="111" y="126" width="14" height="14" rx="3"/>
+    </g>""",
+
+    # Samsung Camera (camera body with lens)
+    "ic_samsung_camera": """<rect x="78" y="58" width="34" height="14" rx="6" fill="#D6DDF7"/>
+    <rect x="46" y="68" width="100" height="66" rx="16" fill="#D6DDF7"/>
+    <circle cx="96" cy="103" r="23" fill="#313133"/>
+    <circle cx="96" cy="103" r="14" fill="#D6DDF7"/>
+    <circle cx="96" cy="103" r="6" fill="#313133"/>
+    <circle cx="66" cy="84" r="5" fill="#313133"/>""",
+
     # Samsung Health (white heart mark)
     "ic_samsung_health": """<g transform="translate(96, 96) scale(0.195) translate(-256, -258)" fill="#D6DDF7">
         <path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/>

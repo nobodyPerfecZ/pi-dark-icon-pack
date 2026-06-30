@@ -121,6 +121,8 @@ categories = {
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),
         ("ic_camera", "com.google.android.GoogleCamera/com.android.camera.CameraLauncher"),
+        ("ic_samsung_camera", "com.sec.android.app.camera/com.sec.android.app.camera.Camera"),
+        ("ic_samsung_calculator", "com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity"),
         ("ic_contacts_system", "com.android.contacts/com.android.contacts.activities.PeopleActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.MainActivity"),
@@ -242,7 +244,8 @@ categories = {
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity"),
-        ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity")
+        ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity"),
+        ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity")
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

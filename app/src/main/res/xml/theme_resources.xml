@@ -116,6 +116,8 @@
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
     <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" image="ic_camera" />
+    <AppIcon name="com.sec.android.app.camera/com.sec.android.app.camera.Camera" image="ic_samsung_camera" />
+    <AppIcon name="com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator" image="ic_samsung_calculator" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.walletnfcrel.activity.MainActivity" image="ic_google_wallet" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts_system" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.MainActivity" image="ic_airbnb" />
@@ -238,6 +240,7 @@
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
+    <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
