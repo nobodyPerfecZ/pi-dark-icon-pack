@@ -233,6 +233,7 @@
     <item drawable="ic_amazon_alexa" />
     <item drawable="ic_meta_ai" />
     <item drawable="ic_smartthings" />
+    <item drawable="ic_samsung_creative_studio" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

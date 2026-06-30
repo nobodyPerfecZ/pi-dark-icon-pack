@@ -239,6 +239,8 @@
     <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
+    <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity}" drawable="ic_samsung_creative_studio" />
+    <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity}" drawable="ic_samsung_creative_studio" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />
