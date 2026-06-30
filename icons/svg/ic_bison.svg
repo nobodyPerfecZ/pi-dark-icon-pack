@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(95.5, 100.0) scale(0.7984) translate(-95.5, -100.0)">
     
     <!-- Left Horn -->
     <path d="M 68 76 C 50 76 40 66 40 52 C 40 44 48 38 56 38 C 56 46 54 54 68 64 Z" fill="#D6DDF7"/>
@@ -23,4 +24,5 @@
     <path d="M 72 104 C 76 100 82 102 84 106 M 120 104 C 116 100 110 102 108 106" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/>
     <!-- Smile -->
     <path d="M 82 142 C 86 148 106 148 110 142" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/>
+    </g>
 </svg>

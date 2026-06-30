@@ -236,8 +236,6 @@ categories = {
         ("ic_uber", "com.ubercab/com.ubercab.UberActivity"),
         ("ic_easypark", "net.easypark.android/net.easypark.android.MainActivity"),
         ("ic_easypark", "net.easypark.android/net.easypark.android.ui.main.MainActivity"),
-        ("ic_cleancar", "de.cleancar.app/de.cleancar.app.MainActivity"),
-        ("ic_cleancar", "de.cleancar.app/de.cleancar.app.ui.MainActivity"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.Launcher"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity"),
         ("ic_meta_ai", "com.meta.ai/com.meta.ai.MainActivity"),

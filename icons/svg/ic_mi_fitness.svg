@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(95.5, 95.5) scale(0.8761) translate(-95.5, -95.5)">
     <circle cx="96" cy="96" r="48" fill="none" stroke="#D6DDF7" stroke-width="18"/>
+    </g>
 </svg>

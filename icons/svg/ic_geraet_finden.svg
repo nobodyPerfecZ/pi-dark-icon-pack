@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g fill="none" stroke="#D6DDF7" stroke-width="22" stroke-linecap="round">
-        <path d="M141.8 92 A46 46 0 0 0 101.6 50.3"/>
-        <path d="M92 50.2 A46 46 0 0 0 50.3 90.4"/>
-        <path d="M50.2 100 A46 46 0 0 0 90.4 141.7"/>
-        <path d="M100 141.8 A46 46 0 0 0 141.7 101.6"/>
+    <g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)">
+    <!-- two opposite outward sweep blades -->
+    <path d="M96 96 L96 36 A60 60 0 0 1 156 96 Z" fill="#D6DDF7"/>
+    <path d="M96 96 L96 156 A60 60 0 0 1 36 96 Z" fill="#D6DDF7"/>
+    <!-- main disc -->
+    <circle cx="96" cy="96" r="40" fill="#D6DDF7"/>
+    <!-- center hole -->
+    <circle cx="96" cy="96" r="17" fill="#313133"/>
     </g>
 </svg>

@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(95.5, 91.5) scale(0.7444) translate(-95.5, -91.5)">
     <text x="96" y="108" font-family="sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">sim.de</text>
+    </g>
 </svg>
