@@ -42,6 +42,8 @@
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.MainActivity" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
+    <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
+    <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity" image="ic_samsung_health" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
@@ -108,6 +110,8 @@
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="com.brave.browser/com.google.android.apps.chrome.Main" image="ic_brave" />
+    <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
+    <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity" image="ic_samsung_internet" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />

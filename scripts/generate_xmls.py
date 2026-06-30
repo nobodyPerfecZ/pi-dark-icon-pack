@@ -46,7 +46,9 @@ categories = {
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.MainActivity"),
         ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity"),
         ("ic_lieferando", "com.yopeso.lieferando/com.yopeso.lieferando.MainActivity"),
-        ("ic_lieferando", "com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity")
+        ("ic_lieferando", "com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity"),
+        ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity"),
+        ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity")
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
@@ -112,7 +114,9 @@ categories = {
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
-        ("ic_brave", "com.brave.browser/com.google.android.apps.chrome.Main")
+        ("ic_brave", "com.brave.browser/com.google.android.apps.chrome.Main"),
+        ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"),
+        ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity")
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),
