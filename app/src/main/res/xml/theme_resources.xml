@@ -143,6 +143,10 @@
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
     <AppIcon name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity" image="ic_recorder" />
     <AppIcon name="de.gvh.app/de.gvh.app.MainActivity" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.Main" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.MainActivity" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.StartActivity" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity" image="ic_uestra" />
 
     <!-- Productivity -->
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
@@ -226,6 +230,8 @@
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.Launcher" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
+    <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

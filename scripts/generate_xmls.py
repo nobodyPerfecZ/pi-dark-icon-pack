@@ -147,7 +147,11 @@ categories = {
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),
         ("ic_recorder", "com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity"),
-        ("ic_uestra", "de.gvh.app/de.gvh.app.MainActivity")
+        ("ic_uestra", "de.gvh.app/de.gvh.app.MainActivity"),
+        ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.Main"),
+        ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.MainActivity"),
+        ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.StartActivity"),
+        ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity")
     ],
     "Productivity": [
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"),
@@ -230,7 +234,9 @@ categories = {
         ("ic_cleancar", "de.cleancar.app/de.cleancar.app.ui.MainActivity"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.Launcher"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity"),
-        ("ic_meta_ai", "com.meta.ai/com.meta.ai.MainActivity")
+        ("ic_meta_ai", "com.meta.ai/com.meta.ai.MainActivity"),
+        ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
+        ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity")
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

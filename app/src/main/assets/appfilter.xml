@@ -146,6 +146,10 @@
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.MainActivity}" drawable="ic_recorder" />
     <item component="ComponentInfo{de.gvh.app/de.gvh.app.MainActivity}" drawable="ic_uestra" />
+    <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.Main}" drawable="ic_uestra" />
+    <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.MainActivity}" drawable="ic_uestra" />
+    <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.StartActivity}" drawable="ic_uestra" />
+    <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity}" drawable="ic_uestra" />
 
     <!-- Productivity -->
     <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_outlook" />
@@ -229,6 +233,8 @@
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.Launcher}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
+    <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />
