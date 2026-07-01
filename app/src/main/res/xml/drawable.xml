@@ -3,6 +3,7 @@
     <version>1</version>
 
     <category title="Google" />
+    <item drawable="ic_google" />
     <item drawable="ic_chrome" />
     <item drawable="ic_gmail" />
     <item drawable="ic_google_maps" />
@@ -240,5 +241,16 @@
     <item drawable="ic_nova_launcher" />
     <item drawable="ic_nova_launcher_prime" />
     <item drawable="ic_nova_launcher_prime" />
+
+    <category title="Ordner" />
+    <item drawable="ic_folder_bildung" />
+    <item drawable="ic_folder_chatbots" />
+    <item drawable="ic_folder_finanzen" />
+    <item drawable="ic_folder_gesundheit" />
+    <item drawable="ic_folder_gaming" />
+    <item drawable="ic_folder_tools" />
+    <item drawable="ic_folder_reisen" />
+    <item drawable="ic_folder_shopping" />
+    <item drawable="ic_folder_social" />
 
 </resources>
