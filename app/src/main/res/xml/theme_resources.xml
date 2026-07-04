@@ -3,6 +3,9 @@
     <Label value="Nobody Dark Icon Pack" />
 
     <!-- Google -->
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.activity.GoogleActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.queryentry.QueryEntryActivity" image="ic_google" />
     <AppIcon name="com.android.chrome/com.google.android.apps.chrome.Main" image="ic_chrome" />
     <AppIcon name="com.google.android.gm/com.google.android.gm.ConversationListActivityGmail" image="ic_gmail" />
     <AppIcon name="com.google.android.apps.maps/com.google.android.maps.MapsActivity" image="ic_google_maps" />
@@ -177,8 +180,8 @@
     <AppIcon name="fr.vinted/fr.vinted.ui.MainActivity" image="ic_vinted" />
     <AppIcon name="com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity" image="ic_lidl_plus" />
     <AppIcon name="com.media.markt/com.media.markt.MainActivity" image="ic_mediamarkt" />
-    <AppIcon name="com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity" image="ic_mydealz" />
-    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.android.app.MainActivity" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivity" image="ic_mydealz" />
     <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.MainActivity" image="ic_mein_dm" />
     <AppIcon name="de.penny.app/de.penny.app.MainActivity" image="ic_penny" />
     <AppIcon name="de.penny.app/de.penny.app.ui.MainActivity" image="ic_penny" />

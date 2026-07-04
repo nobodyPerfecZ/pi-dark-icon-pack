@@ -9,6 +9,9 @@ os.makedirs(assets_dir, exist_ok=True)
 
 categories = {
     "Google": [
+        ("ic_google", "com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.activity.GoogleActivity"),
+        ("ic_google", "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity"),
+        ("ic_google", "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.queryentry.QueryEntryActivity"),
         ("ic_chrome", "com.android.chrome/com.google.android.apps.chrome.Main"),
         ("ic_gmail", "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail"),
         ("ic_google_maps", "com.google.android.apps.maps/com.google.android.maps.MapsActivity"),
@@ -94,7 +97,7 @@ categories = {
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"),
         ("ic_twitch", "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"),
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.MainActivity"),
-        ("ic_ard_mediathek", "de.swr.ardardmediathek/de.swr.ardardmediathek.MainActivity"),
+        ("ic_ard_mediathek", "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity"),
         ("ic_audible", "com.audible.application/com.audible.application.SplashActivity"),
         ("ic_prime_video", "com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity"),
         ("ic_steam", "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.SteamActivity"),
@@ -183,8 +186,8 @@ categories = {
         ("ic_vinted", "fr.vinted/fr.vinted.ui.MainActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
-        ("ic_mydealz", "com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity"),
-        ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.android.app.MainActivity"),
+        ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),
+        ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivity"),
         ("ic_mein_dm", "de.dm.meindm.android/de.dm.meindm.android.MainActivity"),
         ("ic_penny", "de.penny.app/de.penny.app.MainActivity"),
         ("ic_penny", "de.penny.app/de.penny.app.ui.MainActivity"),
@@ -253,6 +256,21 @@ categories = {
     ]
 }
 
+# Drawable-only icons (shown in the icon list, no app component mapping)
+drawable_only = {
+    "Ordner": [
+        "ic_folder_bildung",
+        "ic_folder_chatbots",
+        "ic_folder_finanzen",
+        "ic_folder_gesundheit",
+        "ic_folder_gaming",
+        "ic_folder_tools",
+        "ic_folder_reisen",
+        "ic_folder_shopping",
+        "ic_folder_social",
+    ],
+}
+
 # 1. Generate appfilter.xml
 appfilter_content = """<?xml version="1.0" encoding="UTF-8"?>
 <resources>
@@ -283,7 +301,16 @@ drawable_content = """<?xml version="1.0" encoding="utf-8"?>
 """
 for cat, items in categories.items():
     drawable_content += f'    <category title="{cat}" />\n'
+    seen = set()
     for drawable, _ in items:
+        if drawable in seen:
+            continue
+        seen.add(drawable)
+        drawable_content += f'    <item drawable="{drawable}" />\n'
+    drawable_content += "\n"
+for cat, drawables in drawable_only.items():
+    drawable_content += f'    <category title="{cat}" />\n'
+    for drawable in drawables:
         drawable_content += f'    <item drawable="{drawable}" />\n'
     drawable_content += "\n"
 drawable_content += "</resources>\n"

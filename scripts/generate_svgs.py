@@ -755,35 +755,30 @@ icons = {
     <path d="M114.4 69.8 A32 32 0 1 0 114.4 122.2" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round"/></g>""",
 
     # Mydealz
-    "ic_mydealz": """<g transform="translate(96.0, 93.0) scale(0.6689) translate(-96.0, -93.0)"><!-- mydealz dino mascot -->
-    <g fill="#D6DDF7">
-        <!-- back spikes -->
-        <path d="M62 46 L53 34 L50 49 Z"/>
-        <path d="M50 52 L33 46 L38 62 Z"/>
-        <path d="M40 64 L22 62 L33 78 Z"/>
-        <!-- head + bulbous snout + jaw -->
-        <path d="M92 42 C112 40 126 50 130 64 C144 64 160 70 168 86 C174 97 170 108 158 111 C150 113 142 112 135 113 C145 122 146 132 139 137 C124 147 104 152 87 152 C59 152 39 137 35 118 C29 105 29 90 34 78 C39 62 52 49 70 44 C78 41 86 42 92 42 Z"/>
+    "ic_mydealz": """<g>
+    <!-- Croc head silhouette facing right (cranium, ridge snout, open jaw, back spikes) -->
+    <path d="M 60 54 C 72 44 88 44 98 52 C 106 58 112 62 116 68 C 119 72 121 72 124 69 C 128 63 135 60 142 61 C 150 62 156 66 159 71 C 165 77 168 87 166 96 C 164 101 160 104 156 105 C 154 112 150 118 145 122 C 133 133 116 139 100 137 C 84 135 73 127 69 118 C 56 112 48 102 44 90 C 42 84 42 80 42 76 C 36 75 33 72 32 66 C 35 63 39 63 43 62 C 41 56 41 50 45 46 C 50 46 54 49 57 51 C 58 52 59 53 60 54 Z" fill="#D6DDF7"/>
+    <!-- Mouth opening (dark crescent) -->
+    <path d="M 73 111 C 88 116 114 114 133 109 C 140 107 146 105 150 103 C 151 107 150 111 146 114 C 134 126 115 132 100 130 C 87 128 76 120 73 111 Z" fill="#313133"/>
+    <!-- Tongue -->
+    <ellipse cx="95" cy="125" rx="11.5" ry="5.5" transform="rotate(-8 95 125)" fill="#D6DDF7"/>
+    <!-- Tooth (fang below upper lip, left end of mouth) -->
+    <path d="M 82 111 C 86 112 90 112 92 112 C 92 118 90 123 86 124 C 83 121 82 116 82 111 Z" fill="#D6DDF7"/>
+    <!-- Eyes -->
+    <g transform="rotate(6 76 74)">
+        <ellipse cx="76" cy="74" rx="15" ry="18" fill="#313133"/>
+        <ellipse cx="76" cy="74" rx="11.5" ry="14.5" fill="#D6DDF7"/>
+        <ellipse cx="78" cy="81" rx="6" ry="7.5" fill="#313133"/>
     </g>
-    <!-- mouth -->
-    <path d="M106 114 C124 113 142 111 156 109 C156 125 148 135 135 137 C120 139 109 131 106 122 Z" fill="#313133"/>
-    <!-- teeth -->
-    <g fill="#D6DDF7">
-        <path d="M120 111 L127 111 L123 121 Z"/>
-        <path d="M134 111 L141 111 L137 121 Z"/>
-        <path d="M147 111 L154 111 L150 121 Z"/>
+    <g transform="rotate(6 106 75)">
+        <ellipse cx="106" cy="75" rx="12.5" ry="15.5" fill="#313133"/>
+        <ellipse cx="106" cy="75" rx="9" ry="12" fill="#D6DDF7"/>
+        <ellipse cx="104" cy="81" rx="5" ry="6.5" fill="#313133"/>
     </g>
-    <!-- eyes -->
-    <circle cx="72" cy="78" r="17" fill="#313133"/>
-    <circle cx="72" cy="78" r="14" fill="#D6DDF7"/>
-    <circle cx="74" cy="78" r="5" fill="#313133"/>
-    <circle cx="110" cy="76" r="20" fill="#313133"/>
-    <circle cx="110" cy="76" r="17" fill="#D6DDF7"/>
-    <circle cx="113" cy="76" r="7" fill="#313133"/>
-    <!-- nostrils -->
-    <g fill="#313133">
-        <circle cx="150" cy="93" r="2.8"/>
-        <circle cx="161" cy="97" r="3.2"/>
-    </g></g>""",
+    <!-- Nostrils on the ridge -->
+    <circle cx="134" cy="64" r="3" fill="#313133"/>
+    <circle cx="147" cy="66" r="3" fill="#313133"/>
+    </g>""",
 
     # Nfc Tools
     "ic_nfc_tools": """<g transform="translate(95.5, 95.5) scale(1.1647) translate(-95.5, -95.5)"><g fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round">

@@ -183,8 +183,8 @@
     <item component="ComponentInfo{fr.vinted/fr.vinted.ui.MainActivity}" drawable="ic_vinted" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/com.lidl.eci.lidlplus.MainActivity}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.media.markt/com.media.markt.MainActivity}" drawable="ic_mediamarkt" />
-    <item component="ComponentInfo{com.tippingcanoe.mydealz/com.tippingcanoe.mydealz.MainActivity}" drawable="ic_mydealz" />
-    <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.android.app.MainActivity}" drawable="ic_mydealz" />
+    <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity}" drawable="ic_mydealz" />
+    <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivity}" drawable="ic_mydealz" />
     <item component="ComponentInfo{de.dm.meindm.android/de.dm.meindm.android.MainActivity}" drawable="ic_mein_dm" />
     <item component="ComponentInfo{de.penny.app/de.penny.app.MainActivity}" drawable="ic_penny" />
     <item component="ComponentInfo{de.penny.app/de.penny.app.ui.MainActivity}" drawable="ic_penny" />
