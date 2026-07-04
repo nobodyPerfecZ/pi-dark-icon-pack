@@ -791,8 +791,22 @@ icons = {
     <path d="M88 84 L88 108 M88 84 L104 108 M104 84 L104 108" fill="none" stroke="#313133" stroke-width="6" stroke-linejoin="round"/></g>""",
 
     # Programming Hub
-    "ic_programming_hub": """<path d="M62 52 L62 140 L80 140 L80 108 L96 108 C116 108 128 95 128 80 C128 65 116 52 96 52 Z M80 68 L95 68 C104 68 110 73 110 80 C110 87 104 92 95 92 L80 92 Z" fill="#D6DDF7" fill-rule="evenodd"/>
-    <path d="M104 118 L134 132 L104 146 Z" fill="#D6DDF7"/>""",
+    "ic_programming_hub": """<g fill="#D6DDF7">
+    <!-- P: top band + bowl ring (open left) -->
+    <path d="M 75 44 L 106 44 C 133 44 154 61 154 86 C 154 111 133 128 106 128 L 89 128 L 89 114 L 104 114 C 122 114 140 103 140 86 C 140 69 122 58 104 58 L 75 58 Z"/>
+    <!-- P: wide leg, merges into bowl bottom band -->
+    <path d="M 71 104 L 98 104 L 98 152 C 98 155 96 157 93 157 L 76 157 C 73 157 71 155 71 152 Z"/>
+    <!-- Play triangle in the bowl counter -->
+    <path d="M 101 62 L 137 86 L 101 110 Z"/>
+    <!-- Dashed code lines replacing the upper stem -->
+    <rect x="58" y="44" width="11" height="14" rx="2"/>
+    <rect x="43" y="44" width="10" height="14" rx="2"/>
+    <rect x="62" y="63" width="35" height="10" rx="2"/>
+    <rect x="48" y="63" width="10" height="10" rx="2"/>
+    <rect x="66" y="78" width="31" height="10" rx="2"/>
+    <rect x="66" y="93" width="22" height="10" rx="2"/>
+    <rect x="52" y="93" width="10" height="10" rx="2"/>
+    </g>""",
 
     # Rewe
     "ic_rewe": """<g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)"><g transform="translate(36.00, 36.00) scale(5.000)" fill="#D6DDF7">
