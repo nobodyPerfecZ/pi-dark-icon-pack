@@ -858,10 +858,10 @@ icons = {
     </g></g>""",
 
     # Too Good To Go
-    "ic_too_good_to_go": """<g transform="translate(95.5, 97.5) scale(1.0879) translate(-95.5, -97.5)"><g fill="none" stroke="#D6DDF7" stroke-width="8">
-        <ellipse cx="86" cy="98" rx="24" ry="44" transform="rotate(-22 86 98)"/>
-        <ellipse cx="106" cy="98" rx="24" ry="44" transform="rotate(22 106 98)"/>
-    </g></g>""",
+    "ic_too_good_to_go": """<g fill="none" stroke="#D6DDF7" stroke-width="8">
+        <ellipse cx="79" cy="99" rx="29" ry="48" transform="rotate(-33 79 99)"/>
+        <ellipse cx="113" cy="99" rx="29" ry="48" transform="rotate(33 113 99)"/>
+    </g>""",
 
     # CapCut (official "clip" mark from the app logo)
     "ic_capcut": """<g transform="translate(96, 96) scale(0.36) translate(-256.02, -254.83)" fill="#D6DDF7" fill-rule="nonzero">
