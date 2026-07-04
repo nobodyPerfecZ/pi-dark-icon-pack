@@ -624,15 +624,8 @@ icons = {
     </g>""",
 
     # Fitx
-    "ic_fitx": """<g stroke-linecap="round" transform="translate(96, 96) scale(0.88) translate(-96, -96)">
-        <g stroke="#D6DDF7" stroke-width="32" fill="none">
-            <path d="M58 58 L134 134"/>
-            <path d="M134 58 L58 134"/>
-        </g>
-        <g stroke="#313133" stroke-width="16" fill="none">
-            <path d="M58 58 L134 134"/>
-            <path d="M134 58 L58 134"/>
-        </g>
+    "ic_fitx": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.70) translate(-299.6, -69.6)">
+        <path d="M335.5,69.6l41.5-44c-13.2-10.3-31.1-18-51.4-21.6l-26,27.6l-26-27.6c-20.3,3.6-38.2,11.2-51.4,21.6l41.5,44l-41.5,44c13.2,10.3,31.1,18,51.4,21.6l26-27.6l26,27.6c20.3-3.6,38.2-11.2,51.4-21.6L335.5,69.6z"/>
     </g>""",
 
     # Flixbus
