@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <rect x="80" y="52" width="32" height="64" rx="16" stroke="#D6DDF7" stroke-width="8" fill="none"/>
-    <path d="M 64 80 L 64 96 C 64 114 78 124 96 124 C 114 124 128 114 128 96 L 128 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
-    <line x1="96" y1="124" x2="96" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
-    <line x1="76" y1="142" x2="116" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+        <rect x="47" y="86" width="10" height="20" rx="5" fill="#D6DDF7"/>
+    <rect x="59" y="79" width="10" height="34" rx="5" fill="#D6DDF7"/>
+    <rect x="71" y="68" width="10" height="56" rx="5" fill="#D6DDF7"/>
+    <rect x="83" y="82" width="10" height="28" rx="5" fill="#D6DDF7"/>
+    <rect x="95" y="74" width="10" height="44" rx="5" fill="#D6DDF7"/>
+    <rect x="107" y="52" width="10" height="88" rx="5" fill="#D6DDF7"/>
+    <rect x="119" y="64" width="10" height="64" rx="5" fill="#D6DDF7"/>
+    <rect x="131" y="76" width="10" height="40" rx="5" fill="#D6DDF7"/>
+    <rect x="143" y="85" width="10" height="22" rx="5" fill="#D6DDF7"/>
 </svg>

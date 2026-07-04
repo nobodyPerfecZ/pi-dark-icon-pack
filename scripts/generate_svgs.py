@@ -212,10 +212,15 @@ icons = {
 
 
     # 44. Recorder
-    "ic_recorder": """<rect x="80" y="52" width="32" height="64" rx="16" stroke="#D6DDF7" stroke-width="8" fill="none"/>
-    <path d="M 64 80 L 64 96 C 64 114 78 124 96 124 C 114 124 128 114 128 96 L 128 80" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
-    <line x1="96" y1="124" x2="96" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
-    <line x1="76" y1="142" x2="116" y2="142" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>""",
+    "ic_recorder": """    <rect x="47" y="86" width="10" height="20" rx="5" fill="#D6DDF7"/>
+    <rect x="59" y="79" width="10" height="34" rx="5" fill="#D6DDF7"/>
+    <rect x="71" y="68" width="10" height="56" rx="5" fill="#D6DDF7"/>
+    <rect x="83" y="82" width="10" height="28" rx="5" fill="#D6DDF7"/>
+    <rect x="95" y="74" width="10" height="44" rx="5" fill="#D6DDF7"/>
+    <rect x="107" y="52" width="10" height="88" rx="5" fill="#D6DDF7"/>
+    <rect x="119" y="64" width="10" height="64" rx="5" fill="#D6DDF7"/>
+    <rect x="131" y="76" width="10" height="40" rx="5" fill="#D6DDF7"/>
+    <rect x="143" y="85" width="10" height="22" rx="5" fill="#D6DDF7"/>""",
 
     # 45. Outlook
     "ic_outlook": """<g transform="translate(95.5, 95.5) scale(0.9252) translate(-95.5, -95.5)"><g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
@@ -223,10 +228,17 @@ icons = {
     </g></g>""",
 
     # 46. Teams
-    "ic_teams": """<g transform="translate(96.0, 96.0) scale(1.18) translate(-90.0, -90.0)"><circle cx="80" cy="70" r="16" fill="#D6DDF7"/>
-    <path d="M 52 126 C 52 108 64 98 80 98 C 96 98 108 108 108 126 Z" fill="#D6DDF7"/>
-    <circle cx="112" cy="76" r="12" fill="#D6DDF7" opacity="0.8"/>
-    <path d="M 96 126 C 96 114 104 108 112 108 C 120 108 128 114 128 126 Z" fill="#D6DDF7" opacity="0.8"/></g>""",
+    "ic_teams": """    <g fill="#D6DDF7">
+    <!-- small head top-right -->
+    <circle cx="138" cy="62" r="11"/>
+    <!-- big person: head + body -->
+    <circle cx="118" cy="74" r="15"/>
+    <path d="M 100 96 C 104 92 112 90 118 90 C 130 90 140 96 142 106 L 142 128 C 142 136 136 142 128 142 L 112 142 C 105 142 100 137 100 130 Z"/>
+    <!-- T tile -->
+    <path d="M 46 60 C 46 54 50 50 56 50 L 92 50 C 98 50 102 54 102 60 L 102 124 C 102 130 98 134 92 134 L 56 134 C 50 134 46 130 46 124 Z" stroke="#313133" stroke-width="5"/>
+    </g>
+    <!-- T letter carved -->
+    <path d="M 60 70 L 88 70 M 74 70 L 74 116" stroke="#313133" stroke-width="9" fill="none"/>""",
 
     # 47. Notion
     "ic_notion": """<g transform="translate(95.5, 95.5) scale(0.9252) translate(-95.5, -95.5)"><g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
@@ -1107,18 +1119,19 @@ icons = {
     </g>""",
 
     # Samsung Calculator (body with display and button grid)
-    "ic_samsung_calculator": """<rect x="54" y="44" width="84" height="104" rx="14" fill="#D6DDF7"/>
-    <rect x="64" y="54" width="64" height="20" rx="5" fill="#313133"/>
-    <g fill="#313133">
-        <rect x="67" y="86" width="14" height="14" rx="3"/>
-        <rect x="89" y="86" width="14" height="14" rx="3"/>
-        <rect x="111" y="86" width="14" height="14" rx="3"/>
-        <rect x="67" y="106" width="14" height="14" rx="3"/>
-        <rect x="89" y="106" width="14" height="14" rx="3"/>
-        <rect x="111" y="106" width="14" height="14" rx="3"/>
-        <rect x="67" y="126" width="14" height="14" rx="3"/>
-        <rect x="89" y="126" width="14" height="14" rx="3"/>
-        <rect x="111" y="126" width="14" height="14" rx="3"/>
+    "ic_samsung_calculator": """    <g stroke="#D6DDF7" stroke-width="11" stroke-linecap="round" fill="none">
+    <!-- plus -->
+    <path d="M 68 52 L 68 84 M 52 68 L 84 68"/>
+    <!-- minus -->
+    <path d="M 108 68 L 140 68"/>
+    <!-- multiply -->
+    <path d="M 57 113 L 79 135 M 79 113 L 57 135"/>
+    </g>
+    <!-- divide -->
+    <g fill="#D6DDF7">
+    <path d="M 108 124 L 140 124" stroke="#D6DDF7" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="124" cy="106" r="7"/>
+    <circle cx="124" cy="142" r="7"/>
     </g>""",
 
     # Samsung Camera (camera body with lens)
@@ -1130,8 +1143,10 @@ icons = {
     <circle cx="66" cy="84" r="5" fill="#313133"/>""",
 
     # Samsung Health (white heart mark)
-    "ic_samsung_health": """<g transform="translate(96, 96) scale(0.195) translate(-256, -258)" fill="#D6DDF7">
-        <path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/>
+    "ic_samsung_health": """    <g fill="#D6DDF7">
+    <circle cx="108" cy="52" r="12.5"/>
+    <path d="M 103 46 C 93 35 76 34 66 44 C 76 47 84 53 87 63 C 91 56 97 50 103 46 Z"/>
+    <path d="M 104 58 C 112 60 118 66 121 74 C 128 76 136 78 141 84 C 143 88 141 92 136 93 C 128 94 118 92 112 90 C 110 96 108 100 108 104 C 116 112 121 124 120 137 L 114 164 L 96 164 L 101 140 C 99 133 93 129 86 128 L 68 158 L 50 147 L 72 114 C 74 100 78 88 84 78 C 88 68 95 60 104 58 Z"/>
     </g>""",
 
     # Samsung Internet (official globe + orbit mark, orbit cut through in dark)

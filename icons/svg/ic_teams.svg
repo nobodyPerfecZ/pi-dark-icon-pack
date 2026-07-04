@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g transform="translate(96.0, 96.0) scale(1.18) translate(-90.0, -90.0)"><circle cx="80" cy="70" r="16" fill="#D6DDF7"/>
-    <path d="M 52 126 C 52 108 64 98 80 98 C 96 98 108 108 108 126 Z" fill="#D6DDF7"/>
-    <circle cx="112" cy="76" r="12" fill="#D6DDF7" opacity="0.8"/>
-    <path d="M 96 126 C 96 114 104 108 112 108 C 120 108 128 114 128 126 Z" fill="#D6DDF7" opacity="0.8"/></g>
+        <g fill="#D6DDF7">
+    <!-- small head top-right -->
+    <circle cx="138" cy="62" r="11"/>
+    <!-- big person: head + body -->
+    <circle cx="118" cy="74" r="15"/>
+    <path d="M 100 96 C 104 92 112 90 118 90 C 130 90 140 96 142 106 L 142 128 C 142 136 136 142 128 142 L 112 142 C 105 142 100 137 100 130 Z"/>
+    <!-- T tile -->
+    <path d="M 46 60 C 46 54 50 50 56 50 L 92 50 C 98 50 102 54 102 60 L 102 124 C 102 130 98 134 92 134 L 56 134 C 50 134 46 130 46 124 Z" stroke="#313133" stroke-width="5"/>
+    </g>
+    <!-- T letter carved -->
+    <path d="M 60 70 L 88 70 M 74 70 L 74 116" stroke="#313133" stroke-width="9" fill="none"/>
 </svg>
