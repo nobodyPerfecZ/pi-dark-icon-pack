@@ -718,13 +718,13 @@ icons = {
     </g></g>""",
 
     # Ledger
-    "ic_ledger": """<g transform="translate(96, 96) scale(1.11) translate(-96, -96)"><g fill="none" stroke="#D6DDF7" stroke-width="10" stroke-linejoin="miter">
-        <path d="M54 80 L54 54 L80 54"/>
-        <path d="M112 54 L138 54 L138 80"/>
-        <path d="M54 112 L54 138 L80 138"/>
-        <path d="M138 112 L138 138 L112 138"/>
-        <path d="M88 74 L88 120 L108 120"/>
-    </g></g>""",
+    "ic_ledger": """<g fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linejoin="miter">
+        <path d="M 46 72 L 46 46 L 72 46"/>
+        <path d="M 120 46 L 146 46 L 146 72"/>
+        <path d="M 46 120 L 46 146 L 72 146"/>
+        <path d="M 146 120 L 146 146 L 120 146"/>
+        <path d="M 89 72 L 89 120 L 107 120"/>
+    </g>""",
 
     # Leetcode
     "ic_leetcode": """<g transform="translate(95.5, 95.5) scale(0.7557) translate(-95.5, -95.5)"><g transform="translate(30, 30) scale(5.5)" fill="#D6DDF7">
