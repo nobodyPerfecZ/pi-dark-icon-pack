@@ -285,29 +285,27 @@ icons = {
 
 
     # 61. Bison
-    "ic_bison": """<g transform="translate(95.5, 100.0) scale(0.7984) translate(-95.5, -100.0)">
-    <!-- Left Horn -->
-    <path d="M 68 76 C 50 76 40 66 40 52 C 40 44 48 38 56 38 C 56 46 54 54 68 64 Z" fill="#D6DDF7"/>
-    <!-- Right Horn -->
-    <path d="M 124 76 C 142 76 152 66 152 52 C 152 44 144 38 136 38 C 136 46 138 54 124 64 Z" fill="#D6DDF7"/>
-    <!-- Top Hair (Mane) -->
-    <path d="M 68 76 C 68 66 72 58 76 52 C 80 46 86 48 90 52 C 94 44 100 44 104 52 C 108 48 114 46 118 52 C 122 58 124 66 124 76" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Ears -->
-    <path d="M 68 78 C 54 80 46 92 52 96 C 58 100 68 92 74 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 124 78 C 138 80 146 92 140 96 C 134 100 124 92 118 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Outer Face (Cheeks / Beard) -->
-    <path d="M 70 84 C 64 100 60 114 66 124 L 60 130 L 72 142 L 76 152 L 86 144 L 96 160 L 106 144 L 116 152 L 120 142 L 132 130 L 126 124 C 132 114 128 100 122 84" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <!-- Face Inner Lines -->
-    <path d="M 76 86 C 84 90 88 102 88 120 M 116 86 C 108 90 104 102 104 120" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round"/>
-    <!-- Snout -->
-    <path d="M 80 120 L 112 120 C 118 120 118 132 110 132 C 104 132 102 126 96 126 C 90 126 88 132 82 132 C 74 132 74 120 80 120 Z" fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linejoin="round"/>
-    <!-- Eyes -->
-    <circle cx="78" cy="112" r="5" fill="#D6DDF7"/>
-    <circle cx="114" cy="112" r="5" fill="#D6DDF7"/>
+    "ic_bison": """<g>
+    <!-- Head silhouette with big wavy tuft and furry chin (filled) -->
+    <path d="M 66 66 C 66 54 72 44 82 38 Q 88 46 90 50 Q 96 38 102 36 Q 106 44 108 48 Q 114 42 118 46 Q 122 50 123 56 C 124 60 124 62 124 66 C 134 78 137 90 140 100 C 146 112 146 126 138 138 C 134 148 128 156 120 160 Q 116 166 110 162 Q 104 170 96 170 Q 88 170 82 162 Q 76 166 72 160 C 64 156 58 148 54 138 C 46 126 46 112 52 100 C 55 90 58 78 66 66 Z" fill="#D6DDF7"/>
+    <!-- Horns (light fill, dark stroke separates them from the head) -->
+    <path d="M 46 98 C 34 92 31 70 40 56 C 42 51 47 48 52 49 C 56 50 56 54 53 57 C 49 62 49 70 54 78 C 55 82 57 86 59 88 C 56 95 50 99 46 98 Z" fill="#D6DDF7" stroke="#313133" stroke-width="4"/>
+    <path d="M 146 98 C 158 92 161 70 152 56 C 150 51 145 48 140 49 C 136 50 136 54 139 57 C 143 62 143 70 138 78 C 137 82 135 86 133 88 C 136 95 142 99 146 98 Z" fill="#D6DDF7" stroke="#313133" stroke-width="4"/>
+    <!-- Hairline (dark) -->
+    <path d="M 72 68 Q 96 76 120 68" fill="none" stroke="#313133" stroke-width="5" stroke-linecap="round"/>
+    <!-- Face plate lines: near-vertical then flare out at eye level -->
+    <path d="M 78 70 C 76 82 75 92 74 98 C 72 108 69 113 64 117 M 114 70 C 116 82 117 92 118 98 C 120 108 123 113 128 117" fill="none" stroke="#313133" stroke-width="5" stroke-linecap="round"/>
+    <!-- Eyes (outside the plate lines) -->
+    <circle cx="65" cy="104" r="4" fill="#313133"/>
+    <circle cx="127" cy="104" r="4" fill="#313133"/>
     <!-- Eyebrows -->
-    <path d="M 72 104 C 76 100 82 102 84 106 M 120 104 C 116 100 110 102 108 106" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 61 95 C 64 90 70 90 73 94 M 131 95 C 128 90 122 90 119 94" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Muzzle: rounded trapezoid, narrow top / wide bottom -->
+    <path d="M 80 112 Q 96 108 112 112 C 118 120 120 132 118 140 C 116 148 108 152 96 152 C 84 152 76 148 74 140 C 72 132 74 120 80 112 Z" fill="none" stroke="#313133" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Nostrils -->
+    <path d="M 83 124 C 85 118 91 118 93 123 M 109 124 C 107 118 101 118 99 123" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/>
     <!-- Smile -->
-    <path d="M 82 142 C 86 148 106 148 110 142" fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round"/></g>""",
+    <path d="M 88 140 C 92 145 100 145 104 140" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/></g>""",
 
     # 62. Trade Republic
     "ic_trade_republic": """<g transform="translate(95.5, 97.5) scale(1.0879) translate(-95.5, -97.5)"><path d="M 52 84 L 84 76 L 112 88 L 140 80" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>
@@ -600,20 +598,18 @@ icons = {
     </g></g>""",
 
     # Finanzfluss
-    "ic_finanzfluss": """<g transform="translate(95.5, 110.0) scale(0.7734) translate(-95.5, -110.0)"><!-- head: petal ears with a dip, wide muzzle, central mouth lobe -->
-    <path d="M96 64 C91 55 81 49 72 49 C64 45 57 44 53 50 C49 58 47 70 46 86 C45 116 46 138 56 149 C66 156 74 157 82 157 C88 157 89 164 96 164 C103 164 104 157 110 157 C118 157 126 156 136 149 C146 138 147 116 146 86 C145 70 143 58 139 50 C135 44 128 45 120 49 C111 49 101 55 96 64 Z" fill="#D6DDF7"/>
-    <!-- chin / lower jaw, separated by a gap -->
-    <ellipse cx="96" cy="171" rx="14" ry="4.5" fill="#D6DDF7"/>
-    <!-- soft content closed eyes -->
-    <g fill="none" stroke="#313133" stroke-width="5.5" stroke-linecap="round">
-        <path d="M73.68 76.31 A8.5 8.5 0 0 0 86.32 76.31" transform="rotate(-13 80 82)"/>
-        <path d="M105.68 76.31 A8.5 8.5 0 0 0 118.32 76.31" transform="rotate(13 112 82)"/>
-    </g>
-    <!-- rounded nostrils, wide apart on the cheeks -->
-    <g fill="#313133">
-        <ellipse cx="73" cy="116" rx="7" ry="9.5" transform="rotate(22 73 116)"/>
-        <ellipse cx="119" cy="116" rx="7" ry="9.5" transform="rotate(-22 119 116)"/>
-    </g></g>""",
+    "ic_finanzfluss": """<g>
+    <!-- Hippo head: narrow skull with nub ears, wide flared muzzle, central bottom dip -->
+    <path d="M 96 43 C 88 42 80 43 74 45 C 70 41 65 38 61 39 C 57 40 55 43 56 47 C 57 51 57 55 56 60 C 56 66 56 72 57 78 C 54 88 44 100 38 112 C 34 120 36 130 44 135 C 52 140 64 141 72 139 C 84 135 89 129 96 129 C 103 129 108 135 120 139 C 128 141 140 140 148 135 C 156 130 158 120 154 112 C 148 100 138 88 135 78 C 136 72 136 66 136 60 C 135 55 135 51 136 47 C 137 43 135 40 131 39 C 127 38 122 41 118 45 C 112 43 104 42 96 43 Z" fill="#D6DDF7"/>
+    <!-- Mouth (separate ellipse below the dip) -->
+    <ellipse cx="96" cy="148" rx="19" ry="6" fill="#D6DDF7"/>
+    <!-- Pac-man eyes (notch opens up-left) -->
+    <path d="M 82 69 L 74.1 67.9 A 8 8 0 1 0 80.9 61.1 Z" fill="#313133"/>
+    <path d="M 113 69 L 105.1 67.9 A 8 8 0 1 0 111.9 61.1 Z" fill="#313133"/>
+    <!-- Nostrils (slanted, tops lean outward) -->
+    <ellipse cx="69" cy="99" rx="9" ry="5.5" transform="rotate(40 69 99)" fill="#313133"/>
+    <ellipse cx="123" cy="99" rx="9" ry="5.5" transform="rotate(-40 123 99)" fill="#313133"/>
+    </g>""",
 
     # Fitx
     "ic_fitx": """<g stroke-linecap="round" transform="translate(96, 96) scale(0.88) translate(-96, -96)">
