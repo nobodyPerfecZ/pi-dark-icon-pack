@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Override CandyBar's "Apply %s" — the full app name breaks mid-word in the narrow home grid -->
+    <string name="home_apply_icon_pack" formatted="false">Apply icon pack</string>
+
+    <!-- Custom start page -->
+    <string name="start_more">More</string>
+</resources>

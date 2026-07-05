@@ -101,7 +101,7 @@
     <string name="google_play_dev">https://play.google.com/store/apps/dev?id=your_developer_id</string>
 
     <!-- Enables the new flat and outline styled cards everywhere -->
-    <bool name="use_flat_card">true</bool>
+    <bool name="use_flat_card">false</bool>
 
 
     <!--
@@ -116,7 +116,7 @@
         If you want to use a solid color, you can put the hex color code here
         ex: <string name="navigation_view_header">#000000</string>
         -->
-    <string name="navigation_view_header">nav_head</string>
+    <string name="navigation_view_header">#00000000</string>
 
     <!-- Navigation view header text
         Leave empty if you don't want to show any text -->
@@ -138,7 +138,7 @@
     <bool name="enable_icons_sort">true</bool>
 
     <!-- Shows icon's name below the icon, in "Icons" section -->
-    <bool name="show_icon_name">true</bool>
+    <bool name="show_icon_name">false</bool>
 
     <!-- Enable if your icon pack includes adaptive icons.
         When enabled, the dashboard shows an Icon Shape changer button -->
