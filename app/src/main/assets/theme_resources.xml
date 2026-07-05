@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
-    <Label value="Nobody Dark Icon Pack" />
+    <Label value="nobodyPerfecZ Dark Icon Pack" />
 
     <!-- Google -->
     <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.activity.GoogleActivity" image="ic_google" />

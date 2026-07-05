@@ -301,7 +301,7 @@ with open(os.path.join(assets_dir, "drawable.xml"), "w") as f:
 # 3. Generate theme_resources.xml
 theme_resources_content = """<?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
-    <Label value="Nobody Dark Icon Pack" />
+    <Label value="nobodyPerfecZ Dark Icon Pack" />
 
 """
 for cat, items in categories.items():

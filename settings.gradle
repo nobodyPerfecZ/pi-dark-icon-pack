@@ -17,5 +17,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = 'NobodyDark'
+rootProject.name = 'nobodyperfecz-dark-icon-pack'
 include ':app'
