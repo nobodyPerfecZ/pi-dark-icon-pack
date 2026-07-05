@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g>
+    <g transform="translate(96.0, 96.0) scale(0.7537) translate(-96.0, -103.0)"><g>
     <!-- Head silhouette with big wavy tuft and furry chin (filled) -->
     <path d="M 66 66 C 66 54 72 44 82 38 Q 88 46 90 50 Q 96 38 102 36 Q 106 44 108 48 Q 114 42 118 46 Q 122 50 123 56 C 124 60 124 62 124 66 C 134 78 137 90 140 100 C 146 112 146 126 138 138 C 134 148 128 156 120 160 Q 116 166 110 162 Q 104 170 96 170 Q 88 170 82 162 Q 76 166 72 160 C 64 156 58 148 54 138 C 46 126 46 112 52 100 C 55 90 58 78 66 66 Z" fill="#D6DDF7"/>
     <!-- Horns (light fill, dark stroke separates them from the head) -->
@@ -20,5 +20,5 @@
     <!-- Nostrils -->
     <path d="M 83 124 C 85 118 91 118 93 123 M 109 124 C 107 118 101 118 99 123" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/>
     <!-- Smile -->
-    <path d="M 88 140 C 92 145 100 145 104 140" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/></g>
+    <path d="M 88 140 C 92 145 100 145 104 140" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/></g></g>
 </svg>

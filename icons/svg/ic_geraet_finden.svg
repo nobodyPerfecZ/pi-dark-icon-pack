@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g fill="#D6DDF7">
+    <g transform="translate(96.0, 96.0) scale(0.7426) translate(-96.0, -96.0)"><g fill="#D6DDF7">
         <!-- inner disc with hole -->
         <circle cx="96" cy="96" r="47"/>
         <circle cx="96" cy="96" r="20" fill="#313133"/>
@@ -12,5 +12,5 @@
             <rect x="94" y="49" width="4" height="94"/>
             <rect x="49" y="94" width="94" height="4"/>
         </g>
-    </g>
+    </g></g>
 </svg>

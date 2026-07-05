@@ -42,9 +42,9 @@ icons = {
     </g>""",
 
     # 6. Google Photos
-    "ic_google_photos": """<g fill="#D6DDF7" transform="translate(96, 96) scale(5.5) translate(-12, -12)">
+    "ic_google_photos": """<g transform="translate(96.0, 96.0) scale(0.8559) translate(-96.0, -96.0)"><g fill="#D6DDF7" transform="translate(96, 96) scale(5.5) translate(-12, -12)">
         <path d="M12.68 1.388l-.003 9.972c6.56-.465 6.598-9.532.003-9.972zM11.32 22.612l-.001-9.97c-6.927.598-6.29 9.726.002 9.97zM1.4 11.315l9.95.008c-.527-6.829-9.762-6.367-9.95-.008zM12.638 12.68c.682 6.875 9.67 6.284 9.977.01z"/>
-    </g>""",
+    </g></g>""",
 
     # 7. Google Drive
     "ic_google_drive": """<g transform="translate(95.0, 89.5) scale(0.839) translate(-95.0, -89.5)"><g transform="translate(36, 30) scale(5.0)" fill="#D6DDF7">
@@ -297,7 +297,7 @@ icons = {
 
 
     # 61. Bison
-    "ic_bison": """<g>
+    "ic_bison": """<g transform="translate(96.0, 96.0) scale(0.7537) translate(-96.0, -103.0)"><g>
     <!-- Head silhouette with big wavy tuft and furry chin (filled) -->
     <path d="M 66 66 C 66 54 72 44 82 38 Q 88 46 90 50 Q 96 38 102 36 Q 106 44 108 48 Q 114 42 118 46 Q 122 50 123 56 C 124 60 124 62 124 66 C 134 78 137 90 140 100 C 146 112 146 126 138 138 C 134 148 128 156 120 160 Q 116 166 110 162 Q 104 170 96 170 Q 88 170 82 162 Q 76 166 72 160 C 64 156 58 148 54 138 C 46 126 46 112 52 100 C 55 90 58 78 66 66 Z" fill="#D6DDF7"/>
     <!-- Horns (light fill, dark stroke separates them from the head) -->
@@ -317,7 +317,7 @@ icons = {
     <!-- Nostrils -->
     <path d="M 83 124 C 85 118 91 118 93 123 M 109 124 C 107 118 101 118 99 123" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/>
     <!-- Smile -->
-    <path d="M 88 140 C 92 145 100 145 104 140" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/></g>""",
+    <path d="M 88 140 C 92 145 100 145 104 140" fill="none" stroke="#313133" stroke-width="4.5" stroke-linecap="round"/></g></g>""",
 
     # 62. Trade Republic
     "ic_trade_republic": """<g transform="translate(95.5, 97.5) scale(1.0879) translate(-95.5, -97.5)"><path d="M 52 84 L 84 76 L 112 88 L 140 80" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>
@@ -417,7 +417,7 @@ icons = {
     <rect x="100" y="80" width="26" height="24" rx="3" fill="#D6DDF7"/></g>""",
     
     # 77. BahnBonus
-    "ic_bahnbonus": """<g fill="#D6DDF7">
+    "ic_bahnbonus": """<g transform="translate(96.0, 96.0) scale(0.7163) translate(-99.0, -98.5)"><g fill="#D6DDF7">
         <!-- DB logo -->
         <g transform="translate(66, 19) scale(2.5)">
             <path d="M21.6 3.6H2.4C1.08 3.6 0 4.68 0 6v12c0 1.32 1.08 2.4 2.4 2.4h19.2c1.32 0 2.4-1.08 2.4-2.424V6c0-1.32-1.08-2.4-2.4-2.4zm.648 14.376c.024.36-.264.672-.648.696H2.4c-.36 0-.648-.312-.648-.672V6a.667.667 0 0 1 .624-.696H21.6c.36 0 .648.312.648.672v12zM7.344 6.504H3.312v10.992h4.032c3.336-.024 4.416-2.376 4.416-5.544 0-3.672-1.56-5.448-4.416-5.448zm-.456 9.216h-.936V8.232h.528c2.376 0 2.616 1.728 2.616 3.936 0 2.424-.816 3.552-2.208 3.552zm11.832-3.984c1.128-.336 1.896-1.368 1.92-2.568 0-.24-.048-2.688-3.144-2.688h-4.584v10.992H16.8c1.032 0 4.248 0 4.248-3.096 0-.744-.336-2.208-2.328-2.64zm-2.352-3.528c1.176 0 1.656.408 1.656 1.32 0 .72-.528 1.32-1.44 1.32h-1.032v-2.64h.816zm.24 7.512h-1.08v-2.832h1.152c1.368 0 1.704.792 1.704 1.416 0 1.416-1.344 1.416-1.776 1.416z"/>
@@ -426,7 +426,7 @@ icons = {
         <circle cx="78" cy="108" r="16"/>
         <circle cx="116" cy="128" r="20"/>
         <circle cx="95" cy="158" r="11"/>
-    </g>""",
+    </g></g>""",
     
     # 78. benefits (corporate benefits "CB" monogram)
     "ic_benefits": """<g>
@@ -564,9 +564,9 @@ icons = {
     </g></g>""",
 
     # Db Navigator
-    "ic_db_navigator": """<g transform="translate(96, 96) scale(5) translate(-12, -12)" fill="#D6DDF7">
+    "ic_db_navigator": """<g transform="translate(96.0, 96.0) scale(0.8417) translate(-96.0, -96.0)"><g transform="translate(96, 96) scale(5) translate(-12, -12)" fill="#D6DDF7">
         <path d="M21.6 3.6H2.4C1.08 3.6 0 4.68 0 6v12c0 1.32 1.08 2.4 2.4 2.4h19.2c1.32 0 2.4-1.08 2.4-2.424V6c0-1.32-1.08-2.4-2.4-2.4zm.648 14.376c.024.36-.264.672-.648.696H2.4c-.36 0-.648-.312-.648-.672V6a.667.667 0 0 1 .624-.696H21.6c.36 0 .648.312.648.672v12zM7.344 6.504H3.312v10.992h4.032c3.336-.024 4.416-2.376 4.416-5.544 0-3.672-1.56-5.448-4.416-5.448zm-.456 9.216h-.936V8.232h.528c2.376 0 2.616 1.728 2.616 3.936 0 2.424-.816 3.552-2.208 3.552zm11.832-3.984c1.128-.336 1.896-1.368 1.92-2.568 0-.24-.048-2.688-3.144-2.688h-4.584v10.992H16.8c1.032 0 4.248 0 4.248-3.096 0-.744-.336-2.208-2.328-2.64zm-2.352-3.528c1.176 0 1.656.408 1.656 1.32 0 .72-.528 1.32-1.44 1.32h-1.032v-2.64h.816zm.24 7.512h-1.08v-2.832h1.152c1.368 0 1.704.792 1.704 1.416 0 1.416-1.344 1.416-1.776 1.416z"/>
-    </g>""",
+    </g></g>""",
 
     # Doctolib
     "ic_doctolib": """<g transform="translate(102, 96) scale(0.85) translate(-97, -100)" fill="none" stroke="#D6DDF7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
@@ -604,7 +604,7 @@ icons = {
     </g></g>""",
 
     # Finanzfluss
-    "ic_finanzfluss": """<g>
+    "ic_finanzfluss": """<g transform="translate(96.0, 96.0) scale(0.8417) translate(-96.0, -96.0)"><g>
     <!-- Hippo head: narrow skull with nub ears, wide flared muzzle, central bottom dip -->
     <path d="M 96 43 C 88 42 80 43 74 45 C 70 41 65 38 61 39 C 57 40 55 43 56 47 C 57 51 57 55 56 60 C 56 66 56 72 57 78 C 54 88 44 100 38 112 C 34 120 36 130 44 135 C 52 140 64 141 72 139 C 84 135 89 129 96 129 C 103 129 108 135 120 139 C 128 141 140 140 148 135 C 156 130 158 120 154 112 C 148 100 138 88 135 78 C 136 72 136 66 136 60 C 135 55 135 51 136 47 C 137 43 135 40 131 39 C 127 38 122 41 118 45 C 112 43 104 42 96 43 Z" fill="#D6DDF7"/>
     <!-- Mouth (separate ellipse below the dip) -->
@@ -615,7 +615,7 @@ icons = {
     <!-- Nostrils (slanted, tops lean outward) -->
     <ellipse cx="69" cy="99" rx="9" ry="5.5" transform="rotate(40 69 99)" fill="#313133"/>
     <ellipse cx="123" cy="99" rx="9" ry="5.5" transform="rotate(-40 123 99)" fill="#313133"/>
-    </g>""",
+    </g></g>""",
 
     # Fitx
     "ic_fitx": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.70) translate(-299.6, -69.6)">
@@ -655,7 +655,7 @@ icons = {
     </g>""",
 
     # Geraet Finden
-    "ic_geraet_finden": """<g fill="#D6DDF7">
+    "ic_geraet_finden": """<g transform="translate(96.0, 96.0) scale(0.7426) translate(-96.0, -96.0)"><g fill="#D6DDF7">
         <!-- inner disc with hole -->
         <circle cx="96" cy="96" r="47"/>
         <circle cx="96" cy="96" r="20" fill="#313133"/>
@@ -667,7 +667,7 @@ icons = {
             <rect x="94" y="49" width="4" height="94"/>
             <rect x="49" y="94" width="94" height="4"/>
         </g>
-    </g>""",
+    </g></g>""",
 
     # Github
     "ic_github": """<g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)"><g transform="translate(36, 36) scale(5)" fill="#D6DDF7">
@@ -738,14 +738,14 @@ icons = {
     </g></g>""",
 
     # Mein Dm
-    "ic_mein_dm": """<g transform="translate(96, 96) scale(7) translate(-10, -6.77)" fill="#D6DDF7">
+    "ic_mein_dm": """<g transform="translate(96.0, 96.0) scale(0.8347) translate(-98.5, -94.0)"><g transform="translate(96, 96) scale(7) translate(-10, -6.77)" fill="#D6DDF7">
         <!-- ribbon: red band -->
         <path stroke="#313133" stroke-width="0.25" d="m 18.5,9.7330142 c -0.78,0.5299998 -2.33,1.1999998 -4.74,0.5999998 -0.23,-0.06 -0.45,-0.12 -0.66,-0.18 -1.52,-0.6599998 -3.06,-1.3599998 -3.68,-1.8299998 1.74,0.27 4.34,0.54 8.54,-0.14 0,0 0.4,0.63 0.54,1.55 m -16.31,0.4299998 -0.73,0.26 c 0,0 0.84,1 0.98,1.32 l 0.21,0.57 c 0,0 2.65,-1.46 6.5,-1.24 0.87,0.05 1.64,0.3 1.64,0.3 0,0 -1.57,-1.02 -1.88,-1.12 C 7.4,9.8830142 5.96,9.7630142 5.11,9.7330142 3.65,10.123014 2.4,10.783014 2.4,10.783014 c 0,0 -0.11,-0.31 -0.21,-0.62"/>
         <!-- ribbon: yellow band -->
         <path stroke="#313133" stroke-width="0.25" d="m 19.09,9.2430142 c 0,0 -0.19,0.23 -0.59,0.49 -0.78,0.5299998 -2.33,1.1999998 -4.74,0.5999998 -0.23,-0.06 -0.45,-0.12 -0.66,-0.18 C 10.9,9.5130142 9.6,8.6830142 6.67,8.3230142 c -1.99,0.05 -4.01,0.28 -5.12,0.72 0,0 0.3,0.31 0.39,0.44 0.05,0.1 0.15,0.39 0.25,0.6899998 0.11,0.32 0.21,0.62 0.21,0.62 0,0 1.25,-0.66 2.71,-1.0499998 0.69,-0.19 1.42,-0.3 2.09,-0.26 2.24,0.14 4.05,1.2999998 6.06,2.2399998 1.39,0.39 4.79,0.69 5.75,0.26 -0.01,-0.02 0.18,-0.95 0.08,-2.7399998"/>
         <!-- dm letters -->
         <path d="m 7.42,4.1430142 c -0.91,0 -1.43,1.27 -1.43,2.17 0,0.37 0.09,0.53 0.28,0.53 0.51,0 1.38,-1.48 1.56,-2.4 l 0.05,-0.24 c -0.13,-0.03 -0.27,-0.06 -0.46,-0.06 m 1.08,3.82 H 7.17 c 0.06,-0.35 0.17,-0.73 0.36,-1.25 H 7.51 c -0.42,0.7 -1.01,1.37 -1.76,1.37 -0.77,0 -1.16,-0.5 -1.16,-1.54 0,-1.83 0.95,-3.5 3.07,-3.5 0.12,0 0.24,0.01 0.42,0.04 l 0.22,-1.11 v -0.01 c -0.21,-0.04 -0.53,-0.08 -0.82,-0.1 l 0.19,-0.91 c 0.67,-0.07 1.36,-0.12 2.17,-0.09 z m 7.97,0 h -1.32 l 0.48,-2.96 c 0.1,-0.48 0.03,-0.67 -0.19,-0.67 -0.45,0 -1.25,1.18 -1.44,2.34 l -0.21,1.29 h -1.32 l 0.49,-2.96 c 0.1,-0.48 0.03,-0.67 -0.19,-0.67 -0.45,0 -1.23,1.17 -1.45,2.31 l -0.25,1.32 H 9.75 l 0.71,-3.72 v -0.03 c -0.21,-0.04 -0.53,-0.08 -0.82,-0.1 l 0.19,-0.91 c 0.7,-0.08 1.36,-0.12 2.09,-0.09 -0.08,0.38 -0.21,0.82 -0.37,1.25 h 0.02 c 0.44,-0.75 0.91,-1.32 1.76,-1.32 0.57,0 0.95,0.3 0.95,0.96 0,0.12 -0.03,0.24 -0.08,0.44 l 0.01,0.01 c 0.44,-0.8 0.99,-1.4 1.84,-1.4 0.94,0 1.14,0.68 0.96,1.59 z"/>
-    </g>""",
+    </g></g>""",
 
     # Meinelster
     "ic_meinelster": """<g stroke="#D6DDF7" stroke-linecap="round" fill="none">
@@ -768,7 +768,7 @@ icons = {
     <path d="M114.4 69.8 A32 32 0 1 0 114.4 122.2" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round"/></g>""",
 
     # Mydealz
-    "ic_mydealz": """<g>
+    "ic_mydealz": """<g transform="translate(96.0, 96.0) scale(0.7481) translate(-99.5, -92.0)"><g>
     <!-- Croc head silhouette facing right (cranium, ridge snout, open jaw, back spikes) -->
     <path d="M 60 54 C 72 44 88 44 98 52 C 106 58 112 62 116 68 C 119 72 121 72 124 69 C 128 63 135 60 142 61 C 150 62 156 66 159 71 C 165 77 168 87 166 96 C 164 101 160 104 156 105 C 154 112 150 118 145 122 C 133 133 116 139 100 137 C 84 135 73 127 69 118 C 56 112 48 102 44 90 C 42 84 42 80 42 76 C 36 75 33 72 32 66 C 35 63 39 63 43 62 C 41 56 41 50 45 46 C 50 46 54 49 57 51 C 58 52 59 53 60 54 Z" fill="#D6DDF7"/>
     <!-- Mouth opening (dark crescent) -->
@@ -791,7 +791,7 @@ icons = {
     <!-- Nostrils on the ridge -->
     <circle cx="134" cy="64" r="3" fill="#313133"/>
     <circle cx="147" cy="66" r="3" fill="#313133"/>
-    </g>""",
+    </g></g>""",
 
     # Nfc Tools
     "ic_nfc_tools": """<g transform="translate(95.5, 95.5) scale(1.1647) translate(-95.5, -95.5)"><g fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round">
@@ -804,7 +804,7 @@ icons = {
     <path d="M88 84 L88 108 M88 84 L104 108 M104 84 L104 108" fill="none" stroke="#313133" stroke-width="6" stroke-linejoin="round"/></g>""",
 
     # Programming Hub
-    "ic_programming_hub": """<g fill="#D6DDF7">
+    "ic_programming_hub": """<g transform="translate(96.0, 96.0) scale(0.8938) translate(-98.5, -100.5)"><g fill="#D6DDF7">
     <!-- P: top band + bowl ring (open left) -->
     <path d="M 75 44 L 106 44 C 133 44 154 61 154 86 C 154 111 133 128 106 128 L 89 128 L 89 114 L 104 114 C 122 114 140 103 140 86 C 140 69 122 58 104 58 L 75 58 Z"/>
     <!-- P: wide leg, merges into bowl bottom band -->
@@ -819,7 +819,7 @@ icons = {
     <rect x="66" y="78" width="31" height="10" rx="2"/>
     <rect x="66" y="93" width="22" height="10" rx="2"/>
     <rect x="52" y="93" width="10" height="10" rx="2"/>
-    </g>""",
+    </g></g>""",
 
     # Rewe
     "ic_rewe": """<g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)"><g transform="translate(36.00, 36.00) scale(5.000)" fill="#D6DDF7">
@@ -866,10 +866,10 @@ icons = {
     </g></g>""",
 
     # Too Good To Go
-    "ic_too_good_to_go": """<g fill="none" stroke="#D6DDF7" stroke-width="8">
+    "ic_too_good_to_go": """<g transform="translate(96.0, 96.0) scale(0.8860) translate(-96.0, -99.0)"><g fill="none" stroke="#D6DDF7" stroke-width="8">
         <ellipse cx="79" cy="99" rx="29" ry="48" transform="rotate(-33 79 99)"/>
         <ellipse cx="113" cy="99" rx="29" ry="48" transform="rotate(33 113 99)"/>
-    </g>""",
+    </g></g>""",
 
     # CapCut (official "clip" mark from the app logo)
     "ic_capcut": """<g transform="translate(96, 96) scale(0.36) translate(-256.02, -254.83)" fill="#D6DDF7" fill-rule="nonzero">
@@ -1144,11 +1144,11 @@ icons = {
     <circle cx="66" cy="84" r="5" fill="#313133"/>""",
 
     # Samsung Health (white heart mark)
-    "ic_samsung_health": """    <g fill="#D6DDF7">
+    "ic_samsung_health": """<g transform="translate(96.0, 96.0) scale(0.7953) translate(-96.0, -100.5)">    <g fill="#D6DDF7">
     <circle cx="108" cy="52" r="12.5"/>
     <path d="M 103 46 C 93 35 76 34 66 44 C 76 47 84 53 87 63 C 91 56 97 50 103 46 Z"/>
     <path d="M 104 58 C 112 60 118 66 121 74 C 128 76 136 78 141 84 C 143 88 141 92 136 93 C 128 94 118 92 112 90 C 110 96 108 100 108 104 C 116 112 121 124 120 137 L 114 164 L 96 164 L 101 140 C 99 133 93 129 86 128 L 68 158 L 50 147 L 72 114 C 74 100 78 88 84 78 C 88 68 95 60 104 58 Z"/>
-    </g>""",
+    </g></g>""",
 
     # Samsung Internet (official globe + orbit mark, orbit cut through in dark)
     "ic_samsung_internet": """<g transform="translate(95.0, 95.0) scale(0.9) translate(-95.0, -95.0)"><g transform="translate(96, 96) scale(0.42) translate(-246.5, -246.5)">

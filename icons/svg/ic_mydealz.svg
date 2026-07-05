@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g>
+    <g transform="translate(96.0, 96.0) scale(0.7481) translate(-99.5, -92.0)"><g>
     <!-- Croc head silhouette facing right (cranium, ridge snout, open jaw, back spikes) -->
     <path d="M 60 54 C 72 44 88 44 98 52 C 106 58 112 62 116 68 C 119 72 121 72 124 69 C 128 63 135 60 142 61 C 150 62 156 66 159 71 C 165 77 168 87 166 96 C 164 101 160 104 156 105 C 154 112 150 118 145 122 C 133 133 116 139 100 137 C 84 135 73 127 69 118 C 56 112 48 102 44 90 C 42 84 42 80 42 76 C 36 75 33 72 32 66 C 35 63 39 63 43 62 C 41 56 41 50 45 46 C 50 46 54 49 57 51 C 58 52 59 53 60 54 Z" fill="#D6DDF7"/>
     <!-- Mouth opening (dark crescent) -->
@@ -23,5 +23,5 @@
     <!-- Nostrils on the ridge -->
     <circle cx="134" cy="64" r="3" fill="#313133"/>
     <circle cx="147" cy="66" r="3" fill="#313133"/>
-    </g>
+    </g></g>
 </svg>

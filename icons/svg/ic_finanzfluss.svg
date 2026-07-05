@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g>
+    <g transform="translate(96.0, 96.0) scale(0.8417) translate(-96.0, -96.0)"><g>
     <!-- Hippo head: narrow skull with nub ears, wide flared muzzle, central bottom dip -->
     <path d="M 96 43 C 88 42 80 43 74 45 C 70 41 65 38 61 39 C 57 40 55 43 56 47 C 57 51 57 55 56 60 C 56 66 56 72 57 78 C 54 88 44 100 38 112 C 34 120 36 130 44 135 C 52 140 64 141 72 139 C 84 135 89 129 96 129 C 103 129 108 135 120 139 C 128 141 140 140 148 135 C 156 130 158 120 154 112 C 148 100 138 88 135 78 C 136 72 136 66 136 60 C 135 55 135 51 136 47 C 137 43 135 40 131 39 C 127 38 122 41 118 45 C 112 43 104 42 96 43 Z" fill="#D6DDF7"/>
     <!-- Mouth (separate ellipse below the dip) -->
@@ -11,5 +11,5 @@
     <!-- Nostrils (slanted, tops lean outward) -->
     <ellipse cx="69" cy="99" rx="9" ry="5.5" transform="rotate(40 69 99)" fill="#313133"/>
     <ellipse cx="123" cy="99" rx="9" ry="5.5" transform="rotate(-40 123 99)" fill="#313133"/>
-    </g>
+    </g></g>
 </svg>
