@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overrides of CandyBar dimens: flat surfaces with large radii -->
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+    <dimen name="progress_corner_radius">10dp</dimen>
+</resources>
