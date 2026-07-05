@@ -14,9 +14,9 @@
         - light
         - dark
     -->
-    <string name="default_theme">auto</string>
+    <string name="default_theme">dark</string>
     <!-- Whether the Material You theme should be applied by default in supported devices -->
-    <bool name="material_you_by_default">true</bool>
+    <bool name="material_you_by_default">false</bool>
 
 
     <!--
@@ -46,7 +46,7 @@
         CONFIG: HOME
     -->
     <!-- Home title. This will be shown in the home page -->
-    <string name="home_title">Nobody Dark</string>
+    <string name="home_title">nobodyPerfecZ Dark Icon Pack</string>
 
     <!-- Home image
         If you want to use an image from url, just put the url here
@@ -76,10 +76,8 @@
         -->
     <string name="home_description">
         <![CDATA[
-            <b>You</b> <i>can</i> use <u>formatted text</u> here.
-            <br>
-            <br>
-            <a href="https://example.com">Even Links.</u>
+            A hand-crafted <b>dark icon pack</b> &#8212; flat charcoal circles with soft periwinkle glyphs,
+            designed to keep your home screen calm and consistent.
         ]]>
     </string>
 
@@ -122,7 +120,7 @@
 
     <!-- Navigation view header text
         Leave empty if you don't want to show any text -->
-    <string name="navigation_view_header_title">CandyBar</string>
+    <string name="navigation_view_header_title">nobodyPerfecZ Dark Icon Pack</string>
 
 
     <!--
@@ -277,7 +275,7 @@
 
         If you want to use a solid color, you can put the hex color code here
         ex: <string name="about_image">#000000</string> -->
-    <string name="about_image">https://source.unsplash.com/_8WAobqAJog/1400x0</string>
+    <string name="about_image">about_image</string>
 
     <!-- About profile image
         If you want to use an image from url, just put the url here
@@ -286,15 +284,16 @@
     <string name="about_profile_image">profile_picture</string>
 
     <!-- The BIG text which is shown above the description and below the about profile image -->
-    <string name="about_title">Your name</string>
+    <string name="about_title">NobodyPerfecZ</string>
 
     <!-- The description which is shown below the about title.
         Put your markup/text inside of `<![CDATA[` and `]]>`
         ex: `<![CDATA[ There are - <b>Bold</b> <i>Italic</i> <u>Underline</u> <a href="url">Link</a> ]]>` -->
     <string name="about_desc">
         <![CDATA[
-            Say something about yourself. <b>You</b> <i>can</i> also use <u>formatted text</u> here.
-            And some <a href="https://example.com">links</a>
+            Maker of <b>nobodyPerfecZ Dark Icon Pack</b> &#8212; a minimal dark icon pack.
+            Every icon is drawn by hand as a vector, so it stays crisp at any size.
+            Missing an icon? Send a request right from this app.
         ]]>
     </string>
 
@@ -307,18 +306,7 @@
         If you don't want to show social link, just set about_social_links to empty
         ex: <string-array name="about_social_links"></string-array>
         -->
-    <string-array name="about_social_links">
-        <item>your@email.com</item>
-        <item>https://behance.net/yourusername</item>
-        <item>https://dribbble.com/yourusername</item>
-        <item>https://facebook.com/yourusername</item>
-        <item>https://github.com/yourusername</item>
-        <item>https://instagram.com/yourusername</item>
-        <item>https://pinterest.com/yourusername</item>
-        <item>https://twitter.com/yourusername</item>
-        <!--<item>https://telegram.me/yourusername</item>
-        <item>https://your.webpage.com</item>-->
-    </string-array>
+    <string-array name="about_social_links"></string-array>
 
     <!-- Contributors dialog
         If you want to show contributors dialog unable this, if not then disable this.

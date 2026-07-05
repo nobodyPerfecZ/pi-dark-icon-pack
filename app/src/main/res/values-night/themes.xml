@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
-        <item name="cb_colorPrimary">#222222</item>
-        <item name="cb_colorPrimaryDark">#222222</item>
+        <item name="cb_colorPrimary">#17181B</item>
+        <item name="cb_colorPrimaryDark">#17181B</item>
         <item name="cb_colorAccent">@color/colorAccent</item>
         <!-- Fallback status bar color for Android 9 and below -->
         <item name="android:statusBarColor">?attr/cb_colorPrimary</item>
 
         <!-- Navigation Bar -->
-        <item name="cb_navigationBar">#222222</item>
+        <item name="cb_navigationBar">#17181B</item>
 
         <!-- Splash Screen -->
-        <item name="cb_splashColor">#222222</item>
+        <item name="cb_splashColor">#17181B</item>
 
         <!-- Navigation View -->
         <item name="cb_navigationViewHeaderBackground">#00000000</item>
-        <item name="cb_navigationViewTitle">#FFFFFF</item>
+        <item name="cb_navigationViewTitle">#D6DDF7</item>
         <item name="cb_navigationViewTitleBack">#33000000</item>
 
-        <item name="cb_navigationViewText">#FFFFFF</item>
+        <item name="cb_navigationViewText">#C9CCD6</item>
         <item name="cb_navigationViewTextSelected">@color/colorAccent</item>
         <item name="cb_navigationViewSelectedBackground">#2AD6DDF7</item>
-        <item name="cb_navigationViewRippleColor">#25000000</item>
+        <item name="cb_navigationViewRippleColor">#25FFFFFF</item>
 
         <!-- Swipe Refresh -->
         <item name="cb_swipeRefresh">@color/colorAccent</item>
@@ -33,27 +33,27 @@
         <item name="cb_tapIntroCircleOuter">?cb_secondaryText</item>
 
         <!-- Toolbar -->
-        <item name="cb_toolbarIcon">#FFFFFFFF</item>
+        <item name="cb_toolbarIcon">#ECEDF4</item>
 
         <!-- Tab -->
-        <item name="cb_tabIndicator">#BDBDBD</item>
-        <item name="cb_tabText">#616161</item>
-        <item name="cb_tabTextSelected">#BDBDBD</item>
+        <item name="cb_tabIndicator">#D6DDF7</item>
+        <item name="cb_tabText">#808591</item>
+        <item name="cb_tabTextSelected">#D6DDF7</item>
 
         <!-- Card -->
-        <item name="cb_cardBackground">#2C2C2C</item>
-        <item name="cb_cardStroke">#11000000</item>
+        <item name="cb_cardBackground">#26272B</item>
+        <item name="cb_cardStroke">#1AD6DDF7</item>
 
         <!-- Ripple -->
         <item name="cb_rippleColor">@color/colorAccent</item>
         <item name="cb_rippleAccent">@color/colorAccent</item>
 
         <!-- Attributes -->
-        <item name="cb_mainBackground">#222222</item>
-        <item name="cb_primaryText">#FFFFFF</item>
-        <item name="cb_secondaryText">#ABABAB</item>
+        <item name="cb_mainBackground">#17181B</item>
+        <item name="cb_primaryText">#ECEDF4</item>
+        <item name="cb_secondaryText">#9EA3B0</item>
 
-        <item name="cb_dividerList">#2C2C2C</item>
+        <item name="cb_dividerList">#26272B</item>
 
         <!-- Wallpaper Preview -->
         <item name="cb_wallpaperStatusBar">#66000000</item>

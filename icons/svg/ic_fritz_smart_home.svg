@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <text x="96" y="68" font-family="sans-serif" font-weight="bold" font-size="26" fill="#D6DDF7" text-anchor="middle">FRITZ!</text>
+    <path d="M64 116 L96 86 L128 116 L128 142 L64 142 Z" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linejoin="round"/>
+    <g fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round">
+        <path d="M87 118 A13 13 0 1 0 105 118"/>
+        <path d="M96 108 L96 122"/>
+    </g>
+</svg>

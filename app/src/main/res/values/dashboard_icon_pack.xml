@@ -2,10 +2,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
     <!-- YOUR ICON PACK NAME -->
-    <string name="app_name">Nobody Dark Icon Pack</string>
+    <string name="app_name">nobodyPerfecZ Dark Icon Pack</string>
 
-    <string name="theme_title">Nobody Dark Icon Pack</string>
-    <string name="theme_name">Nobody Dark Icon Pack</string>
+    <string name="theme_title">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="theme_name">nobodyPerfecZ Dark Icon Pack</string>
 
     <string name="theme_author">nobodyPerfecZ</string>
     <string name="developer_name">nobodyPerfecZ</string>

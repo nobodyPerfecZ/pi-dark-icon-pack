@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <path d="M 64 50 L 80 50 L 80 142 L 64 142 Z" fill="#D6DDF7"/>
+    <g transform="translate(95.5, 95.5) scale(1.0879) translate(-95.5, -95.5)"><path d="M 64 50 L 80 50 L 80 142 L 64 142 Z" fill="#D6DDF7"/>
     <path d="M 112 50 L 128 50 L 128 142 L 112 142 Z" fill="#D6DDF7"/>
-    <path d="M 64 50 L 128 142 L 112 142 L 64 50 Z" fill="#D6DDF7" opacity="0.8"/>
+    <path d="M 64 50 L 80 50 L 128 142 L 112 142 Z" fill="#D6DDF7" opacity="0.8"/></g>
 </svg>
