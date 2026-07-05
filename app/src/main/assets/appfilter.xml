@@ -106,9 +106,11 @@
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.activities.CallLogActivity}" drawable="ic_phone" />
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy}" drawable="ic_phone" />
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}" drawable="ic_phone" />
     <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts" />
     <item component="ComponentInfo{com.google.android.contacts/com.google.android.youtube.app.honeycomb.Shell}" drawable="ic_contacts" />
     <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="ic_clock" />
     <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="ic_google_translate" />
     <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity}" drawable="ic_google_translate" />
     <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity}" drawable="ic_google_wallet" />
@@ -149,6 +151,7 @@
     <item component="ComponentInfo{de.fitx.mobile/de.fitx.mobile.ui.MainActivity}" drawable="ic_fitx" />
     <item component="ComponentInfo{com.gwh.home.saas/com.gwh.home.saas.MainActivity}" drawable="ic_gwh_home" />
     <item component="ComponentInfo{com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity}" drawable="ic_gwh_home" />
+    <item component="ComponentInfo{com.gwh.home.saas/com.tns.NativeScriptActivity}" drawable="ic_gwh_home" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.MainActivity}" drawable="ic_aok" />
@@ -248,6 +251,7 @@
     <item component="ComponentInfo{com.duolingo/com.duolingo.MainActivity}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.leetcode.android/com.leetcode.android.MainActivity}" drawable="ic_leetcode" />
     <item component="ComponentInfo{com.leetcode.android/com.lc.leetcode.MainActivity}" drawable="ic_leetcode" />
+    <item component="ComponentInfo{com.leetcode.android/com.leetcode.android.main.MainActivity}" drawable="ic_leetcode" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.onboarding.SplashScreenActivity}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.activity.ActivityLauncher}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.onboarding.LauncherActivity}" drawable="ic_programming_hub" />
@@ -729,6 +733,7 @@
     <item component="ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.Camera}" drawable="ic_samsung_camera" />
     <item component="ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.DocumentScanner}" drawable="ic_samsung_camera" />
     <item component="ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator}" drawable="ic_samsung_calculator" />
+    <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="ic_samsung_calculator" />
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_system" />
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.BaiJiaXingActivity}" drawable="ic_contacts_system" />
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.BbDialtactsMainFrameActivity}" drawable="ic_contacts_system" />
@@ -824,6 +829,7 @@
     <item component="ComponentInfo{com.android.contacts/com.sec.android.app.contacts.PhoneBookTopMenuActivity}" drawable="ic_contacts_system" />
     <item component="ComponentInfo{com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity}" drawable="ic_contacts_system" />
     <item component="ComponentInfo{com.android.contacts/com.sec.android.app.contacts.contacts_blueEntryActivity}" drawable="ic_contacts_system" />
+    <item component="ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity}" drawable="ic_contacts_system" />
     <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity}" drawable="ic_aliexpress" />
     <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity}" drawable="ic_aliexpress" />
     <item component="ComponentInfo{com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.MainActivity}" drawable="ic_aliexpress" />
@@ -837,6 +843,7 @@
     <item component="ComponentInfo{com.corporatebenefits.app/com.corporatebenefits.app.MainActivity}" drawable="ic_benefits" />
     <item component="ComponentInfo{de.bzst.app/de.bzst.app.MainActivity}" drawable="ic_bzst_iban" />
     <item component="ComponentInfo{de.bzst.app/de.bzst.iban.MainActivity}" drawable="ic_bzst_iban" />
+    <item component="ComponentInfo{de.bzst.app/com.damapp.MainActivity}" drawable="ic_bzst_iban" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.LauncherActivity}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityDefault}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityEaster}" drawable="ic_bahnbonus" />
@@ -864,6 +871,7 @@
     <item component="ComponentInfo{com.google.android.gms/com.google.android.gms.org.microg.nlp.ui.SettingsLauncherActivity}" drawable="ic_microg" />
     <item component="ComponentInfo{com.google.android.gms/org.microg.gms.ui.SettingsActivityLauncher}" drawable="ic_microg" />
     <item component="ComponentInfo{com.google.android.gms/org.microg.nlp.ui.SettingsLauncherActivity}" drawable="ic_microg" />
+    <item component="ComponentInfo{app.revanced.android.gms/org.microg.gms.ui.SettingsActivity}" drawable="ic_microg" />
     <item component="ComponentInfo{de.elster.elsterapp.release/de.elster.elsterapp.MainActivity}" drawable="ic_meinelster" />
     <item component="ComponentInfo{de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity}" drawable="ic_meinelster" />
     <item component="ComponentInfo{de.telekom.android.customercenter/com.telekom.oneapp.launcher.components.launcher.LauncherActivity}" drawable="ic_meinmagenta" />
@@ -876,11 +884,13 @@
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
     <item component="ComponentInfo{de.gvh.app/de.gvh.app.MainActivity}" drawable="ic_uestra" />
     <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.Main}" drawable="ic_uestra" />
     <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.MainActivity}" drawable="ic_uestra" />
     <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.StartActivity}" drawable="ic_uestra" />
     <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity}" drawable="ic_uestra" />
+    <item component="ComponentInfo{de.hafas.android.gvh/de.hafas.main.HafasApp}" drawable="ic_uestra" />
 
     <!-- Productivity -->
     <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_outlook" />
@@ -914,6 +924,7 @@
     <item component="ComponentInfo{com.ebay.mobile/com.ebay.mobile.home.impl.main.MainActivity}" drawable="ic_ebay" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity}" drawable="ic_expert" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity}" drawable="ic_expert" />
+    <item component="ComponentInfo{de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity}" drawable="ic_expert" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity}" drawable="ic_kaufland" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_}" drawable="ic_kaufland" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity}" drawable="ic_kaufland" />
@@ -999,7 +1010,9 @@
     <item component="ComponentInfo{com.siber.roboform/com.siber.roboform.StarterActivity}" drawable="ic_roboform" />
     <item component="ComponentInfo{de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity}" drawable="ic_fritz_smart_home" />
     <item component="ComponentInfo{tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity}" drawable="ic_spritpreise" />
+    <item component="ComponentInfo{com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity}" drawable="ic_spritpreise" />
     <item component="ComponentInfo{de.sim.servicewelt/de.sim.servicewelt.MainActivity}" drawable="ic_sim_de" />
+    <item component="ComponentInfo{de.sim.servicewelt/de.serviceworld.ui.MainActivity}" drawable="ic_sim_de" />
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11}" drawable="ic_blitzer_de_pro" />
@@ -1024,6 +1037,7 @@
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity}" drawable="ic_samsung_creative_studio" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity}" drawable="ic_samsung_creative_studio" />
+    <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity}" drawable="ic_samsung_creative_studio" />
     <item component="ComponentInfo{com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity}" drawable="ic_samsung_smart_tutor" />
 
     <!-- Launchers -->
@@ -1041,5 +1055,6 @@
     <item component="ComponentInfo{com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity}" drawable="ic_nova_launcher_prime" />
     <item component="ComponentInfo{com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity}" drawable="ic_nova_launcher_prime" />
     <item component="ComponentInfo{com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity}" drawable="ic_nova_launcher_prime" />
+    <item component="ComponentInfo{com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity}" drawable="ic_nobodyperfecz" />
 
 </resources>

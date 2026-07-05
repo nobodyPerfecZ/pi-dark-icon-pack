@@ -103,9 +103,11 @@
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.activities.CallLogActivity" image="ic_phone" />
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy" image="ic_phone" />
     <AppIcon name="com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity" image="ic_phone" />
+    <AppIcon name="com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
     <AppIcon name="com.google.android.contacts/com.google.android.youtube.app.honeycomb.Shell" image="ic_contacts" />
     <AppIcon name="com.google.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
+    <AppIcon name="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage" image="ic_clock" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity" image="ic_google_wallet" />
@@ -146,6 +148,7 @@
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.ui.MainActivity" image="ic_fitx" />
     <AppIcon name="com.gwh.home.saas/com.gwh.home.saas.MainActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_gwh_home" />
+    <AppIcon name="com.gwh.home.saas/com.tns.NativeScriptActivity" image="ic_gwh_home" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity" image="ic_mi_fitness" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity" image="ic_mi_fitness" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
@@ -245,6 +248,7 @@
     <AppIcon name="com.duolingo/com.duolingo.MainActivity" image="ic_duolingo" />
     <AppIcon name="com.leetcode.android/com.leetcode.android.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.leetcode.android/com.lc.leetcode.MainActivity" image="ic_leetcode" />
+    <AppIcon name="com.leetcode.android/com.leetcode.android.main.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.SplashScreenActivity" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.activity.ActivityLauncher" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.LauncherActivity" image="ic_programming_hub" />
@@ -726,6 +730,7 @@
     <AppIcon name="com.sec.android.app.camera/com.sec.android.app.camera.Camera" image="ic_samsung_camera" />
     <AppIcon name="com.sec.android.app.camera/com.sec.android.app.camera.DocumentScanner" image="ic_samsung_camera" />
     <AppIcon name="com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator" image="ic_samsung_calculator" />
+    <AppIcon name="com.google.android.calculator/com.android.calculator2.Calculator" image="ic_samsung_calculator" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts_system" />
     <AppIcon name="com.android.contacts/com.android.contacts.BaiJiaXingActivity" image="ic_contacts_system" />
     <AppIcon name="com.android.contacts/com.android.contacts.BbDialtactsMainFrameActivity" image="ic_contacts_system" />
@@ -821,6 +826,7 @@
     <AppIcon name="com.android.contacts/com.sec.android.app.contacts.PhoneBookTopMenuActivity" image="ic_contacts_system" />
     <AppIcon name="com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity" image="ic_contacts_system" />
     <AppIcon name="com.android.contacts/com.sec.android.app.contacts.contacts_blueEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity" image="ic_contacts_system" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.MainActivity" image="ic_aliexpress" />
@@ -834,6 +840,7 @@
     <AppIcon name="com.corporatebenefits.app/com.corporatebenefits.app.MainActivity" image="ic_benefits" />
     <AppIcon name="de.bzst.app/de.bzst.app.MainActivity" image="ic_bzst_iban" />
     <AppIcon name="de.bzst.app/de.bzst.iban.MainActivity" image="ic_bzst_iban" />
+    <AppIcon name="de.bzst.app/com.damapp.MainActivity" image="ic_bzst_iban" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.LauncherActivity" image="ic_bahnbonus" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityDefault" image="ic_bahnbonus" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityEaster" image="ic_bahnbonus" />
@@ -861,6 +868,7 @@
     <AppIcon name="com.google.android.gms/com.google.android.gms.org.microg.nlp.ui.SettingsLauncherActivity" image="ic_microg" />
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivityLauncher" image="ic_microg" />
     <AppIcon name="com.google.android.gms/org.microg.nlp.ui.SettingsLauncherActivity" image="ic_microg" />
+    <AppIcon name="app.revanced.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.telekom.android.customercenter/com.telekom.oneapp.launcher.components.launcher.LauncherActivity" image="ic_meinmagenta" />
@@ -873,11 +881,13 @@
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
     <AppIcon name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity" image="ic_recorder" />
+    <AppIcon name="com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder" image="ic_recorder" />
     <AppIcon name="de.gvh.app/de.gvh.app.MainActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.Main" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.MainActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.StartActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.main.HafasApp" image="ic_uestra" />
 
     <!-- Productivity -->
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
@@ -911,6 +921,7 @@
     <AppIcon name="com.ebay.mobile/com.ebay.mobile.home.impl.main.MainActivity" image="ic_ebay" />
     <AppIcon name="de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_expert" />
     <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity" image="ic_expert" />
+    <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity" image="ic_expert" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity" image="ic_kaufland" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_" image="ic_kaufland" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity" image="ic_kaufland" />
@@ -996,7 +1007,9 @@
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
+    <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
+    <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11" image="ic_blitzer_de_pro" />
@@ -1021,6 +1034,7 @@
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
+    <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
 
     <!-- Launchers -->
@@ -1038,5 +1052,6 @@
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity" image="ic_nova_launcher_prime" />
     <AppIcon name="com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity" image="ic_nova_launcher_prime" />
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity" image="ic_nova_launcher_prime" />
+    <AppIcon name="com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity" image="ic_nobodyperfecz" />
 
 </Theme>

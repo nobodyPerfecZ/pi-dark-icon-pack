@@ -177,6 +177,7 @@
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
     <item drawable="ic_nova_launcher_prime" />
+    <item drawable="ic_nobodyperfecz" />
 
     <category title="Ordner" />
     <item drawable="ic_folder_bildung" />
