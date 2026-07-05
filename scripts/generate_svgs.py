@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+import sys
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
@@ -1161,14 +1162,74 @@ icons = {
         <path d="M11.51 0C8.338 0 5.034.537 2.694 2.694.5 5.174 0 8.464 0 11.525v.942c0 3.165.537 6.499 2.694 8.84C5.188 23.513 8.494 24 11.569 24h.854c3.18 0 6.528-.53 8.883-2.694C23.514 18.811 24 15.5 24 12.423v-.853c0-3.18-.53-6.528-2.694-8.876C18.826.494 15.544 0 12.482 0zM12 3.505c1.244 0 2.256.99 2.256 2.206 0 1.065-.685 1.976-1.715 2.181v1.59c1.48.214 2.528 1.43 2.528 2.934 0 1.654-1.377 3-3.07 3-1.692 0-3.068-1.346-3.068-3 0-.17.017-.335.045-.497l-1.536-.488a2.258 2.258 0 01-1.962 1.12c-.237 0-.471-.037-.698-.11-1.183-.375-1.833-1.622-1.449-2.78a2.246 2.246 0 012.146-1.524c.237 0 .471.036.698.108a2.23 2.23 0 011.313 1.098c.204.391.282.823.232 1.249l1.535.488c.44-.86 1.378-1.453 2.384-1.599V7.892c-1.029-.205-1.896-1.116-1.896-2.181 0-1.217 1.012-2.206 2.257-2.206zm0 .882c-.747 0-1.354.594-1.354 1.324 0 .73.607 1.324 1.354 1.324.746 0 1.354-.594 1.354-1.324 0-.73-.608-1.324-1.354-1.324zm6.522 3.75c.98 0 1.843.613 2.146 1.525.186.56.138 1.158-.135 1.683-.274.526-.74.915-1.314 1.096-.227.073-.461.11-.698.11a2.258 2.258 0 01-1.962-1.12l-.634.201-.278-.838.632-.202a2.21 2.21 0 011.546-2.347c.226-.072.46-.108.697-.108zM5.476 9.02c-.588 0-1.105.368-1.287.915-.23.694.159 1.442.869 1.668.136.043.277.065.419.065.588 0 1.105-.368 1.287-.915a1.29 1.29 0 00-.081-1.01 1.338 1.338 0 00-.788-.658 1.377 1.377 0 00-.42-.065zm13.045 0c-.142 0-.282.021-.419.065a1.32 1.32 0 00-.869 1.668c.182.547.7.915 1.287.915.142 0 .283-.022.42-.065.344-.11.623-.343.787-.659.165-.315.193-.673.082-1.009a1.348 1.348 0 00-1.288-.915zM12 10.474c-1.095 0-1.986.871-1.986 1.942 0 1.07.89 1.941 1.986 1.941 1.094 0 1.985-.87 1.985-1.94 0-1.072-.89-1.943-1.985-1.943zm-2.706 4.831l.73.519-.39.526c.709.757.801 1.925.16 2.787-.423.57-1.106.91-1.827.91-.478 0-.937-.147-1.325-.422a2.177 2.177 0 01-.499-3.082 2.28 2.28 0 012.76-.71zm5.41 0l.392.528a2.285 2.285 0 012.76.71 2.178 2.178 0 01-.499 3.082 2.275 2.275 0 01-1.325.421 2.28 2.28 0 01-1.827-.91 2.172 2.172 0 01.16-2.785l-.39-.527zm-6.734 1.21c-.433 0-.843.205-1.097.547-.44.59-.304 1.42.3 1.849a1.37 1.37 0 001.891-.293c.44-.59.305-1.42-.3-1.85a1.364 1.364 0 00-.794-.252zm8.059 0c-.287 0-.561.088-.795.254a1.307 1.307 0 00-.299 1.849 1.371 1.371 0 001.891.293 1.307 1.307 0 00.3-1.85 1.37 1.37 0 00-1.097-.545Z"/>
     </g></g>""",
 
+    # Files by Google (official monochrome mark from the app's adaptive icon)
+    "ic_google_files": """<g transform="translate(96, 96) scale(3.2) translate(-45, -45)" fill="#D6DDF7" fill-rule="evenodd">
+    <path d="M57,36V54H33V49.245L46.245,36H57ZM57,33H45L30,48V54C30,55.65 31.35,57 33,57H57C58.65,57 60,55.65 60,54V36C60,34.35 58.65,33 57,33Z"/>
+    <path d="M43.5,39V46.5H33V39H43.5ZM46.5,36H33C31.35,36 30,37.35 30,39V49.5H43.5C45.15,49.5 46.5,48.15 46.5,46.5V36Z"/>
+    </g>""",
+
+    # Samsung Eigene Dateien / My Files (folder with flap seam, like the official mark)
+    "ic_samsung_my_files": """<path d="M 54 60 L 88 60 L 98 72 L 138 72 C 142.4 72 146 75.6 146 80 L 146 128 C 146 132.4 142.4 136 138 136 L 54 136 C 49.6 136 46 132.4 46 128 L 46 68 C 46 63.6 49.6 60 54 60 Z" fill="#D6DDF7"/>
+    <rect x="46" y="76" width="100" height="5" fill="#313133"/>""",
+
+    # Samsung Galerie (six-petal flower with center dot, like the official mark)
+    "ic_samsung_gallery": """<g fill="#D6DDF7">
+    <ellipse cx="96" cy="64" rx="11.5" ry="20"/>
+    <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(60 96 96)"/>
+    <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(120 96 96)"/>
+    <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(180 96 96)"/>
+    <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(240 96 96)"/>
+    <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(300 96 96)"/>
+    <circle cx="96" cy="96" r="7.5"/>
+    </g>""",
+
+    # Samsung Find (location pin on base, like the official mark)
+    "ic_samsung_find": """<path d="M 96 42 C 77 42 62 57 62 76 C 62 99 96 130 96 130 C 96 130 130 99 130 76 C 130 57 115 42 96 42 Z" fill="#D6DDF7"/>
+    <circle cx="96" cy="76" r="13" fill="#313133"/>
+    <rect x="78" y="140" width="36" height="9" rx="4.5" fill="#D6DDF7"/>""",
+
+    # Samsung Reminder (check in filled circle, like the official mark)
+    "ic_samsung_reminder": """<circle cx="96" cy="96" r="44" fill="#D6DDF7"/>
+    <path d="M 77 97 L 90 110 L 116 84" stroke="#313133" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>""",
+
+    # Samsung Smart Switch (S-shaped double arrow, like the official mark)
+    "ic_smart_switch": """<path d="M 117 75 A 21 21 0 1 0 96 96 A 21 21 0 1 1 75 117" stroke="#D6DDF7" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M 108 73 L 126 73 L 117 91 Z" fill="#D6DDF7"/>
+    <path d="M 66 119 L 84 119 L 75 101 Z" fill="#D6DDF7"/>""",
+
+    # Galaxy Store (official monochrome bag mark from the app's adaptive icon)
+    "ic_galaxy_store": """<g transform="translate(96, 96) scale(2.15) translate(-54, -53)" fill="#D6DDF7">
+    <path d="M53.95,31C60.55,31 65.91,36.33 65.91,42.9L61.77,42.9C61.77,38.6 58.27,35.12 53.95,35.12C49.62,35.12 46.12,38.6 46.12,42.9L41.98,42.9C41.98,36.33 47.34,31 53.95,31Z"/>
+    <path d="M74.5,68.98C74.5,72.3 71.8,75 68.48,75L39.52,75C36.2,75 33.5,72.3 33.5,68.98L74.5,68.98Z"/>
+    <path fill-rule="evenodd" d="M35.41,40.8L72.59,40.8C73.65,40.8 74.5,41.66 74.5,42.71L74.5,68.98L74.5,68.98L33.5,68.98L33.5,42.71C33.5,41.66 34.35,40.8 35.41,40.8ZM44.22,48.22C45.5,48.22 46.55,47.18 46.55,45.9C46.55,44.62 45.5,43.58 44.22,43.58C42.93,43.58 41.89,44.62 41.89,45.9C41.89,47.18 42.93,48.22 44.22,48.22ZM63.78,48.22C65.07,48.22 66.11,47.18 66.11,45.9C66.11,44.62 65.07,43.58 63.78,43.58C62.5,43.58 61.45,44.62 61.45,45.9C61.45,47.18 62.5,48.22 63.78,48.22Z"/>
+    </g>""",
+
+    # Telefon klonen / Phone Clone (two phones with transfer bolt, like the official mark)
+    "ic_phone_clone": """<rect x="58" y="50" width="42" height="70" rx="10" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <rect x="88" y="72" width="42" height="70" rx="10" fill="#D6DDF7" stroke="#313133" stroke-width="6"/>
+    <path d="M 113 84 L 96 109 L 106 109 L 103 130 L 121 104 L 111 104 Z" fill="#313133"/>""",
+
+    # Niagara Launcher (official monochrome waterfall mark from the app's adaptive icon)
+    "ic_niagara_launcher": """<g transform="translate(96, 96) scale(2.1) translate(-52.55, -53.4)" fill="#D6DDF7">
+    <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
+    <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
+    </g>""",
+
 }
 
-# Write each SVG out to directory
-for name, content in icons.items():
+# Write SVGs out to directory.
+# CAUTION: some SVGs (gmail, google_calendar, settings) were hand-edited after
+# generation — run with explicit icon names to avoid clobbering them:
+#   python3 scripts/generate_svgs.py ic_foo ic_bar
+names = sys.argv[1:] or list(icons)
+unknown = [n for n in names if n not in icons]
+if unknown:
+    sys.exit(f"Unknown icon names: {', '.join(unknown)}")
+for name in names:
     filepath = os.path.join(svg_dir, f"{name}.svg")
     with open(filepath, "w") as f:
-        f.write(make_svg(content))
+        f.write(make_svg(icons[name]))
     print(f"Created {name}.svg")
 
-print("All 141 SVG icons successfully generated!")
+print(f"{len(names)} SVG icons successfully generated!")
 

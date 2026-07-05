@@ -4,186 +4,990 @@
 
     <!-- Google -->
     <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.activity.GoogleActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.settingsui.VoiceSearchPreferences" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.EnterOpaActivityFromLauncher" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.settings.deeplink.AliasAssistantSettingsGatewayActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.RobinEntryPointActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.settingsui.SettingsActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AddShortcutActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AliasAddShortcutActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.search.weather.entrypoints.appicon.WeatherAppIconActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleSearch" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainInfoGatewayInternal" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchPreferences" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.handsfree.HandsFreeLauncherActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.search.clientui.SearchServiceClientActivity" image="ic_google" />
+    <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.voicesearch.greco3.languagepack.InstallActivity" image="ic_google" />
     <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity" image="ic_google" />
     <AppIcon name="com.google.android.googlequicksearchbox/com.google.android.apps.gsa.queryentry.QueryEntryActivity" image="ic_google" />
     <AppIcon name="com.android.chrome/com.google.android.apps.chrome.Main" image="ic_chrome" />
+    <AppIcon name="com.android.chrome/com.android.chrome.Main" image="ic_chrome" />
     <AppIcon name="com.google.android.gm/com.google.android.gm.ConversationListActivityGmail" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.AutoSendActivity" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.ComposeActivityGmail" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.ConversationListActivityGoogleMail" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.GmailActivity" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.MailboxSelectionActivity" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.MailboxSelectionActivityGoogleMail" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.MailboxSelectionActivitygoogle_mail" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.Preference.GmailPreferenceActivity" image="ic_gmail" />
+    <AppIcon name="com.google.android.gm/com.google.android.gm.ui.MailActivityGmailSafeMode" image="ic_gmail" />
     <AppIcon name="com.google.android.apps.maps/com.google.android.maps.MapsActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.LatitudeActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.PlacesActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.TrafficHubActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.driveabout.app.DestinationActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.driveabout.app.NavigationActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.driveabout.app.SearchActivity" image="ic_google_maps" />
+    <AppIcon name="com.google.android.apps.maps/com.google.android.maps.driveabout.app.SettingsActivity" image="ic_google_maps" />
     <AppIcon name="com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity" image="ic_youtube" />
+    <AppIcon name="com.google.android.youtube/com.google.android.youtube.HomeActivity" image="ic_youtube" />
+    <AppIcon name="com.google.android.youtube/com.google.android.youtube.HomePage" image="ic_youtube" />
+    <AppIcon name="com.google.android.youtube/com.google.android.youtube.app.froyo.phone.HomeActivity" image="ic_youtube" />
+    <AppIcon name="com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell" image="ic_youtube" />
+    <AppIcon name="com.google.android.youtube/com.google.android.youtube.app.tablet.HomeActivity" image="ic_youtube" />
     <AppIcon name="com.android.vending/com.android.vending.AssetBrowserActivity" image="ic_play_store" />
+    <AppIcon name="com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity" image="ic_play_store" />
+    <AppIcon name="com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity" image="ic_play_store" />
+    <AppIcon name="com.android.vending/org.microg.vending.ui.MainActivity" image="ic_play_store" />
     <AppIcon name="com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity" image="ic_google_photos" />
     <AppIcon name="com.google.android.apps.docs/com.google.android.apps.docs.drive.startup.StartupActivity" image="ic_google_drive" />
+    <AppIcon name="com.google.android.apps.docs/com.google.android.apps.docs.app.HomeScreenActivity" image="ic_google_drive" />
+    <AppIcon name="com.google.android.apps.docs/com.google.android.apps.docs.app.MainProxyActivity" image="ic_google_drive" />
+    <AppIcon name="com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity" image="ic_google_drive" />
     <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.homescreen.HomescreenActivity" image="ic_google_docs" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.DocumentOpenerActivityProxy" image="ic_google_docs" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity" image="ic_google_docs" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity" image="ic_google_docs" />
+    <AppIcon name="com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.kix.KixEditorActivity" image="ic_google_docs" />
     <AppIcon name="com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity" image="ic_google_fit" />
     <AppIcon name="com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity" image="ic_google_lens" />
     <AppIcon name="com.google.android.apps.tachyon/com.google.android.apps.tachyon.ui.main.MainActivity" image="ic_google_meet" />
+    <AppIcon name="com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity" image="ic_google_meet" />
+    <AppIcon name="com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher" image="ic_google_meet" />
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.homescreen.HomescreenActivity" image="ic_google_sheets" />
+    <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.DocumentOpenerActivityProxy" image="ic_google_sheets" />
+    <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity" image="ic_google_sheets" />
+    <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixDocumentCreatorActivity" image="ic_google_sheets" />
+    <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixEditorActivity" image="ic_google_sheets" />
     <AppIcon name="com.google.android.calendar/com.android.calendar.AllInOneActivity" image="ic_google_calendar" />
+    <AppIcon name="com.google.android.calendar/com.android.calendar.HtcCalendarProvider" image="ic_google_calendar" />
+    <AppIcon name="com.google.android.calendar/com.android.calendar.LaunchActivity" image="ic_google_calendar" />
     <AppIcon name="com.google.android.keep/com.google.android.keep.activities.BrowseActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.AnimatingListDetailsEditActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.Br" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.IntentResolverActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.IntentResolverWithMimeTypeActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.ListDetailsActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.activities.NoteToSelfActivity" image="ic_google_keep" />
+    <AppIcon name="com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity" image="ic_google_keep" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" image="ic_google_messages" />
+    <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.dittosatellite.impl.DittoWebActivity" image="ic_google_messages" />
+    <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.contacts.common.dialog.CallSubjectDialog" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.CallDetailActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.DialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.RecentCallsListActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.activities.CallLogActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.app.CallDetailActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.app.DialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.android.dialer.main.impl.MainActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.apps.dialer.calllog.GoogleCallDetailActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.apps.dialer.extensions.GoogleDialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.dialer.DialtactsActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.dialer.RecentCallsListActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.dialer.activities.CallLogActivity" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy" image="ic_phone" />
+    <AppIcon name="com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity" image="ic_phone" />
+    <AppIcon name="com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity" image="ic_phone" />
     <AppIcon name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts" />
+    <AppIcon name="com.google.android.contacts/com.google.android.youtube.app.honeycomb.Shell" image="ic_contacts" />
     <AppIcon name="com.google.android.deskclock/com.android.deskclock.DeskClock" image="ic_clock" />
+    <AppIcon name="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage" image="ic_clock" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity" image="ic_google_translate" />
+    <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.growth.migration.OldLauncherActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" image="ic_google_files" />
 
     <!-- Lifestyle -->
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.activities.MainActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.activities.SplashActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.feat.chinahomescreen.activity.ChinaLauncherActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity" image="ic_airbnb" />
+    <AppIcon name="com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity" image="ic_airbnb" />
     <AppIcon name="com.booking/com.booking.startup.HomeActivity" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.CityListActivity-Launcher" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.activity.SplashActivity" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.activity.StartActivity" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.activity.StartActivity-default-name" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.startup.HomeActivityDefaultIcon" image="ic_booking" />
+    <AppIcon name="com.booking/com.booking.startup.HomeActivityMonochromeIcon" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.MainActivity" image="ic_booking" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity" image="ic_chefkoch" />
+    <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_" image="ic_chefkoch" />
+    <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity" image="ic_chefkoch" />
+    <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.screen.splash.SplashActivity" image="ic_chefkoch" />
+    <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.splash.SplashActivity" image="ic_chefkoch" />
     <AppIcon name="fr.doctolib.www/fr.doctolib.www.MainActivity" image="ic_doctolib" />
     <AppIcon name="fr.doctolib.www/fr.doctolib.main.MainActivity" image="ic_doctolib" />
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.MainActivity" image="ic_fitx" />
+    <AppIcon name="de.fitx.mobile/io.noexcuse.android.MainActivity" image="ic_fitx" />
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.ui.MainActivity" image="ic_fitx" />
     <AppIcon name="com.gwh.home.saas/com.gwh.home.saas.MainActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_gwh_home" />
+    <AppIcon name="com.gwh.home.saas/com.tns.NativeScriptActivity" image="ic_gwh_home" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity" image="ic_mi_fitness" />
+    <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity" image="ic_mi_fitness" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
+    <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.onboardingflow.OnboardingFlowActivity" image="ic_aok" />
+    <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.splash.SplashActivity" image="ic_aok" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.MainActivity" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.jet.singleactivity.ui.MainActivity" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.justeat.splash.ui.SplashActivity" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.takeaway.android.Startup" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.takeaway.android.activity.Splash" image="ic_lieferando" />
+    <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
+    <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
+    <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity" image="ic_samsung_health" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
+    <AppIcon name="com.ichi2.anki/com.ichi2.anki.DeckPicker" image="ic_ankidroid" />
+    <AppIcon name="com.ichi2.anki/com.ichi2.anki.StudyOptions" image="ic_ankidroid" />
     <AppIcon name="org.brilliant.android/org.brilliant.android.ui.common.MainActivity" image="ic_brilliant" />
+    <AppIcon name="org.brilliant.android/org.brilliant.android.ui.common.BrActivity" image="ic_brilliant" />
     <AppIcon name="com.duolingo/com.duolingo.app.LoginActivity" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.BackgroundedLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.BackgroundedLauncherBrokenHeart" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.ExtendedLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.FixedRetentionChallengeLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.LaunchActivity" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver1Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver2Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver3Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver4Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver5Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver6Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver7Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver8Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver9Launcher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher1" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher3" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher4" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher5" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2IceCube" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3IceCube" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Hourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Hourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherHourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSocietyLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedCryLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedCryLauncherBrokenHeart" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedSickLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedStuffLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.MainActivity" image="ic_duolingo" />
     <AppIcon name="com.leetcode.android/com.leetcode.android.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.leetcode.android/com.lc.leetcode.MainActivity" image="ic_leetcode" />
+    <AppIcon name="com.leetcode.android/com.leetcode.android.main.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.SplashScreenActivity" image="ic_programming_hub" />
+    <AppIcon name="com.freeit.java/com.freeit.java.activity.ActivityLauncher" image="ic_programming_hub" />
+    <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.LauncherActivity" image="ic_programming_hub" />
+    <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity" image="ic_programming_hub" />
+    <AppIcon name="com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity" image="ic_programming_hub" />
+    <AppIcon name="com.freeit.java/com.freeit.java.onboarding.ActivityStart" image="ic_programming_hub" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
     <AppIcon name="com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity" image="ic_gemini" />
     <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.MainActivity" image="ic_openai" />
+    <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity" image="ic_openai" />
     <AppIcon name="ai.mistral.chat/ai.mistral.chat.MainActivity" image="ic_mistral" />
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity" image="ic_notebooklm" />
+    <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev" image="ic_notebooklm" />
     <AppIcon name="ai.x.grok/ai.x.grok.MainActivity" image="ic_grok" />
+    <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.InternalLauncher" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity.felipe" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity1" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity13" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity14" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity2" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.activity.MainTabActivity3" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.android.iconone" image="ic_instagram" />
+    <AppIcon name="com.instagram.android/com.instagram.mainactivity.LauncherActivity" image="ic_instagram" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity" image="ic_facebook" />
     <AppIcon name="com.twitter.android/com.twitter.app.main.MainActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.LoginActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.MainActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.StartActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.android.stub.MainActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.applib.StartActivity" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon25" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20" image="ic_x" />
+    <AppIcon name="com.twitter.android/com.x.android.main.MainActivity" image="ic_x" />
     <AppIcon name="com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity" image="ic_tiktok" />
+    <AppIcon name="com.zhiliaoapp.musically/com.ss.android.ugc.trill.splash.I18nSplashActivity" image="ic_tiktok" />
+    <AppIcon name="com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity" image="ic_tiktok" />
+    <AppIcon name="com.zhiliaoapp.musically/com.zhiliaoapp.musically.activity.SplashActivity" image="ic_tiktok" />
     <AppIcon name="com.snapchat.android/com.snap.mushroom.MainActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snap.mushroom.MushroomMainActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.AiWaveAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.AntiqueVintageAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.BlackMarbleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.BlueDoodleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.BluePrintAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.BlueSpectreAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.CherryBlossomAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.ChromeAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.ChromeDripAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.ClassicGhostAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.ColorRibbonsAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.CoquetteAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.CozyGradientAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.CrackedMirrorAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.CybersigilismAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.DeniseAbAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.DiwaliGoldFrameAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.DiwaliTypeAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.EasterBunnyAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.EdgyTextAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.FairyAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Gold2Alias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.GoldBAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.GoldenAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.HomeActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Icon22Alias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.IridescentMarbleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.JokerAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.LandingPageActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.LatteArtAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.LauncherActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.LavaAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.MappaBurlAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.MushroomAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.NeonAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.NeonGhostAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.NorthlightAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.NyeConfettiAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.NyeSnowAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PicklesGhostAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PixelAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Plus2Alias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Plus3Alias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PlusBlackAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PlusGoldAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PlushAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PrideAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.PurpleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.RainbowBacklightAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.RetroCartoonAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.RosegoldBlackAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.RubberhoseAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SharpieDoodleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.ShinyBalloonAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SilkAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SilverOnLeatherAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SnapBalloonAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SnapBlueAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SnapClonesAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SnapTrippyAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SnappyDoodleAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SparkleShimmerAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.SprayPaintAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.TealAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.TextMeltAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Us2Alias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.VDayChromeAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.VampIridescentAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.VaporwaveAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.VhsAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.WireframeAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.XrayGhostAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.Y2kSnapAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.YellowIridescentAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.YellowPinkAlias" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.deeplink.DeepLinkActivity" image="ic_snapchat" />
+    <AppIcon name="com.snapchat.android/com.snapchat.android.thanksgivingleafAlias" image="ic_snapchat" />
     <AppIcon name="com.reddit.frontpage/launcher.default" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/com.reddit.frontpage.StartActivity" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.alien_blue" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.amazedoge" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.astronaut" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.brrr" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.chibi" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.classic" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.doge" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.mechasnoo" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.neon" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.pixels" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.planet" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.pullover" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.redditgifts" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.retro" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.stocks" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.tothemoon" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.vaporwave" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.vitruvian" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.wallstreet" image="ic_reddit" />
+    <AppIcon name="com.reddit.frontpage/launcher.worldcup2026" image="ic_reddit" />
     <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.MainActivity" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.AATestDefaultActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.BirthdayActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.CarnivalFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.DiwaliActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.EarthFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.FallFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.IndianIndependenceActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.IntlWomensDayActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaborDayActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.LunarNewYearActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.NYEFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.PreInstallLaunchActivity" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.PremiumV2ActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.SpringActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.SummerSolsticeFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.WinterFestivalActivityAlias" image="ic_linkedin" />
+    <AppIcon name="com.linkedin.android/com.linkedin.android.authenticator.YIRActivityAlias" image="ic_linkedin" />
     <AppIcon name="com.discord/com.discord.app.AppActivity$Main" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.MainActivity" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.app.AppActivity" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.app.AppActivityMain" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainActivity" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainAngry" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainBeanie" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainBlurpleTwilight" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainBlush" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainBrandDark" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainBrandInverted" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainCamo" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainCherryBlossom" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainCircuit" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainClydeStein" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainColorWave" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainController" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainDefault" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainDrip" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainGalaxy" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainGaming" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainHoloWaves" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainInRainbows" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainManga" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainMatteDark" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainMatteLight" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainMidnightPrism" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainMushroom" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainPastel" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainPirate" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainSlimy" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainSunset" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainY2K" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.main.MainZombie" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.screens.ScreenAux" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.screens.ScreenAux$Main" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.screens.ScreenLoading" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.screens.ScreenMain" image="ic_discord" />
+    <AppIcon name="com.discord/com.discord.screens.loading.ScreenLoading" image="ic_discord" />
     <AppIcon name="com.pinterest/com.pinterest.activity.PinterestActivity" image="ic_pinterest" />
+    <AppIcon name="com.pinterest/com.pinterest.LauncherActivity" image="ic_pinterest" />
+    <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="ic_pinterest" />
+    <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
+    <AppIcon name="com.whatsapp/com.whatsapp.HomeActivity" image="ic_whatsapp" />
+    <AppIcon name="com.whatsapp/com.whatsapp.Main-Plus" image="ic_whatsapp" />
+    <AppIcon name="com.whatsapp/com.whatsapp.Main-Reborn" image="ic_whatsapp" />
     <AppIcon name="com.whatsapp.w4b/com.whatsapp.Main" image="ic_whatsapp_business" />
     <AppIcon name="com.whatsapp.w4b/com.whatsapp.w4b.Main" image="ic_whatsapp_business" />
     <AppIcon name="org.telegram.messenger/org.telegram.ui.LaunchActivity" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.AquaIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.ClassicIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.CloudIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.ColoredIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.DarkIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.DefaultIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.MaterialIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.MerioIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.MusheenIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoAquaIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoMusheenIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoNeonIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoPremiumIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoPusheenIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoRainbowIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoSpaceIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NekoTurboIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NeonIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.NoxIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.OldSchoolIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.PremiumIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.RainbowIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.SpaceIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.ThemedClassicIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.ThemedXEyeIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.TurboIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.messenger.VintageIcon" image="ic_telegram" />
+    <AppIcon name="org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon" image="ic_telegram" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.ConversationListActivity" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltBubbles" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltChat" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltColor" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltDark" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltDarkVariant" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltNews" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltNotes" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWaves" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="ic_signal" />
+    <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="ic_signal" />
 
     <!-- Media -->
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.spotify.login.loginflowimpl.LoginActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.spotify.music.MainActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.spotify.music.MainActivityAlias" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.spotify.music.ToastActivity" image="ic_spotify" />
+    <AppIcon name="com.spotify.music/com.spotify.music.main.MainScreenActivity" image="ic_spotify" />
     <AppIcon name="com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_youtube_music" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity" image="ic_netflix" />
+    <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity" image="ic_netflix" />
+    <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewTabletActivity" image="ic_netflix" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity" image="ic_twitch" />
+    <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.LandingActivity" image="ic_twitch" />
+    <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity" image="ic_twitch" />
+    <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.TVLandingActivity" image="ic_twitch" />
+    <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.TwitchActivity" image="ic_twitch" />
+    <AppIcon name="tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity" image="ic_twitch" />
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivity" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.activity.Dashboard" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.activity.Launch" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.activity.Main" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityBlackIconAlias" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityChromeIconAlias" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityHotPinkIconAlias" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityLeopardIconAlias" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityOgIconAlias" image="ic_soundcloud" />
+    <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.MainActivity" image="ic_soundcloud" />
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.LauncherActivity" image="ic_soundcloud" />
     <AppIcon name="de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity" image="ic_ard_mediathek" />
+    <AppIcon name="de.swr.avp.ard/de.swr.avp.ard.MainActivity" image="ic_ard_mediathek" />
     <AppIcon name="com.audible.application/com.audible.application.SplashScreen" image="ic_audible" />
+    <AppIcon name="com.audible.application/com.audible.application.MainLauncher" image="ic_audible" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
+    <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity" image="ic_steam" />
+    <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity" image="ic_steam" />
+    <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity" image="ic_steam" />
+    <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity" image="ic_steam" />
     <AppIcon name="com.crunchyroll.crunchyroid/com.ellation.crunchyroll.presentation.startup.StartupActivity" image="ic_crunchyroll" />
+    <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.SplashActivity" image="ic_crunchyroll" />
+    <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activity.SplashActivity" image="ic_crunchyroll" />
+    <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.ui.views.activities.SplashActivity" image="ic_crunchyroll" />
+    <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.neo.android.activity.DelegatingActivity" image="ic_crunchyroll" />
     <AppIcon name="org.wikipedia/org.wikipedia.main.MainActivity" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.DefaultIcon" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.MainActivity" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.PageActivity" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.WikipediaActivity" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.onboarding.InitialOnboardingActivity" image="ic_wikipedia" />
+    <AppIcon name="org.wikipedia/org.wikipedia.page.PageActivity" image="ic_wikipedia" />
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.ui.splash.SplashActivity" image="ic_zdf" />
+    <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity" image="ic_zdf" />
+    <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.PlatformSwitch" image="ic_zdf" />
+    <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity" image="ic_zdf" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity" image="ic_magentatv" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity" image="ic_joyn" />
+    <AppIcon name="de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity" image="ic_joyn" />
+    <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.view.SplashScreenActivity" image="ic_joyn" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.MainActivity" image="ic_hbo_max" />
+    <AppIcon name="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" image="ic_hbo_max" />
+    <AppIcon name="com.wbd.stream/com.wbd.stream.VPLActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.SplashActivity" image="ic_hbo_max" />
     <AppIcon name="com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity" image="ic_disney_plus" />
     <AppIcon name="com.disney.disneyplus/com.disney.disneyplus.MainActivity" image="ic_disney_plus" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
+    <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
+    <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.App" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppCool" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppCuddling" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppFlaming" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientBlueHour" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientGoldenHour" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientMidnight" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientNorthernLights" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientSunrise" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientSunset" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppGradientTwilight" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppMinimal" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppMomo" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppPixelated" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppPride" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppRetro2004" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidBlue" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidDark" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidGreen" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidLight" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidPurple" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidPurpleDark" image="ic_firefox" />
+    <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidRed" image="ic_firefox" />
     <AppIcon name="com.brave.browser/com.google.android.apps.chrome.Main" image="ic_brave" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
+    <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity" image="ic_samsung_internet" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.kc_settings.LauncherActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.kc_settings.common.LauncherActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.ApplicationSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.DisplaySettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.FaceUnlockSettingActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.FakeFingerSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.FireFlyMobile" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.GnSettingsTabActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.GridSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.HWSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.HotspotSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.KeypadActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.KstFaceLockActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.LavaOtaActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.LewaSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MacSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MainActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MainEntry" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MainSettingActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MainSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MainSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MiniromTebEktipiti" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MiuiPasswordGuardActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MiuiSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MlehoySettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.MySettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.OntimSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.OppoSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.OriginSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$AudioProfileSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$EdgeSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$FingerprintOperationActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$GLFingerPrintManagerActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$HotspotActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$HtcAboutPhoneHelpActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$SecuritySettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$SprdManageApplicationsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$SprdManageTasksActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$SprdTetherSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$SuperSnapSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$TetherSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$TetherSettingsActivity2" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$TetherSettingsActivityMPCS" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$TetherWifiSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$WifiApSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$WifiP2pSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$WifiSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings$ZteTmoTetheringActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsEMUI" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsMain" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsMatricStyle" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsTab" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsTabActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SettingsTabStyle" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.Settings_Root" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SimCardManagement" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SugarKeyStart" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.SystemActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TabSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TabbedSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettingsLenovo" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettingsShortCutLauncherSupport" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettingsShortCutMPCS" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.TetherSettingsWifi" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.UsageManager" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.biometrics.fingerprint.FingerprintSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.bluetooth.BluetoothSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.dual.DualManagerAppActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.fakefinger.FakeFingerprintLauncher" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.fingerprint.FingerprintSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.fingerprint.YLFingerprintMainActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.fpmanager.FpSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.framework.activity.HtcSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.jrdTethering.JrdTetherSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.mokee.helper.activities.MoKeeForum" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.mokee.helper.activities.TipsHelp" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.power.PowerManagementActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.powersave.MainActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.simplesettings.SimpleSettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.sudamod.LocationLookup" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.system.SystemUpdateActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.usagemanager.UsageManagerActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.wfd.WifiDisplayEnableActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.wfd.WifiDisplaySettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.android.settings.wifi.hotspot.TetherWifiSettings" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.magcomm.powersave.SurperPowerLauncher" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.meizu.settings.ContainerActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.miui.securitycenter.Main" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.oppo.settings.SettingsActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com.transsion.faq.activity.MainActivity" image="ic_settings" />
+    <AppIcon name="com.android.settings/com_android_settings_applicationsettings" image="ic_settings" />
     <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" image="ic_camera" />
+    <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraActivity" image="ic_camera" />
+    <AppIcon name="com.google.android.GoogleCamera/com.android.camera.CameraAcvtivity" image="ic_camera" />
+    <AppIcon name="com.google.android.GoogleCamera/com.android.camera.SecureCameraActivity" image="ic_camera" />
+    <AppIcon name="com.google.android.GoogleCamera/com.android.camera.VideoCamera" image="ic_camera" />
     <AppIcon name="com.sec.android.app.camera/com.sec.android.app.camera.Camera" image="ic_samsung_camera" />
+    <AppIcon name="com.sec.android.app.camera/com.sec.android.app.camera.DocumentScanner" image="ic_samsung_camera" />
     <AppIcon name="com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator" image="ic_samsung_calculator" />
+    <AppIcon name="com.google.android.calculator/com.android.calculator2.Calculator" image="ic_samsung_calculator" />
     <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.BaiJiaXingActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.BbDialtactsMainFrameActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.CallDialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.CallLog" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.CallLogActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.CallLogLauncherActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.CallLogShortcut" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactHostActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactsListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactsListActivityEx" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactsListActivityLauncher" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ContactsMainFromHomeActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsActivityAlias" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsCallListEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsCallLogActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsCallLogEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsCallsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsContactsEntryActivityForDialpad" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsContactsEntryActivityForRecentCalls" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsDialerEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsPhoneEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsRecentCallEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsRecentCallsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsRecentCallsListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.DialtactsRecentEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.Dialtactscontacts_blueEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.LaunchCallLogActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.MmsConversationActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.PeopleActivityAlias" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.PhoneContactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.PhoneDialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.RecentCallLogLaunchActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.RecentCallsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.RecentCallsLauncherActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.RecentCallsListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.SmartDailerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.SmartDialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.SmartDialerListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.TransparentActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.TwelveKeyDialer" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activites.ContactFrontDoor" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activites.ContactSelectionActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activites.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activites.NonPhoneActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activites.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.CallLogActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.ContactTabBrowserActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.ContactsFrontDoor" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.ContactsToDialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.DialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.FineOSPeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.IphonePeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.LenovoStyleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.PCUDialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivityEx" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.PeopleActivityV2" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.PhoneFrontDoor" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.activities.WtDialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.att.ATTContactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.dialer.DialerPhoneActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.ice.IcePeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.mainlist.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.contacts.tmo.LaunchCommunityActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.dcm.DCMActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.dialer.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.dialer.TwelveKeyDialer" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.dialer.activities.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.dialer.app.DialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.mms.ui.ConversationList" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.android.mms.ui.SearchActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.app.contacts.PhoneBookTopMenuActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.com.android.contacts.activities.TwelveKeyDialersec.android.app.contacts.PhoneBookTopMenuActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.duoqin.contacts.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.freeme.contacts.FreemePeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.gionee.contacts.activities.BaseActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.oneplus.contacts.activities.OPPeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.oppo.contacts.OppoDialtactsActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.prc.activities.ToDialerActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.ContactListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.ContactsEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.DialerEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.GroupMemberListActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.PhoneBookSplitTopMenuActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.PhoneBookTopMenuActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.android.contacts/com.sec.android.app.contacts.contacts_blueEntryActivity" image="ic_contacts_system" />
+    <AppIcon name="com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity" image="ic_contacts_system" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.MainActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.SplashActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.aliexpress.app.FirstActivity" image="ic_aliexpress" />
+    <AppIcon name="com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.apps.poseidon.app.activity.ActivityMainMaterial" image="ic_alibaba" />
     <AppIcon name="de.corporatebenefits.app/de.corporatebenefits.app.MainActivity" image="ic_benefits" />
+    <AppIcon name="de.corporatebenefits.app/de.corporatebenefits.app.SetupActivity" image="ic_benefits" />
+    <AppIcon name="de.corporatebenefits.app/de.corporatebenefits.app.ui.MainActivity" image="ic_benefits" />
     <AppIcon name="com.corporatebenefits.app/com.corporatebenefits.app.MainActivity" image="ic_benefits" />
-    <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
     <AppIcon name="de.bzst.app/de.bzst.app.MainActivity" image="ic_bzst_iban" />
     <AppIcon name="de.bzst.app/de.bzst.iban.MainActivity" image="ic_bzst_iban" />
+    <AppIcon name="de.bzst.app/com.damapp.MainActivity" image="ic_bzst_iban" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.LauncherActivity" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityDefault" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityEaster" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityInitial" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityTwentyYearsBabo" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/de.db.kubi.ui.LauncherActivity" image="ic_bahnbonus" />
     <AppIcon name="de.hafas.android.db/db.vendo.android.vendigator.view.main.MainActivity" image="ic_db_navigator" />
+    <AppIcon name="de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity" image="ic_db_navigator" />
+    <AppIcon name="de.hafas.android.db/de.hafas.j2me.Hafas" image="ic_db_navigator" />
+    <AppIcon name="de.hafas.android.db/de.hafas.main.HafasApp" image="ic_db_navigator" />
     <AppIcon name="de.flixbus.app/de.flixbus.activity.MainActivity" image="ic_flixbus" />
+    <AppIcon name="de.flixbus.app/de.flixbus.app.Main" image="ic_flixbus" />
+    <AppIcon name="de.flixbus.app/de.meinfernbus.Main" image="ic_flixbus" />
     <AppIcon name="com.google.android.inputmethod.latin/com.android.inputmethod.latin.setup.SetupActivity" image="ic_gboard" />
+    <AppIcon name="com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity" image="ic_gboard" />
+    <AppIcon name="com.google.android.inputmethod.latin/com.google.android.libraries.inputmethod.launcher.LauncherActivity" image="ic_gboard" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.MainActivity" image="ic_geraet_finden" />
+    <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity" image="ic_geraet_finden" />
+    <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/com.google.android.gms.app.settings.GoogleSettingsActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/com.google.android.gms.bugreport.BugreportActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/com.google.android.gms.common.settings.GoogleSettingsActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/com.google.android.gms.mdm.RingMyPhoneActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/com.google.android.gms.org.microg.nlp.ui.SettingsLauncherActivity" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivityLauncher" image="ic_microg" />
+    <AppIcon name="com.google.android.gms/org.microg.nlp.ui.SettingsLauncherActivity" image="ic_microg" />
+    <AppIcon name="app.revanced.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity" image="ic_meinelster" />
     <AppIcon name="de.telekom.android.customercenter/com.telekom.oneapp.launcher.components.launcher.LauncherActivity" image="ic_meinmagenta" />
+    <AppIcon name="de.telekom.android.customercenter/de.telekom.android.customercenter.ui.activities.MainActivity" image="ic_meinmagenta" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity" image="ic_elstersecure" />
+    <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity" image="ic_nina" />
+    <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
     <AppIcon name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity" image="ic_recorder" />
+    <AppIcon name="com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder" image="ic_recorder" />
     <AppIcon name="de.gvh.app/de.gvh.app.MainActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.Main" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.MainActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.StartActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity" image="ic_uestra" />
+    <AppIcon name="de.hafas.android.gvh/de.hafas.main.HafasApp" image="ic_uestra" />
+    <AppIcon name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity" image="ic_samsung_my_files" />
+    <AppIcon name="com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity" image="ic_samsung_gallery" />
+    <AppIcon name="com.samsung.android.app.find/com.samsung.android.app.find.MainActivity" image="ic_samsung_find" />
+    <AppIcon name="com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity" image="ic_samsung_reminder" />
+    <AppIcon name="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity" image="ic_smart_switch" />
+    <AppIcon name="com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity" image="ic_galaxy_store" />
 
     <!-- Productivity -->
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
+    <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu" image="ic_outlook" />
+    <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity" image="ic_outlook" />
+    <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.WearActivity" image="ic_outlook" />
+    <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity" image="ic_outlook" />
+    <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity" image="ic_outlook" />
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
+    <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
+    <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity" image="ic_paypal" />
+    <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity" image="ic_paypal" />
+    <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity" image="ic_paypal" />
+    <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity" image="ic_paypal" />
+    <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p" image="ic_paypal" />
+    <AppIcon name="com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity" image="ic_paypal" />
     <AppIcon name="com.myklarnamobile/com.klarna.MainActivity" image="ic_klarna" />
+    <AppIcon name="com.myklarnamobile/com.klarna.LaunchActivity" image="ic_klarna" />
+    <AppIcon name="com.myklarnamobile/com.klarna.SplashActivity" image="ic_klarna" />
+    <AppIcon name="com.myklarnamobile/com.myklarnamobile.MainActivity" image="ic_klarna" />
     <AppIcon name="com.ebay.mobile/com.ebay.mobile.activities.MainActivity" image="ic_ebay" />
+    <AppIcon name="com.ebay.mobile/com.ebay.mobile.activities.eBay" image="ic_ebay" />
+    <AppIcon name="com.ebay.mobile/com.ebay.mobile.activities.eBay$" image="ic_ebay" />
+    <AppIcon name="com.ebay.mobile/com.ebay.mobile.home.impl.main.MainActivity" image="ic_ebay" />
     <AppIcon name="de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_expert" />
     <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity" image="ic_expert" />
+    <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity" image="ic_expert" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity" image="ic_kaufland" />
+    <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_" image="ic_kaufland" />
+    <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity" image="ic_kaufland" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.MainActivity" image="ic_kaufland" />
     <AppIcon name="com.ebay.kleinanzeigen/ebk.ui.splash.SplashActivity" image="ic_kleinanzeigen" />
+    <AppIcon name="com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.SplashScreenActivity" image="ic_kleinanzeigen" />
+    <AppIcon name="com.ebay.kleinanzeigen/com.ebay.kleinanzeigen.ui.main.MainActivity" image="ic_kleinanzeigen" />
+    <AppIcon name="com.ebay.kleinanzeigen/ebk.SplashActivity" image="ic_kleinanzeigen" />
+    <AppIcon name="com.ebay.kleinanzeigen/ebk.home.HomeActivity" image="ic_kleinanzeigen" />
     <AppIcon name="com.ebay.kleinanzeigen/ebk.ui.bottom_nav.BottomNavigationActivity" image="ic_kleinanzeigen" />
     <AppIcon name="fr.vinted/com.vinted.activities.MDActivity" image="ic_vinted" />
+    <AppIcon name="fr.vinted/com.vinted.feature.shell.MDActivity" image="ic_vinted" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity" image="ic_lidl_plus" />
+    <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher" image="ic_lidl_plus" />
     <AppIcon name="com.media.markt/com.media.markt.MainActivity" image="ic_mediamarkt" />
+    <AppIcon name="com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity" image="ic_mediamarkt" />
     <AppIcon name="com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.app.activity.MainActivity" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityDarkIcon" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityEventThemingBlackFridayIcon" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityLightIcon" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivitySilverIcon" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityV2" image="ic_mydealz" />
+    <AppIcon name="com.tippingcanoe.mydealz/com.tippingcanoe.launchpad.Launcher" image="ic_mydealz" />
     <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivity" image="ic_mydealz" />
     <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.MainActivity" image="ic_mein_dm" />
+    <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.NavigationActivity" image="ic_mein_dm" />
+    <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.SplashActivity" image="ic_mein_dm" />
+    <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.StartActivity" image="ic_mein_dm" />
+    <AppIcon name="de.dm.meindm.android/de.dm.meindm.android.welcome.StartActivity" image="ic_mein_dm" />
     <AppIcon name="de.penny.app/de.penny.app.MainActivity" image="ic_penny" />
+    <AppIcon name="de.penny.app/de.penny.app.main.view.MainActivity" image="ic_penny" />
     <AppIcon name="de.penny.app/de.penny.app.ui.MainActivity" image="ic_penny" />
     <AppIcon name="de.rewe.app.mobile/de.rewe.app.app.view.MainActivity" image="ic_rewe" />
+    <AppIcon name="de.rewe.app.mobile/de.rewe.app.view.MainActivity" image="ic_rewe" />
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen" image="ic_rossmann" />
+    <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen" image="ic_rossmann" />
     <AppIcon name="com.action.consumerapp/com.action.consumerapp.MainActivity" image="ic_action" />
+    <AppIcon name="com.action.consumerapp/com.action.consumerapp.SplashActivity" image="ic_action" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity" image="ic_edeka" />
+    <AppIcon name="de.edeka.genuss/de.edeka.app.mobile.MainActivity" image="ic_edeka" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity" image="ic_edeka" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity" image="ic_netto_plus" />
+    <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.FragmentActivity" image="ic_netto_plus" />
     <AppIcon name="com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity" image="ic_temu" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity" image="ic_otto" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.MainActivity" image="ic_bauhaus" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.ui.MainActivity" image="ic_bauhaus" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
+    <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
+    <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
+    <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_fd05d76a69e57bac37b561311ae14d12a659ff4ae5076870418ef6d6c5888fb3" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.spushtan.SPushTan" image="ic_s_pushtan" />
+    <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.SPushTan" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.login.SplashActivity" image="ic_too_good_to_go" />
+    <AppIcon name="com.app.tgtg/com.app.tgtg.activities.ActivitySplash" image="ic_too_good_to_go" />
+    <AppIcon name="com.app.tgtg/com.app.tgtg.activities.SplashActivity" image="ic_too_good_to_go" />
+    <AppIcon name="com.app.tgtg/com.app.tgtg.feature.login.SplashActivity" image="ic_too_good_to_go" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.main.MainActivity" image="ic_too_good_to_go" />
     <AppIcon name="de.bisonapp/de.bisonapp.MainActivity" image="ic_bison" />
     <AppIcon name="de.bisonapp/de.bisonapp.ui.main.MainActivity" image="ic_bison" />
@@ -195,34 +999,68 @@
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
+    <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity" image="ic_google_authenticator" />
     <AppIcon name="com.github.android/com.github.android.activities.MainActivity" image="ic_github" />
+    <AppIcon name="com.github.android/com.github.android.main.MainActivity" image="ic_github" />
     <AppIcon name="com.github.android/com.github.android.activities.SplashScreenActivity" image="ic_github" />
     <AppIcon name="com.ledger.live/com.ledger.live.MainActivity" image="ic_ledger" />
     <AppIcon name="com.wakdev.wdnfc/com.wakdev.nfctools.free.views.MainActivityFree" image="ic_nfc_tools" />
+    <AppIcon name="com.wakdev.wdnfc/com.wakdev.nfctools.free.MainActivityFree" image="ic_nfc_tools" />
     <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.base.main.MainActivity" image="ic_post_dhl" />
+    <AppIcon name="de.dhl.paket/de.dhl.packet.MainActivity" image="ic_post_dhl" />
+    <AppIcon name="de.dhl.paket/de.dhl.packet.MigrationScreenActivity" image="ic_post_dhl" />
+    <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity" image="ic_post_dhl" />
+    <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity" image="ic_post_dhl" />
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
+    <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
+    <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias2" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5" image="ic_blitzer_de_pro" />
+    <AppIcon name="de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity" image="ic_bolt" />
+    <AppIcon name="ee.mtakso.client/ee.mtakso.client.activity.SplashHomeActivity" image="ic_bolt" />
     <AppIcon name="com.ubercab/com.ubercab.presidio.app.core.root.RootActivity" image="ic_uber" />
+    <AppIcon name="com.ubercab/com.ubercab.UBUberActivity" image="ic_uber" />
+    <AppIcon name="com.ubercab/com.ubercab.activities.MapActivity" image="ic_uber" />
     <AppIcon name="com.ubercab/com.ubercab.UberActivity" image="ic_uber" />
     <AppIcon name="net.easypark.android/net.easypark.android.mvp.splash.SplashActivity" image="ic_easypark" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.Launcher" image="ic_amazon_alexa" />
+    <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
+    <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
+    <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.android.launcher2.Launcher" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.ActivitiesShortcutActivity" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.IconThemePrompt" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutCreateActivity" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.RestoreBackupFileHandler" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.preferences.SettingsActivity" image="ic_nova_launcher" />
+    <AppIcon name="com.teslacoilsw.launcher/preferences.SettingsActivity" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity" image="ic_nova_launcher_prime" />
+    <AppIcon name="com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity" image="ic_nova_launcher_prime" />
+    <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity" image="ic_nova_launcher_prime" />
+    <AppIcon name="com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity" image="ic_nobodyperfecz" />
+    <AppIcon name="bitpit.launcher/bitpit.launcher.ui.HomeActivity" image="ic_niagara_launcher" />
 
 </Theme>
