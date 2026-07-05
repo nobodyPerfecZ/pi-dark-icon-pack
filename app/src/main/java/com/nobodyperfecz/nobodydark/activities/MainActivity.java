@@ -1,5 +1,6 @@
 package com.nobodyperfecz.nobodydark.activities;
 
+import android.content.Context;
 import android.os.Bundle;
 import android.widget.TextView;
 
@@ -15,6 +16,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.nobodyperfecz.nobodydark.R;
 import com.nobodyperfecz.nobodydark.fragments.StartFragment;
 import com.nobodyperfecz.nobodydark.licenses.License;
+import com.nobodyperfecz.nobodydark.utils.SystemLanguage;
 
 import candybar.lib.activities.CandyBarMainActivity;
 import candybar.lib.fragments.AboutFragment;
@@ -33,6 +35,7 @@ public class MainActivity extends CandyBarMainActivity {
     private BottomNavigationView mBottomNav;
     private String mCurrentTag = "";
     private boolean mSyncingNav = false;
+    private boolean mResolvingSystemLanguage = false;
 
     @NonNull
     @Override
@@ -43,6 +46,23 @@ public class MainActivity extends CandyBarMainActivity {
                 .setRandomString(License.getRandomString())
                 .setDonationProductsId(License.getDonationProductsId())
                 .setPremiumRequestProducts(License.getPremiumRequestProductsId(), License.getPremiumRequestProductsCount());
+    }
+
+    @Override
+    protected void attachBaseContext(Context newBase) {
+        // "System" language: give the library a real locale for the whole creation
+        // window (attachBaseContext AND the library's onCreate re-apply the stored
+        // locale); the sentinel is restored at the end of onCreate.
+        mResolvingSystemLanguage = SystemLanguage.begin(newBase);
+        super.attachBaseContext(newBase);
+    }
+
+    @Override
+    public void onConfigurationChanged(@NonNull android.content.res.Configuration newConfig) {
+        // The library re-applies the stored locale here as well.
+        boolean began = SystemLanguage.begin(this);
+        super.onConfigurationChanged(newConfig);
+        SystemLanguage.end(this, began);
     }
 
     @Override
@@ -90,6 +110,10 @@ public class MainActivity extends CandyBarMainActivity {
         if (IntentHelper.sAction == IntentHelper.ACTION_DEFAULT) {
             showFragment(TAG_START);
         }
+
+        // Restore the "System" sentinel swapped out in attachBaseContext.
+        SystemLanguage.end(this, mResolvingSystemLanguage);
+        mResolvingSystemLanguage = false;
     }
 
     @Override
