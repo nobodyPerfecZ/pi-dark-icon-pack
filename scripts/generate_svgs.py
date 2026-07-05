@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+import sys
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
@@ -1161,14 +1162,75 @@ icons = {
         <path d="M11.51 0C8.338 0 5.034.537 2.694 2.694.5 5.174 0 8.464 0 11.525v.942c0 3.165.537 6.499 2.694 8.84C5.188 23.513 8.494 24 11.569 24h.854c3.18 0 6.528-.53 8.883-2.694C23.514 18.811 24 15.5 24 12.423v-.853c0-3.18-.53-6.528-2.694-8.876C18.826.494 15.544 0 12.482 0zM12 3.505c1.244 0 2.256.99 2.256 2.206 0 1.065-.685 1.976-1.715 2.181v1.59c1.48.214 2.528 1.43 2.528 2.934 0 1.654-1.377 3-3.07 3-1.692 0-3.068-1.346-3.068-3 0-.17.017-.335.045-.497l-1.536-.488a2.258 2.258 0 01-1.962 1.12c-.237 0-.471-.037-.698-.11-1.183-.375-1.833-1.622-1.449-2.78a2.246 2.246 0 012.146-1.524c.237 0 .471.036.698.108a2.23 2.23 0 011.313 1.098c.204.391.282.823.232 1.249l1.535.488c.44-.86 1.378-1.453 2.384-1.599V7.892c-1.029-.205-1.896-1.116-1.896-2.181 0-1.217 1.012-2.206 2.257-2.206zm0 .882c-.747 0-1.354.594-1.354 1.324 0 .73.607 1.324 1.354 1.324.746 0 1.354-.594 1.354-1.324 0-.73-.608-1.324-1.354-1.324zm6.522 3.75c.98 0 1.843.613 2.146 1.525.186.56.138 1.158-.135 1.683-.274.526-.74.915-1.314 1.096-.227.073-.461.11-.698.11a2.258 2.258 0 01-1.962-1.12l-.634.201-.278-.838.632-.202a2.21 2.21 0 011.546-2.347c.226-.072.46-.108.697-.108zM5.476 9.02c-.588 0-1.105.368-1.287.915-.23.694.159 1.442.869 1.668.136.043.277.065.419.065.588 0 1.105-.368 1.287-.915a1.29 1.29 0 00-.081-1.01 1.338 1.338 0 00-.788-.658 1.377 1.377 0 00-.42-.065zm13.045 0c-.142 0-.282.021-.419.065a1.32 1.32 0 00-.869 1.668c.182.547.7.915 1.287.915.142 0 .283-.022.42-.065.344-.11.623-.343.787-.659.165-.315.193-.673.082-1.009a1.348 1.348 0 00-1.288-.915zM12 10.474c-1.095 0-1.986.871-1.986 1.942 0 1.07.89 1.941 1.986 1.941 1.094 0 1.985-.87 1.985-1.94 0-1.072-.89-1.943-1.985-1.943zm-2.706 4.831l.73.519-.39.526c.709.757.801 1.925.16 2.787-.423.57-1.106.91-1.827.91-.478 0-.937-.147-1.325-.422a2.177 2.177 0 01-.499-3.082 2.28 2.28 0 012.76-.71zm5.41 0l.392.528a2.285 2.285 0 012.76.71 2.178 2.178 0 01-.499 3.082 2.275 2.275 0 01-1.325.421 2.28 2.28 0 01-1.827-.91 2.172 2.172 0 01.16-2.785l-.39-.527zm-6.734 1.21c-.433 0-.843.205-1.097.547-.44.59-.304 1.42.3 1.849a1.37 1.37 0 001.891-.293c.44-.59.305-1.42-.3-1.85a1.364 1.364 0 00-.794-.252zm8.059 0c-.287 0-.561.088-.795.254a1.307 1.307 0 00-.299 1.849 1.371 1.371 0 001.891.293 1.307 1.307 0 00.3-1.85 1.37 1.37 0 00-1.097-.545Z"/>
     </g></g>""",
 
+    # Files by Google (folder with triangle, echoing the official mark)
+    "ic_google_files": """<path d="M 54 62 L 86 62 L 96 74 L 138 74 C 142.4 74 146 77.6 146 82 L 146 126 C 146 130.4 142.4 134 138 134 L 54 134 C 49.6 134 46 130.4 46 126 L 46 70 C 46 65.6 49.6 62 54 62 Z" fill="#D6DDF7"/>
+    <path d="M 96 88 L 114 116 L 78 116 Z" fill="#313133"/>""",
+
+    # Samsung Eigene Dateien / My Files (folder with document stripe)
+    "ic_samsung_my_files": """<path d="M 54 60 L 88 60 L 98 72 L 138 72 C 142.4 72 146 75.6 146 80 L 146 128 C 146 132.4 142.4 136 138 136 L 54 136 C 49.6 136 46 132.4 46 128 L 46 68 C 46 63.6 49.6 60 54 60 Z" fill="#D6DDF7"/>
+    <rect x="62" y="98" width="68" height="10" rx="5" fill="#313133"/>""",
+
+    # Samsung Galerie (pinwheel flower like the official mark)
+    "ic_samsung_gallery": """<g fill="#D6DDF7">
+    <circle cx="122" cy="96" r="17"/>
+    <circle cx="109" cy="118.5" r="17"/>
+    <circle cx="83" cy="118.5" r="17"/>
+    <circle cx="70" cy="96" r="17"/>
+    <circle cx="83" cy="73.5" r="17"/>
+    <circle cx="109" cy="73.5" r="17"/>
+    </g>
+    <circle cx="96" cy="96" r="9" fill="#313133"/>""",
+
+    # Samsung Find (crosshair target)
+    "ic_samsung_find": """<circle cx="96" cy="96" r="34" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <circle cx="96" cy="96" r="10" fill="#D6DDF7"/>
+    <path d="M 96 42 L 96 56 M 96 136 L 96 150 M 42 96 L 56 96 M 136 96 L 150 96" stroke="#D6DDF7" stroke-width="10" stroke-linecap="round"/>""",
+
+    # Samsung Reminder (check in circle)
+    "ic_samsung_reminder": """<circle cx="96" cy="96" r="42" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <path d="M 78 96 L 91 109 L 116 84" stroke="#D6DDF7" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>""",
+
+    # Samsung Smart Switch (circular transfer arrows)
+    "ic_smart_switch": """<g stroke="#D6DDF7" stroke-width="10" fill="none">
+    <path d="M 70.5 121.5 A 36 36 0 0 1 96 60"/>
+    <path d="M 121.5 70.5 A 36 36 0 0 1 96 132"/>
+    </g>
+    <g fill="#D6DDF7">
+    <path d="M 92 50 L 92 70 L 114 60 Z"/>
+    <path d="M 100 122 L 100 142 L 78 132 Z"/>
+    </g>""",
+
+    # Galaxy Store (shopping bag)
+    "ic_galaxy_store": """<path d="M 80 82 L 80 64 C 80 42 112 42 112 64 L 112 82" stroke="#D6DDF7" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M 66 74 L 126 74 L 132 126 C 132.5 132 128 138 122 138 L 70 138 C 64 138 59.5 132 60 126 Z" fill="#D6DDF7"/>""",
+
+    # Telefon klonen / Phone Clone (two overlapping phones)
+    "ic_phone_clone": """<rect x="62" y="52" width="44" height="72" rx="10" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <rect x="86" y="68" width="44" height="72" rx="10" fill="#D6DDF7" stroke="#313133" stroke-width="6"/>
+    <rect x="100" y="124" width="16" height="6" rx="3" fill="#313133"/>""",
+
+    # Niagara Launcher (cascading waterfall steps)
+    "ic_niagara_launcher": """<g fill="#D6DDF7">
+    <rect x="52" y="58" width="40" height="12" rx="6"/>
+    <rect x="76" y="90" width="40" height="12" rx="6"/>
+    <rect x="100" y="122" width="40" height="12" rx="6"/>
+    </g>""",
+
 }
 
-# Write each SVG out to directory
-for name, content in icons.items():
+# Write SVGs out to directory.
+# CAUTION: some SVGs (gmail, google_calendar, settings) were hand-edited after
+# generation — run with explicit icon names to avoid clobbering them:
+#   python3 scripts/generate_svgs.py ic_foo ic_bar
+names = sys.argv[1:] or list(icons)
+unknown = [n for n in names if n not in icons]
+if unknown:
+    sys.exit(f"Unknown icon names: {', '.join(unknown)}")
+for name in names:
     filepath = os.path.join(svg_dir, f"{name}.svg")
     with open(filepath, "w") as f:
-        f.write(make_svg(content))
+        f.write(make_svg(icons[name]))
     print(f"Created {name}.svg")
 
-print("All 141 SVG icons successfully generated!")
+print(f"{len(names)} SVG icons successfully generated!")
 

@@ -117,6 +117,7 @@
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity" image="ic_google_wallet" />
+    <AppIcon name="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" image="ic_google_files" />
 
     <!-- Lifestyle -->
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity" image="ic_airbnb" />
@@ -888,6 +889,12 @@
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.StartActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity" image="ic_uestra" />
     <AppIcon name="de.hafas.android.gvh/de.hafas.main.HafasApp" image="ic_uestra" />
+    <AppIcon name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity" image="ic_samsung_my_files" />
+    <AppIcon name="com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity" image="ic_samsung_gallery" />
+    <AppIcon name="com.samsung.android.app.find/com.samsung.android.app.find.MainActivity" image="ic_samsung_find" />
+    <AppIcon name="com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity" image="ic_samsung_reminder" />
+    <AppIcon name="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity" image="ic_smart_switch" />
+    <AppIcon name="com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity" image="ic_galaxy_store" />
 
     <!-- Productivity -->
     <AppIcon name="com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity" image="ic_outlook" />
@@ -1036,6 +1043,7 @@
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
+    <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
@@ -1053,5 +1061,6 @@
     <AppIcon name="com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity" image="ic_nova_launcher_prime" />
     <AppIcon name="com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity" image="ic_nova_launcher_prime" />
     <AppIcon name="com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity" image="ic_nobodyperfecz" />
+    <AppIcon name="bitpit.launcher/bitpit.launcher.ui.HomeActivity" image="ic_niagara_launcher" />
 
 </Theme>

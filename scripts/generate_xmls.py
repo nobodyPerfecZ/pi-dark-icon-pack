@@ -123,6 +123,7 @@ categories = {
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity"),
+        ("ic_google_files", "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"),
     ],
     "Lifestyle": [
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity"),
@@ -894,6 +895,12 @@ categories = {
         ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.StartActivity"),
         ("ic_uestra", "de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity"),
         ("ic_uestra", "de.hafas.android.gvh/de.hafas.main.HafasApp"),
+        ("ic_samsung_my_files", "com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity"),
+        ("ic_samsung_gallery", "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity"),
+        ("ic_samsung_find", "com.samsung.android.app.find/com.samsung.android.app.find.MainActivity"),
+        ("ic_samsung_reminder", "com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity"),
+        ("ic_smart_switch", "com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity"),
+        ("ic_galaxy_store", "com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity"),
     ],
     "Productivity": [
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity"),
@@ -1042,6 +1049,7 @@ categories = {
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
+        ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
@@ -1059,6 +1067,7 @@ categories = {
         ("ic_nova_launcher_prime", "com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity"),
         ("ic_nova_launcher_prime", "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity"),
         ("ic_nobodyperfecz", "com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity"),
+        ("ic_niagara_launcher", "bitpit.launcher/bitpit.launcher.ui.HomeActivity"),
     ],
 }
 

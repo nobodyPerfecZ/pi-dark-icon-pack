@@ -24,6 +24,7 @@
     <item drawable="ic_clock" />
     <item drawable="ic_google_translate" />
     <item drawable="ic_google_wallet" />
+    <item drawable="ic_google_files" />
 
     <category title="Lifestyle" />
     <item drawable="ic_airbnb" />
@@ -116,6 +117,12 @@
     <item drawable="ic_nina" />
     <item drawable="ic_recorder" />
     <item drawable="ic_uestra" />
+    <item drawable="ic_samsung_my_files" />
+    <item drawable="ic_samsung_gallery" />
+    <item drawable="ic_samsung_find" />
+    <item drawable="ic_samsung_reminder" />
+    <item drawable="ic_smart_switch" />
+    <item drawable="ic_galaxy_store" />
 
     <category title="Productivity" />
     <item drawable="ic_outlook" />
@@ -173,11 +180,13 @@
     <item drawable="ic_smartthings" />
     <item drawable="ic_samsung_creative_studio" />
     <item drawable="ic_samsung_smart_tutor" />
+    <item drawable="ic_phone_clone" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
     <item drawable="ic_nova_launcher_prime" />
     <item drawable="ic_nobodyperfecz" />
+    <item drawable="ic_niagara_launcher" />
 
     <category title="Ordner" />
     <item drawable="ic_folder_bildung" />
