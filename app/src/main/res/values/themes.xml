@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Space Grotesk for the navigation drawer items (library uses this text appearance) -->
+    <style name="CandyBar.Text.Subtitle2" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="fontFamily">@font/medium</item>
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="BottomNavTextAppearance" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="fontFamily">@font/medium</item>
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/bottomNavIndicator</item>
+    </style>
+
+    <!-- NavigationBarMenuView resolves android:textColorSecondary from the theme and
+         requires it to be a resource reference; CandyBar's theme sets a raw literal. -->
+    <style name="BottomNavThemeOverlay">
+        <item name="android:textColorSecondary">@color/bottomNavUnchecked</item>
+    </style>
+
+    <!-- CandyBar's base theme is Material3.Light with dark colors applied manually via
+         cb_ attributes, so the M3 popup surface stays light in dark mode while the item
+         text follows cb_primaryText (light) — white on white. Re-point the popup surface
+         at the card color. -->
+    <style name="MoreMenuThemeOverlay" parent="">
+        <item name="colorSurface">?cb_cardBackground</item>
+        <item name="colorSurfaceContainer">?cb_cardBackground</item>
+    </style>
+
+    <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
+        <item name="cb_colorPrimary">#F4F5FB</item>
+        <item name="cb_colorPrimaryDark">#F4F5FB</item>
+        <item name="cb_colorAccent">#5867B5</item>
+        <!-- Fallback status bar color for Android 9 and below -->
+        <item name="android:statusBarColor">?attr/cb_colorPrimary</item>
+
+        <!-- Navigation Bar -->
+        <item name="cb_navigationBar">#F4F5FB</item>
+
+        <!-- Splash Screen -->
+        <item name="cb_splashColor">@color/splashColor</item>
+
+        <!-- Navigation View -->
+        <item name="cb_navigationViewHeaderBackground">#00000000</item>
+        <item name="cb_navigationViewTitle">#1D1F24</item>
+        <item name="cb_navigationViewTitleBack">#00000000</item>
+
+        <item name="cb_navigationViewText">#5F6470</item>
+        <item name="cb_navigationViewTextSelected">#5867B5</item>
+        <item name="cb_navigationViewSelectedBackground">#1F5867B5</item>
+        <item name="cb_navigationViewRippleColor">#255867B5</item>
+
+        <!-- Swipe Refresh -->
+        <item name="cb_swipeRefresh">#5867B5</item>
+
+        <!-- Tap Intro -->
+        <item name="cb_tapIntroTitle">?cb_mainBackground</item>
+        <item name="cb_tapIntroDescription">?cb_mainBackground</item>
+        <item name="cb_tapIntroCircleInner">?cb_primaryText</item>
+        <item name="cb_tapIntroCircleOuter">?cb_secondaryText</item>
+
+        <!-- Toolbar -->
+        <item name="cb_toolbarIcon">#1D1F24</item>
+
+        <!-- Tab -->
+        <item name="cb_tabIndicator">#5867B5</item>
+        <item name="cb_tabText">#995F6470</item>
+        <item name="cb_tabTextSelected">#5867B5</item>
+
+        <!-- Card -->
+        <item name="cb_cardBackground">#FFFFFF</item>
+        <item name="cb_cardStroke">#00000000</item>
+
+        <!-- Ripple -->
+        <item name="cb_rippleColor">#335867B5</item>
+        <item name="cb_rippleAccent">#335867B5</item>
+
+        <!-- Attributes -->
+        <item name="cb_mainBackground">#F4F5FB</item>
+        <item name="cb_primaryText">#1D1F24</item>
+        <item name="cb_secondaryText">#5F6470</item>
+
+        <item name="cb_dividerList">#E4E6F0</item>
+
+        <!-- Wallpaper Preview -->
+        <item name="cb_wallpaperStatusBar">#66000000</item>
+        <item name="cb_wallpaperToolbar">#66000000</item>
+    </style>
+</resources>

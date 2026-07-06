@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
+        <item name="cb_colorPrimary">#0B0C0F</item>
+        <item name="cb_colorPrimaryDark">#0B0C0F</item>
+        <item name="cb_colorAccent">#D6DDF7</item>
+        <!-- Fallback status bar color for Android 9 and below -->
+        <item name="android:statusBarColor">?attr/cb_colorPrimary</item>
+
+        <!-- Navigation Bar -->
+        <item name="cb_navigationBar">#0B0C0F</item>
+
+        <!-- Splash Screen -->
+        <item name="cb_splashColor">@color/splashColor</item>
+
+        <!-- Navigation View -->
+        <item name="cb_navigationViewHeaderBackground">#00000000</item>
+        <item name="cb_navigationViewTitle">#D6DDF7</item>
+        <item name="cb_navigationViewTitleBack">#00000000</item>
+
+        <item name="cb_navigationViewText">#9BA1AF</item>
+        <item name="cb_navigationViewTextSelected">#D6DDF7</item>
+        <item name="cb_navigationViewSelectedBackground">#1FD6DDF7</item>
+        <item name="cb_navigationViewRippleColor">#25D6DDF7</item>
+
+        <!-- Swipe Refresh -->
+        <item name="cb_swipeRefresh">#D6DDF7</item>
+
+        <!-- Tap Intro -->
+        <item name="cb_tapIntroTitle">?cb_mainBackground</item>
+        <item name="cb_tapIntroDescription">?cb_mainBackground</item>
+        <item name="cb_tapIntroCircleInner">?cb_primaryText</item>
+        <item name="cb_tapIntroCircleOuter">?cb_secondaryText</item>
+
+        <!-- Toolbar -->
+        <item name="cb_toolbarIcon">#F2F3FA</item>
+
+        <!-- Tab -->
+        <item name="cb_tabIndicator">#D6DDF7</item>
+        <item name="cb_tabText">#809BA1AF</item>
+        <item name="cb_tabTextSelected">#D6DDF7</item>
+
+        <!-- Card -->
+        <item name="cb_cardBackground">#16171C</item>
+        <item name="cb_cardStroke">#00000000</item>
+
+        <!-- Ripple -->
+        <item name="cb_rippleColor">#33D6DDF7</item>
+        <item name="cb_rippleAccent">#33D6DDF7</item>
+
+        <!-- Attributes -->
+        <item name="cb_mainBackground">#0B0C0F</item>
+        <item name="cb_primaryText">#F2F3FA</item>
+        <item name="cb_secondaryText">#9BA1AF</item>
+
+        <item name="cb_dividerList">#1E2026</item>
+
+        <!-- Wallpaper Preview -->
+        <item name="cb_wallpaperStatusBar">#66000000</item>
+        <item name="cb_wallpaperToolbar">#66000000</item>
+    </style>
+</resources>

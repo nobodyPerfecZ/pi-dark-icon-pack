@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Override of CandyBar's generic home card: quiet flat row instead of giant autosized text.
+     All view IDs are required by candybar.lib HomeAdapter — keep them. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="@dimen/content_padding"
+    android:layout_marginEnd="@dimen/content_padding"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="?cb_cardBackground"
+    app:cardElevation="0dp"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="22dp"
+        android:paddingRight="22dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:background="?attr/selectableItemBackground"
+        android:theme="@style/RippleStyle">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="14dp"
+            android:gravity="center_vertical"
+            android:textSize="15sp"
+            android:textColor="?android:attr/textColorPrimary"
+            app:fontFamily="@font/medium" />
+
+        <TextView
+            android:id="@+id/subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="13sp"
+            android:visibility="gone"
+            app:fontFamily="@font/regular" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen -->
+    <color name="splashColor">#0B0C0F</color>
+
+    <color name="colorAccent">#D6DDF7</color>
+
+    <!-- Redesign palette -->
+    <color name="tileBackground">#16171C</color>
+    <color name="progressTrack">#1E2026</color>
+    <color name="progressFill">#D6DDF7</color>
+    <color name="heroTitle">#D6DDF7</color>
+    <color name="bottomNavUnchecked">#9BA1AF</color>
+    <color name="bottomNavIndicator">#1FD6DDF7</color>
+</resources>

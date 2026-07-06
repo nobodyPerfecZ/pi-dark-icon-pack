@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- YOUR ICON PACK NAME -->
+    <string name="app_name">nobodyPerfecZ Dark Icon Pack</string>
+
+    <string name="theme_title">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="theme_name">nobodyPerfecZ Dark Icon Pack</string>
+
+    <string name="theme_author">nobodyPerfecZ</string>
+    <string name="developer_name">nobodyPerfecZ</string>
+    <string name="developerName">nobodyPerfecZ</string>
+    <string name="authorName">nobodyPerfecZ</string>
+
+    <string name="authorLink">https://github.com/nobodyperfecz</string>
+    <string name="developer_link">https://github.com/nobodyperfecz</string>
+
+    <string name="theme_description">A sleek, dark, with a striking blue undertone icon pack for Android.</string>
+    <string name="theme_info">A sleek, dark, with a striking blue undertone icon pack for Android.</string>
+    <string name="theme_ad_msg">A sleek, dark, with a striking blue undertone icon pack for Android.</string>
+
+    <string name="theme_feature">feature</string>
+
+    <string name="theme_preview1">preview1</string>
+    <string name="theme_preview2">preview2</string>
+
+    <string name="iconpack">com.nobodyperfecz.nobodydark</string>
+
+</resources>
