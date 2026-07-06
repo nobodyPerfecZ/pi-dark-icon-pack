@@ -1,24 +1,38 @@
-# CandyBar Sample
-[![JitPack Version](https://jitpack.io/v/zixpo/candybar.svg)](https://jitpack.io/#zixpo/candybar)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/zixpo/candybar-sample/android.yml?branch=main)](https://github.com/zixpo/candybar-sample/actions/workflows/android.yml)
+# nobodyPerfecZ Dark Icon Pack
 
-Sample Implementation of CandyBar Dashboard.
+A hand-crafted **dark icon pack** for Android — flat charcoal circles with soft periwinkle glyphs, designed to keep your home screen calm and consistent.
 
-Read the [Wiki](https://github.com/zixpo/candybar-sample/wiki) to get Started.
+Every icon is drawn by hand as a vector, so it stays crisp at any size.
 
-# License
+## Features
+
+- **169+ hand-drawn icons**, with new ones added by request
+- **Icon requests from inside the app** — missing an icon? Send a request in a few taps
+- **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
+- **Dark, light, and Material You** theming
+- **English and German** localization
+- Works with all major launchers (Nova, Lawnchair, Niagara, Smart Launcher, and more)
+- Supports Android 5.0 (API 21) and up
+
+## Building
+
+```sh
+./gradlew assembleDebug
 ```
-Copyright (c) 2014-2016 Dani Mahardhika
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+The APK lands in `app/build/outputs/apk/debug/`.
 
-    http://www.apache.org/licenses/LICENSE-2.0
+## Icon workflow
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-```
+Icons are authored as SVGs and converted for the app with the scripts in `scripts/`:
+
+1. `generate_svgs.py` — generates the icon SVGs into `icons/svg/`
+   (note: a full regeneration overwrites hand-edited SVGs — see the script before running it)
+2. `convert_icons.py` / `convert-icons.sh` — renders the SVGs to PNG drawables for the app (requires `cairosvg`)
+3. `generate_xmls.py` — regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `app/src/main/res/xml/` and `app/src/main/assets/`
+
+## License
+
+The icon designs, wallpapers, branding, vector files, and custom configuration are **proprietary** — see [LICENSE](LICENSE). You may not redistribute or reuse the artwork.
+
+The app is built on [CandyBar](https://github.com/zixpo/candybar), an open-source icon pack dashboard licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
