@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="home_apply_icon_pack" formatted="false">Icon Pack anwenden</string>
+    <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
 </resources>

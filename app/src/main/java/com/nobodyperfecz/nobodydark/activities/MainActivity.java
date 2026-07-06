@@ -6,6 +6,8 @@ import android.widget.TextView;
 
 import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.NonNull;
+import androidx.appcompat.view.ContextThemeWrapper;
+import androidx.appcompat.widget.PopupMenu;
 import androidx.appcompat.widget.Toolbar;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.fragment.app.Fragment;
@@ -83,7 +85,17 @@ public class MainActivity extends CandyBarMainActivity {
             else if (id == R.id.bottom_nav_icons) showFragment(Extras.Tag.ICONS.value);
             else if (id == R.id.bottom_nav_apply) showFragment(Extras.Tag.APPLY.value);
             else if (id == R.id.bottom_nav_request) showFragment(Extras.Tag.REQUEST.value);
+            else if (id == R.id.bottom_nav_more) {
+                showMoreMenu();
+                // Keep the current selection; it moves to "More" only once a
+                // fragment is actually picked from the popup.
+                return false;
+            }
             return true;
+        });
+        // Tapping the already-selected "More" item fires reselect, not select.
+        mBottomNav.setOnItemReselectedListener(item -> {
+            if (item.getItemId() == R.id.bottom_nav_more) showMoreMenu();
         });
 
         // Registered after super.onCreate so it takes precedence over the library's
@@ -143,15 +155,15 @@ public class MainActivity extends CandyBarMainActivity {
         } else if (Extras.Tag.SETTINGS.value.equals(tag)) {
             fragment = new SettingsFragment();
             titleRes = candybar.lib.R.string.navigation_view_settings;
-            navItemId = R.id.bottom_nav_start;
+            navItemId = R.id.bottom_nav_more;
         } else if (Extras.Tag.FAQS.value.equals(tag)) {
             fragment = new FAQsFragment();
             titleRes = candybar.lib.R.string.navigation_view_faqs;
-            navItemId = R.id.bottom_nav_start;
+            navItemId = R.id.bottom_nav_more;
         } else if (Extras.Tag.ABOUT.value.equals(tag)) {
             fragment = new AboutFragment();
             titleRes = candybar.lib.R.string.navigation_view_about;
-            navItemId = R.id.bottom_nav_start;
+            navItemId = R.id.bottom_nav_more;
         } else {
             fragment = new StartFragment();
             titleRes = candybar.lib.R.string.navigation_view_home;
@@ -180,6 +192,21 @@ public class MainActivity extends CandyBarMainActivity {
         mSyncingNav = true;
         mBottomNav.setSelectedItemId(navItemId);
         mSyncingNav = false;
+    }
+
+    private void showMoreMenu() {
+        // Overlay fixes the popup surface color in dark mode (see MoreMenuThemeOverlay).
+        ContextThemeWrapper themedContext = new ContextThemeWrapper(this, R.style.MoreMenuThemeOverlay);
+        PopupMenu popup = new PopupMenu(themedContext, mBottomNav.findViewById(R.id.bottom_nav_more));
+        popup.getMenuInflater().inflate(R.menu.menu_more_navigation, popup.getMenu());
+        popup.setOnMenuItemClickListener(item -> {
+            int id = item.getItemId();
+            if (id == R.id.more_nav_settings) showFragment(Extras.Tag.SETTINGS.value);
+            else if (id == R.id.more_nav_faqs) showFragment(Extras.Tag.FAQS.value);
+            else if (id == R.id.more_nav_about) showFragment(Extras.Tag.ABOUT.value);
+            return true;
+        });
+        popup.show();
     }
 
     private void hideNavigationIcon() {

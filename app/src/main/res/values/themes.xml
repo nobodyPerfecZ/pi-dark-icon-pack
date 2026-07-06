@@ -26,6 +26,15 @@
         <item name="android:textColorSecondary">@color/bottomNavUnchecked</item>
     </style>
 
+    <!-- CandyBar's base theme is Material3.Light with dark colors applied manually via
+         cb_ attributes, so the M3 popup surface stays light in dark mode while the item
+         text follows cb_primaryText (light) — white on white. Re-point the popup surface
+         at the card color. -->
+    <style name="MoreMenuThemeOverlay" parent="">
+        <item name="colorSurface">?cb_cardBackground</item>
+        <item name="colorSurfaceContainer">?cb_cardBackground</item>
+    </style>
+
     <style name="CandyBar.Theme.App.DayNight" parent="CandyBar.Theme.Base">
         <item name="cb_colorPrimary">#F4F5FB</item>
         <item name="cb_colorPrimaryDark">#F4F5FB</item>

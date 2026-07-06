@@ -16,4 +16,8 @@
         android:id="@+id/bottom_nav_request"
         android:icon="@drawable/ic_drawer_request"
         android:title="@string/navigation_view_request" />
+    <item
+        android:id="@+id/bottom_nav_more"
+        android:icon="@drawable/ic_drawer_more"
+        android:title="@string/start_more" />
 </menu>
