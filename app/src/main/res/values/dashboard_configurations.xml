@@ -218,7 +218,7 @@
     <!-- Email to use when sending icon requests.
         Regular request email address will be used to send bug reports.
         You can leave "premium_request_email" empty to use the regular request's email to send premium icon requests. -->
-    <string name="regular_request_email">dennis@example.com</string>
+    <string name="regular_request_email">nobodyperfecz@outlook.de</string>
     <string name="premium_request_email"></string>
 
     <!-- Icon request email subjects. Leave empty to use default Subject. -->
@@ -306,7 +306,9 @@
         If you don't want to show social link, just set about_social_links to empty
         ex: <string-array name="about_social_links"></string-array>
         -->
-    <string-array name="about_social_links"></string-array>
+    <string-array name="about_social_links">
+        <item>https://github.com/nobodyPerfecZ</item>
+    </string-array>
 
     <!-- Contributors dialog
         If you want to show contributors dialog unable this, if not then disable this.
@@ -316,7 +318,7 @@
     <!-- Privacy policy link.
         Leave empty to disable this.
         You can generate one from https://app-privacy-policy-generator.firebaseapp.com/ -->
-    <string name="privacy_policy_link"></string>
+    <string name="privacy_policy_link">mailto:nobodyperfecz@outlook.de</string>
 
     <!-- Terms and Conditions link.
         Leave empty to disable this.
