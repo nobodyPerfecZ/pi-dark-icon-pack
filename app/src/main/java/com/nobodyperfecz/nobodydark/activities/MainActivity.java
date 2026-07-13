@@ -1,6 +1,7 @@
 package com.nobodyperfecz.nobodydark.activities;
 
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.TextView;
 
@@ -126,6 +127,23 @@ public class MainActivity extends CandyBarMainActivity {
         // Restore the "System" sentinel swapped out in attachBaseContext.
         SystemLanguage.end(this, mResolvingSystemLanguage);
         mResolvingSystemLanguage = false;
+    }
+
+    @Override
+    public void onRequestBuilt(Intent intent, int type) {
+        // The library's device-info header ends with its own "CandyBar Version"
+        // line; requests should carry the icon pack version instead. The pack
+        // version is already in the "App Version" line — relabel it and drop
+        // the library line (lines are \r\n-separated).
+        if (intent != null) {
+            String body = intent.getStringExtra(Intent.EXTRA_TEXT);
+            if (body != null) {
+                body = body.replaceFirst("(?m)^CandyBar Version : .*\\r?\\n?", "");
+                body = body.replaceFirst("(?m)^App Version : ", "Icon Pack Version : ");
+                intent.putExtra(Intent.EXTRA_TEXT, body);
+            }
+        }
+        super.onRequestBuilt(intent, type);
     }
 
     @Override
