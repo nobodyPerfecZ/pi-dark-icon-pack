@@ -9,14 +9,31 @@ buildscript {
     }
 }
 
+plugins {
+    id 'com.diffplug.spotless' version '8.8.0'
+}
+
+// Code formatting rules, checked in CI via `spotlessCheck`.
+// Run `./gradlew spotlessApply` to auto-format.
+spotless {
+    java {
+        target 'app/src/main/java/**/*.java'
+        googleJavaFormat().aosp()
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
+    }
+    groovyGradle {
+        target '*.gradle', 'app/*.gradle'
+        trimTrailingWhitespace()
+        endWithNewline()
+    }
+}
+
 allprojects {
     rootProject.ext {
         MinSdk = 21
         TargetSdk = 36
         CompileSdk = 36
     }
-}
-
-tasks.register('clean', Delete) {
-    delete rootProject.layout.buildDirectory
 }

@@ -11,7 +11,9 @@ except ImportError:
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
-out_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "res", "drawable-nodpi"))
+out_dir = os.path.abspath(
+    os.path.join(script_dir, "..", "app", "src", "main", "res", "drawable-nodpi")
+)
 os.makedirs(out_dir, exist_ok=True)
 
 svg_files = sorted(glob.glob(os.path.join(svg_dir, "*.svg")))
@@ -27,13 +29,10 @@ for svg_file in svg_files:
     filename = os.path.basename(svg_file)
     name_without_ext = os.path.splitext(filename)[0]
     png_file = os.path.join(out_dir, f"{name_without_ext}.png")
-    
+
     try:
         cairosvg.svg2png(
-            url=svg_file,
-            write_to=png_file,
-            output_width=192,
-            output_height=192
+            url=svg_file, write_to=png_file, output_width=192, output_height=192
         )
         print(f"  ✓ {name_without_ext}")
         converted += 1

@@ -9,37 +9,36 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.text.HtmlCompat;
 import androidx.fragment.app.Fragment;
-
 import com.nobodyperfecz.nobodydark.R;
-
-import org.xmlpull.v1.XmlPullParser;
-
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import org.xmlpull.v1.XmlPullParser;
 
 public class StartFragment extends Fragment {
 
     @Nullable
     @Override
-    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
-                             @Nullable Bundle savedInstanceState) {
+    public View onCreateView(
+            @NonNull LayoutInflater inflater,
+            @Nullable ViewGroup container,
+            @Nullable Bundle savedInstanceState) {
         return inflater.inflate(R.layout.fragment_start, container, false);
     }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         TextView description = view.findViewById(R.id.start_description);
-        description.setText(HtmlCompat.fromHtml(
-                getString(R.string.home_description), HtmlCompat.FROM_HTML_MODE_LEGACY));
+        description.setText(
+                HtmlCompat.fromHtml(
+                        getString(R.string.home_description), HtmlCompat.FROM_HTML_MODE_LEGACY));
 
         TextView iconCount = view.findViewById(R.id.start_icon_count);
         iconCount.setText(String.valueOf(countIcons()));
@@ -48,9 +47,8 @@ public class StartFragment extends Fragment {
     }
 
     /**
-     * Shows what percentage of the launcher apps installed on this device are
-     * themed by the pack — the same appfilter-vs-installed-apps diff the icon
-     * request feature uses.
+     * Shows what percentage of the launcher apps installed on this device are themed by the pack —
+     * the same appfilter-vs-installed-apps diff the icon request feature uses.
      */
     private void computeCoverage(@NonNull View view) {
         View tile = view.findViewById(R.id.start_coverage);
@@ -58,42 +56,50 @@ public class StartFragment extends Fragment {
         View missingTile = view.findViewById(R.id.start_missing);
         TextView missingView = view.findViewById(R.id.start_missing_count);
         android.content.Context appContext = requireContext().getApplicationContext();
-        new Thread(() -> {
-            Set<String> themedComponents = readAppfilterComponents(appContext);
+        new Thread(
+                        () -> {
+                            Set<String> themedComponents = readAppfilterComponents(appContext);
 
-            PackageManager pm = appContext.getPackageManager();
-            Intent launcherIntent = new Intent(Intent.ACTION_MAIN)
-                    .addCategory(Intent.CATEGORY_LAUNCHER);
-            List<ResolveInfo> installed = pm.queryIntentActivities(launcherIntent, 0);
+                            PackageManager pm = appContext.getPackageManager();
+                            Intent launcherIntent =
+                                    new Intent(Intent.ACTION_MAIN)
+                                            .addCategory(Intent.CATEGORY_LAUNCHER);
+                            List<ResolveInfo> installed =
+                                    pm.queryIntentActivities(launcherIntent, 0);
 
-            // An app counts as covered if any of its launcher activities is themed.
-            Map<String, Boolean> coveredByPackage = new HashMap<>();
-            String ownPackage = appContext.getPackageName();
-            for (ResolveInfo info : installed) {
-                String packageName = info.activityInfo.packageName;
-                if (ownPackage.equals(packageName)) continue;
-                boolean themed = themedComponents.contains(
-                        packageName + "/" + info.activityInfo.name);
-                coveredByPackage.merge(packageName, themed, Boolean::logicalOr);
-            }
+                            // An app counts as covered if any of its launcher activities is themed.
+                            Map<String, Boolean> coveredByPackage = new HashMap<>();
+                            String ownPackage = appContext.getPackageName();
+                            for (ResolveInfo info : installed) {
+                                String packageName = info.activityInfo.packageName;
+                                if (ownPackage.equals(packageName)) continue;
+                                boolean themed =
+                                        themedComponents.contains(
+                                                packageName + "/" + info.activityInfo.name);
+                                coveredByPackage.merge(packageName, themed, Boolean::logicalOr);
+                            }
 
-            int total = coveredByPackage.size();
-            if (total == 0) return;
-            int covered = 0;
-            for (boolean themed : coveredByPackage.values()) {
-                if (themed) covered++;
-            }
-            int percent = Math.round(100f * covered / total);
-            int missing = total - covered;
+                            int total = coveredByPackage.size();
+                            if (total == 0) return;
+                            int covered = 0;
+                            for (boolean themed : coveredByPackage.values()) {
+                                if (themed) covered++;
+                            }
+                            int percent = Math.round(100f * covered / total);
+                            int missing = total - covered;
 
-            view.post(() -> {
-                if (!isAdded()) return;
-                percentView.setText(String.format(Locale.getDefault(), "%d%%", percent));
-                tile.setVisibility(View.VISIBLE);
-                missingView.setText(String.valueOf(missing));
-                missingTile.setVisibility(View.VISIBLE);
-            });
-        }).start();
+                            view.post(
+                                    () -> {
+                                        if (!isAdded()) return;
+                                        percentView.setText(
+                                                String.format(
+                                                        Locale.getDefault(), "%d%%", percent));
+                                        tile.setVisibility(View.VISIBLE);
+                                        missingView.setText(String.valueOf(missing));
+                                        missingTile.setVisibility(View.VISIBLE);
+                                    });
+                        })
+                .start();
     }
 
     @NonNull
@@ -109,8 +115,9 @@ public class StartFragment extends Fragment {
                     if (component != null
                             && component.startsWith("ComponentInfo{")
                             && component.endsWith("}")) {
-                        components.add(component.substring(
-                                "ComponentInfo{".length(), component.length() - 1));
+                        components.add(
+                                component.substring(
+                                        "ComponentInfo{".length(), component.length() - 1));
                     }
                 }
                 event = parser.next();

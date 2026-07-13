@@ -4,7 +4,6 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.TextView;
-
 import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.NonNull;
 import androidx.appcompat.view.ContextThemeWrapper;
@@ -14,13 +13,6 @@ import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
-
-import com.google.android.material.bottomnavigation.BottomNavigationView;
-import com.nobodyperfecz.nobodydark.R;
-import com.nobodyperfecz.nobodydark.fragments.StartFragment;
-import com.nobodyperfecz.nobodydark.licenses.License;
-import com.nobodyperfecz.nobodydark.utils.SystemLanguage;
-
 import candybar.lib.activities.CandyBarMainActivity;
 import candybar.lib.fragments.AboutFragment;
 import candybar.lib.fragments.ApplyFragment;
@@ -30,6 +22,11 @@ import candybar.lib.fragments.RequestFragment;
 import candybar.lib.fragments.SettingsFragment;
 import candybar.lib.helpers.IntentHelper;
 import candybar.lib.utils.Extras;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
+import com.nobodyperfecz.nobodydark.R;
+import com.nobodyperfecz.nobodydark.fragments.StartFragment;
+import com.nobodyperfecz.nobodydark.licenses.License;
+import com.nobodyperfecz.nobodydark.utils.SystemLanguage;
 
 public class MainActivity extends CandyBarMainActivity {
 
@@ -48,7 +45,9 @@ public class MainActivity extends CandyBarMainActivity {
                 .setLicenseKey(License.getLicenseKey())
                 .setRandomString(License.getRandomString())
                 .setDonationProductsId(License.getDonationProductsId())
-                .setPremiumRequestProducts(License.getPremiumRequestProductsId(), License.getPremiumRequestProductsCount());
+                .setPremiumRequestProducts(
+                        License.getPremiumRequestProductsId(),
+                        License.getPremiumRequestProductsCount());
     }
 
     @Override
@@ -79,44 +78,49 @@ public class MainActivity extends CandyBarMainActivity {
         hideNavigationIcon();
 
         mBottomNav = findViewById(R.id.bottom_navigation);
-        mBottomNav.setOnItemSelectedListener(item -> {
-            if (mSyncingNav) return true;
-            int id = item.getItemId();
-            if (id == R.id.bottom_nav_start) showFragment(TAG_START);
-            else if (id == R.id.bottom_nav_icons) showFragment(Extras.Tag.ICONS.value);
-            else if (id == R.id.bottom_nav_apply) showFragment(Extras.Tag.APPLY.value);
-            else if (id == R.id.bottom_nav_request) showFragment(Extras.Tag.REQUEST.value);
-            else if (id == R.id.bottom_nav_more) {
-                showMoreMenu();
-                // Keep the current selection; it moves to "More" only once a
-                // fragment is actually picked from the popup.
-                return false;
-            }
-            return true;
-        });
+        mBottomNav.setOnItemSelectedListener(
+                item -> {
+                    if (mSyncingNav) return true;
+                    int id = item.getItemId();
+                    if (id == R.id.bottom_nav_start) showFragment(TAG_START);
+                    else if (id == R.id.bottom_nav_icons) showFragment(Extras.Tag.ICONS.value);
+                    else if (id == R.id.bottom_nav_apply) showFragment(Extras.Tag.APPLY.value);
+                    else if (id == R.id.bottom_nav_request) showFragment(Extras.Tag.REQUEST.value);
+                    else if (id == R.id.bottom_nav_more) {
+                        showMoreMenu();
+                        // Keep the current selection; it moves to "More" only once a
+                        // fragment is actually picked from the popup.
+                        return false;
+                    }
+                    return true;
+                });
         // Tapping the already-selected "More" item fires reselect, not select.
-        mBottomNav.setOnItemReselectedListener(item -> {
-            if (item.getItemId() == R.id.bottom_nav_more) showMoreMenu();
-        });
+        mBottomNav.setOnItemReselectedListener(
+                item -> {
+                    if (item.getItemId() == R.id.bottom_nav_more) showMoreMenu();
+                });
 
         // Registered after super.onCreate so it takes precedence over the library's
         // back handler, which would navigate to the library home fragment.
-        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
-            @Override
-            public void handleOnBackPressed() {
-                FragmentManager fm = getSupportFragmentManager();
-                if (fm.getBackStackEntryCount() > 0) {
-                    fm.popBackStack(null, FragmentManager.POP_BACK_STACK_INCLUSIVE);
-                    onSearchExpanded(false);
-                    return;
-                }
-                if (!TAG_START.equals(mCurrentTag)) {
-                    showFragment(TAG_START);
-                    return;
-                }
-                finish();
-            }
-        });
+        getOnBackPressedDispatcher()
+                .addCallback(
+                        this,
+                        new OnBackPressedCallback(true) {
+                            @Override
+                            public void handleOnBackPressed() {
+                                FragmentManager fm = getSupportFragmentManager();
+                                if (fm.getBackStackEntryCount() > 0) {
+                                    fm.popBackStack(null, FragmentManager.POP_BACK_STACK_INCLUSIVE);
+                                    onSearchExpanded(false);
+                                    return;
+                                }
+                                if (!TAG_START.equals(mCurrentTag)) {
+                                    showFragment(TAG_START);
+                                    return;
+                                }
+                                finish();
+                            }
+                        });
 
         // Home screen shortcuts (apply/request/wallpapers) load their own fragment in
         // super.onCreate — only take over with the start page on a plain launch.
@@ -214,16 +218,19 @@ public class MainActivity extends CandyBarMainActivity {
 
     private void showMoreMenu() {
         // Overlay fixes the popup surface color in dark mode (see MoreMenuThemeOverlay).
-        ContextThemeWrapper themedContext = new ContextThemeWrapper(this, R.style.MoreMenuThemeOverlay);
-        PopupMenu popup = new PopupMenu(themedContext, mBottomNav.findViewById(R.id.bottom_nav_more));
+        ContextThemeWrapper themedContext =
+                new ContextThemeWrapper(this, R.style.MoreMenuThemeOverlay);
+        PopupMenu popup =
+                new PopupMenu(themedContext, mBottomNav.findViewById(R.id.bottom_nav_more));
         popup.getMenuInflater().inflate(R.menu.menu_more_navigation, popup.getMenu());
-        popup.setOnMenuItemClickListener(item -> {
-            int id = item.getItemId();
-            if (id == R.id.more_nav_settings) showFragment(Extras.Tag.SETTINGS.value);
-            else if (id == R.id.more_nav_faqs) showFragment(Extras.Tag.FAQS.value);
-            else if (id == R.id.more_nav_about) showFragment(Extras.Tag.ABOUT.value);
-            return true;
-        });
+        popup.setOnMenuItemClickListener(
+                item -> {
+                    int id = item.getItemId();
+                    if (id == R.id.more_nav_settings) showFragment(Extras.Tag.SETTINGS.value);
+                    else if (id == R.id.more_nav_faqs) showFragment(Extras.Tag.FAQS.value);
+                    else if (id == R.id.more_nav_about) showFragment(Extras.Tag.ABOUT.value);
+                    return true;
+                });
         popup.show();
     }
 

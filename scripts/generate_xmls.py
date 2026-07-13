@@ -2,11 +2,17 @@
 import os
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
-xml_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "res", "xml"))
-assets_dir = os.path.abspath(os.path.join(script_dir, "..", "app", "src", "main", "assets"))
+xml_dir = os.path.abspath(
+    os.path.join(script_dir, "..", "app", "src", "main", "res", "xml")
+)
+assets_dir = os.path.abspath(
+    os.path.join(script_dir, "..", "app", "src", "main", "assets")
+)
 os.makedirs(xml_dir, exist_ok=True)
 os.makedirs(assets_dir, exist_ok=True)
 
+# fmt: off
+# One (icon, component) entry per line — keep this table exempt from line wrapping.
 categories = {
     "Google": [
         ("ic_google", "com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.activity.GoogleActivity"),
@@ -1071,6 +1077,7 @@ categories = {
         ("ic_niagara_launcher", "bitpit.launcher/bitpit.launcher.ui.HomeActivity"),
     ],
 }
+# fmt: on
 
 # Drawable-only icons (shown in the icon list, no app component mapping)
 drawable_only = {
@@ -1146,7 +1153,9 @@ theme_resources_content = """<?xml version="1.0" encoding="utf-8"?>
 for cat, items in categories.items():
     theme_resources_content += f"    <!-- {cat} -->\n"
     for drawable, component in items:
-        theme_resources_content += f'    <AppIcon name="{component}" image="{drawable}" />\n'
+        theme_resources_content += (
+            f'    <AppIcon name="{component}" image="{drawable}" />\n'
+        )
     theme_resources_content += "\n"
 theme_resources_content += "</Theme>\n"
 
