@@ -55,6 +55,8 @@ public class StartFragment extends Fragment {
     private void computeCoverage(@NonNull View view) {
         View tile = view.findViewById(R.id.start_coverage);
         TextView percentView = view.findViewById(R.id.start_coverage_percent);
+        View missingTile = view.findViewById(R.id.start_missing);
+        TextView missingView = view.findViewById(R.id.start_missing_count);
         android.content.Context appContext = requireContext().getApplicationContext();
         new Thread(() -> {
             Set<String> themedComponents = readAppfilterComponents(appContext);
@@ -82,11 +84,14 @@ public class StartFragment extends Fragment {
                 if (themed) covered++;
             }
             int percent = Math.round(100f * covered / total);
+            int missing = total - covered;
 
             view.post(() -> {
                 if (!isAdded()) return;
                 percentView.setText(String.format(Locale.getDefault(), "%d%%", percent));
                 tile.setVisibility(View.VISIBLE);
+                missingView.setText(String.valueOf(missing));
+                missingTile.setVisibility(View.VISIBLE);
             });
         }).start();
     }

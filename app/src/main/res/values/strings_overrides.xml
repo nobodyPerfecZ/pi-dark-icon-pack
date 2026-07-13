@@ -6,4 +6,5 @@
     <!-- Custom start page -->
     <string name="start_more">More</string>
     <string name="start_coverage">of the apps on your device are covered</string>
+    <string name="start_missing_apps">apps on your device are not covered yet</string>
 </resources>

@@ -103,6 +103,42 @@
 
         </LinearLayout>
 
+        <!-- Missing apps -->
+        <LinearLayout
+            android:id="@+id/start_missing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:background="@drawable/rounded_tile"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/start_missing_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/colorAccent"
+                android:textSize="42sp"
+                app:fontFamily="@font/bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
+                android:text="@string/start_missing_apps"
+                android:textColor="?cb_secondaryText"
+                android:textSize="14sp"
+                app:fontFamily="@font/regular" />
+
+        </LinearLayout>
+
         <!-- Device coverage -->
         <LinearLayout
             android:id="@+id/start_coverage"
