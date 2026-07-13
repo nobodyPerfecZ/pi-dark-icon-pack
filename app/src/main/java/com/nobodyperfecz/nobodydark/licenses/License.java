@@ -6,23 +6,25 @@ public class License {
 
     private static final boolean ENABLE_LICENSE_CHECKER = false;
 
-    private static final byte[] SALT = new byte[]{};
+    private static final byte[] SALT = new byte[] {};
 
     private static final String LICENSE_KEY = "YOUR LICENSE KEY";
 
-    private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS = new InAppBilling[]{
-            new InAppBilling("your.product.id", 1),
-            new InAppBilling("your.product.id", 2),
-            new InAppBilling("your.product.id", 3),
-            new InAppBilling("your.product.id", 4)
-    };
+    private static final InAppBilling[] PREMIUM_REQUEST_PRODUCTS =
+            new InAppBilling[] {
+                new InAppBilling("your.product.id", 1),
+                new InAppBilling("your.product.id", 2),
+                new InAppBilling("your.product.id", 3),
+                new InAppBilling("your.product.id", 4)
+            };
 
-    private static final InAppBilling[] DONATION_PRODUCT = new InAppBilling[]{
-            new InAppBilling("your.product.id"),
-            new InAppBilling("your.product.id"),
-            new InAppBilling("your.product.id"),
-            new InAppBilling("your.product.id")
-    };
+    private static final InAppBilling[] DONATION_PRODUCT =
+            new InAppBilling[] {
+                new InAppBilling("your.product.id"),
+                new InAppBilling("your.product.id"),
+                new InAppBilling("your.product.id"),
+                new InAppBilling("your.product.id")
+            };
 
     public static boolean isLicenseCheckerEnabled() {
         return ENABLE_LICENSE_CHECKER;

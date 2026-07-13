@@ -2,13 +2,10 @@ package com.nobodyperfecz.nobodydark.applications;
 
 import android.content.Context;
 import android.content.res.Resources;
-
 import androidx.annotation.NonNull;
-
+import candybar.lib.applications.CandyBarApplication;
 import com.nobodyperfecz.nobodydark.R;
 import com.nobodyperfecz.nobodydark.utils.SystemLanguage;
-
-import candybar.lib.applications.CandyBarApplication;
 
 public class CandyBar extends CandyBarApplication {
 

@@ -162,3 +162,5 @@ gradle-app.setting
 
 .idea/
 .superpowers/
+# Python
+__pycache__/

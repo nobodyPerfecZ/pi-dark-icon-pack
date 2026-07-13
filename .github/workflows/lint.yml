@@ -1,0 +1,36 @@
+name: Lint
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+
+jobs:
+  lint:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        cache: gradle
+
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+    - name: Check Java and Gradle formatting (Spotless)
+      run: ./gradlew spotlessCheck --stacktrace
+
+    - name: Lint Python scripts (ruff check)
+      uses: astral-sh/ruff-action@v3
+      with:
+        src: scripts
+    - name: Check Python formatting (ruff format)
+      uses: astral-sh/ruff-action@v3
+      with:
+        src: scripts
+        args: format --check
