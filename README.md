@@ -1,12 +1,33 @@
-# nobodyPerfecZ Dark Icon Pack
+<div align="center">
+  <img src="docs/images/logo.png" alt="Logo" height="300" />
+  <h3>nobodyPerfecZ Dark Icon Pack 🌑</h3>
+</div>
 
-A hand-crafted **dark icon pack** for Android — flat charcoal circles with soft periwinkle glyphs, designed to keep your home screen calm and consistent.
+---
 
-Every icon is drawn by hand as a vector, so it stays crisp at any size.
+<div align="center">
+    <h4> A hand-crafted dark icon pack for Android </h4>
+    <a href="https://github.com/nobodyPerfecZ/nobody-dark/actions/workflows/android.yml">
+        <img src="https://github.com/nobodyPerfecZ/nobody-dark/actions/workflows/android.yml/badge.svg" alt="Android CI">
+    </a>
+    <img src="https://img.shields.io/badge/android-5.0%2B%20(API%2021)-3DDC84?logo=android&logoColor=white" alt="Android Version">
+    <img src="https://img.shields.io/badge/icons-170-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/built%20on-CandyBar-ff9800" alt="Built on CandyBar">
+</div>
+<div align="center">
+  <img src="docs/images/preview.png" alt="Icon Preview" width="700" />
+</div>
 
-## Features
+---
 
-- **169+ hand-drawn icons**, with new ones added by request
+<div align="center">
+  <p>Flat charcoal circles with soft periwinkle glyphs, designed to keep your home screen calm and consistent.
+Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
+</div>
+
+## Features ✨
+
+- **170 hand-drawn icons**, with new ones added by request
 - **Icon requests from inside the app** — missing an icon? Send a request in a few taps
 - **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
 - **Dark, light, and Material You** theming
@@ -14,24 +35,45 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.
 - Works with all major launchers (Nova, Lawnchair, Niagara, Smart Launcher, and more)
 - Supports Android 5.0 (API 21) and up
 
-## Building
+## Installation ⚙️
 
-```sh
+Build the APK with Gradle:
+
+```bash
 ./gradlew assembleDebug
 ```
 
 The APK lands in `app/build/outputs/apk/debug/`.
 
-## Icon workflow
+> ⚠️ **Important**: Requires JDK 17 and the Android SDK (target SDK 36).
+
+## Usage 🚀
+
+1. Install the APK on your device
+2. Open your launcher's settings and select **nobodyPerfecZ Dark** as the icon pack —
+   or open the app and apply it directly from the **Apply** section
+3. Missing an icon? Open the app and send an **icon request** in a few taps
+
+## Icon Workflow 🎨
 
 Icons are authored as SVGs and converted for the app with the scripts in `scripts/`:
 
-1. `generate_svgs.py` — generates the icon SVGs into `icons/svg/`
-   (note: a full regeneration overwrites hand-edited SVGs — see the script before running it)
-2. `convert_icons.py` / `convert-icons.sh` — renders the SVGs to PNG drawables for the app (requires `cairosvg`)
-3. `generate_xmls.py` — regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `app/src/main/res/xml/` and `app/src/main/assets/`
+| Script                                | Purpose                                                                                                          |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/` (⚠️ a full regeneration overwrites hand-edited SVGs — see the script) |
+| `convert_icons.py` / `convert-icons.sh` | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                             |
+| `generate_xmls.py`                    | Regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `res/xml/` and `assets/`            |
 
-## License
+## Development 🔧
+
+Contributions are welcome!
+
+Please fork the repository and submit a pull request.
+
+Make sure to follow the coding standards and test your changes on a real device or
+emulator before submitting.
+
+## License 📜
 
 The icon designs, wallpapers, branding, vector files, and custom configuration are **proprietary** — see [LICENSE](LICENSE). You may not redistribute or reuse the artwork.
 
