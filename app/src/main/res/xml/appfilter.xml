@@ -932,6 +932,7 @@
     <item component="ComponentInfo{de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity}" drawable="ic_expert" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity}" drawable="ic_expert" />
     <item component="ComponentInfo{de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity}" drawable="ic_expert" />
+    <item component="ComponentInfo{de.idealo.android/de.idealo.android.MainActivity}" drawable="ic_idealo" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity}" drawable="ic_kaufland" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_}" drawable="ic_kaufland" />
     <item component="ComponentInfo{com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity}" drawable="ic_kaufland" />

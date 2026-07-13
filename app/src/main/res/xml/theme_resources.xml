@@ -929,6 +929,7 @@
     <AppIcon name="de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_expert" />
     <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity" image="ic_expert" />
     <AppIcon name="de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity" image="ic_expert" />
+    <AppIcon name="de.idealo.android/de.idealo.android.MainActivity" image="ic_idealo" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity" image="ic_kaufland" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_" image="ic_kaufland" />
     <AppIcon name="com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity" image="ic_kaufland" />

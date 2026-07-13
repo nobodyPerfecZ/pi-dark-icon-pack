@@ -1209,6 +1209,14 @@ icons = {
     <rect x="88" y="72" width="42" height="70" rx="10" fill="#D6DDF7" stroke="#313133" stroke-width="6"/>
     <path d="M 113 84 L 96 109 L 106 109 L 103 130 L 121 104 L 111 104 Z" fill="#313133"/>""",
 
+    # idealo (current app icon: "idealo" wordmark over an orange underline with a
+    # big % below; the wordmark needs a system font at conversion time)
+    "ic_idealo": """<text x="96" y="72" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="34" fill="#D6DDF7">idealo</text>
+    <rect x="50" y="82" width="92" height="9" rx="4.5" fill="#D6DDF7"/>
+    <circle cx="78" cy="110" r="11" stroke="#D6DDF7" stroke-width="7" fill="none"/>
+    <circle cx="114" cy="148" r="11" stroke="#D6DDF7" stroke-width="7" fill="none"/>
+    <path d="M 74 152 L 118 106" stroke="#D6DDF7" stroke-width="9" stroke-linecap="round"/>""",
+
     # Niagara Launcher (official monochrome waterfall mark from the app's adaptive icon)
     "ic_niagara_launcher": """<g transform="translate(96, 96) scale(2.1) translate(-52.55, -53.4)" fill="#D6DDF7">
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>

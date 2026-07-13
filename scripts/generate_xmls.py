@@ -935,6 +935,7 @@ categories = {
         ("ic_expert", "de.expert.brntgs.app.twa/com.google.androidbrowserhelper.trusted.LauncherActivity"),
         ("ic_expert", "de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.LauncherActivity"),
         ("ic_expert", "de.expert.brntgs.app.twa/de.expert.brntgs.app.twa.BasicLauncherActivity"),
+        ("ic_idealo", "de.idealo.android/de.idealo.android.MainActivity"),
         ("ic_kaufland", "com.kaufland.Kaufland/com.kaufland.Kaufland.MainActivity"),
         ("ic_kaufland", "com.kaufland.Kaufland/com.kaufland.kaufland.SplashActivity_"),
         ("ic_kaufland", "com.kaufland.Kaufland/com.kaufland.kaufland.splash.SplashActivity"),

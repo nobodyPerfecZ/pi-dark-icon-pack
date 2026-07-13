@@ -5,4 +5,5 @@
     <!-- Custom start page -->
     <string name="start_more">Mehr</string>
     <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
+    <string name="start_missing_apps">deiner installierten Apps sind noch nicht abgedeckt</string>
 </resources>
