@@ -6,4 +6,6 @@
     <string name="start_more">Mehr</string>
     <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
     <string name="start_missing_apps">deiner installierten Apps sind noch nicht abgedeckt</string>
+    <string name="start_donate_title">Gefällt dir das Icon Pack?</string>
+    <string name="start_donate_desc">Unterstütze die Entwicklung mit einem Kaffee auf Ko-fi</string>
 </resources>

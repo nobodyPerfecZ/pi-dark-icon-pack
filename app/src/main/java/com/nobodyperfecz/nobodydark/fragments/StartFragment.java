@@ -1,9 +1,11 @@
 package com.nobodyperfecz.nobodydark.fragments;
 
+import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.content.res.XmlResourceParser;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -42,6 +44,19 @@ public class StartFragment extends Fragment {
 
         TextView iconCount = view.findViewById(R.id.start_icon_count);
         iconCount.setText(String.valueOf(countIcons()));
+
+        view.findViewById(R.id.start_donate)
+                .setOnClickListener(
+                        v -> {
+                            try {
+                                startActivity(
+                                        new Intent(
+                                                Intent.ACTION_VIEW,
+                                                Uri.parse(getString(R.string.start_donate_url))));
+                            } catch (ActivityNotFoundException e) {
+                                // No browser installed — nothing to do.
+                            }
+                        });
 
         computeCoverage(view);
     }
