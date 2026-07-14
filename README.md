@@ -7,8 +7,11 @@
 
 <div align="center">
     <h4> A hand-crafted dark icon pack for Android </h4>
-    <a href="https://github.com/nobodyPerfecZ/nobody-dark/actions/workflows/android.yml">
-        <img src="https://github.com/nobodyPerfecZ/nobody-dark/actions/workflows/android.yml/badge.svg" alt="Android CI">
+    <a href="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/build.yml">
+        <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/build.yml/badge.svg" alt="Build">
+    </a>
+    <a href="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml">
+        <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-5.0%2B%20(API%2021)-3DDC84?logo=android&logoColor=white" alt="Android Version">
     <img src="https://img.shields.io/badge/icons-170-d6def8" alt="Icon Count">
