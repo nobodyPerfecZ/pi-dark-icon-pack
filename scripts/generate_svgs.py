@@ -1061,6 +1061,18 @@ icons = {
         <path d="M 290 132 L 222 357 L 116 357 L 166 190 Z"/>
         <path d="M 305 132 L 394 190 L 343 357 L 236 357 Z"/>
     </g>""",
+    # HORNBACH (the diagonal stripe mark of the app's adaptive-icon foreground,
+    # paths taken verbatim from the APK vector; 512x512 box centred on 256,255.5)
+    "ic_hornbach": """<g transform="translate(96, 96) scale(0.215) translate(-256, -255.5)" fill="#D6DDF7">
+        <path d="m0,511h34.69l477.31,-477.099v-34.901h-35.288l-476.712,476.491z"/>
+        <path d="m0,442 l443,-443h-70.412l-372.588,372.586z"/>
+        <path d="m0,337 l336,-338h-70.088l-265.912,267.49z"/>
+        <path d="m0,232 l231,-233h-70.085l-160.915,162.291z"/>
+        <path d="m347,235.204 l165,164.796v-70.371l-129.79,-129.629z"/>
+        <path d="m297,287.245 l215,217.755v-70.464l-180.246,-182.536z"/>
+        <path d="m242,340.124 l172.517,171.876h70.483l-207.789,-207z"/>
+        <path d="m189,391.497 l119.588,120.503h70.412l-154.818,-156z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
