@@ -984,6 +984,10 @@
     <AppIcon name="com.hm.goe/com.hm.goe.app.HomeActivity" image="ic_hm" />
     <AppIcon name="com.hm.goe/com.hm.goe.app.home.HomeActivity" image="ic_hm" />
     <AppIcon name="com.hm.goe/com.hm.goe.MainDefaultAlias" image="ic_hm" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.splash.SplashActivity" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.splash.ActivitySplash" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.activities.main.ShoppingAppActivity" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.BLUE" image="ic_decathlon" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
