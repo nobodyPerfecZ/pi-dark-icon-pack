@@ -979,6 +979,7 @@
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.MainActivity" image="ic_bauhaus" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.ui.MainActivity" image="ic_bauhaus" />
+    <AppIcon name="com.deichmann.deichmannapp/com.deichmann.deichmannapp.MainActivity" image="ic_deichmann" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />

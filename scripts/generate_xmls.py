@@ -991,6 +991,7 @@ categories = {
         ("ic_otto", "de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity"),
         ("ic_bauhaus", "info.bauhaus.bauhaus/info.bauhaus.bauhaus.MainActivity"),
         ("ic_bauhaus", "info.bauhaus.bauhaus/info.bauhaus.bauhaus.ui.MainActivity"),
+        ("ic_deichmann", "com.deichmann.deichmannapp/com.deichmann.deichmannapp.MainActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d"),
