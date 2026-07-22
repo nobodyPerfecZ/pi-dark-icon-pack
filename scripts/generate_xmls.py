@@ -980,7 +980,6 @@ categories = {
         ("ic_rossmann", "de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen"),
         ("ic_rossmann", "de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen"),
         ("ic_action", "com.action.consumerapp/com.action.consumerapp.MainActivity"),
-        ("ic_action", "com.action.consumerapp/com.action.consumerapp.SplashActivity"),
         ("ic_edeka", "de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity"),
         ("ic_edeka", "de.edeka.genuss/de.edeka.app.mobile.MainActivity"),
         ("ic_edeka", "de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity"),

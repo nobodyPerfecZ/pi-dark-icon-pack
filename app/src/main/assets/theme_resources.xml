@@ -968,7 +968,6 @@
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen" image="ic_rossmann" />
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen" image="ic_rossmann" />
     <AppIcon name="com.action.consumerapp/com.action.consumerapp.MainActivity" image="ic_action" />
-    <AppIcon name="com.action.consumerapp/com.action.consumerapp.SplashActivity" image="ic_action" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity" image="ic_edeka" />
     <AppIcon name="de.edeka.genuss/de.edeka.app.mobile.MainActivity" image="ic_edeka" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity" image="ic_edeka" />

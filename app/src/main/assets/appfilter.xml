@@ -971,7 +971,6 @@
     <item component="ComponentInfo{de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen}" drawable="ic_rossmann" />
     <item component="ComponentInfo{de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen}" drawable="ic_rossmann" />
     <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.MainActivity}" drawable="ic_action" />
-    <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.SplashActivity}" drawable="ic_action" />
     <item component="ComponentInfo{de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity}" drawable="ic_edeka" />
     <item component="ComponentInfo{de.edeka.genuss/de.edeka.app.mobile.MainActivity}" drawable="ic_edeka" />
     <item component="ComponentInfo{de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity}" drawable="ic_edeka" />
