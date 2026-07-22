@@ -1002,6 +1002,7 @@ categories = {
         ("ic_decathlon", "com.decathlon.app/com.decathlon.app.BLUE"),
         ("ic_toom", "de.toom.app/de.toom.app.features.main.MainActivity"),
         ("ic_hornbach", "de.hornbach/com.hbapp.MainActivity"),
+        ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d"),

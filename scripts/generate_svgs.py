@@ -1073,6 +1073,17 @@ icons = {
         <path d="m242,340.124 l172.517,171.876h70.483l-207.789,-207z"/>
         <path d="m189,391.497 l119.588,120.503h70.412l-154.818,-156z"/>
     </g>""",
+    # OBI (the white "OBI" wordmark of the store icon, traced off the 512px
+    # store icon; bbox 40,207 - 470,305 -> centred on 255,256. The counters of
+    # the O and the B are knocked out in the background colour.)
+    "ic_obi": """<g transform="translate(96, 96) scale(0.33) translate(-255, -256)" fill="#D6DDF7">
+        <rect x="40" y="207" width="141" height="98" rx="42" ry="35"/>
+        <rect x="98" y="225" width="26" height="61" rx="13" ry="10" fill="#313133"/>
+        <path d="M 195 209 H 326 C 336 209 344 218 344 231 C 344 244 337 254 328 254 C 337 255 346 265 346 277 C 346 291 337 303 328 303 H 194 V 288 L 216 278 V 233 L 195 223 Z"/>
+        <path d="M 265 226.5 H 286 C 291 226.5 294.5 231 294.5 236.5 C 294.5 242 291 246.5 286 246.5 H 265 Z" fill="#313133"/>
+        <path d="M 265 264.5 H 286 C 291 264.5 294.5 269 294.5 274.5 C 294.5 280 291 284.5 286 284.5 H 265 Z" fill="#313133"/>
+        <path d="M 361.5 209 H 469 V 222.5 L 444 233 V 278 L 470 290 V 303 H 360 V 290 L 386 278 V 233 L 361.5 222.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

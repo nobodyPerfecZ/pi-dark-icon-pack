@@ -990,6 +990,7 @@
     <AppIcon name="com.decathlon.app/com.decathlon.app.BLUE" image="ic_decathlon" />
     <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
     <AppIcon name="de.hornbach/com.hbapp.MainActivity" image="ic_hornbach" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
