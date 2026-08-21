@@ -1045,6 +1045,9 @@
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity" image="ic_aldi_talk" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.SplashActivity" image="ic_aldi_talk" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.ui.MainMenuActivity" image="ic_aldi_talk" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
