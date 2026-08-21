@@ -596,6 +596,8 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
     <!-- News -->
+    <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
+    <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
     <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
     <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
 
