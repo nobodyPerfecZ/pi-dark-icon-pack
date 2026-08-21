@@ -607,6 +607,9 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
+    "News": [
+        ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),

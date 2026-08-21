@@ -89,6 +89,9 @@
     <item drawable="ic_disney_plus" />
     <item drawable="ic_capcut" />
 
+    <category title="News" />
+    <item drawable="ic_focus_online" />
+
     <category title="Browsers" />
     <item drawable="ic_firefox" />
     <item drawable="ic_brave" />

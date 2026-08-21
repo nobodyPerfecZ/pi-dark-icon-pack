@@ -595,6 +595,9 @@
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
+    <!-- News -->
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
+
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />
