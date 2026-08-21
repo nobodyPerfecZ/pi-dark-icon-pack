@@ -1045,7 +1045,7 @@ icons = {
     </g>""",
     # t-online (wordmark, matching the ic_magentatv treatment)
     "ic_t_online": """<g fill="#D6DDF7" font-family="Arial,Helvetica,sans-serif" font-weight="bold" text-anchor="middle">
-        <text x="96" y="108" font-size="34">t-online</text>
+        <text x="96" y="108" font-size="34">t-online.</text>
     </g>""",
     # Scalable Capital (the app's actual mark is a twisted "S" ribbon, traced
     # from the Play Store icon)
