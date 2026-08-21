@@ -608,6 +608,7 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
     "News": [
+        ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
         ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
     ],
     "Browsers": [

@@ -90,6 +90,7 @@
     <item drawable="ic_capcut" />
 
     <category title="News" />
+    <item drawable="ic_focus_online" />
     <item drawable="ic_handelsblatt" />
 
     <category title="Browsers" />

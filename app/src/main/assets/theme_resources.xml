@@ -596,6 +596,7 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
     <!-- News -->
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
     <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
 
     <!-- Browsers -->
