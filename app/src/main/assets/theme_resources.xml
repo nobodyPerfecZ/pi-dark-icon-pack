@@ -596,6 +596,8 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
     <!-- News -->
+    <AppIcon name="net.faz.FAZ/net.faz.faz.MainActivity" image="ic_faz" />
+    <AppIcon name="net.faz.FAZ/net.faz.FAZ.MainActivity" image="ic_faz" />
     <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.MainActivity" image="ic_t_online" />
     <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity" image="ic_t_online" />
     <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity" image="ic_t_online" />
