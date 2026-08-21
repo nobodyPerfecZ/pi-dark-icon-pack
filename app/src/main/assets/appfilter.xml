@@ -600,6 +600,19 @@
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
 
+    <!-- News -->
+    <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
+    <item component="ComponentInfo{de.sueddeutsche/com.twipeappv4.MainActivity}" drawable="ic_sueddeutsche" />
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.faz.MainActivity}" drawable="ic_faz" />
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.FAZ.MainActivity}" drawable="ic_faz" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity}" drawable="ic_zeit_online" />
+    <item component="ComponentInfo{de.zeit.online/de.zeit.online.MainActivity}" drawable="ic_zeit_online" />
+    <item component="ComponentInfo{de.cellular.focus/de.cellular.focus.MainActivity}" drawable="ic_focus_online" />
+    <item component="ComponentInfo{com.handelsblatt.live/com.handelsblatt.live.MainActivity}" drawable="ic_handelsblatt" />
+
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AlternativeApp}" drawable="ic_firefox" />
@@ -914,6 +927,12 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+
+    <!-- Finance -->
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
