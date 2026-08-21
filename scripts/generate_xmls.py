@@ -606,6 +606,8 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
+        ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),

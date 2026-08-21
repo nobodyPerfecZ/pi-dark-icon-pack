@@ -1043,6 +1043,12 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
+    # waipu.tv (the app's mark is two congruent rounded, sheared panels, the
+    # second offset 118px to the right of the first at the Play Store icon's
+    # 512px scale; traced from that icon's silhouette. evenodd knocks the
+    # overlap back to the background, standing in for the darker blended
+    # band where the two translucent panels cross in the original)
+    "ic_waipu_tv": """<path fill-rule="evenodd" fill="#D6DDF7" d="M 87.8 39.0 L 82.1 41.6 L 42.0 65.2 L 38.2 68.6 L 34.5 74.6 L 33.0 79.9 L 33.0 132.8 L 35.6 140.2 L 39.4 145.1 L 43.9 148.5 L 49.5 151.1 L 60.4 151.1 L 66.0 148.5 L 106.1 124.9 L 109.9 121.5 L 113.6 115.5 L 115.1 110.2 L 115.1 57.4 L 114.0 53.2 L 111.0 47.6 L 106.5 43.1 L 103.5 41.2 L 98.6 39.0 Z M 132.0 39.0 L 126.4 41.6 L 86.2 65.2 L 82.5 68.6 L 78.8 74.6 L 77.2 79.9 L 77.2 132.8 L 79.9 140.2 L 83.6 145.1 L 88.1 148.5 L 93.8 151.1 L 104.6 151.1 L 110.2 148.5 L 150.4 124.9 L 154.1 121.5 L 157.9 115.5 L 159.4 110.2 L 159.4 57.4 L 158.2 53.2 L 155.2 47.6 L 150.8 43.1 L 147.8 41.2 L 142.9 39.0 Z"/>""",
     # Süddeutsche Zeitung (the app's actual mark is a single serif "SZ"
     # monogram, traced from the Play Store icon)
     "ic_sueddeutsche": """<g transform="translate(96, 96) scale(0.4) translate(-255.5, -252)" fill="#D6DDF7" fill-rule="evenodd">
