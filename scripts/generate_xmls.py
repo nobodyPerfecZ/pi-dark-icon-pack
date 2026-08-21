@@ -607,6 +607,9 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
+    "News": [
+        ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),
