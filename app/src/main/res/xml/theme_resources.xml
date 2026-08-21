@@ -595,6 +595,12 @@
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
+    <!-- News -->
+    <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
+    <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
+    <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
+
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />
