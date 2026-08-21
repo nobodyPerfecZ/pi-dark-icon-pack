@@ -595,6 +595,10 @@
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
+    <!-- News -->
+    <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
+    <AppIcon name="de.sueddeutsche/com.twipeappv4.MainActivity" image="ic_sueddeutsche" />
+
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />
