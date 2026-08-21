@@ -69,6 +69,7 @@
     <item drawable="ic_whatsapp_business" />
     <item drawable="ic_telegram" />
     <item drawable="ic_signal" />
+    <item drawable="ic_threema" />
 
     <category title="Media" />
     <item drawable="ic_spotify" />

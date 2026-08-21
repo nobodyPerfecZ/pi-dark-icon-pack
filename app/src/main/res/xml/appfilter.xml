@@ -526,6 +526,8 @@
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather}" drawable="ic_signal" />
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite}" drawable="ic_signal" />
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow}" drawable="ic_signal" />
+    <item component="ComponentInfo{ch.threema.app/ch.threema.app.activities.MainActivity}" drawable="ic_threema" />
+    <item component="ComponentInfo{ch.threema.app/ch.threema.app.activities.HomeActivity}" drawable="ic_threema" />
 
     <!-- Media -->
     <item component="ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}" drawable="ic_spotify" />
