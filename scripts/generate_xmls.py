@@ -1009,6 +1009,7 @@ categories = {
         ("ic_check24", "de.check24.check24/de.check24.check24.activities.Check24Activity"),
         ("ic_finanzfluss", "de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity"),
         ("ic_finanzfluss", "de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity"),
+        ("ic_about_you", "de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
