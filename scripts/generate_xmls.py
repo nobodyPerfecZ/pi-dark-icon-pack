@@ -607,6 +607,11 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
+    "News": [
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity"),
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity"),
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),
