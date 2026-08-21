@@ -598,6 +598,11 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
 
+    <!-- News -->
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity}" drawable="ic_t_online" />
+
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AlternativeApp}" drawable="ic_firefox" />
