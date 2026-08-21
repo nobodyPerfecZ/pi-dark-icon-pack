@@ -598,6 +598,10 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
 
+    <!-- News -->
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.faz.MainActivity}" drawable="ic_faz" />
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.FAZ.MainActivity}" drawable="ic_faz" />
+
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AlternativeApp}" drawable="ic_firefox" />
