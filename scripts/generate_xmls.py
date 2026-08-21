@@ -606,6 +606,10 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
+        ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
+        ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
+        ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.android.client.HomeActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
