@@ -1045,6 +1045,8 @@ icons = {
     </g>""",
     # FOCUS online (the 'F')
     "ic_focus_online": """<path d="M58 46 h74 v24 h-46 v22 h42 v24 h-42 v30 H58 Z" fill="#D6DDF7"/>""",
+    # Handelsblatt (the app's actual mark is a single Didone-serif "H", not "HB")
+    "ic_handelsblatt": """<text x="96" y="140" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="128" fill="#D6DDF7" text-anchor="middle">H</text>""",
 }
 
 # Write SVGs out to directory.

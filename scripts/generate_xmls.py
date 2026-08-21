@@ -609,6 +609,7 @@ categories = {
     ],
     "News": [
         ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
+        ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

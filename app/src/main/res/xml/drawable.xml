@@ -91,6 +91,7 @@
 
     <category title="News" />
     <item drawable="ic_focus_online" />
+    <item drawable="ic_handelsblatt" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
