@@ -93,6 +93,7 @@
     <item drawable="ic_firefox" />
     <item drawable="ic_brave" />
     <item drawable="ic_samsung_internet" />
+    <item drawable="ic_opera" />
 
     <category title="System" />
     <item drawable="ic_settings" />

@@ -625,6 +625,18 @@
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity" image="ic_samsung_internet" />
+    <AppIcon name="com.opera.browser/com.opera.Opera" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher1" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher2" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher3" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher4" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher5" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher6" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher7" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher8" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher9" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher10" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher11" image="ic_opera" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
