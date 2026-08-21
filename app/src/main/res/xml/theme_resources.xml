@@ -598,6 +598,13 @@
     <!-- News -->
     <AppIcon name="net.faz.FAZ/net.faz.faz.MainActivity" image="ic_faz" />
     <AppIcon name="net.faz.FAZ/net.faz.FAZ.MainActivity" image="ic_faz" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity" image="ic_t_online" />
+    <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
+    <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
+    <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -913,6 +920,12 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+
+    <!-- Finance -->
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
