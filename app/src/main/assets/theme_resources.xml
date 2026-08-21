@@ -997,6 +997,8 @@
     <AppIcon name="de.check24.check24/de.check24.check24.activities.Check24Activity" image="ic_check24" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity" image="ic_finanzfluss" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity" image="ic_finanzfluss" />
+    <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
+    <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
