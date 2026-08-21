@@ -1057,6 +1057,13 @@ categories = {
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingDark"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingNotes"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingRetro"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

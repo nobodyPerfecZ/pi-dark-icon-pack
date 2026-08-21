@@ -1045,6 +1045,13 @@
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
+    <AppIcon name="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingActivity" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingDark" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingNotes" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingRetro" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

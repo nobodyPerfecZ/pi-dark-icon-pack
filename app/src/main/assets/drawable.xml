@@ -182,6 +182,7 @@
     <item drawable="ic_samsung_creative_studio" />
     <item drawable="ic_samsung_smart_tutor" />
     <item drawable="ic_phone_clone" />
+    <item drawable="ic_proton_vpn" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
