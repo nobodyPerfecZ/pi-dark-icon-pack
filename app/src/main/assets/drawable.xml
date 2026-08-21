@@ -44,6 +44,7 @@
     <item drawable="ic_duolingo" />
     <item drawable="ic_leetcode" />
     <item drawable="ic_programming_hub" />
+    <item drawable="ic_studysmarter" />
 
     <category title="AI" />
     <item drawable="ic_claude" />

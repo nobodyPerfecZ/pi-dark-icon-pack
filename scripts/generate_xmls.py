@@ -268,6 +268,8 @@ categories = {
         ("ic_programming_hub", "com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity"),
         ("ic_programming_hub", "com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity"),
         ("ic_programming_hub", "com.freeit.java/com.freeit.java.onboarding.ActivityStart"),
+        ("ic_studysmarter", "com.studysmarter/com.studysmarter.MainActivity"),
+        ("ic_studysmarter", "com.studysmarter/com.studysmarter.ui.MainActivity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
