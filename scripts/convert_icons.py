@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-import os
 import glob
+import os
 import sys
 
 try:
@@ -36,7 +36,7 @@ for svg_file in svg_files:
         )
         print(f"  ✓ {name_without_ext}")
         converted += 1
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 - keep converting remaining icons on any failure
         print(f"  ✗ {name_without_ext} (conversion failed: {e})")
         failed += 1
 
