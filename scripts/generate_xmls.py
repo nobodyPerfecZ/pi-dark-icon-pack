@@ -607,6 +607,10 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
+    "News": [
+        ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity"),
+        ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),
