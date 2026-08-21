@@ -594,6 +594,11 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.StartActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen" image="ic_tagesschau" />
+    <AppIcon name="de.cellular.tagesschau/de.cellular.tagesschau.Splash" image="ic_tagesschau" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />

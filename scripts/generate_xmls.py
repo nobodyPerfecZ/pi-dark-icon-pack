@@ -606,6 +606,11 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.activities.MainActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.activities.StartActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.MainActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen"),
+        ("ic_tagesschau", "de.cellular.tagesschau/de.cellular.tagesschau.Splash"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
