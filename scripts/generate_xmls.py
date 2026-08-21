@@ -606,6 +606,8 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_sportschau", "de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity"),
+        ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
