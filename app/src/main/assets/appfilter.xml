@@ -599,6 +599,9 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
 
     <!-- News -->
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity}" drawable="ic_t_online" />
     <item component="ComponentInfo{de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity}" drawable="ic_zeit_online" />
     <item component="ComponentInfo{de.zeit.online/de.zeit.online.MainActivity}" drawable="ic_zeit_online" />
     <item component="ComponentInfo{de.cellular.focus/de.cellular.focus.MainActivity}" drawable="ic_focus_online" />

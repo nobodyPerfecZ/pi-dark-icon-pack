@@ -596,6 +596,9 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
 
     <!-- News -->
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity" image="ic_t_online" />
     <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
     <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
     <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />

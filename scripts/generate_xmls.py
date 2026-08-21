@@ -608,6 +608,9 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
     "News": [
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.MainActivity"),
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity"),
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity"),
         ("ic_zeit_online", "de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity"),
         ("ic_zeit_online", "de.zeit.online/de.zeit.online.MainActivity"),
         ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
