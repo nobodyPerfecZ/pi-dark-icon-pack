@@ -607,6 +607,10 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
+    "News": [
+        ("ic_bild", "com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity"),
+        ("ic_bild", "com.netbiscuits.bild.android/de.bild.android.app.MainActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),
