@@ -1000,6 +1000,8 @@
     <item component="ComponentInfo{de.check24.check24/de.check24.check24.activities.Check24Activity}" drawable="ic_check24" />
     <item component="ComponentInfo{de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity}" drawable="ic_finanzfluss" />
     <item component="ComponentInfo{de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity}" drawable="ic_finanzfluss" />
+    <item component="ComponentInfo{de.hornbach/com.hbapp.MainActivity}" drawable="ic_hornbach" />
+    <item component="ComponentInfo{de.hornbach/de.hornbach.MainActivity}" drawable="ic_hornbach" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
