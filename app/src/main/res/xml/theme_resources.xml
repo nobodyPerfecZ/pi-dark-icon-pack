@@ -997,6 +997,10 @@
     <AppIcon name="de.check24.check24/de.check24.check24.activities.Check24Activity" image="ic_check24" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity" image="ic_finanzfluss" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity" image="ic_finanzfluss" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLive" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.shared.activity.SplashActivity" image="ic_obi" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

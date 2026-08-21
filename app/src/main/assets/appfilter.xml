@@ -1000,6 +1000,10 @@
     <item component="ComponentInfo{de.check24.check24/de.check24.check24.activities.Check24Activity}" drawable="ic_check24" />
     <item component="ComponentInfo{de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity}" drawable="ic_finanzfluss" />
     <item component="ComponentInfo{de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity}" drawable="ic_finanzfluss" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivity}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivityLive}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.shared.activity.SplashActivity}" drawable="ic_obi" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
