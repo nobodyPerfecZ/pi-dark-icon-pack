@@ -130,6 +130,9 @@
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
 
+    <category title="Finance" />
+    <item drawable="ic_scalable_capital" />
+
     <category title="Shopping" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
