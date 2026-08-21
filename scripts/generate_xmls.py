@@ -610,6 +610,15 @@ categories = {
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
         ("ic_sueddeutsche", "de.sueddeutsche/com.twipeappv4.MainActivity"),
+        ("ic_faz", "net.faz.FAZ/net.faz.faz.MainActivity"),
+        ("ic_faz", "net.faz.FAZ/net.faz.FAZ.MainActivity"),
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.MainActivity"),
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity"),
+        ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity"),
+        ("ic_zeit_online", "de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity"),
+        ("ic_zeit_online", "de.zeit.online/de.zeit.online.MainActivity"),
+        ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
+        ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
@@ -925,6 +934,12 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+    ],
+    "Finance": [
+        ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
+        ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
+        ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
+        ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
