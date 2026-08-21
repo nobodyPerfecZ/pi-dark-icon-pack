@@ -1043,9 +1043,8 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
-    # Handelsblatt (the 'HB' monogram)
-    "ic_handelsblatt": """<path d="M32 56 h17 v30 h26 V56 h17 v80 h-17 v-32 H49 v32 H32 Z" fill="#D6DDF7"/>
-    <path fill-rule="evenodd" d="M104 56 h28 c15 0 25 8 25 20 0 7-3 12-9 16 7 3 11 9 11 17 0 14-10 23-27 23 h-28 Z M123 74 v15 h9 c5 0 8-3 8-8 0-5-3-7-8-7 Z M123 105 v17 h10 c6 0 9-3 9-9 0-5-3-8-9-8 Z" fill="#D6DDF7"/>""",
+    # Handelsblatt (the app's actual mark is a single Didone-serif "H", not "HB")
+    "ic_handelsblatt": """<text x="96" y="140" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="128" fill="#D6DDF7" text-anchor="middle">H</text>""",
 }
 
 # Write SVGs out to directory.
