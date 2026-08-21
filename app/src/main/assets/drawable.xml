@@ -90,6 +90,7 @@
     <item drawable="ic_capcut" />
 
     <category title="News" />
+    <item drawable="ic_sueddeutsche" />
     <item drawable="ic_faz" />
     <item drawable="ic_t_online" />
     <item drawable="ic_zeit_online" />

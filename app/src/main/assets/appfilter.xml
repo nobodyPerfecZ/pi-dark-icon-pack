@@ -599,6 +599,8 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
 
     <!-- News -->
+    <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
+    <item component="ComponentInfo{de.sueddeutsche/com.twipeappv4.MainActivity}" drawable="ic_sueddeutsche" />
     <item component="ComponentInfo{net.faz.FAZ/net.faz.faz.MainActivity}" drawable="ic_faz" />
     <item component="ComponentInfo{net.faz.FAZ/net.faz.FAZ.MainActivity}" drawable="ic_faz" />
     <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.MainActivity}" drawable="ic_t_online" />

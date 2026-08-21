@@ -608,6 +608,8 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
     ],
     "News": [
+        ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
+        ("ic_sueddeutsche", "de.sueddeutsche/com.twipeappv4.MainActivity"),
         ("ic_faz", "net.faz.FAZ/net.faz.faz.MainActivity"),
         ("ic_faz", "net.faz.FAZ/net.faz.FAZ.MainActivity"),
         ("ic_t_online", "de.telekom.t_online_de/de.telekom.t_online_de.MainActivity"),
