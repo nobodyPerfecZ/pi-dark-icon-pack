@@ -91,6 +91,9 @@
 
     <category title="News" />
     <item drawable="ic_t_online" />
+    <item drawable="ic_zeit_online" />
+    <item drawable="ic_focus_online" />
+    <item drawable="ic_handelsblatt" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
@@ -132,6 +135,9 @@
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
+
+    <category title="Finance" />
+    <item drawable="ic_scalable_capital" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
