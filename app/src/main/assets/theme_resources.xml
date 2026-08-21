@@ -594,6 +594,9 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="com.zattoo.player/com.zattoo.player.ui.StartupActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.zattoo.mobile.MobileActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.utv.MainActivity" image="ic_zattoo" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />

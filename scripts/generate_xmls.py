@@ -606,6 +606,9 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_zattoo", "com.zattoo.player/com.zattoo.player.ui.StartupActivity"),
+        ("ic_zattoo", "com.zattoo.player/com.zattoo.mobile.MobileActivity"),
+        ("ic_zattoo", "com.zattoo.player/com.utv.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
