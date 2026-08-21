@@ -1009,6 +1009,9 @@ categories = {
         ("ic_check24", "de.check24.check24/de.check24.check24.activities.Check24Activity"),
         ("ic_finanzfluss", "de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity"),
         ("ic_finanzfluss", "de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity"),
+        ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.SplashScreenActivity"),
+        ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity"),
+        ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.android.ui.Splash"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
