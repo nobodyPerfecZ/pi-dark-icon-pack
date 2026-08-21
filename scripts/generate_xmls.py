@@ -1057,6 +1057,10 @@ categories = {
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.appseleration.android.selfcare.ui.base.VodafoneSplashActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

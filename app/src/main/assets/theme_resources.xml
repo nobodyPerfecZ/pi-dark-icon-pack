@@ -1045,6 +1045,10 @@
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.appseleration.android.selfcare.ui.base.VodafoneSplashActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity" image="ic_mein_vodafone" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
