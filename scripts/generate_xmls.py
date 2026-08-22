@@ -1123,6 +1123,10 @@ categories = {
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity"),
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.SplashActivity"),
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.ui.MainMenuActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.appseleration.android.selfcare.ui.base.VodafoneSplashActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity"),
+        ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

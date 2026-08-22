@@ -211,6 +211,7 @@
     <item drawable="ic_samsung_smart_tutor" />
     <item drawable="ic_phone_clone" />
     <item drawable="ic_aldi_talk" />
+    <item drawable="ic_mein_vodafone" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
