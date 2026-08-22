@@ -1034,6 +1034,10 @@
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
     <AppIcon name="com.media.saturn/com.mediamarkt.mms_oscapps_flutter.MainActivity" image="ic_saturn" />
     <AppIcon name="com.media.saturn/com.media.saturn.MainActivity" image="ic_saturn" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLive" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.shared.activity.SplashActivity" image="ic_obi" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

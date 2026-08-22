@@ -1046,6 +1046,10 @@ categories = {
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity"),
         ("ic_saturn", "com.media.saturn/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_saturn", "com.media.saturn/com.media.saturn.MainActivity"),
+        ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivity"),
+        ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivityLive"),
+        ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas"),
+        ("ic_obi", "de.obi.app/de.obi.app.shared.activity.SplashActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),

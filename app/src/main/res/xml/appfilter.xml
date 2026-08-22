@@ -1037,6 +1037,10 @@
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity}" drawable="ic_ikea" />
     <item component="ComponentInfo{com.media.saturn/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_saturn" />
     <item component="ComponentInfo{com.media.saturn/com.media.saturn.MainActivity}" drawable="ic_saturn" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivity}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivityLive}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas}" drawable="ic_obi" />
+    <item component="ComponentInfo{de.obi.app/de.obi.app.shared.activity.SplashActivity}" drawable="ic_obi" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
