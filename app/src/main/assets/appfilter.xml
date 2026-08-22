@@ -634,6 +634,9 @@
     <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.MainActivity}" drawable="ic_tagesschau" />
     <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen}" drawable="ic_tagesschau" />
     <item component="ComponentInfo{de.cellular.tagesschau/de.cellular.tagesschau.Splash}" drawable="ic_tagesschau" />
+    <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity}" drawable="ic_ntv" />
+    <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity}" drawable="ic_ntv" />
+    <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity}" drawable="ic_ntv" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />

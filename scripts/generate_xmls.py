@@ -643,6 +643,9 @@ categories = {
         ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.MainActivity"),
         ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen"),
         ("ic_tagesschau", "de.cellular.tagesschau/de.cellular.tagesschau.Splash"),
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity"),
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity"),
+        ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

@@ -631,6 +631,9 @@
     <AppIcon name="de.tagesschau/de.tagesschau.ui.MainActivity" image="ic_tagesschau" />
     <AppIcon name="de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen" image="ic_tagesschau" />
     <AppIcon name="de.cellular.tagesschau/de.cellular.tagesschau.Splash" image="ic_tagesschau" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity" image="ic_ntv" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity" image="ic_ntv" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity" image="ic_ntv" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />

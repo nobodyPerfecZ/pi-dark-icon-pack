@@ -105,6 +105,7 @@
     <item drawable="ic_welt" />
     <item drawable="ic_bild" />
     <item drawable="ic_tagesschau" />
+    <item drawable="ic_ntv" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
