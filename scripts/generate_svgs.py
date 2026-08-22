@@ -1125,14 +1125,13 @@ icons = {
     "ic_immobilienscout24": """<path d="M 44.8 64.4 L 119.6 57.2 L 150.6 69.5 L 139.7 103.8 L 46.2 103.5 Z" fill="#D6DDF7"/>
     <g transform="translate(94.3, 94.6) scale(0.91, 1) translate(-94.3, -94.6)"><text x="94.3" y="94.6" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="34.6" fill="#313133" text-anchor="middle">Immo</text></g>
     <g transform="translate(96.0, 135.1) scale(0.853, 1) translate(-96.0, -135.1)"><text x="96" y="135.1" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="37.8" fill="#D6DDF7" text-anchor="middle">Scout24</text></g>""",
-    # IKEA (wordmark in its oval)
-    "ic_ikea": """<ellipse cx="96" cy="96" rx="76" ry="46" fill="#D6DDF7"/>
-    <g fill="#313133">
-        <rect x="34" y="78" width="9" height="36"/>
-        <rect x="53" y="78" width="9" height="36"/>
-        <path d="M62 96 L77 78 h12 L75 96 l14 18 H77 Z"/>
-        <path d="M94 78 h23 v9 h-14 v5 h12 v9 h-12 v5 h14 v9 h-23 Z"/>
-        <path fill-rule="evenodd" d="M162 114 h-13 l-3-9 h-12 l-3 9 h-13 l17-36 h10 Z M137 97 h9 l-4-11 Z"/>
+    # IKEA (the app's mark is the wordmark in its oval inside a filled
+    # rectangle; traced from the Play Store icon. Mono mapping: the blue
+    # rectangle and letters become light, the yellow oval becomes the dark
+    # ground knocked out of it. The tiny superscript (R) is dropped — it is
+    # sub-pixel at launcher sizes)
+    "ic_ikea": """<g transform="translate(96, 96) scale(0.43) translate(-255.5, -255.5)">
+    <path fill-rule="evenodd" fill="#D6DDF7" d="M 85 187 H 426 V 325 H 85 Z M 91.5 255.5 A 164 61 0 1 0 419.5 255.5 A 164 61 0 1 0 91.5 255.5 Z M 123 229 H 155 V 280 H 123 Z M 171 229 H 200 V 250.5 L 216.5 229 H 247.5 L 230 251 L 236 259 L 248.5 280 H 213.5 L 201 259 H 200 V 280 H 171 Z M 256 229 H 314 V 242 H 285 V 249 H 309 V 260 H 285 V 267 H 314 V 280 H 256 Z M 337 229 H 379 L 399 280 H 367 L 365 271.5 H 346 L 344 280 H 319 Z M 355 246.5 L 360.5 261 H 349.5 Z"/>
     </g>""",
 }
 
