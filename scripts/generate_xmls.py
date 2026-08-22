@@ -1129,6 +1129,13 @@ categories = {
         ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity"),
         ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity"),
         ("ic_mein_vodafone", "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingActivity"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingDark"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingNotes"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingRetro"),
+        ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
