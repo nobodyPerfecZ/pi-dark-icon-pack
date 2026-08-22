@@ -523,6 +523,8 @@
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="ic_signal" />
+    <AppIcon name="ch.threema.app/ch.threema.app.activities.MainActivity" image="ic_threema" />
+    <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
     <!-- Media -->
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />

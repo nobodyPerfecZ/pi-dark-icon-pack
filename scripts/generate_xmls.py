@@ -535,6 +535,8 @@ categories = {
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather"),
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite"),
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow"),
+        ("ic_threema", "ch.threema.app/ch.threema.app.activities.MainActivity"),
+        ("ic_threema", "ch.threema.app/ch.threema.app.activities.HomeActivity"),
     ],
     "Media": [
         ("ic_spotify", "com.spotify.music/com.spotify.music.SpotifyMainActivity"),
