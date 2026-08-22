@@ -599,6 +599,9 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
+    <item component="ComponentInfo{com.zattoo.player/com.zattoo.player.ui.StartupActivity}" drawable="ic_zattoo" />
+    <item component="ComponentInfo{com.zattoo.player/com.zattoo.mobile.MobileActivity}" drawable="ic_zattoo" />
+    <item component="ComponentInfo{com.zattoo.player/com.utv.MainActivity}" drawable="ic_zattoo" />
     <item component="ComponentInfo{de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity}" drawable="ic_sportschau" />
     <item component="ComponentInfo{de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity}" drawable="ic_sportschau" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />

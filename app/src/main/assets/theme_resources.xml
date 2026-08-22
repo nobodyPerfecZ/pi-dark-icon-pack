@@ -596,6 +596,9 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="com.zattoo.player/com.zattoo.player.ui.StartupActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.zattoo.mobile.MobileActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.utv.MainActivity" image="ic_zattoo" />
     <AppIcon name="de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity" image="ic_sportschau" />
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
