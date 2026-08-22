@@ -1204,8 +1204,15 @@ icons = {
     <path fill-rule="evenodd" d="M 255.5 134 A 121.5 121.5 0 1 1 255.5 377 A 121.5 121.5 0 1 1 255.5 134 Z M 255.5 155.5 A 100 100 0 1 0 255.5 355.5 A 100 100 0 1 0 255.5 155.5 Z"/>
     <path d="M 294 191 L 294 291.5 L 228 316 L 228 240 L 195 253.5 L 195 228 Z"/>
     </g>""",
-    # n-tv (the lowercase 'n')
-    "ic_ntv": """<path d="M54 58 h23 v11 c7-9 17-13 28-13 21 0 34 14 34 36 v52 h-23 V98 c0-12-7-19-17-19-12 0-22 9-22 21 v44 H54 Z" fill="#D6DDF7"/>""",
+    # n-tv (the app's mark is the white lowercase "ntv" wordmark from the red
+    # Play Store tile, traced from it. The n's shoulder is a single r=30.5 arc
+    # off a flat top; the t has the brand's angled ascender cut and a curved
+    # tail; the v's arms are drawn from the traced edge slopes, which taper
+    # slightly rather than running parallel.)
+    "ic_ntv": """<g transform="translate(96, 96) scale(0.3525) translate(-267.7, -240)" fill="#D6DDF7">
+    <path d="M 80.5 194.5 L 180 194.5 A 30.5 30.5 0 0 1 210.5 225 L 210.5 338.5 L 165.5 338.5 L 165.5 243 A 4.5 4.5 0 0 0 161 238.5 L 125.5 238.5 L 125.5 338.5 L 80.5 338.5 Z"/>
+    <path d="M 233.5 148.6 L 278.5 139.6 L 278.5 194.5 L 346 194.5 L 376 281.1 L 406.3 194.5 L 455 194.5 L 398.9 338.5 L 353.4 338.5 L 314.4 238.5 L 278.5 238.5 L 278.5 291 A 7.5 7.5 0 0 0 286 298.5 L 305.5 298.5 L 305.5 340 L 265.5 340 A 32 32 0 0 1 233.5 308 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
