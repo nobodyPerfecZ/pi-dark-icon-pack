@@ -1043,14 +1043,15 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
-    # Proton Pass (the app mark is not a padlock: it is two rounded squares
-    # rotated 45 degrees, a smaller solid one in front and a larger one behind
-    # offset to the right, traced from the Play Store icon. The two shapes are
-    # flush along their whole left half, so filling both would collapse them
-    # into one blob -- the back one becomes an outline instead, which is what
-    # keeps the offset pair readable in monochrome)
-    "ic_proton_pass": """<path d="M 81.52 44.92 A 20.21 20.21 0 0 1 110.11 44.92 L 146.90 81.71 A 20.21 20.21 0 0 1 146.90 110.29 L 110.11 147.08 A 20.21 20.21 0 0 1 81.52 147.08 L 44.73 110.29 A 20.21 20.21 0 0 1 44.73 81.71 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
-    <path d="M 76.69 50.12 A 9.29 9.29 0 0 1 89.82 50.12 L 128.85 89.15 A 9.69 9.69 0 0 1 128.85 102.85 L 89.95 141.75 A 9.47 9.47 0 0 1 76.56 141.75 L 44.79 109.98 A 19.78 19.78 0 0 1 44.79 82.02 Z" fill="#D6DDF7"/>""",
+    # Proton Pass (not a padlock: the mark is two rounded squares rotated 45
+    # degrees, a smaller solid one in front and a larger one behind offset to
+    # the right. This is Proton's own monochrome mark, lifted verbatim from
+    # ic_launcher_monochrome_foreground.xml in protonpass/android-pass, so the
+    # evenodd counter that separates the two shapes is exactly what Proton
+    # ships for themed icons rather than a trace of the colour artwork)
+    "ic_proton_pass": """<g transform="translate(96, 96) scale(1.78125) translate(-54, -54)">
+    <path fill-rule="evenodd" fill="#D6DDF7" d="M67.74,77.88L77.88,67.74L77.88,67.73C79.78,65.83 81.35,64.26 82.53,62.87C83.76,61.42 84.76,59.95 85.34,58.19C86.22,55.47 86.22,52.53 85.34,49.81C84.76,48.05 83.76,46.58 82.53,45.13C81.35,43.74 79.78,42.17 77.88,40.26L67.74,30.12C65.83,28.22 64.26,26.65 62.87,25.47C61.42,24.24 59.95,23.24 58.19,22.66C55.47,21.78 52.53,21.78 49.81,22.66C48.05,23.24 46.58,24.24 45.13,25.47C43.74,26.65 42.17,28.22 40.26,30.12L40.09,30.3L40.09,30.3C38.08,32.31 34.12,36.27 30.55,40.03C28.75,41.93 27.02,43.81 25.68,45.37C25.02,46.15 24.41,46.9 23.93,47.55C23.55,48.08 22.95,48.93 22.66,49.81C21.78,52.53 21.78,55.46 22.66,58.19C23.24,59.95 24.24,61.42 25.47,62.87C26.65,64.26 28.22,65.83 30.12,67.73L39.45,77.06L39.45,77.06L39.45,77.06L39.46,77.07L39.47,77.08L39.47,77.08C39.68,77.29 39.88,77.49 40.08,77.69L40.09,77.7L40.26,77.88C42.17,79.78 43.74,81.35 45.13,82.53C46.58,83.76 48.05,84.76 49.81,85.34C52.53,86.22 55.47,86.22 58.19,85.34C59.95,84.76 61.42,83.76 62.87,82.53C64.26,81.35 65.83,79.78 67.74,77.88ZM64.54,44.67L68.2,48.32C70.18,50.31 71.18,51.3 71.55,52.45C71.88,53.46 71.88,54.54 71.55,55.55C71.18,56.7 70.18,57.69 68.2,59.68L53.29,74.58C52.69,75.18 52.18,75.69 51.73,76.12L47.72,80.13C48.87,81.06 49.85,81.66 50.9,82C52.91,82.66 55.09,82.66 57.1,82C59.39,81.26 61.38,79.27 65.36,75.29L75.29,65.36C79.27,61.38 81.26,59.39 82,57.1C82.66,55.09 82.66,52.91 82,50.9C81.26,48.61 79.27,46.62 75.29,42.64L65.36,32.71C61.38,28.73 59.39,26.74 57.1,26C55.09,25.34 52.91,25.34 50.9,26C49.85,26.34 48.87,26.94 47.74,27.86L64.54,44.67L64.54,44.67Z"/>
+    </g>""",
     # Mein o2 (the app mark is the o2 wordmark: a tall elliptical "O" with a
     # small subscript "2" tucked into its bottom-right; traced from the Play
     # Store icon)
