@@ -69,6 +69,7 @@
     <item drawable="ic_whatsapp_business" />
     <item drawable="ic_telegram" />
     <item drawable="ic_signal" />
+    <item drawable="ic_threema" />
 
     <category title="Media" />
     <item drawable="ic_spotify" />
@@ -88,6 +89,21 @@
     <item drawable="ic_hbo_max" />
     <item drawable="ic_disney_plus" />
     <item drawable="ic_capcut" />
+    <item drawable="ic_zattoo" />
+    <item drawable="ic_sportschau" />
+    <item drawable="ic_waipu_tv" />
+
+    <category title="News" />
+    <item drawable="ic_sueddeutsche" />
+    <item drawable="ic_faz" />
+    <item drawable="ic_t_online" />
+    <item drawable="ic_zeit_online" />
+    <item drawable="ic_focus_online" />
+    <item drawable="ic_handelsblatt" />
+    <item drawable="ic_der_spiegel" />
+    <item drawable="ic_welt" />
+    <item drawable="ic_bild" />
+    <item drawable="ic_tagesschau" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
@@ -130,6 +146,9 @@
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
 
+    <category title="Finance" />
+    <item drawable="ic_scalable_capital" />
+
     <category title="Shopping" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
@@ -160,6 +179,12 @@
     <item drawable="ic_trade_republic" />
     <item drawable="ic_check24" />
     <item drawable="ic_finanzfluss" />
+    <item drawable="ic_immobilienscout24" />
+    <item drawable="ic_ikea" />
+    <item drawable="ic_saturn" />
+    <item drawable="ic_obi" />
+    <item drawable="ic_hornbach" />
+    <item drawable="ic_toom" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />
