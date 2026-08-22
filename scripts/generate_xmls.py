@@ -606,6 +606,8 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        ("ic_sportschau", "de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity"),
+        ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
     ],

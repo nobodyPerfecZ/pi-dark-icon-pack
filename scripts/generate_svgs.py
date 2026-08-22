@@ -1043,6 +1043,11 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
+    # Sportschau (the app's actual mark is a stylized "S" ribbon — a sheared
+    # centre band between two crescent tips — with a SPORTSCHAU wordmark laid
+    # across it; traced from the Play Store icon's silhouette, dropping the
+    # wordmark and closing the band it punched through the ribbon)
+    "ic_sportschau": """<path fill-rule="evenodd" fill="#D6DDF7" d="M 116.3 129.3 L 114.2 128.4 L 105.0 120.1 L 91.2 110.4 L 89.5 110.0 L 87.8 108.3 L 86.2 107.9 L 84.5 106.3 L 77.8 102.9 L 64.8 94.5 L 61.9 93.7 L 59.8 91.6 L 55.2 89.5 L 45.1 82.8 L 40.1 78.2 L 36.8 72.8 L 36.3 67.3 L 38.0 64.0 L 44.3 59.4 L 54.3 54.8 L 68.2 50.6 L 77.0 49.3 L 79.9 52.7 L 88.7 58.5 L 134.3 82.0 L 141.4 86.6 L 145.2 91.6 L 145.6 90.3 L 146.4 90.3 L 151.0 95.0 L 150.2 97.0 L 150.6 98.3 L 154.0 102.1 L 155.2 102.1 L 155.7 103.3 L 155.7 105.4 L 152.3 111.3 L 148.1 115.5 L 142.7 119.2 L 132.2 124.3 Z M 98.7 159.0 L 84.5 159.0 L 72.3 156.5 L 64.8 153.6 L 57.7 149.4 L 56.4 147.7 L 56.4 146.0 L 57.3 145.2 L 65.2 142.7 L 98.7 136.4 L 123.0 130.5 L 133.9 126.8 L 143.5 122.2 L 153.1 114.6 L 151.0 121.3 L 146.0 131.0 L 141.0 137.7 L 132.6 145.6 L 125.1 150.6 L 116.3 154.8 L 106.7 157.7 Z M 43.5 57.3 L 43.0 56.4 L 44.3 54.8 L 55.2 44.7 L 67.7 37.6 L 76.5 34.7 L 85.7 33.0 L 99.1 33.0 L 110.4 35.1 L 121.3 39.3 L 121.3 40.5 L 116.3 42.2 L 89.1 44.3 L 66.9 48.1 L 54.3 51.8 L 47.2 54.8 Z"/>""",
     # waipu.tv (the app's mark is two congruent rounded, sheared panels, the
     # second offset 118px to the right of the first at the Play Store icon's
     # 512px scale; traced from that icon's silhouette. evenodd knocks the
