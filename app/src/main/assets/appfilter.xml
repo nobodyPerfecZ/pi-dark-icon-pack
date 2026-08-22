@@ -597,8 +597,27 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
+    <item component="ComponentInfo{de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity}" drawable="ic_sportschau" />
+    <item component="ComponentInfo{de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity}" drawable="ic_sportschau" />
+    <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
+    <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
 
     <!-- News -->
+    <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
+    <item component="ComponentInfo{de.sueddeutsche/com.twipeappv4.MainActivity}" drawable="ic_sueddeutsche" />
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.faz.MainActivity}" drawable="ic_faz" />
+    <item component="ComponentInfo{net.faz.FAZ/net.faz.FAZ.MainActivity}" drawable="ic_faz" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity}" drawable="ic_t_online" />
+    <item component="ComponentInfo{de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity}" drawable="ic_zeit_online" />
+    <item component="ComponentInfo{de.zeit.online/de.zeit.online.MainActivity}" drawable="ic_zeit_online" />
+    <item component="ComponentInfo{de.cellular.focus/de.cellular.focus.MainActivity}" drawable="ic_focus_online" />
+    <item component="ComponentInfo{com.handelsblatt.live/com.handelsblatt.live.MainActivity}" drawable="ic_handelsblatt" />
+    <item component="ComponentInfo{de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity}" drawable="ic_der_spiegel" />
+    <item component="ComponentInfo{de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity}" drawable="ic_der_spiegel" />
+    <item component="ComponentInfo{de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity}" drawable="ic_welt" />
+    <item component="ComponentInfo{de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity}" drawable="ic_welt" />
     <item component="ComponentInfo{com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity}" drawable="ic_bild" />
     <item component="ComponentInfo{com.netbiscuits.bild.android/de.bild.android.app.MainActivity}" drawable="ic_bild" />
 
@@ -916,6 +935,12 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+
+    <!-- Finance -->
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
