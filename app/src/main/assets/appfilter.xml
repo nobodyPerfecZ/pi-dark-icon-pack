@@ -1032,6 +1032,9 @@
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.splash.SplashScreenActivity}" drawable="ic_immobilienscout24" />
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity}" drawable="ic_immobilienscout24" />
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.android.ui.Splash}" drawable="ic_immobilienscout24" />
+    <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity}" drawable="ic_ikea" />
+    <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity}" drawable="ic_ikea" />
+    <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity}" drawable="ic_ikea" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

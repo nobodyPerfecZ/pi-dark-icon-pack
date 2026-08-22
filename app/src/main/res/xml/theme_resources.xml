@@ -1029,6 +1029,9 @@
     <AppIcon name="de.is24.android/de.is24.mobile.splash.SplashScreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.android.ui.Splash" image="ic_immobilienscout24" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

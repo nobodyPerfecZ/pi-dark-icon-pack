@@ -1041,6 +1041,9 @@ categories = {
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.SplashScreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.android.ui.Splash"),
+        ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity"),
+        ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity"),
+        ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
