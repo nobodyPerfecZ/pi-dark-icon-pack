@@ -1043,11 +1043,14 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
-    # Proton Pass (padlock)
-    "ic_proton_pass": """<path d="M96 34 c-19 0-34 15-34 34 v16 h16 V68 c0-10 8-18 18-18 s18 8 18 18 v16 h16 V68 c0-19-15-34-34-34 Z" fill="#D6DDF7"/>
-    <rect x="50" y="84" width="92" height="74" rx="16" fill="#D6DDF7"/>
-    <circle cx="96" cy="112" r="11" fill="#313133"/>
-    <rect x="90" y="116" width="12" height="24" rx="6" fill="#313133"/>""",
+    # Proton Pass (the app mark is not a padlock: it is two rounded squares
+    # rotated 45 degrees, a smaller solid one in front and a larger one behind
+    # offset to the right, traced from the Play Store icon. The two shapes are
+    # flush along their whole left half, so filling both would collapse them
+    # into one blob -- the back one becomes an outline instead, which is what
+    # keeps the offset pair readable in monochrome)
+    "ic_proton_pass": """<path d="M 81.52 44.92 A 20.21 20.21 0 0 1 110.11 44.92 L 146.90 81.71 A 20.21 20.21 0 0 1 146.90 110.29 L 110.11 147.08 A 20.21 20.21 0 0 1 81.52 147.08 L 44.73 110.29 A 20.21 20.21 0 0 1 44.73 81.71 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
+    <path d="M 76.69 50.12 A 9.29 9.29 0 0 1 89.82 50.12 L 128.85 89.15 A 9.69 9.69 0 0 1 128.85 102.85 L 89.95 141.75 A 9.47 9.47 0 0 1 76.56 141.75 L 44.79 109.98 A 19.78 19.78 0 0 1 44.79 82.02 Z" fill="#D6DDF7"/>""",
     # Mein o2 (the app mark is the o2 wordmark: a tall elliptical "O" with a
     # small subscript "2" tucked into its bottom-right; traced from the Play
     # Store icon)
