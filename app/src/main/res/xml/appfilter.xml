@@ -1062,6 +1062,7 @@
     <item component="ComponentInfo{de.hornbach/de.hornbach.MainActivity}" drawable="ic_hornbach" />
     <item component="ComponentInfo{de.toom.app/de.toom.app.features.main.MainActivity}" drawable="ic_toom" />
     <item component="ComponentInfo{de.toom.app/de.toom.app.MainActivity}" drawable="ic_toom" />
+    <item component="ComponentInfo{de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity}" drawable="ic_about_you" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

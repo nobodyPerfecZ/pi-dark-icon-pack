@@ -1059,6 +1059,7 @@
     <AppIcon name="de.hornbach/de.hornbach.MainActivity" image="ic_hornbach" />
     <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
     <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
+    <AppIcon name="de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity" image="ic_about_you" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
