@@ -612,6 +612,10 @@
     <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
     <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
 
+    <!-- News -->
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />

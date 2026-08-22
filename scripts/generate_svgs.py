@@ -1102,6 +1102,12 @@ icons = {
     </g>""",
     # Handelsblatt (the app's actual mark is a single Didone-serif "H", not "HB")
     "ic_handelsblatt": """<text x="96" y="140" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="128" fill="#D6DDF7" text-anchor="middle">H</text>""",
+    # DER SPIEGEL (the app's actual mark is a blocky geometric "S": a rounded
+    # slab with two square-cut bites, the upper one opening right and the
+    # lower one opening left; traced from the Play Store icon's silhouette)
+    "ic_der_spiegel": """<g transform="translate(96, 96) scale(0.2965) translate(-255.5, -255.5)" fill="#D6DDF7">
+    <path d="M 186 84 L 325 84 A 34 34 0 0 1 359 118 L 359 184.5 L 292.5 184.5 L 292.5 141 L 219 141 L 219 220.5 L 359 220.5 L 359 393 A 34 34 0 0 1 325 427 L 186 427 A 34 34 0 0 1 152 393 L 152 311.5 L 218.5 311.5 L 218.5 370.5 L 292.5 370.5 L 292.5 276.5 L 152 276.5 L 152 118 A 34 34 0 0 1 186 84 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

@@ -624,6 +624,10 @@ categories = {
         ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
         ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
     ],
+    "News": [
+        ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity"),
+        ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),
