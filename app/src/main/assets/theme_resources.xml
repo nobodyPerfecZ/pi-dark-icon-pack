@@ -596,6 +596,10 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.android.client.HomeActivity" image="ic_amazon_music" />
     <AppIcon name="com.zattoo.player/com.zattoo.player.ui.StartupActivity" image="ic_zattoo" />
     <AppIcon name="com.zattoo.player/com.zattoo.mobile.MobileActivity" image="ic_zattoo" />
     <AppIcon name="com.zattoo.player/com.utv.MainActivity" image="ic_zattoo" />
