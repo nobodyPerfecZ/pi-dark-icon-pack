@@ -1175,6 +1175,17 @@ icons = {
     <circle cx="71.7" cy="146.1" r="7.35" fill="#D6DDF7"/>
     <circle cx="96" cy="146.1" r="7.35" fill="#D6DDF7"/>
     <circle cx="120.3" cy="146.1" r="7.35" fill="#D6DDF7"/>""",
+    # tagesschau (the app's actual mark is the ARD "Eins": a stylized "1" —
+    # a pennant struck through a stem, sitting left of centre — inside a heavy
+    # ring, traced from the Play Store icon. The blue globe it sits on is
+    # dropped: it carries no detail once monochrome, and the pack already has
+    # a globe mark in ic_focus_online. Ring drawn at r=60 rather than the
+    # r=50 the pack's other circular marks use: those are solid discs, and a
+    # hollow ring needs the extra size to carry the same visual weight.)
+    "ic_tagesschau": """<g transform="translate(96, 96) scale(0.49383) translate(-255.5, -255.5)" fill="#D6DDF7">
+    <path fill-rule="evenodd" d="M 255.5 134 A 121.5 121.5 0 1 1 255.5 377 A 121.5 121.5 0 1 1 255.5 134 Z M 255.5 155.5 A 100 100 0 1 0 255.5 355.5 A 100 100 0 1 0 255.5 155.5 Z"/>
+    <path d="M 294 191 L 294 291.5 L 228 316 L 228 240 L 195 253.5 L 195 228 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

@@ -102,6 +102,7 @@
     <item drawable="ic_der_spiegel" />
     <item drawable="ic_welt" />
     <item drawable="ic_bild" />
+    <item drawable="ic_tagesschau" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />

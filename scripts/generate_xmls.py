@@ -631,6 +631,11 @@ categories = {
         ("ic_welt", "de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity"),
         ("ic_bild", "com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity"),
         ("ic_bild", "com.netbiscuits.bild.android/de.bild.android.app.MainActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.activities.MainActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.activities.StartActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.MainActivity"),
+        ("ic_tagesschau", "de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen"),
+        ("ic_tagesschau", "de.cellular.tagesschau/de.cellular.tagesschau.Splash"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

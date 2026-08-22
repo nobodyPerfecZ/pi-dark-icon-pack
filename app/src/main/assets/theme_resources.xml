@@ -619,6 +619,11 @@
     <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity" image="ic_welt" />
     <AppIcon name="com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity" image="ic_bild" />
     <AppIcon name="com.netbiscuits.bild.android/de.bild.android.app.MainActivity" image="ic_bild" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.StartActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen" image="ic_tagesschau" />
+    <AppIcon name="de.cellular.tagesschau/de.cellular.tagesschau.Splash" image="ic_tagesschau" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />

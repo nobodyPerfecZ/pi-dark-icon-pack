@@ -622,6 +622,11 @@
     <item component="ComponentInfo{de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity}" drawable="ic_welt" />
     <item component="ComponentInfo{com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity}" drawable="ic_bild" />
     <item component="ComponentInfo{com.netbiscuits.bild.android/de.bild.android.app.MainActivity}" drawable="ic_bild" />
+    <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.activities.MainActivity}" drawable="ic_tagesschau" />
+    <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.activities.StartActivity}" drawable="ic_tagesschau" />
+    <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.MainActivity}" drawable="ic_tagesschau" />
+    <item component="ComponentInfo{de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen}" drawable="ic_tagesschau" />
+    <item component="ComponentInfo{de.cellular.tagesschau/de.cellular.tagesschau.Splash}" drawable="ic_tagesschau" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
