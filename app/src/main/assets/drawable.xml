@@ -176,6 +176,7 @@
     <item drawable="ic_trade_republic" />
     <item drawable="ic_check24" />
     <item drawable="ic_finanzfluss" />
+    <item drawable="ic_immobilienscout24" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />

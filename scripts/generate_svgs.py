@@ -1118,6 +1118,13 @@ icons = {
     "ic_bild": """<g transform="translate(96, 96) scale(0.2653) translate(-254.5, -251.5)">
     <path fill-rule="evenodd" fill="#D6DDF7" d="M 66 65 H 155.5 A 22 22 0 0 1 177.5 87 V 214.5 A 22 22 0 0 1 161.81 235.5 A 22 22 0 0 1 177.5 256.5 V 416 A 22 22 0 0 1 155.5 438 H 66 Z M 113 111 H 131 V 213 H 113 Z M 113 264 H 131 V 393 H 113 Z M 198 65 H 244 V 111 H 198 Z M 198 129 H 244 V 438 H 198 Z M 264 65 H 311 V 438 H 264 Z M 396 65 H 443 V 438 H 353.5 A 22 22 0 0 1 331.5 416 V 151.25 A 22 22 0 0 1 353.5 129.25 H 396 Z M 378 176 H 396 V 393 H 378 Z"/>
     </g>""",
+    # ImmoScout24 (the app's mark is the two-line wordmark: a torn-paper patch
+    # tilted up to the right carrying "Immo", with "Scout24" set below it;
+    # traced from the Play Store icon, each line squeezed horizontally to match
+    # the condensed grotesque of the original)
+    "ic_immobilienscout24": """<path d="M 44.8 64.4 L 119.6 57.2 L 150.6 69.5 L 139.7 103.8 L 46.2 103.5 Z" fill="#D6DDF7"/>
+    <g transform="translate(94.3, 94.6) scale(0.91, 1) translate(-94.3, -94.6)"><text x="94.3" y="94.6" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="34.6" fill="#313133" text-anchor="middle">Immo</text></g>
+    <g transform="translate(96.0, 135.1) scale(0.853, 1) translate(-96.0, -135.1)"><text x="96" y="135.1" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="37.8" fill="#D6DDF7" text-anchor="middle">Scout24</text></g>""",
 }
 
 # Write SVGs out to directory.
