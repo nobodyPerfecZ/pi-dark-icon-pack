@@ -628,6 +628,10 @@ categories = {
         ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity"),
         ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity"),
     ],
+    "News": [
+        ("ic_welt", "de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity"),
+        ("ic_welt", "de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity"),
+    ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AlternativeApp"),

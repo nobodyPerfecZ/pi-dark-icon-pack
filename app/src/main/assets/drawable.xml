@@ -102,6 +102,9 @@
     <category title="News" />
     <item drawable="ic_der_spiegel" />
 
+    <category title="News" />
+    <item drawable="ic_welt" />
+
     <category title="Browsers" />
     <item drawable="ic_firefox" />
     <item drawable="ic_brave" />

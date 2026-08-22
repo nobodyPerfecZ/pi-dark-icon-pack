@@ -616,6 +616,10 @@
     <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
     <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
 
+    <!-- News -->
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity" image="ic_welt" />
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity" image="ic_welt" />
+
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AlternativeApp" image="ic_firefox" />
