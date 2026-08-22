@@ -1147,9 +1147,10 @@ icons = {
     # turn 90 degrees into four "\\" planks along the centre diagonal - traced
     # from the Play Store icon, orange planks mapped to the light tone)
     "ic_hornbach": """<defs>
-        <clipPath id="circleClip"><circle cx="96" cy="96" r="84"/></clipPath>
+        <clipPath id="circleClip"><circle cx="96" cy="96" r="50"/></clipPath>
     </defs>
-    <g clip-path="url(#circleClip)" fill="#D6DDF7">
+    <g clip-path="url(#circleClip)">
+    <g fill="#D6DDF7" transform="translate(96, 96) scale(0.5952) translate(-96, -96)">
         <path d="M 60.38 0 L 0 60.38 L 0 86.25 L 86.25 0 Z"/>
         <path d="M 99.75 0 L 0 99.75 L 0 125.62 L 125.62 0 Z"/>
         <path d="M 139.12 0 L 0 139.12 L 0 165 L 165 0 Z"/>
@@ -1158,7 +1159,7 @@ icons = {
         <path d="M 103.69 114.19 L 90.75 127.12 L 155.62 192 L 181.5 192 Z"/>
         <path d="M 192 189 L 192 163.12 L 123.38 94.5 L 110.44 107.44 Z"/>
         <path d="M 192 149.62 L 192 123.75 L 143.06 74.81 L 130.12 87.75 Z"/>
-    </g>""",
+    </g></g>""",
 }
 
 # Write SVGs out to directory.
