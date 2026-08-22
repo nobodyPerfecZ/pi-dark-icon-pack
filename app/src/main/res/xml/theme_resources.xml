@@ -594,6 +594,29 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity" image="ic_sportschau" />
+    <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
+    <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
+    <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+
+    <!-- News -->
+    <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
+    <AppIcon name="de.sueddeutsche/com.twipeappv4.MainActivity" image="ic_sueddeutsche" />
+    <AppIcon name="net.faz.FAZ/net.faz.faz.MainActivity" image="ic_faz" />
+    <AppIcon name="net.faz.FAZ/net.faz.FAZ.MainActivity" image="ic_faz" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity" image="ic_t_online" />
+    <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
+    <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
+    <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity" image="ic_welt" />
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity" image="ic_welt" />
+    <AppIcon name="com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity" image="ic_bild" />
+    <AppIcon name="com.netbiscuits.bild.android/de.bild.android.app.MainActivity" image="ic_bild" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -910,6 +933,12 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
 
+    <!-- Finance -->
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity" image="ic_paypal" />
@@ -997,6 +1026,9 @@
     <AppIcon name="de.check24.check24/de.check24.check24.activities.Check24Activity" image="ic_check24" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity" image="ic_finanzfluss" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity" image="ic_finanzfluss" />
+    <AppIcon name="de.is24.android/de.is24.mobile.splash.SplashScreenActivity" image="ic_immobilienscout24" />
+    <AppIcon name="de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity" image="ic_immobilienscout24" />
+    <AppIcon name="de.is24.android/de.is24.mobile.android.ui.Splash" image="ic_immobilienscout24" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
