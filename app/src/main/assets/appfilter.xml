@@ -1043,6 +1043,8 @@
     <item component="ComponentInfo{de.obi.app/de.obi.app.shared.activity.SplashActivity}" drawable="ic_obi" />
     <item component="ComponentInfo{de.hornbach/com.hbapp.MainActivity}" drawable="ic_hornbach" />
     <item component="ComponentInfo{de.hornbach/de.hornbach.MainActivity}" drawable="ic_hornbach" />
+    <item component="ComponentInfo{de.toom.app/de.toom.app.features.main.MainActivity}" drawable="ic_toom" />
+    <item component="ComponentInfo{de.toom.app/de.toom.app.MainActivity}" drawable="ic_toom" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

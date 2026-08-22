@@ -181,6 +181,7 @@
     <item drawable="ic_saturn" />
     <item drawable="ic_obi" />
     <item drawable="ic_hornbach" />
+    <item drawable="ic_toom" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />

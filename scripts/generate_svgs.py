@@ -1160,6 +1160,10 @@ icons = {
         <path d="M 192 189 L 192 163.12 L 123.38 94.5 L 110.44 107.44 Z"/>
         <path d="M 192 149.62 L 192 123.75 L 143.06 74.81 L 130.12 87.75 Z"/>
     </g></g>""",
+    # toom Baumarkt (the app's mark is a two-panel gable/roof shape: a
+    # steep-shouldered left panel and a mirrored right panel, split by a
+    # narrow diagonal gap; traced from the Play Store icon)
+    "ic_toom": """<path d="M 108.6 53.4 L 62.4 75.1 L 43.5 137.6 L 83.2 137.6 Z M 114.2 53.4 L 147.5 75.1 L 128.4 137.6 L 88.4 137.6 Z" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.
