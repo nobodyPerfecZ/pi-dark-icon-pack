@@ -1050,6 +1050,8 @@ categories = {
         ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivityLive"),
         ("ic_obi", "de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas"),
         ("ic_obi", "de.obi.app/de.obi.app.shared.activity.SplashActivity"),
+        ("ic_hornbach", "de.hornbach/com.hbapp.MainActivity"),
+        ("ic_hornbach", "de.hornbach/de.hornbach.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),

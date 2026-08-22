@@ -1038,6 +1038,8 @@
     <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLive" image="ic_obi" />
     <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas" image="ic_obi" />
     <AppIcon name="de.obi.app/de.obi.app.shared.activity.SplashActivity" image="ic_obi" />
+    <AppIcon name="de.hornbach/com.hbapp.MainActivity" image="ic_hornbach" />
+    <AppIcon name="de.hornbach/de.hornbach.MainActivity" image="ic_hornbach" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

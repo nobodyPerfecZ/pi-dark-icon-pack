@@ -180,6 +180,7 @@
     <item drawable="ic_ikea" />
     <item drawable="ic_saturn" />
     <item drawable="ic_obi" />
+    <item drawable="ic_hornbach" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />
