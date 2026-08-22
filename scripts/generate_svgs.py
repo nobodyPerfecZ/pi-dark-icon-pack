@@ -1164,11 +1164,17 @@ icons = {
     # steep-shouldered left panel and a mirrored right panel, split by a
     # narrow diagonal gap; traced from the Play Store icon)
     "ic_toom": """<path d="M 108.6 53.4 L 62.4 75.1 L 43.5 137.6 L 83.2 137.6 Z M 114.2 53.4 L 147.5 75.1 L 128.4 137.6 L 88.4 137.6 Z" fill="#D6DDF7"/>""",
-    # Threema (speech bubble with three dots)
-    "ic_threema": """<path d="M96 42 c-31 0-56 21-56 47 0 15 8 28 21 37 l-5 26 24-13 c5 1 11 2 16 2 31 0 56-21 56-47 0-26-25-52-56-52 Z" fill="#D6DDF7"/>
-    <circle cx="72" cy="89" r="9" fill="#313133"/>
-    <circle cx="96" cy="89" r="9" fill="#313133"/>
-    <circle cx="120" cy="89" r="9" fill="#313133"/>""",
+    # Threema (the app's mark is a round speech bubble with a down-left tail,
+    # a padlock knocked out of it, and three dots below - the dots are green
+    # in the original, flattened to the pack's foreground colour here;
+    # traced from the Play Store icon)
+    "ic_threema": """<circle cx="96" cy="83.3" r="44.6" fill="#D6DDF7"/>
+    <path d="M 59.9 109.4 L 54.2 126.5 L 70.7 120.2 Z" fill="#D6DDF7"/>
+    <path d="M 85.8 80 L 85.8 72.3 A 10.2 10.2 0 0 1 106.2 72.3 L 106.2 80" fill="none" stroke="#313133" stroke-width="5.1"/>
+    <rect x="78.8" y="79.1" width="34.5" height="24" rx="3.6" fill="#313133"/>
+    <circle cx="71.7" cy="146.1" r="7.35" fill="#D6DDF7"/>
+    <circle cx="96" cy="146.1" r="7.35" fill="#D6DDF7"/>
+    <circle cx="120.3" cy="146.1" r="7.35" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.
