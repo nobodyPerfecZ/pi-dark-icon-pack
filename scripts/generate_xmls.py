@@ -623,14 +623,12 @@ categories = {
         ("ic_zeit_online", "de.zeit.online/de.zeit.online.MainActivity"),
         ("ic_focus_online", "de.cellular.focus/de.cellular.focus.MainActivity"),
         ("ic_handelsblatt", "com.handelsblatt.live/com.handelsblatt.live.MainActivity"),
-    ],
-    "News": [
         ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity"),
         ("ic_der_spiegel", "de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity"),
-    ],
-    "News": [
         ("ic_welt", "de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity"),
         ("ic_welt", "de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity"),
+        ("ic_bild", "com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity"),
+        ("ic_bild", "com.netbiscuits.bild.android/de.bild.android.app.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

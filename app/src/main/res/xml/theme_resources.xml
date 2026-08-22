@@ -611,14 +611,12 @@
     <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
     <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
     <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
-
-    <!-- News -->
     <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
     <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
-
-    <!-- News -->
     <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity" image="ic_welt" />
     <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity" image="ic_welt" />
+    <AppIcon name="com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity" image="ic_bild" />
+    <AppIcon name="com.netbiscuits.bild.android/de.bild.android.app.MainActivity" image="ic_bild" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />

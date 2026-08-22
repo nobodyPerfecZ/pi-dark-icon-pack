@@ -614,14 +614,12 @@
     <item component="ComponentInfo{de.zeit.online/de.zeit.online.MainActivity}" drawable="ic_zeit_online" />
     <item component="ComponentInfo{de.cellular.focus/de.cellular.focus.MainActivity}" drawable="ic_focus_online" />
     <item component="ComponentInfo{com.handelsblatt.live/com.handelsblatt.live.MainActivity}" drawable="ic_handelsblatt" />
-
-    <!-- News -->
     <item component="ComponentInfo{de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity}" drawable="ic_der_spiegel" />
     <item component="ComponentInfo{de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity}" drawable="ic_der_spiegel" />
-
-    <!-- News -->
     <item component="ComponentInfo{de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity}" drawable="ic_welt" />
     <item component="ComponentInfo{de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity}" drawable="ic_welt" />
+    <item component="ComponentInfo{com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity}" drawable="ic_bild" />
+    <item component="ComponentInfo{com.netbiscuits.bild.android/de.bild.android.app.MainActivity}" drawable="ic_bild" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />

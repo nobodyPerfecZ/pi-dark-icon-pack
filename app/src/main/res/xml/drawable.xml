@@ -98,12 +98,9 @@
     <item drawable="ic_zeit_online" />
     <item drawable="ic_focus_online" />
     <item drawable="ic_handelsblatt" />
-
-    <category title="News" />
     <item drawable="ic_der_spiegel" />
-
-    <category title="News" />
     <item drawable="ic_welt" />
+    <item drawable="ic_bild" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />

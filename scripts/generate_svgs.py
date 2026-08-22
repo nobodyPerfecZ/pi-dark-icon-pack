@@ -1111,6 +1111,13 @@ icons = {
     "ic_der_spiegel": """<g transform="translate(96, 96) scale(0.2965) translate(-255.5, -255.5)" fill="#D6DDF7">
     <path d="M 186 84 L 325 84 A 34 34 0 0 1 359 118 L 359 184.5 L 292.5 184.5 L 292.5 141 L 219 141 L 219 220.5 L 359 220.5 L 359 393 A 34 34 0 0 1 325 427 L 186 427 A 34 34 0 0 1 152 393 L 152 311.5 L 218.5 311.5 L 218.5 370.5 L 292.5 370.5 L 292.5 276.5 L 152 276.5 L 152 118 A 34 34 0 0 1 186 84 Z"/>
     </g>""",
+    # Bild (the app's mark is the ultra-condensed "Bild" wordmark: four
+    # near-touching bars whose only curves are r=22 outer corners, and whose
+    # B waist is the two lobe corners meeting at a cusp; traced from the
+    # Play Store icon, all counters are square slits)
+    "ic_bild": """<g transform="translate(96, 96) scale(0.2653) translate(-254.5, -251.5)">
+    <path fill-rule="evenodd" fill="#D6DDF7" d="M 66 65 H 155.5 A 22 22 0 0 1 177.5 87 V 214.5 A 22 22 0 0 1 161.81 235.5 A 22 22 0 0 1 177.5 256.5 V 416 A 22 22 0 0 1 155.5 438 H 66 Z M 113 111 H 131 V 213 H 113 Z M 113 264 H 131 V 393 H 113 Z M 198 65 H 244 V 111 H 198 Z M 198 129 H 244 V 438 H 198 Z M 264 65 H 311 V 438 H 264 Z M 396 65 H 443 V 438 H 353.5 A 22 22 0 0 1 331.5 416 V 151.25 A 22 22 0 0 1 353.5 129.25 H 396 Z M 378 176 H 396 V 393 H 378 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
