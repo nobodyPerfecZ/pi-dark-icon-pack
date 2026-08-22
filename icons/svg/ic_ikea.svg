@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.382) translate(-255.5, -255.5)">
+    <path fill-rule="evenodd" fill="#D6DDF7" d="M 85 187 H 426 V 325 H 85 Z M 91.5 255.5 A 164 61 0 1 0 419.5 255.5 A 164 61 0 1 0 91.5 255.5 Z M 123 229 H 155 V 280 H 123 Z M 171 229 H 200 V 250.5 L 216.5 229 H 247.5 L 230 251 L 236 259 L 248.5 280 H 213.5 L 201 259 H 200 V 280 H 171 Z M 256 229 H 314 V 242 H 285 V 249 H 309 V 260 H 285 V 267 H 314 V 280 H 256 Z M 337 229 H 379 L 399 280 H 367 L 365 271.5 H 346 L 344 280 H 319 Z M 355 246.5 L 360.5 261 H 349.5 Z"/>
+    </g>
+</svg>
