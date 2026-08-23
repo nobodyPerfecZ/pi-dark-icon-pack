@@ -475,6 +475,10 @@
     <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.MainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.LauncherActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.mainactivity.MainActivity" image="ic_threads" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
@@ -609,6 +613,10 @@
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.library.LibraryActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.UpgradePage" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.MainActivity" image="ic_kindle" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -967,6 +975,10 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />

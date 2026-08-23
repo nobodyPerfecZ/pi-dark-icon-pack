@@ -478,6 +478,10 @@
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.ExperimentPinterestActivity}" drawable="ic_pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.classic.activity.PinterestActivity}" drawable="ic_pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.MainActivity}" drawable="ic_pinterest" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.MainActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.LauncherActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.mainactivity.MainActivity}" drawable="ic_threads" />
 
     <!-- Messaging -->
     <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
@@ -612,6 +616,10 @@
     <item component="ComponentInfo{de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity}" drawable="ic_sportschau" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.library.LibraryActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.UpgradePage}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.MainActivity}" drawable="ic_kindle" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
@@ -970,6 +978,10 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.MainActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.SplashActivity}" drawable="ic_proton_mail" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />

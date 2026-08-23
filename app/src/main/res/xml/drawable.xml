@@ -64,6 +64,7 @@
     <item drawable="ic_linkedin" />
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
+    <item drawable="ic_threads" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
@@ -94,6 +95,7 @@
     <item drawable="ic_zattoo" />
     <item drawable="ic_sportschau" />
     <item drawable="ic_waipu_tv" />
+    <item drawable="ic_kindle" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -150,6 +152,7 @@
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
+    <item drawable="ic_proton_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />

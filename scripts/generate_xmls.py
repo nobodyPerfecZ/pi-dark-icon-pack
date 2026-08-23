@@ -487,6 +487,10 @@ categories = {
         ("ic_pinterest", "com.pinterest/com.pinterest.activity.ExperimentPinterestActivity"),
         ("ic_pinterest", "com.pinterest/com.pinterest.classic.activity.PinterestActivity"),
         ("ic_pinterest", "com.pinterest/com.pinterest.activity.MainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.MainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.LauncherActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.mainactivity.MainActivity"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
@@ -621,6 +625,10 @@ categories = {
         ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kcp.library.LibraryActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.UpgradePage"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
@@ -979,6 +987,10 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
