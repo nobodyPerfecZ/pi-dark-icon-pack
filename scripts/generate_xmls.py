@@ -975,6 +975,10 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/de.web.mobile.android.mail.MainActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
