@@ -991,6 +991,10 @@ categories = {
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.core.navigation.MainActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),

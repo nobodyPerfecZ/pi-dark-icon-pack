@@ -153,6 +153,7 @@
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
     <item drawable="ic_proton_mail" />
+    <item drawable="ic_xing" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
