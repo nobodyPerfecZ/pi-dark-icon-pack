@@ -1161,6 +1161,10 @@ categories = {
         ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather"),
         ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.MainActivity"),
         ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.mobile.MainActivity"),
+        ("ic_miles", "com.milesmobility.miles/com.milesmobility.miles.MainActivity"),
+        ("ic_miles", "com.milesmobility.miles/com.milesmobility.miles.ui.MainActivity"),
+        ("ic_miles", "com.milesmobility.miles/com.milesmobility.miles.SplashActivity"),
+        ("ic_miles", "com.milesmobility.miles/com.miles.mobility.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
