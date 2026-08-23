@@ -975,6 +975,10 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+        ("ic_stepstone", "com.stepstone.stepstone/com.stepstone.stepstone.MainActivity"),
+        ("ic_stepstone", "com.stepstone.stepstone/com.stepstone.base.MainActivity"),
+        ("ic_stepstone", "com.stepstone.stepstone/com.stepstone.stepstone.ui.MainActivity"),
+        ("ic_stepstone", "com.stepstone.stepstone/com.stepstone.stepstone.SplashActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),

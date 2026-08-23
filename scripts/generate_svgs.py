@@ -1284,6 +1284,10 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # StepStone (the rising steps of the mark)
+    "ic_stepstone": """<rect x="40" y="110" width="32" height="34" rx="6" fill="#D6DDF7"/>
+    <rect x="80" y="82" width="32" height="62" rx="6" fill="#D6DDF7"/>
+    <rect x="120" y="48" width="32" height="96" rx="6" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.
