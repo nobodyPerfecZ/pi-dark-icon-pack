@@ -178,6 +178,10 @@ categories = {
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity"),
+        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.MainActivity"),
+        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.ui.MainActivity"),
+        ("ic_tk", "com.techniker.tkapp/de.techniker.tkapp.MainActivity"),
+        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.SplashActivity"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
