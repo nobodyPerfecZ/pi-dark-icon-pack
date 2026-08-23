@@ -1043,6 +1043,16 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
+    # Proton Pass (not a padlock: the mark is two rounded squares rotated 45
+    # degrees -- an opaque one in front and a larger, translucent one behind,
+    # offset so only its right half shows. Both share the same left corner, so
+    # their left edges lie on the same two lines. Measured off the Play Store
+    # icon: the back square has a sharp half-diagonal of 57.2 with r=17.4, the
+    # front one 46.1 about a centre 11.1 to the left. Drawing the front filled
+    # and the back as an outline keeps the two layers apart in one colour --
+    # the colour artwork separates them by opacity, which monochrome cannot.)
+    "ic_proton_pass": """<path d="M 51.1 83.7 L 83.7 51.1 A 17.4 17.4 0 0 1 108.3 51.1 L 140.9 83.7 A 17.4 17.4 0 0 1 140.9 108.3 L 108.3 140.9 A 17.4 17.4 0 0 1 83.7 140.9 L 51.1 108.3 A 17.4 17.4 0 0 1 51.1 83.7 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
+    <path d="M 51.1 83.7 L 78.5 56.3 A 9 9 0 0 1 91.3 56.3 L 124.6 89.6 A 9 9 0 0 1 124.6 102.4 L 91.3 135.7 A 9 9 0 0 1 78.5 135.7 L 51.1 108.3 A 17.4 17.4 0 0 1 51.1 83.7 Z" fill="#D6DDF7"/>""",
     # StudySmarter (the app mark is an isometric open box / mortarboard drawn
     # as a wireframe: a rhombus lid with a Y of spokes to its centre, and a
     # U-shaped band slung underneath; traced from the Play Store icon)

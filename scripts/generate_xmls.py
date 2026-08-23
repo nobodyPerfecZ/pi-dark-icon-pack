@@ -1134,6 +1134,7 @@ categories = {
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
+        ("ic_proton_pass", "proton.android.pass/proton.android.pass.ui.MainActivity"),
         ("ic_mein_o2", "canvasm.myo2/canvasm.myo2.SplashActivity"),
         ("ic_mein_o2", "canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity"),
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity"),
