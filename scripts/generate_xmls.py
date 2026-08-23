@@ -621,6 +621,10 @@ categories = {
         ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/de.kicker.news.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
