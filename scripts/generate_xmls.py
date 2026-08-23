@@ -981,6 +981,10 @@ categories = {
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.MainActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
