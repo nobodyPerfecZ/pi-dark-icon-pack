@@ -1082,6 +1082,10 @@
     <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
     <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
     <AppIcon name="de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity" image="ic_about_you" />
+    <AppIcon name="com.douglas.main/com.douglas.main.MainActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/com.douglas.main.ui.MainActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/com.douglas.main.splash.SplashActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/de.douglas.app.MainActivity" image="ic_douglas" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

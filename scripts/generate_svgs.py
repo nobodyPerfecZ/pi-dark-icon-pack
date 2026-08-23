@@ -1284,6 +1284,8 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Douglas (the serif wordmark)
+    "ic_douglas": """<text x="96" y="110" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="31" fill="#D6DDF7" text-anchor="middle" letter-spacing="1">DOUGLAS</text>""",
 }
 
 # Write SVGs out to directory.
