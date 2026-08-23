@@ -621,6 +621,10 @@ categories = {
         ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kcp.library.LibraryActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.UpgradePage"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity"),
+        ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),

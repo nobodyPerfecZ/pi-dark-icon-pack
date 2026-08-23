@@ -1284,6 +1284,9 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Amazon Kindle (an open book, the reading mark)
+    "ic_kindle": """<path d="M 96 62 C 82 52 64 48 42 50 L 42 138 C 64 136 82 140 96 150 C 110 140 128 136 150 138 L 150 50 C 128 48 110 52 96 62 Z" fill="#D6DDF7"/>
+    <path d="M 96 62 L 96 150" fill="none" stroke="#313133" stroke-width="9"/>""",
 }
 
 # Write SVGs out to directory.

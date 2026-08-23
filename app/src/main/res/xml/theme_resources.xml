@@ -609,6 +609,10 @@
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.library.LibraryActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.UpgradePage" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.MainActivity" image="ic_kindle" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />

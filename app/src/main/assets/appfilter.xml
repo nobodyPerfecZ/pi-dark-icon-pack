@@ -612,6 +612,10 @@
     <item component="ComponentInfo{de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity}" drawable="ic_sportschau" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.library.LibraryActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.UpgradePage}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.MainActivity}" drawable="ic_kindle" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
