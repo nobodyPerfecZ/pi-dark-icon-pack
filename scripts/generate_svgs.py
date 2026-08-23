@@ -1350,9 +1350,24 @@ icons = {
         <rect x="162.5" y="162.5" width="186" height="186" fill="none" stroke="#D6DDF7" stroke-width="26"/>
         <path fill="#D6DDF7" d="M 275.5 199.5 L 310.5 199.5 L 235.5 311.5 L 200.5 311.5 Z"/>
     </g>""",
-    # XING (the two-stroke X of the official mark)
-    "ic_xing": """<g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
-        <path d="M18.188 0c-.517 0-.741.325-.927.66 0 0-7.455 13.224-7.702 13.657.015.024 4.919 9.023 4.919 9.023.17.308.436.66.967.66h3.454c.211 0 .375-.078.463-.22.089-.151.089-.346-.009-.536l-4.879-8.916c-.004-.006-.004-.016 0-.022L21.884.756c.095-.191.097-.387.006-.535C21.803.078 21.639 0 21.429 0h-3.241zM3.648 4.74c-.211 0-.385.074-.473.216-.09.149-.078.339.02.531l2.34 4.05c.004.01.004.016 0 .021L1.86 16.051c-.099.188-.093.381 0 .529.087.142.239.234.45.234h3.461c.518 0 .766-.348.945-.667l3.734-6.609-2.378-4.155c-.172-.315-.434-.659-.962-.659H3.648z"/>
+    # XING (the current two-chevron mark, traced from the Play Store icon on
+    # its 512 tile -- the old thin, round-jointed X it replaced is a logo XING
+    # retired. A small chevron pointing right and a tall one pointing left,
+    # both drawn as a band of the same 69 width, with every arm cut off square
+    # rather than mitered to a point: the top and bottom edges are horizontal,
+    # and the four outer edges all run at a slope of about 0.565. The two arms
+    # of the tall chevron are not the same length -- the upper one reaches
+    # further right than the lower -- which is what tips the whole mark
+    # forward. In the colour artwork the chevrons are held apart by hue, teal
+    # against lime, which monochrome cannot do, but they never overlap: the 26
+    # units of clear space at the closest point keep them reading as two
+    # shapes. Scaled so the long arm's top tip lands at the radius the set's
+    # other angular marks reach, since an X throws thin points much further
+    # than a disc throws its edge, and matching it on height instead would
+    # leave it looming over the rest.)
+    "ic_xing": """<g transform="translate(96, 96) scale(0.291) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <path d="M 126.9 154 L 195.6 154 L 234.5 223 L 176.6 325 L 107.5 325 L 165.8 223 Z"/>
+        <path d="M 335.5 89 L 404.6 89 L 291.4 289.4 L 365.4 422 L 295.3 422 L 222.4 289.4 Z"/>
     </g>""",
 }
 
