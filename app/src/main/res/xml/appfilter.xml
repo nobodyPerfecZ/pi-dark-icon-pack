@@ -1152,6 +1152,10 @@
     <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingWeather}" drawable="ic_proton_vpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.MainActivity}" drawable="ic_nordvpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.mobile.MainActivity}" drawable="ic_nordvpn" />
+    <item component="ComponentInfo{de.sixt.reservation/de.sixt.reservation.MainActivity}" drawable="ic_sixt" />
+    <item component="ComponentInfo{de.sixt.reservation/de.sixt.reservation.ui.MainActivity}" drawable="ic_sixt" />
+    <item component="ComponentInfo{de.sixt.reservation/de.sixt.reservation.SplashActivity}" drawable="ic_sixt" />
+    <item component="ComponentInfo{de.sixt.reservation/com.sixt.app.MainActivity}" drawable="ic_sixt" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

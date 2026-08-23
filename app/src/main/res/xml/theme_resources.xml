@@ -1149,6 +1149,10 @@
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
+    <AppIcon name="de.sixt.reservation/de.sixt.reservation.MainActivity" image="ic_sixt" />
+    <AppIcon name="de.sixt.reservation/de.sixt.reservation.ui.MainActivity" image="ic_sixt" />
+    <AppIcon name="de.sixt.reservation/de.sixt.reservation.SplashActivity" image="ic_sixt" />
+    <AppIcon name="de.sixt.reservation/com.sixt.app.MainActivity" image="ic_sixt" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
