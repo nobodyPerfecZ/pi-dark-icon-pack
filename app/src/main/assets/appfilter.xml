@@ -988,6 +988,10 @@
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.MainActivity}" drawable="ic_deutsche_bank" />
+    <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity}" drawable="ic_deutsche_bank" />
+    <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity}" drawable="ic_deutsche_bank" />
+    <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity}" drawable="ic_deutsche_bank" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

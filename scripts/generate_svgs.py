@@ -1335,6 +1335,21 @@ icons = {
         <circle cx="296.5" cy="215" r="11" fill="#313133"/>
         <circle cx="255.5" cy="255.5" r="197.5" fill="none" stroke="#D6DDF7" stroke-width="19"/>
     </g>""",
+    # Deutsche Bank (the official mark: a square frame with the rising slash
+    # set inside it, traced from the Play Store icon on its 512 tile -- an
+    # outer square of 212 with a 26 stroke, and the slash a parallelogram with
+    # horizontally cut ends rather than a capped line: it runs from (275.5,
+    # 199.5) to (200.5, 311.5), a slope of 0.67 and so noticeably steeper than
+    # the 45 degrees it is often mistaken for. It is inset well short of the
+    # frame on every side -- the corners never meet -- and both the frame and
+    # the slash are centred on the tile. Scaled so the square's corners reach
+    # about as far as the round marks' edges do -- a square throws its corners
+    # much further than a disc of the same apparent size, so matching it on
+    # side length would leave it reading far heavier than the rest of the set.)
+    "ic_deutsche_bank": """<g transform="translate(96, 96) scale(0.4245) translate(-255.5, -255.5)">
+        <rect x="162.5" y="162.5" width="186" height="186" fill="none" stroke="#D6DDF7" stroke-width="26"/>
+        <path fill="#D6DDF7" d="M 275.5 199.5 L 310.5 199.5 L 235.5 311.5 L 200.5 311.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
