@@ -221,6 +221,7 @@
     <item drawable="ic_mein_vodafone" />
     <item drawable="ic_proton_vpn" />
     <item drawable="ic_nordvpn" />
+    <item drawable="ic_bundid" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
