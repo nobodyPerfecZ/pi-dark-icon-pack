@@ -256,6 +256,8 @@
     <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.onboarding.ActivityStart" image="ic_programming_hub" />
+    <AppIcon name="com.studysmarter/com.studysmarter.MainActivity" image="ic_studysmarter" />
+    <AppIcon name="com.studysmarter/com.studysmarter.ui.MainActivity" image="ic_studysmarter" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />

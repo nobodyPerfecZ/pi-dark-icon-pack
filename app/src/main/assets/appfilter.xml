@@ -259,6 +259,8 @@
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.onboarding.ActivityStart}" drawable="ic_programming_hub" />
+    <item component="ComponentInfo{com.studysmarter/com.studysmarter.MainActivity}" drawable="ic_studysmarter" />
+    <item component="ComponentInfo{com.studysmarter/com.studysmarter.ui.MainActivity}" drawable="ic_studysmarter" />
 
     <!-- AI -->
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />
