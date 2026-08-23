@@ -95,6 +95,7 @@
     <item drawable="ic_zattoo" />
     <item drawable="ic_sportschau" />
     <item drawable="ic_waipu_tv" />
+    <item drawable="ic_kindle" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
