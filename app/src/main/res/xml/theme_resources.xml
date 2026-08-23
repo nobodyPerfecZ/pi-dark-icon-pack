@@ -166,6 +166,10 @@
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity" image="ic_samsung_health" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.SplashActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity" image="ic_lufthansa" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />

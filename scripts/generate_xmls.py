@@ -178,6 +178,10 @@ categories = {
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity"),
+        ("ic_lufthansa", "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.SplashActivity"),
+        ("ic_lufthansa", "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity"),
+        ("ic_lufthansa", "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity"),
+        ("ic_lufthansa", "de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),

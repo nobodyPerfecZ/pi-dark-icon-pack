@@ -169,6 +169,10 @@
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity}" drawable="ic_samsung_health" />
+    <item component="ComponentInfo{de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.SplashActivity}" drawable="ic_lufthansa" />
+    <item component="ComponentInfo{de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity}" drawable="ic_lufthansa" />
+    <item component="ComponentInfo{de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity}" drawable="ic_lufthansa" />
+    <item component="ComponentInfo{de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity}" drawable="ic_lufthansa" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />
