@@ -1369,8 +1369,27 @@ icons = {
         <path d="M 126.9 154 L 195.6 154 L 234.5 223 L 176.6 325 L 107.5 325 L 165.8 223 Z"/>
         <path d="M 335.5 89 L 404.6 89 L 291.4 289.4 L 365.4 422 L 295.3 422 L 222.4 289.4 Z"/>
     </g>""",
-    # Commerzbank (the folded ribbon, 'das Band')
-    "ic_commerzbank": """<path d="M 40 74 L 152 74 L 130 96 L 152 118 L 40 118 L 62 96 Z" fill="#D6DDF7"/>""",
+    # Commerzbank ('das Band' -- the ribbon folded into a hexagonal ring with a
+    # triangular void at its centre. Traced from the Play Store icon on its 512
+    # tile. The colour artwork fakes a Moebius twist with gradients running along
+    # the band; flattened to one colour that shading goes away and what is left
+    # is the brand's own one-colour form, an outer hexagon with an upward-
+    # pointing triangle punched out of it. Every edge measured 29.8-29.9 deg off
+    # vertical (dx/dy ~ 0.574), i.e. the mark is built on 30s. Outer hexagon:
+    # top edge y=123.5 spanning 141.6 wide, bottom edge y=387.5 spanning 161.0
+    # -- the bottom edge is genuinely the wider of the two -- and side vertices
+    # at x=104.5/406.5, y=263.7, which sit 8 BELOW the mark's vertical middle.
+    # Inner triangle: apex (255.5, 142.4), base y=314.5 running 156.4..354.6.
+    # That leaves the band ~71 wide down the sides and 73 across the bottom, and
+    # only ~19 thick at the very top centre where the triangle's apex rises to
+    # just under the top edge -- thin there in the original too, so it is kept.
+    # Corner rounding measured r~5 on the triangle, which is under 2 units once
+    # scaled, so it is dropped and the corners drawn sharp. Scale 0.387 puts the
+    # side vertices at r=58.5, the low end of the pack's 58-66 band, since the
+    # hexagon's blunt corners still throw plenty of mass outward.)
+    "ic_commerzbank": """<g transform="translate(96, 96) scale(0.387) translate(-255.5, -255.5)">
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 184.7 123.5 L 326.3 123.5 L 406.5 263.7 L 336 387.5 L 175 387.5 L 104.5 263.7 Z M 255.5 142.4 L 354.6 314.5 L 156.4 314.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

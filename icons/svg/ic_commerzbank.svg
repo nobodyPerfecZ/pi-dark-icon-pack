@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <path d="M 40 74 L 152 74 L 130 96 L 152 118 L 40 118 L 62 96 Z" fill="#D6DDF7"/>
+    <g transform="translate(96, 96) scale(0.387) translate(-255.5, -255.5)">
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 184.7 123.5 L 326.3 123.5 L 406.5 263.7 L 336 387.5 L 175 387.5 L 104.5 263.7 Z M 255.5 142.4 L 354.6 314.5 L 156.4 314.5 Z"/>
+    </g>
 </svg>
