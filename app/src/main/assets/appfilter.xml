@@ -996,6 +996,10 @@
     <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity}" drawable="ic_deutsche_bank" />
     <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity}" drawable="ic_deutsche_bank" />
     <item component="ComponentInfo{com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity}" drawable="ic_deutsche_bank" />
+    <item component="ComponentInfo{de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity}" drawable="ic_commerzbank" />
+    <item component="ComponentInfo{de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity}" drawable="ic_commerzbank" />
+    <item component="ComponentInfo{de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity}" drawable="ic_commerzbank" />
+    <item component="ComponentInfo{de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity}" drawable="ic_commerzbank" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

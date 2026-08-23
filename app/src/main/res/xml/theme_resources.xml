@@ -993,6 +993,10 @@
     <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity" image="ic_deutsche_bank" />
     <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity" image="ic_deutsche_bank" />
     <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity" image="ic_deutsche_bank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity" image="ic_commerzbank" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

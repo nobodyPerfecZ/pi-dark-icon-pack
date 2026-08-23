@@ -1005,6 +1005,10 @@ categories = {
         ("ic_deutsche_bank", "com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity"),
         ("ic_deutsche_bank", "com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity"),
         ("ic_deutsche_bank", "com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity"),
+        ("ic_commerzbank", "de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity"),
+        ("ic_commerzbank", "de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity"),
+        ("ic_commerzbank", "de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity"),
+        ("ic_commerzbank", "de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
