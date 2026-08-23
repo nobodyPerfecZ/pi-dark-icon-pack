@@ -1152,6 +1152,10 @@
     <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingWeather}" drawable="ic_proton_vpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.MainActivity}" drawable="ic_nordvpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.mobile.MainActivity}" drawable="ic_nordvpn" />
+    <item component="ComponentInfo{de.hermes.mobile/de.hermes.mobile.MainActivity}" drawable="ic_hermes" />
+    <item component="ComponentInfo{de.hermes.mobile/de.hermes.mobile.ui.MainActivity}" drawable="ic_hermes" />
+    <item component="ComponentInfo{de.hermes.mobile/de.hermes.mobile.SplashActivity}" drawable="ic_hermes" />
+    <item component="ComponentInfo{de.hermes.mobile/com.hermes.mobile.MainActivity}" drawable="ic_hermes" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

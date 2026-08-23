@@ -1161,6 +1161,10 @@ categories = {
         ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather"),
         ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.MainActivity"),
         ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.mobile.MainActivity"),
+        ("ic_hermes", "de.hermes.mobile/de.hermes.mobile.MainActivity"),
+        ("ic_hermes", "de.hermes.mobile/de.hermes.mobile.ui.MainActivity"),
+        ("ic_hermes", "de.hermes.mobile/de.hermes.mobile.SplashActivity"),
+        ("ic_hermes", "de.hermes.mobile/com.hermes.mobile.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
