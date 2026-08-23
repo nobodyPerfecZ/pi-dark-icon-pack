@@ -1031,7 +1031,6 @@
     <item component="ComponentInfo{de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen}" drawable="ic_rossmann" />
     <item component="ComponentInfo{de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen}" drawable="ic_rossmann" />
     <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.MainActivity}" drawable="ic_action" />
-    <item component="ComponentInfo{com.action.consumerapp/com.action.consumerapp.SplashActivity}" drawable="ic_action" />
     <item component="ComponentInfo{de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity}" drawable="ic_edeka" />
     <item component="ComponentInfo{de.edeka.genuss/de.edeka.app.mobile.MainActivity}" drawable="ic_edeka" />
     <item component="ComponentInfo{de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity}" drawable="ic_edeka" />
@@ -1042,6 +1041,15 @@
     <item component="ComponentInfo{de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity}" drawable="ic_otto" />
     <item component="ComponentInfo{info.bauhaus.bauhaus/info.bauhaus.bauhaus.MainActivity}" drawable="ic_bauhaus" />
     <item component="ComponentInfo{info.bauhaus.bauhaus/info.bauhaus.bauhaus.ui.MainActivity}" drawable="ic_bauhaus" />
+    <item component="ComponentInfo{com.deichmann.deichmannapp/com.deichmann.deichmannapp.MainActivity}" drawable="ic_deichmann" />
+    <item component="ComponentInfo{com.hm.goe/com.hm.goe.startup.StartupActivity}" drawable="ic_hm" />
+    <item component="ComponentInfo{com.hm.goe/com.hm.goe.app.HomeActivity}" drawable="ic_hm" />
+    <item component="ComponentInfo{com.hm.goe/com.hm.goe.app.home.HomeActivity}" drawable="ic_hm" />
+    <item component="ComponentInfo{com.hm.goe/com.hm.goe.MainDefaultAlias}" drawable="ic_hm" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.splash.SplashActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.splash.ActivitySplash}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.activities.main.ShoppingAppActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.BLUE}" drawable="ic_decathlon" />
     <item component="ComponentInfo{com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity}" drawable="ic_sparkasse" />
     <item component="ComponentInfo{com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus}" drawable="ic_sparkasse" />
     <item component="ComponentInfo{com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d}" drawable="ic_sparkasse" />

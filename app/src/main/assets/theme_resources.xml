@@ -1028,7 +1028,6 @@
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.ui.splash.SplashScreen" image="ic_rossmann" />
     <AppIcon name="de.rossmann.app.android/de.rossmann.app.android.splash.SplashScreen" image="ic_rossmann" />
     <AppIcon name="com.action.consumerapp/com.action.consumerapp.MainActivity" image="ic_action" />
-    <AppIcon name="com.action.consumerapp/com.action.consumerapp.SplashActivity" image="ic_action" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.SplashActivity" image="ic_edeka" />
     <AppIcon name="de.edeka.genuss/de.edeka.app.mobile.MainActivity" image="ic_edeka" />
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity" image="ic_edeka" />
@@ -1039,6 +1038,15 @@
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.MainActivity" image="ic_bauhaus" />
     <AppIcon name="info.bauhaus.bauhaus/info.bauhaus.bauhaus.ui.MainActivity" image="ic_bauhaus" />
+    <AppIcon name="com.deichmann.deichmannapp/com.deichmann.deichmannapp.MainActivity" image="ic_deichmann" />
+    <AppIcon name="com.hm.goe/com.hm.goe.startup.StartupActivity" image="ic_hm" />
+    <AppIcon name="com.hm.goe/com.hm.goe.app.HomeActivity" image="ic_hm" />
+    <AppIcon name="com.hm.goe/com.hm.goe.app.home.HomeActivity" image="ic_hm" />
+    <AppIcon name="com.hm.goe/com.hm.goe.MainDefaultAlias" image="ic_hm" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.splash.SplashActivity" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.splash.ActivitySplash" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.activities.main.ShoppingAppActivity" image="ic_decathlon" />
+    <AppIcon name="com.decathlon.app/com.decathlon.app.BLUE" image="ic_decathlon" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
