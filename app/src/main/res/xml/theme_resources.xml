@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/de.dkb.banking.MainActivity" image="ic_dkb" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
