@@ -1094,6 +1094,10 @@ categories = {
         ("ic_toom", "de.toom.app/de.toom.app.features.main.MainActivity"),
         ("ic_toom", "de.toom.app/de.toom.app.MainActivity"),
         ("ic_about_you", "de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity"),
+        ("ic_mueller", "de.mueller.mueller/de.mueller.mueller.MainActivity"),
+        ("ic_mueller", "de.mueller.mueller/de.mueller.mueller.ui.MainActivity"),
+        ("ic_mueller", "de.mueller.mueller/de.mueller.mueller.SplashActivity"),
+        ("ic_mueller", "de.mueller.mueller/de.mueller.app.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
