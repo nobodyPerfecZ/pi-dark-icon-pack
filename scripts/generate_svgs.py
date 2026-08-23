@@ -1284,6 +1284,9 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Deutsche Bank (the square frame with the rising diagonal)
+    "ic_deutsche_bank": """<rect x="46" y="46" width="100" height="100" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+    <path d="M 68 124 L 124 68" fill="none" stroke="#D6DDF7" stroke-width="15"/>""",
 }
 
 # Write SVGs out to directory.
