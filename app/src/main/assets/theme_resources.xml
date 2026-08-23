@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity" image="ic_commerzbank" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

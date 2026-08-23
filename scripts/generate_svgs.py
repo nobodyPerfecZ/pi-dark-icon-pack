@@ -1284,6 +1284,8 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Commerzbank (the folded ribbon, 'das Band')
+    "ic_commerzbank": """<path d="M 40 74 L 152 74 L 130 96 L 152 118 L 40 118 L 62 96 Z" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.
