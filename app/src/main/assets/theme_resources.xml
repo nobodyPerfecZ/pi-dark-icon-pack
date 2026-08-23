@@ -475,6 +475,10 @@
     <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.MainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.LauncherActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.mainactivity.MainActivity" image="ic_threads" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />

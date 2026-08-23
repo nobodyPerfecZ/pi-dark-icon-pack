@@ -64,6 +64,7 @@
     <item drawable="ic_linkedin" />
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
+    <item drawable="ic_threads" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />

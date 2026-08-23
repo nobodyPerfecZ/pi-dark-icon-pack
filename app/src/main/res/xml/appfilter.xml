@@ -478,6 +478,10 @@
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.ExperimentPinterestActivity}" drawable="ic_pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.classic.activity.PinterestActivity}" drawable="ic_pinterest" />
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.MainActivity}" drawable="ic_pinterest" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.MainActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.LauncherActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.mainactivity.MainActivity}" drawable="ic_threads" />
 
     <!-- Messaging -->
     <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
