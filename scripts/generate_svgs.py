@@ -1043,9 +1043,16 @@ icons = {
     <path d="M43.2,37.9c-0.6,-0.4 -1.3,0.3 -1.1,0.9c1,2.6 1.5,5.4 1.5,8.3c0,7.8 -3.7,14.7 -9.5,19.1c-0.3,0.2 -0.4,0.7 -0.2,1c2.6,4 6.4,7.1 10.9,8.9c0.3,0.1 0.6,0.1 0.8,-0.1c5.4,-4.3 8.8,-10.8 8.8,-18.2C54.4,49.4 49.9,42 43.2,37.9z"/>
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
-    # StudySmarter (open book)
-    "ic_studysmarter": """<path d="M96 62 C82 51 63 47 43 47 c-6 0-11 5-11 11 v72 c0 6 5 11 11 11 20 0 39 4 53 15 14-11 33-15 53-15 6 0 11-5 11-11 V58 c0-6-5-11-11-11-20 0-39 4-53 15 Z" fill="#D6DDF7"/>
-    <path d="M96 62 V156" stroke="#313133" stroke-width="9"/>""",
+    # StudySmarter (the app mark is an isometric open box / mortarboard drawn
+    # as a wireframe: a rhombus lid with a Y of spokes to its centre, and a
+    # U-shaped band slung underneath; traced from the Play Store icon)
+    "ic_studysmarter": """<g fill="none" stroke="#D6DDF7" stroke-width="6.69" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 90.30 52.71 A 11.30 11.30 0 0 1 101.70 52.71 L 147.45 79.43 A 5.72 5.72 0 0 1 147.45 89.31 L 101.70 116.02 A 11.30 11.30 0 0 1 90.30 116.02 L 44.55 89.31 A 5.72 5.72 0 0 1 44.55 79.43 Z"/>
+        <path d="M 96.00 51.17 L 96.00 84.37"/>
+        <path d="M 66.04 101.86 L 90.30 87.70 A 11.30 11.30 0 0 1 101.70 87.70 L 125.96 101.86"/>
+        <path d="M 96.00 117.57 L 96.00 140.89"/>
+        <path d="M 66.04 113.62 L 66.04 118.94 A 10.88 10.88 0 0 0 71.44 128.34 L 90.30 139.35 A 11.30 11.30 0 0 0 101.70 139.35 L 120.56 128.34 A 10.88 10.88 0 0 0 125.96 118.94 L 125.96 113.62"/>
+    </g>""",
     # Mein o2 (the app mark is the o2 wordmark: a tall elliptical "O" with a
     # small subscript "2" tucked into its bottom-right; traced from the Play
     # Store icon)
