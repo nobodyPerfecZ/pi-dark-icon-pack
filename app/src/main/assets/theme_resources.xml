@@ -679,6 +679,10 @@
     <AppIcon name="com.opera.browser/com.opera.Launcher9" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher10" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher11" image="ic_opera" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity" image="ic_duckduckgo" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />

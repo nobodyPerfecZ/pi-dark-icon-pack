@@ -1284,6 +1284,12 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # DuckDuckGo (the duck head with its bow tie)
+    "ic_duckduckgo": """<circle cx="94" cy="76" r="27" fill="#D6DDF7"/>
+    <circle cx="104" cy="68" r="6" fill="#313133"/>
+    <path d="M 118 70 L 148 79 L 118 89 Z" fill="#D6DDF7"/>
+    <path d="M 82 96 L 108 96 L 114 130 L 76 130 Z" fill="#D6DDF7"/>
+    <path d="M 64 120 L 96 133 L 128 120 L 128 150 L 96 137 L 64 150 Z" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.
