@@ -152,6 +152,7 @@
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
+    <item drawable="ic_targobank" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />

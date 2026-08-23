@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="de.targobank.mobile/de.targobank.mobile.MainActivity" image="ic_targobank" />
+    <AppIcon name="de.targobank.mobile/de.targobank.mobile.ui.MainActivity" image="ic_targobank" />
+    <AppIcon name="com.targo.mobilebanking/com.targo.mobilebanking.MainActivity" image="ic_targobank" />
+    <AppIcon name="com.targobank.mbank/com.targobank.mbank.MainActivity" image="ic_targobank" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
