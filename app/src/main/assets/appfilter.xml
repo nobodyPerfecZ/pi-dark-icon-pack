@@ -972,6 +972,10 @@
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{de.number26.android/de.number26.android.MainActivity}" drawable="ic_n26" />
+    <item component="ComponentInfo{de.number26.android/de.number26.android.splash.SplashActivity}" drawable="ic_n26" />
+    <item component="ComponentInfo{de.number26.android/com.n26.MainActivity}" drawable="ic_n26" />
+    <item component="ComponentInfo{de.number26.android/de.number26.android.ui.MainActivity}" drawable="ic_n26" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

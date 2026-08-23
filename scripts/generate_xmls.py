@@ -981,6 +981,10 @@ categories = {
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.MainActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.splash.SplashActivity"),
+        ("ic_n26", "de.number26.android/com.n26.MainActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.ui.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
