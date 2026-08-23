@@ -259,6 +259,8 @@
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity}" drawable="ic_programming_hub" />
     <item component="ComponentInfo{com.freeit.java/com.freeit.java.onboarding.ActivityStart}" drawable="ic_programming_hub" />
+    <item component="ComponentInfo{com.studysmarter/com.studysmarter.MainActivity}" drawable="ic_studysmarter" />
+    <item component="ComponentInfo{com.studysmarter/com.studysmarter.ui.MainActivity}" drawable="ic_studysmarter" />
 
     <!-- AI -->
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />
@@ -668,6 +670,18 @@
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity}" drawable="ic_samsung_internet" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher1}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher2}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher3}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher4}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher5}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher6}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher7}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher8}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher9}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher10}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher11}" drawable="ic_opera" />
 
     <!-- System -->
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
@@ -1121,6 +1135,15 @@
     <item component="ComponentInfo{com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity}" drawable="ic_mein_vodafone" />
     <item component="ComponentInfo{com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity}" drawable="ic_mein_vodafone" />
     <item component="ComponentInfo{com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity}" drawable="ic_mein_vodafone" />
+    <item component="ComponentInfo{ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingActivity}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingDark}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingNotes}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingRetro}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingWeather}" drawable="ic_proton_vpn" />
+    <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.MainActivity}" drawable="ic_nordvpn" />
+    <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.mobile.MainActivity}" drawable="ic_nordvpn" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

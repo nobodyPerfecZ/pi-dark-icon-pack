@@ -1052,6 +1052,16 @@ icons = {
     # the two outlines merge there in the original geometry too)
     "ic_proton_pass": """<path d="M 81.73 44.94 A 20.21 20.21 0 0 1 110.31 44.90 L 147.25 81.73 A 20.21 20.21 0 0 1 147.25 110.27 L 110.31 147.10 A 20.21 20.21 0 0 1 81.73 147.06 L 45.08 110.31 A 20.21 20.21 0 0 1 45.08 81.69 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
     <path d="M 76.05 50.59 A 10.20 10.20 0 0 1 90.45 50.59 L 129.02 89.29 A 9.47 9.47 0 0 1 129.00 102.70 L 89.95 141.75 A 9.47 9.47 0 0 1 76.56 141.75 L 45.10 110.29 A 20.21 20.21 0 0 1 45.07 81.68 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>""",
+    # StudySmarter (the app mark is an isometric open box / mortarboard drawn
+    # as a wireframe: a rhombus lid with a Y of spokes to its centre, and a
+    # U-shaped band slung underneath; traced from the Play Store icon)
+    "ic_studysmarter": """<g fill="none" stroke="#D6DDF7" stroke-width="6.69" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 90.30 52.71 A 11.30 11.30 0 0 1 101.70 52.71 L 147.45 79.43 A 5.72 5.72 0 0 1 147.45 89.31 L 101.70 116.02 A 11.30 11.30 0 0 1 90.30 116.02 L 44.55 89.31 A 5.72 5.72 0 0 1 44.55 79.43 Z"/>
+        <path d="M 96.00 51.17 L 96.00 84.37"/>
+        <path d="M 66.04 101.86 L 90.30 87.70 A 11.30 11.30 0 0 1 101.70 87.70 L 125.96 101.86"/>
+        <path d="M 96.00 117.57 L 96.00 140.89"/>
+        <path d="M 66.04 113.62 L 66.04 118.94 A 10.88 10.88 0 0 0 71.44 128.34 L 90.30 139.35 A 11.30 11.30 0 0 0 101.70 139.35 L 120.56 128.34 A 10.88 10.88 0 0 0 125.96 118.94 L 125.96 113.62"/>
+    </g>""",
     # Mein o2 (the app mark is the o2 wordmark: a tall elliptical "O" with a
     # small subscript "2" tucked into its bottom-right; traced from the Play
     # Store icon)
@@ -1236,6 +1246,35 @@ icons = {
     "ic_mein_vodafone": """<g transform="translate(96, 96) scale(0.36208) translate(-255.22, -255.25)">
         <path fill-rule="evenodd" fill="#D6DDF7" d="M 117.13 255.25 A 138.09 138.09 0 1 0 393.31 255.25 A 138.09 138.09 0 1 0 117.13 255.25 Z M 305 128.66 C 246.2 130.24 188.74 171.99 179.66 232.15 C 173.61 272.25 192.74 314.02 232.19 328.32 C 238.8 330.72 245.95 332.28 253 332.49 C 261.2 332.72 269.41 331.99 277.32 329.74 C 324.37 316.41 349.98 252.63 316 213.5 C 307.65 203.89 296.95 196.97 285.13 192.37 C 281.5 190.96 271.07 189.62 269.77 185.76 C 268.19 181.08 270.47 173.94 271.81 169.38 C 277.29 150.88 292.17 137.14 310.12 131 Z"/>
     </g>""",
+    # Proton VPN (the official mark: two rounded, downward-pointing triangles —
+    # a large one with a smaller 0.66x copy laid over it, flush along the left
+    # edge so the band only shows along the top and right — over the "VPN"
+    # wordmark; all traced from the Play Store icon. The inner triangle is
+    # separated by a hairline of the circle colour so the two layers still read
+    # in monochrome.)
+    "ic_proton_vpn": """<g transform="translate(96, 96) scale(0.2977) translate(-255.5, -252.75)">
+        <path d="M 108.9 112.1 A 32 32 0 0 1 140.4 64.6 L 377.9 91.5 A 32 32 0 0 1 400.9 141 L 279.2 323.7 A 31 31 0 0 1 226.3 321.7 Z" fill="#D6DDF7"/>
+        <path d="M 125.9 142.4 A 18 18 0 0 1 143.7 115.8 L 312.2 134.9 A 18 18 0 0 1 325.1 162.7 L 231.2 303.6 A 9 9 0 0 1 215.8 303 Z" fill="none" stroke="#313133" stroke-width="16"/>
+        <path d="M 125.9 142.4 A 18 18 0 0 1 143.7 115.8 L 312.2 134.9 A 18 18 0 0 1 325.1 162.7 L 231.2 303.6 A 9 9 0 0 1 215.8 303 Z" fill="#D6DDF7"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 178 382.5 L 190 382.5 L 204.5 427.6 L 219 382.5 L 231 382.5 L 210.9 440.5 L 199.6 440.5 Z M 234.5 382.5 L 263 382.5 A 17.5 19.5 0 0 1 263 421.5 L 246.5 421.5 L 246.5 440.5 L 234.5 440.5 Z M 246.5 393 L 260 393 A 9.8 8 0 0 1 260 409 L 246.5 409 Z M 283.5 382.5 L 295.5 382.5 L 322.5 420 L 322.5 382.5 L 334.5 382.5 L 334.5 440.5 L 322.5 440.5 L 295.5 403 L 295.5 440.5 L 283.5 440.5 Z"/>
+    </g>""",
+    # NordVPN (the official mark: a filled disc whose lower half is carved away
+    # by a mountain range — a tall central peak with a smaller ridge to either
+    # side — over the "VPN" wordmark; all traced from the Play Store icon. The
+    # mountain is drawn in the circle colour so it reads as a cut-out.)
+    "ic_nordvpn": """<g transform="translate(96, 96) scale(0.301) translate(-255.5, -252)">
+        <circle cx="255.5" cy="216.5" r="150.5" fill="#D6DDF7"/>
+        <path d="M 255 149 L 262 157 L 304 231 L 305 226 L 299 199 L 305 189 L 308 191 L 424 380 L 89 380 L 206 189 L 232 232 L 225 199 Z" fill="#313133"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 157 369 L 174 369 L 190.5 421 L 207 369 L 224 369 L 200 438 L 181 438 Z M 232 369 L 268 369 A 16 24 0 0 1 268 417 L 247 417 L 247 438 L 232 438 Z M 247 381 L 262 381 A 7 11.5 0 0 1 262 404 L 247 404 Z M 293 369 L 307 369 L 336 412 L 336 369 L 351 369 L 351 438 L 337 438 L 308 395 L 308 438 L 293 438 Z"/>
+    </g>""",
+    # Opera (the official mark: a plain red "O" — a true circular disc with a
+    # tall elliptical counter punched out of it, both essentially centred;
+    # measured off the Play Store icon, where the outer edge is a circle of
+    # r=232 and the counter an ellipse of 121.5x170.5 on the 512 tile. The
+    # logo's left-heavy look comes from its gradient shading, not its shape,
+    # so in monochrome the ring stays an even thickness.)
+    "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
+    <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
 }
 
 # Write SVGs out to directory.
