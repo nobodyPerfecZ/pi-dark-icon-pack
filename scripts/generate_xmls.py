@@ -1136,8 +1136,6 @@ categories = {
         ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingNotes"),
         ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingRetro"),
         ("ic_proton_vpn", "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather"),
-        ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.MainActivity"),
-        ("ic_nordvpn", "com.nordvpn.android/com.nordvpn.android.mobile.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

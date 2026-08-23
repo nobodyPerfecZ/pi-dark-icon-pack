@@ -1124,8 +1124,6 @@
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingNotes" image="ic_proton_vpn" />
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingRetro" image="ic_proton_vpn" />
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
-    <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
-    <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
