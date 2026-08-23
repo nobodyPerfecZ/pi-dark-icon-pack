@@ -1342,10 +1342,11 @@ icons = {
     # 199.5) to (200.5, 311.5), a slope of 0.67 and so noticeably steeper than
     # the 45 degrees it is often mistaken for. It is inset well short of the
     # frame on every side -- the corners never meet -- and both the frame and
-    # the slash are centred on the tile. Scaled to sit a little back from the
-    # circle edge, since a square reaches its corners much further than the
-    # pack's round marks do.)
-    "ic_deutsche_bank": """<g transform="translate(96, 96) scale(0.49) translate(-255.5, -255.5)">
+    # the slash are centred on the tile. Scaled so the square's corners reach
+    # about as far as the round marks' edges do -- a square throws its corners
+    # much further than a disc of the same apparent size, so matching it on
+    # side length would leave it reading far heavier than the rest of the set.)
+    "ic_deutsche_bank": """<g transform="translate(96, 96) scale(0.4245) translate(-255.5, -255.5)">
         <rect x="162.5" y="162.5" width="186" height="186" fill="none" stroke="#D6DDF7" stroke-width="26"/>
         <path fill="#D6DDF7" d="M 275.5 199.5 L 310.5 199.5 L 235.5 311.5 L 200.5 311.5 Z"/>
     </g>""",
