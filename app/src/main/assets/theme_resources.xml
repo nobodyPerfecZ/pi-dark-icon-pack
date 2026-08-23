@@ -256,6 +256,8 @@
     <AppIcon name="com.freeit.java/com.freeit.java.modules.onboarding.OnBoardingActivity" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity" image="ic_programming_hub" />
     <AppIcon name="com.freeit.java/com.freeit.java.onboarding.ActivityStart" image="ic_programming_hub" />
+    <AppIcon name="com.studysmarter/com.studysmarter.MainActivity" image="ic_studysmarter" />
+    <AppIcon name="com.studysmarter/com.studysmarter.ui.MainActivity" image="ic_studysmarter" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
@@ -523,6 +525,8 @@
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="ic_signal" />
+    <AppIcon name="ch.threema.app/ch.threema.app.activities.MainActivity" image="ic_threema" />
+    <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
     <!-- Media -->
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />
@@ -594,6 +598,44 @@
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity" image="ic_amazon_music" />
+    <AppIcon name="com.amazon.mp3/com.amazon.mp3.android.client.HomeActivity" image="ic_amazon_music" />
+    <AppIcon name="com.zattoo.player/com.zattoo.player.ui.StartupActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.zattoo.mobile.MobileActivity" image="ic_zattoo" />
+    <AppIcon name="com.zattoo.player/com.utv.MainActivity" image="ic_zattoo" />
+    <AppIcon name="de.apptelligence.sportschau.android/de.apptelligence.sportschau.android.MainActivity" image="ic_sportschau" />
+    <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
+    <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
+    <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+
+    <!-- News -->
+    <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
+    <AppIcon name="de.sueddeutsche/com.twipeappv4.MainActivity" image="ic_sueddeutsche" />
+    <AppIcon name="net.faz.FAZ/net.faz.faz.MainActivity" image="ic_faz" />
+    <AppIcon name="net.faz.FAZ/net.faz.FAZ.MainActivity" image="ic_faz" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity" image="ic_t_online" />
+    <AppIcon name="de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity" image="ic_t_online" />
+    <AppIcon name="de.zeit.online/com.prepublic.zeitonline.ui.mainscreens.home.presentation.HomeActivity" image="ic_zeit_online" />
+    <AppIcon name="de.zeit.online/de.zeit.online.MainActivity" image="ic_zeit_online" />
+    <AppIcon name="de.cellular.focus/de.cellular.focus.MainActivity" image="ic_focus_online" />
+    <AppIcon name="com.handelsblatt.live/com.handelsblatt.live.MainActivity" image="ic_handelsblatt" />
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.app.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+    <AppIcon name="de.spiegel.android.app.spon/de.spiegel.android.lib.spon.activities.SplashScreenActivity" image="ic_der_spiegel" />
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.MainActivity" image="ic_welt" />
+    <AppIcon name="de.cellular.n24hybrid/de.cellular.n24hybrid.SplashActivity" image="ic_welt" />
+    <AppIcon name="com.netbiscuits.bild.android/com.netbiscuits.bild.android.MainActivity" image="ic_bild" />
+    <AppIcon name="com.netbiscuits.bild.android/de.bild.android.app.MainActivity" image="ic_bild" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.activities.StartActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.MainActivity" image="ic_tagesschau" />
+    <AppIcon name="de.tagesschau/de.tagesschau.ui.splashscreen.SplashScreen" image="ic_tagesschau" />
+    <AppIcon name="de.cellular.tagesschau/de.cellular.tagesschau.Splash" image="ic_tagesschau" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity" image="ic_ntv" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity" image="ic_ntv" />
+    <AppIcon name="de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity" image="ic_ntv" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -625,6 +667,18 @@
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity" image="ic_samsung_internet" />
+    <AppIcon name="com.opera.browser/com.opera.Opera" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher1" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher2" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher3" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher4" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher5" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher6" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher7" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher8" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher9" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher10" image="ic_opera" />
+    <AppIcon name="com.opera.browser/com.opera.Launcher11" image="ic_opera" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
@@ -910,6 +964,12 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
 
+    <!-- Finance -->
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
+    <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity" image="ic_paypal" />
@@ -987,9 +1047,6 @@
     <AppIcon name="com.decathlon.app/com.decathlon.app.splash.ActivitySplash" image="ic_decathlon" />
     <AppIcon name="com.decathlon.app/com.decathlon.app.activities.main.ShoppingAppActivity" image="ic_decathlon" />
     <AppIcon name="com.decathlon.app/com.decathlon.app.BLUE" image="ic_decathlon" />
-    <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
-    <AppIcon name="de.hornbach/com.hbapp.MainActivity" image="ic_hornbach" />
-    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.LauncherActivity" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
@@ -1008,6 +1065,23 @@
     <AppIcon name="de.check24.check24/de.check24.check24.activities.Check24Activity" image="ic_check24" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.MainActivity" image="ic_finanzfluss" />
     <AppIcon name="de.finanzfluss.copilot/de.finanzfluss.copilot.ui.MainActivity" image="ic_finanzfluss" />
+    <AppIcon name="de.is24.android/de.is24.mobile.splash.SplashScreenActivity" image="ic_immobilienscout24" />
+    <AppIcon name="de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity" image="ic_immobilienscout24" />
+    <AppIcon name="de.is24.android/de.is24.mobile.android.ui.Splash" image="ic_immobilienscout24" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
+    <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
+    <AppIcon name="com.media.saturn/com.mediamarkt.mms_oscapps_flutter.MainActivity" image="ic_saturn" />
+    <AppIcon name="com.media.saturn/com.media.saturn.MainActivity" image="ic_saturn" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLive" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivityLiveChristmas" image="ic_obi" />
+    <AppIcon name="de.obi.app/de.obi.app.shared.activity.SplashActivity" image="ic_obi" />
+    <AppIcon name="de.hornbach/com.hbapp.MainActivity" image="ic_hornbach" />
+    <AppIcon name="de.hornbach/de.hornbach.MainActivity" image="ic_hornbach" />
+    <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
+    <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
+    <AppIcon name="de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity" image="ic_about_you" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
@@ -1056,6 +1130,25 @@
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
+    <AppIcon name="proton.android.pass/proton.android.pass.ui.MainActivity" image="ic_proton_pass" />
+    <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
+    <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity" image="ic_aldi_talk" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.SplashActivity" image="ic_aldi_talk" />
+    <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.ui.MainMenuActivity" image="ic_aldi_talk" />
+    <AppIcon name="com.appseleration.android.selfcare/com.appseleration.android.selfcare.ui.base.VodafoneSplashActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity" image="ic_mein_vodafone" />
+    <AppIcon name="com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity" image="ic_mein_vodafone" />
+    <AppIcon name="ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingActivity" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingDark" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingNotes" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingRetro" image="ic_proton_vpn" />
+    <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
+    <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
+    <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

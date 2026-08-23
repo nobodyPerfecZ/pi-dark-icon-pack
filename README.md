@@ -14,7 +14,7 @@
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-5.0%2B%20(API%2021)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-176-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-205-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20on-CandyBar-ff9800" alt="Built on CandyBar">
 </div>
 <div align="center">
