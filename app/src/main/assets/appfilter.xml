@@ -612,6 +612,10 @@
     <item component="ComponentInfo{de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity}" drawable="ic_sportschau" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
+    <item component="ComponentInfo{com.dazn/com.dazn.splash.view.SplashActivity}" drawable="ic_dazn" />
+    <item component="ComponentInfo{com.dazn/com.dazn.MainActivity}" drawable="ic_dazn" />
+    <item component="ComponentInfo{com.dazn/com.dazn.app.MainActivity}" drawable="ic_dazn" />
+    <item component="ComponentInfo{com.dazn/com.dazn.home.view.HomeActivity}" drawable="ic_dazn" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />

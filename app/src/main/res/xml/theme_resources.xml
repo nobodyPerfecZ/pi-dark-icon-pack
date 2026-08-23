@@ -609,6 +609,10 @@
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.dazn/com.dazn.splash.view.SplashActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />

@@ -621,6 +621,10 @@ categories = {
         ("ic_sportschau", "de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity"),
         ("ic_waipu_tv", "de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.splash.view.SplashActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
