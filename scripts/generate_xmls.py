@@ -487,6 +487,10 @@ categories = {
         ("ic_pinterest", "com.pinterest/com.pinterest.activity.ExperimentPinterestActivity"),
         ("ic_pinterest", "com.pinterest/com.pinterest.classic.activity.PinterestActivity"),
         ("ic_pinterest", "com.pinterest/com.pinterest.activity.MainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.MainActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.LauncherActivity"),
+        ("ic_threads", "com.instagram.barcelona/com.instagram.mainactivity.MainActivity"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
