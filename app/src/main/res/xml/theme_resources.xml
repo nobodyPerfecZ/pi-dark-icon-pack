@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/com.ing.mobile.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity" image="ic_ing" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

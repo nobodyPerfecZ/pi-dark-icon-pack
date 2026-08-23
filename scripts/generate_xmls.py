@@ -981,6 +981,10 @@ categories = {
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/com.ing.mobile.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
