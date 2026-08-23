@@ -690,6 +690,10 @@
     <item component="ComponentInfo{com.opera.browser/com.opera.Launcher9}" drawable="ic_opera" />
     <item component="ComponentInfo{com.opera.browser/com.opera.Launcher10}" drawable="ic_opera" />
     <item component="ComponentInfo{com.opera.browser/com.opera.Launcher11}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity}" drawable="ic_duckduckgo" />
 
     <!-- System -->
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />

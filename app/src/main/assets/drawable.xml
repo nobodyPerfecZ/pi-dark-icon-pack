@@ -115,6 +115,7 @@
     <item drawable="ic_brave" />
     <item drawable="ic_samsung_internet" />
     <item drawable="ic_opera" />
+    <item drawable="ic_duckduckgo" />
 
     <category title="System" />
     <item drawable="ic_settings" />

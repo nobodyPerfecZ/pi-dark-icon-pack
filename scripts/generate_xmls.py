@@ -699,6 +699,10 @@ categories = {
         ("ic_opera", "com.opera.browser/com.opera.Launcher9"),
         ("ic_opera", "com.opera.browser/com.opera.Launcher10"),
         ("ic_opera", "com.opera.browser/com.opera.Launcher11"),
+        ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher"),
+        ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity"),
+        ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity"),
+        ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity"),
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),
