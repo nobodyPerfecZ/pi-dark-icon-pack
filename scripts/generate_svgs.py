@@ -1284,6 +1284,9 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Proton Mail (envelope whose flap folds down into Proton's V)
+    "ic_proton_mail": """<rect x="34" y="54" width="124" height="84" rx="16" fill="#D6DDF7"/>
+    <path d="M 44 62 L 96 106 L 148 62" fill="none" stroke="#313133" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>""",
 }
 
 # Write SVGs out to directory.

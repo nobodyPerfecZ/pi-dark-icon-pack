@@ -966,6 +966,10 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.MainActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.SplashActivity}" drawable="ic_proton_mail" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />
