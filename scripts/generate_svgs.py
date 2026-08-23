@@ -1044,14 +1044,15 @@ icons = {
     <path d="M70.9,37.1c-3,-3.1 -6.9,-5.3 -11.2,-6.4c-0.3,-0.1 -0.6,0 -0.8,0.2c-2.7,3 -4.6,6.7 -5.6,10.8c0,0.2 0,0.4 0.1,0.6c3.1,4.4 4.9,9.8 4.9,15.5c0,1.3 -0.1,2.5 -0.3,3.7c0,0.2 0,0.4 0.2,0.6c2.2,2.7 5.1,5 8.3,6.5c0.7,0.3 1.4,-0.4 1,-1.1C65.3,63.9 64,59.6 64,55c0,-6.6 2.6,-12.5 6.9,-16.8C71.2,37.8 71.2,37.4 70.9,37.1z"/>
     </g>""",
     # Proton Pass (not a padlock: the mark is two rounded squares rotated 45
-    # degrees, a smaller one in front and a larger one behind offset to the
-    # right, measured from ic_launcher_foreground.xml in protonpass/android-pass.
-    # Both are drawn as outlines so the pair reads as two distinct boxes -- the
-    # colour artwork separates them by fill, which one foreground colour cannot
-    # do. They share their left corner exactly (same vertex, same radius), so
-    # the two outlines merge there in the original geometry too)
-    "ic_proton_pass": """<path d="M 81.73 44.94 A 20.21 20.21 0 0 1 110.31 44.90 L 147.25 81.73 A 20.21 20.21 0 0 1 147.25 110.27 L 110.31 147.10 A 20.21 20.21 0 0 1 81.73 147.06 L 45.08 110.31 A 20.21 20.21 0 0 1 45.08 81.69 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
-    <path d="M 76.05 50.59 A 10.20 10.20 0 0 1 90.45 50.59 L 129.02 89.29 A 9.47 9.47 0 0 1 129.00 102.70 L 89.95 141.75 A 9.47 9.47 0 0 1 76.56 141.75 L 45.10 110.29 A 20.21 20.21 0 0 1 45.07 81.68 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>""",
+    # degrees -- an opaque one in front and a larger, translucent one behind,
+    # offset so only its right half shows. Both share the same left corner, so
+    # their left edges lie on the same two lines. Measured off the Play Store
+    # icon: the back square has a sharp half-diagonal of 57.2 with r=17.4, the
+    # front one 46.1 about a centre 11.1 to the left. Drawing the front filled
+    # and the back as an outline keeps the two layers apart in one colour --
+    # the colour artwork separates them by opacity, which monochrome cannot.)
+    "ic_proton_pass": """<path d="M 51.1 83.7 L 83.7 51.1 A 17.4 17.4 0 0 1 108.3 51.1 L 140.9 83.7 A 17.4 17.4 0 0 1 140.9 108.3 L 108.3 140.9 A 17.4 17.4 0 0 1 83.7 140.9 L 51.1 108.3 A 17.4 17.4 0 0 1 51.1 83.7 Z" fill="none" stroke="#D6DDF7" stroke-width="7"/>
+    <path d="M 51.1 83.7 L 78.5 56.3 A 9 9 0 0 1 91.3 56.3 L 124.6 89.6 A 9 9 0 0 1 124.6 102.4 L 91.3 135.7 A 9 9 0 0 1 78.5 135.7 L 51.1 108.3 A 17.4 17.4 0 0 1 51.1 83.7 Z" fill="#D6DDF7"/>""",
     # StudySmarter (the app mark is an isometric open box / mortarboard drawn
     # as a wireframe: a rhombus lid with a Y of spokes to its centre, and a
     # U-shaped band slung underneath; traced from the Play Store icon)
