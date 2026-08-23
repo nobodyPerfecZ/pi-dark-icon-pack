@@ -1094,6 +1094,10 @@ categories = {
         ("ic_toom", "de.toom.app/de.toom.app.features.main.MainActivity"),
         ("ic_toom", "de.toom.app/de.toom.app.MainActivity"),
         ("ic_about_you", "de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.ui.start.StartActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.main.MainActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),

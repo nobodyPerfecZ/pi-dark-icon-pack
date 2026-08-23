@@ -1085,6 +1085,10 @@
     <item component="ComponentInfo{de.toom.app/de.toom.app.features.main.MainActivity}" drawable="ic_toom" />
     <item component="ComponentInfo{de.toom.app/de.toom.app.MainActivity}" drawable="ic_toom" />
     <item component="ComponentInfo{de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity}" drawable="ic_about_you" />
+    <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.start.StartActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.main.MainActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.MainActivity}" drawable="ic_zalando" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

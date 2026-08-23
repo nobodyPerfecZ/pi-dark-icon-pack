@@ -1082,6 +1082,10 @@
     <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
     <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
     <AppIcon name="de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity" image="ic_about_you" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.start.StartActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.main.MainActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.MainActivity" image="ic_zalando" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
