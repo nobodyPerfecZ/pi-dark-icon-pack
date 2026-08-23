@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="de.consorsbank/de.consorsbank.MainActivity" image="ic_consorsbank" />
+    <AppIcon name="de.consorsbank/de.consorsbank.ui.MainActivity" image="ic_consorsbank" />
+    <AppIcon name="de.consorsbank/de.consorsbank.SplashActivity" image="ic_consorsbank" />
+    <AppIcon name="com.consorsbank.mobile/com.consorsbank.mobile.MainActivity" image="ic_consorsbank" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

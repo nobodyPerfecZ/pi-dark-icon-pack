@@ -981,6 +981,10 @@ categories = {
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
+        ("ic_consorsbank", "de.consorsbank/de.consorsbank.MainActivity"),
+        ("ic_consorsbank", "de.consorsbank/de.consorsbank.ui.MainActivity"),
+        ("ic_consorsbank", "de.consorsbank/de.consorsbank.SplashActivity"),
+        ("ic_consorsbank", "com.consorsbank.mobile/com.consorsbank.mobile.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

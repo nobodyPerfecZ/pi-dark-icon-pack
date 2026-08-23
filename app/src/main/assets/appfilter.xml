@@ -972,6 +972,10 @@
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.MainActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.ui.MainActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.SplashActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{com.consorsbank.mobile/com.consorsbank.mobile.MainActivity}" drawable="ic_consorsbank" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
