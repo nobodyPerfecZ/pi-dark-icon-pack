@@ -1284,6 +1284,8 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # WISO Steuer (the wordmark)
+    "ic_wiso_steuer": """<text x="96" y="114" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="44" fill="#D6DDF7" text-anchor="middle">WISO</text>""",
 }
 
 # Write SVGs out to directory.

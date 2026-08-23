@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="de.buhl.steuer/de.buhl.steuer.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuer/de.buhl.steuer.ui.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuer/de.buhl.steuer.SplashActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuer/de.buhl.wiso.steuer.MainActivity" image="ic_wiso_steuer" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
