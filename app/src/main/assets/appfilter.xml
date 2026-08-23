@@ -966,6 +966,10 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+    <item component="ComponentInfo{com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity}" drawable="ic_xing" />
+    <item component="ComponentInfo{com.xing.android/com.xing.android.core.navigation.StartActivity}" drawable="ic_xing" />
+    <item component="ComponentInfo{com.xing.android/com.xing.android.activities.StartActivity}" drawable="ic_xing" />
+    <item component="ComponentInfo{com.xing.android/com.xing.android.core.navigation.MainActivity}" drawable="ic_xing" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />

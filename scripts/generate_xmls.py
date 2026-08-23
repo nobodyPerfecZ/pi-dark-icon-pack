@@ -975,6 +975,10 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),
+        ("ic_xing", "com.xing.android/com.xing.android.core.navigation.MainActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),

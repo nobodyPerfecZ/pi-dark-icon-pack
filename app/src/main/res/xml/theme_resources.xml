@@ -963,6 +963,10 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.MainActivity" image="ic_xing" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
