@@ -1094,6 +1094,10 @@ categories = {
         ("ic_toom", "de.toom.app/de.toom.app.features.main.MainActivity"),
         ("ic_toom", "de.toom.app/de.toom.app.MainActivity"),
         ("ic_about_you", "de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity"),
+        ("ic_payback", "de.payback.client.android/de.payback.client.android.activity.SplashActivity"),
+        ("ic_payback", "de.payback.client.android/de.payback.client.android.MainActivity"),
+        ("ic_payback", "de.payback.client.android/payback.client.android.MainActivity"),
+        ("ic_payback", "de.payback.client.android/de.payback.core.ui.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),

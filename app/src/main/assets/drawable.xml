@@ -193,6 +193,7 @@
     <item drawable="ic_hornbach" />
     <item drawable="ic_toom" />
     <item drawable="ic_about_you" />
+    <item drawable="ic_payback" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />
