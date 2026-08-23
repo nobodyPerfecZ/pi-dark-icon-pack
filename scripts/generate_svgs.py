@@ -1284,6 +1284,112 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Amazon Kindle (the official mark: a child sitting cross-legged on a low
+    # rise, reading a tablet held up in one hand -- traced from the silhouette
+    # in the Play Store icon. There the rise is a solid mass running to the
+    # bottom of the tile; inside the circle that reads as a heavy cap, so it is
+    # cut back to a ground band of even thickness, leaving the ground below it
+    # dark. The whole scene is also inset well short of the circle edge, so it
+    # carries the same visual weight as the rest of the set. The figure itself
+    # is unchanged.)
+    "ic_kindle": """<g transform="translate(96, 96) scale(0.1981) translate(-209, -252)">
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 409.5 496.8 C 386.2 493.3 337.5 484.9 305.5 479 C 193.4 458.3 154.8 453.6 95 453.6 C 54.8 453.5 42.2 454.5 12.3 459.5 C 0.6 461.5 -5.9 462 -19.5 462 L -36.7 462 L -41.7 455.8 C -52.8 441.9 -68.6 418.9 -70.7 413.4 C -71.1 412.2 -65.8 412 -36.8 412 C 1.8 412 11.8 410.9 39.9 403.6 C 47.2 401.7 58.8 399.3 65.6 398.4 L 77.9 396.7 L 73.6 391.6 C 69.5 386.8 64 378.1 64 376.6 C 64 376.2 65.9 375.1 68.2 374.1 L 72.5 372.3 L 62.5 372.7 C 49.8 373.2 49.8 373.2 51.2 364.7 C 52.4 357.5 52 353.1 47.9 320.5 C 44.5 293.8 44.6 259.2 48.2 241 C 52.7 218.8 58.2 205.6 71.5 185.6 C 79.5 173.7 85.5 167.2 96.1 159.4 C 103 154.3 105.2 152 106.1 149.2 C 107.7 144.2 111.7 138 113.3 138 C 114.1 138 117.9 139.1 121.8 140.4 C 127.9 142.5 131.3 142.6 128 140.5 C 127.5 140.2 127.9 138.6 129 136.7 C 131.6 132.5 131.5 131 128.8 131 C 125.8 131 123 129.1 124.8 128.3 C 126.9 127.5 126.1 126 123.5 126 C 121.2 126 121 125.7 121.5 122.2 C 121.8 120.2 121.4 112.6 120.7 105.5 C 119 90.5 119.6 84 123.6 72.9 C 127.7 61.4 131.9 54.2 137.3 49.7 C 140 47.4 144.1 43.6 146.5 41.2 C 152.9 34.9 159.6 32.3 171.2 31.5 C 181.7 30.8 186.5 31.7 189.5 35 C 191.1 36.8 191.2 36.8 194.3 34.9 C 196.1 33.9 198.6 33 200 33 C 202.4 33.1 202.4 33.1 199.5 34.5 L 196.5 35.8 L 201.2 35.9 C 211.1 36.1 219.1 40.8 225.1 50.1 C 226.4 52.1 230.1 56.8 233.3 60.6 C 242.4 71.4 247.3 82.1 247.6 92.3 C 247.8 97.9 247.7 99.7 247.1 98 C 246.3 95.7 246.2 95.9 246 99.5 C 245.9 103.6 244.2 108.9 244 106 C 244 105.2 243 106.3 241.9 108.5 C 239.6 113.1 238 115 238 113.1 C 238 112 237.7 112 236.4 113.1 C 234.9 114.3 234.8 114.2 235.4 112 C 236 109.9 235.6 110.1 232.6 113.5 C 227 119.8 226.3 124.1 228.6 138 C 229.3 142.2 227.2 144.6 222.5 145.2 C 220 145.5 219.4 146 219 149 C 218.4 152.5 212.9 159.3 210 160.2 C 209.2 160.5 207.8 162.7 207 165.1 C 204 173.8 195.2 173.9 178.9 165.6 L 170.2 161.2 L 168.1 163.4 L 165.9 165.7 L 169.3 168.3 C 171.1 169.7 173.4 172.8 174.4 175.2 C 179.9 188.7 192.5 212.4 197 217.7 C 199.7 220.9 202.6 224.8 203.4 226.5 C 204.2 228.2 205.8 230.1 206.9 230.8 C 208.1 231.4 209.6 233.5 210.4 235.4 C 211.3 237.5 212.7 239 214.4 239.4 C 217.2 240.1 222 246.4 222 249.4 C 222 250.5 220.5 252.9 218.8 254.8 L 215.5 258.2 L 218.6 256.6 C 221.5 255.2 221.9 255.2 223.1 256.6 C 223.8 257.4 225.6 259 227.2 260.2 L 230.1 262.2 L 247.4 254.6 C 273.7 242.9 286.6 234.6 289.6 227.3 C 291.8 222.2 291.4 221 287.9 221 C 285.7 221 284.9 220.6 285.2 219.5 C 285.4 218.7 297.3 203.9 311.8 186.6 L 338.1 155.1 L 354.3 155.6 C 372.1 156.2 373 156.3 373 158.2 C 373 158.9 364.6 169.2 354.5 181 C 344.3 192.8 336 203.1 336 203.9 C 336 204.6 334.7 207.8 333.1 211 C 331.5 214.2 330.3 217.6 330.6 218.6 C 330.9 219.7 330 222.7 328.7 225.3 C 327.3 227.9 326.4 230.9 326.7 231.8 C 328 236.9 317.1 246 302.6 252.2 C 293.8 255.9 291.4 257.5 281.6 266.3 C 275.5 271.8 270.3 276.5 270.1 276.6 C 270 276.7 271 278.4 272.4 280.3 C 273.8 282.1 277.3 288.6 280.1 294.6 C 282.9 300.6 285.8 306.2 286.5 307 C 288.1 308.8 297.9 326.5 302.7 336.2 C 304.5 340 306.5 343 307 343 C 308.9 343 312.4 347.8 316.1 355.6 C 320.8 365.6 320.9 364.4 315.8 369.2 C 312 372.6 311.8 373 314.3 372.1 C 317 371.1 317.1 371.2 321 379 C 333.6 404.1 338.8 409.7 364.4 426 C 385.1 439.1 397.5 444.2 409.2 444.4 C 414.4 444.5 416.2 444.9 417.2 446.3 C 418.3 447.7 422.2 448.4 438 450.1 C 448.7 451.2 458.5 452.4 459.8 452.6 C 461.9 453 461.5 453.8 454.5 462 C 443.8 474.4 419.3 498 417.2 497.9 C 416.3 497.8 412.8 497.3 409.5 496.8 Z M 308.5 428 C 308.9 427.4 308.2 425.3 307.1 423.4 C 304.2 418.5 285 394 284.1 394 C 283.7 394 282.5 394.9 281.5 396 C 277.5 400.4 272.5 397.7 266.1 387.5 C 263.3 383.2 262 379.9 262 377.6 C 262 373.8 258.2 368 250.4 360 C 248 357.5 244.7 353 243.1 350 C 240.8 345.8 240 344.9 239.4 346.3 C 238.7 348.2 225.1 357.4 216.2 362 C 213.1 363.6 206.7 368.3 202 372.5 C 191.7 381.8 178 392.1 168.3 398.1 C 164.3 400.5 161 402.8 161 403.1 C 161 403.5 163.4 404 166.2 404.4 C 169.1 404.8 179.4 406.6 189 408.5 C 198.6 410.4 221.6 414.4 240 417.5 C 258.4 420.5 280.2 424.3 288.5 425.9 C 305.4 429.2 307.6 429.4 308.5 428 Z M 173.8 299.2 C 184.7 293.1 194.9 286.7 195 285.9 C 195.1 284.5 192 284.2 189 285.3 C 185.9 286.5 185.7 286.3 180.1 280.5 C 176.9 277.2 174.1 274 173.9 273.3 C 173.7 272.7 172.4 272 171 271.8 C 168.6 271.5 168.5 271.8 165.8 285.5 C 163.3 298 162.9 304 164.6 304 C 164.9 304 169 301.8 173.8 299.2 Z"/>
+    </g>""",
+    # Threads (the official '@'-style glyph, traced from the app mark)
+    "ic_threads": """<g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
+        <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.36-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/>
+    </g>""",
+    # Proton Mail (the official mark: an open envelope whose flap wings rise to
+    # a point on either side, leaving a deep, rounded V notch in the top edge.
+    # Traced from the Play Store icon on its 512 tile: edges at x=82 and x=429,
+    # bottom at y=395.5, flap diagonals of slope 1.2, and a uniform r=35 round
+    # on the bottom corners and on the V. Two layers, as with the other Proton
+    # marks -- the whole envelope behind, and a front panel over it that sits
+    # flush along the left edge and the bottom but stops short of the right, so
+    # the back shows as a band down that side. The colour artwork holds the two
+    # apart by opacity, which monochrome cannot, so the back is drawn as an
+    # outline and the front filled -- the same trick as ic_proton_pass. The
+    # panel's top-right edge lies along the flap edge itself, so it vanishes
+    # into the outline there, exactly as it does in the original.)
+    "ic_proton_mail": """<g transform="translate(96, 96) scale(0.29) translate(-255.5, -251.4)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="18" stroke-linejoin="round" d="M 93.48 116.87 A 7 7 0 0 0 82 122.25 L 82 360.5 A 35 35 0 0 0 117 395.5 L 394 395.5 A 35 35 0 0 0 429 360.5 L 429 122.25 A 7 7 0 0 0 417.52 116.87 L 277.91 233.22 A 35 35 0 0 1 233.09 233.22 Z"/>
+        <path fill="#D6DDF7" d="M 82 184 L 193.65 276.88 A 26 26 0 0 0 226.95 276.88 L 355 169 L 355 395.5 L 117 395.5 A 35 35 0 0 1 82 360.5 Z"/>
+    </g>""",
+    # DuckDuckGo (the official mark: the duck's head and shoulders inside a
+    # ring, traced from the Play Store icon on its 512 tile -- a ring of r=207
+    # and 17 wide, with the body running down to it and clipped where they
+    # meet. The colour artwork holds the head, the beak and the bow tie apart
+    # by hue, which monochrome cannot, so the beak and the bow are each drawn
+    # over a dark outline that their own fill then covers on the inside -- the
+    # gap falls outside the shape, so both keep their full mass, the same
+    # trick in reverse as ic_proton_mail. The ring goes on last, over the
+    # clipped body. It also sits a little wider than the pack's other circular
+    # marks, since a thin outline reads lighter than a solid disc at this size.)
+    "ic_duckduckgo": """<g transform="translate(96, 96) scale(0.28986) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 172.5 105.5 L 202.5 105.5 L 225.5 111.5 L 245.5 122.5 L 256.5 133.5 L 282.5 145.5 L 297.5 161.5 L 310.5 186.5 L 318.5 218.5 L 319.5 246.5 L 347.5 241.5 L 372.5 232.5 L 384.5 234.5 L 380.5 247.5 L 357.5 263.5 L 322.5 270.5 L 280.5 269.5 L 270.5 272.5 L 263.5 280.5 L 263.5 285.5 L 269.5 293.5 L 288.5 301.5 L 367.5 301.5 L 367.5 306.5 L 361.5 312.5 L 342.5 320.5 L 300.5 324.5 L 269.5 318.5 L 262.5 328.5 L 263.5 347.5 L 269.5 368.5 L 284.5 367.5 L 291.5 371.5 L 317.5 353.5 L 330.5 350.5 L 339.5 379.5 L 337.5 409.5 L 325.5 410.5 L 297.5 402.5 L 291.5 407.5 L 284.5 408.5 L 298.5 440.5 L 289.5 442.5 L 237.5 444.5 L 195.5 435.5 L 156.5 284.5 L 149.5 246.5 L 147.5 214.5 L 153.5 182.5 L 165.5 162.5 L 184.5 147.5 L 211.5 135.5 L 195.5 126.5 L 175.5 124.5 L 168.5 127.5 L 183.5 114.5 L 171.5 106.5 Z"/>
+        <path fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="round" d="M 372.5 232.5 L 382.5 232.5 L 384.5 240.5 L 373.5 254.5 L 357.5 263.5 L 322.5 270.5 L 280.5 269.5 L 270.5 272.5 L 263.5 280.5 L 263.5 285.5 L 269.5 293.5 L 288.5 301.5 L 304.5 303.5 L 327.5 303.5 L 349.5 300.5 L 367.5 301.5 L 367.5 306.5 L 361.5 312.5 L 338.5 321.5 L 316.5 324.5 L 290.5 323.5 L 264.5 317.5 L 248.5 310.5 L 240.5 305.5 L 227.5 289.5 L 225.5 272.5 L 230.5 261.5 L 238.5 254.5 L 251.5 249.5 L 316.5 247.5 L 347.5 241.5 L 371.5 233.5 Z"/>
+        <path fill="#D6DDF7" d="M 372.5 232.5 L 382.5 232.5 L 384.5 240.5 L 373.5 254.5 L 357.5 263.5 L 322.5 270.5 L 280.5 269.5 L 270.5 272.5 L 263.5 280.5 L 263.5 285.5 L 269.5 293.5 L 288.5 301.5 L 304.5 303.5 L 327.5 303.5 L 349.5 300.5 L 367.5 301.5 L 367.5 306.5 L 361.5 312.5 L 338.5 321.5 L 316.5 324.5 L 290.5 323.5 L 264.5 317.5 L 248.5 310.5 L 240.5 305.5 L 227.5 289.5 L 225.5 272.5 L 230.5 261.5 L 238.5 254.5 L 251.5 249.5 L 316.5 247.5 L 347.5 241.5 L 371.5 233.5 Z"/>
+        <path fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="round" d="M 326.5 349.5 L 330.5 350.5 L 338.5 372.5 L 339.5 402.5 L 335.5 411.5 L 315.5 408.5 L 297.5 402.5 L 291.5 407.5 L 275.5 410.5 L 265.5 410.5 L 258.5 406.5 L 234.5 423.5 L 225.5 427.5 L 219.5 427.5 L 214.5 418.5 L 208.5 394.5 L 207.5 380.5 L 210.5 368.5 L 225.5 366.5 L 253.5 375.5 L 273.5 367.5 L 284.5 367.5 L 291.5 371.5 L 312.5 356.5 L 325.5 350.5 Z"/>
+        <path fill="#D6DDF7" d="M 326.5 349.5 L 330.5 350.5 L 338.5 372.5 L 339.5 402.5 L 335.5 411.5 L 315.5 408.5 L 297.5 402.5 L 291.5 407.5 L 275.5 410.5 L 265.5 410.5 L 258.5 406.5 L 234.5 423.5 L 225.5 427.5 L 219.5 427.5 L 214.5 418.5 L 208.5 394.5 L 207.5 380.5 L 210.5 368.5 L 225.5 366.5 L 253.5 375.5 L 273.5 367.5 L 284.5 367.5 L 291.5 371.5 L 312.5 356.5 L 325.5 350.5 Z"/>
+        <circle cx="201" cy="224" r="13.5" fill="#313133"/>
+        <circle cx="296.5" cy="215" r="11" fill="#313133"/>
+        <circle cx="255.5" cy="255.5" r="197.5" fill="none" stroke="#D6DDF7" stroke-width="19"/>
+    </g>""",
+    # Deutsche Bank (the official mark: a square frame with the rising slash
+    # set inside it, traced from the Play Store icon on its 512 tile -- an
+    # outer square of 212 with a 26 stroke, and the slash a parallelogram with
+    # horizontally cut ends rather than a capped line: it runs from (275.5,
+    # 199.5) to (200.5, 311.5), a slope of 0.67 and so noticeably steeper than
+    # the 45 degrees it is often mistaken for. It is inset well short of the
+    # frame on every side -- the corners never meet -- and both the frame and
+    # the slash are centred on the tile. Scaled so the square's corners reach
+    # about as far as the round marks' edges do -- a square throws its corners
+    # much further than a disc of the same apparent size, so matching it on
+    # side length would leave it reading far heavier than the rest of the set.)
+    "ic_deutsche_bank": """<g transform="translate(96, 96) scale(0.4245) translate(-255.5, -255.5)">
+        <rect x="162.5" y="162.5" width="186" height="186" fill="none" stroke="#D6DDF7" stroke-width="26"/>
+        <path fill="#D6DDF7" d="M 275.5 199.5 L 310.5 199.5 L 235.5 311.5 L 200.5 311.5 Z"/>
+    </g>""",
+    # XING (the current two-chevron mark, traced from the Play Store icon on
+    # its 512 tile -- the old thin, round-jointed X it replaced is a logo XING
+    # retired. A small chevron pointing right and a tall one pointing left,
+    # both drawn as a band of the same 69 width, with every arm cut off square
+    # rather than mitered to a point: the top and bottom edges are horizontal,
+    # and the four outer edges all run at a slope of about 0.565. The two arms
+    # of the tall chevron are not the same length -- the upper one reaches
+    # further right than the lower -- which is what tips the whole mark
+    # forward. In the colour artwork the chevrons are held apart by hue, teal
+    # against lime, which monochrome cannot do, but they never overlap: the 26
+    # units of clear space at the closest point keep them reading as two
+    # shapes. Scaled so the long arm's top tip lands at the radius the set's
+    # other angular marks reach, since an X throws thin points much further
+    # than a disc throws its edge, and matching it on height instead would
+    # leave it looming over the rest.)
+    "ic_xing": """<g transform="translate(96, 96) scale(0.291) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <path d="M 126.9 154 L 195.6 154 L 234.5 223 L 176.6 325 L 107.5 325 L 165.8 223 Z"/>
+        <path d="M 335.5 89 L 404.6 89 L 291.4 289.4 L 365.4 422 L 295.3 422 L 222.4 289.4 Z"/>
+    </g>""",
+    # Commerzbank ('das Band' -- the ribbon folded into a hexagonal ring with a
+    # triangular void at its centre. Traced from the Play Store icon on its 512
+    # tile. The colour artwork fakes a Moebius twist with gradients running along
+    # the band; flattened to one colour that shading goes away and what is left
+    # is the brand's own one-colour form, an outer hexagon with an upward-
+    # pointing triangle punched out of it. Every edge measured 29.8-29.9 deg off
+    # vertical (dx/dy ~ 0.574), i.e. the mark is built on 30s. Outer hexagon:
+    # top edge y=123.5 spanning 141.6 wide, bottom edge y=387.5 spanning 161.0
+    # -- the bottom edge is genuinely the wider of the two -- and side vertices
+    # at x=104.5/406.5, y=263.7, which sit 8 BELOW the mark's vertical middle.
+    # Inner triangle: apex (255.5, 142.4), base y=314.5 running 156.4..354.6.
+    # That leaves the band ~71 wide down the sides and 73 across the bottom, and
+    # only ~19 thick at the very top centre where the triangle's apex rises to
+    # just under the top edge -- thin there in the original too, so it is kept.
+    # Corner rounding measured r~5 on the triangle, which is under 2 units once
+    # scaled, so it is dropped and the corners drawn sharp. Scale 0.387 puts the
+    # side vertices at r=58.5, the low end of the pack's 58-66 band, since the
+    # hexagon's blunt corners still throw plenty of mass outward.)
+    "ic_commerzbank": """<g transform="translate(96, 96) scale(0.387) translate(-255.5, -255.5)">
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 184.7 123.5 L 326.3 123.5 L 406.5 263.7 L 336 387.5 L 175 387.5 L 104.5 263.7 Z M 255.5 142.4 L 354.6 314.5 L 156.4 314.5 Z"/>
+    </g>""",
     # Lufthansa (the crane in its ring)
     "ic_lufthansa": """<circle cx="96" cy="96" r="58" fill="none" stroke="#D6DDF7" stroke-width="8"/>
     <path d="M 60 50 L 78 58 C 86 74 92 88 102 98 C 116 88 134 90 146 102 C 132 122 108 130 88 122 C 78 132 66 138 52 140 C 58 124 68 112 80 106 C 70 90 62 70 60 50 Z" fill="#D6DDF7"/>""",
