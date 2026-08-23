@@ -969,6 +969,10 @@
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity" image="ic_bitpanda" />
+    <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.MainActivity" image="ic_bitpanda" />
+    <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity" image="ic_bitpanda" />
+    <AppIcon name="io.bitpanda.app/io.bitpanda.app.MainActivity" image="ic_bitpanda" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

@@ -972,6 +972,10 @@
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity}" drawable="ic_scalable_capital" />
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity}" drawable="ic_scalable_capital" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{io.bitpanda.app/io.bitpanda.app.MainActivity}" drawable="ic_bitpanda" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

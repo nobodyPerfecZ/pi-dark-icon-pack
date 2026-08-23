@@ -981,6 +981,10 @@ categories = {
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity"),
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.MainActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity"),
+        ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
