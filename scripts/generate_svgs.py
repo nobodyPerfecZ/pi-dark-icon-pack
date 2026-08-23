@@ -1284,6 +1284,10 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # Das E-Rezept (a prescription sheet with the medical cross)
+    "ic_e_rezept": """<rect x="52" y="40" width="88" height="112" rx="12" fill="none" stroke="#D6DDF7" stroke-width="10"/>
+    <rect x="86" y="66" width="20" height="60" rx="4" fill="#D6DDF7"/>
+    <rect x="66" y="86" width="60" height="20" rx="4" fill="#D6DDF7"/>""",
 }
 
 # Write SVGs out to directory.

@@ -169,6 +169,10 @@
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity}" drawable="ic_samsung_health" />
+    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivity}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.erezept.app.MainActivity}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.core.MainActivity}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivityAlias}" drawable="ic_e_rezept" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />

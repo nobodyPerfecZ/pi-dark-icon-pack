@@ -178,6 +178,10 @@ categories = {
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity"),
+        ("ic_e_rezept", "de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivity"),
+        ("ic_e_rezept", "de.gematik.erezept.app/de.gematik.erezept.app.MainActivity"),
+        ("ic_e_rezept", "de.gematik.erezept.app/de.gematik.ti.erp.app.core.MainActivity"),
+        ("ic_e_rezept", "de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivityAlias"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),

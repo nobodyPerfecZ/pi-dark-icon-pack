@@ -37,6 +37,7 @@
     <item drawable="ic_aok" />
     <item drawable="ic_lieferando" />
     <item drawable="ic_samsung_health" />
+    <item drawable="ic_e_rezept" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />

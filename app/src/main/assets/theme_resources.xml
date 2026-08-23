@@ -166,6 +166,10 @@
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity" image="ic_samsung_health" />
+    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
+    <AppIcon name="de.gematik.erezept.app/de.gematik.erezept.app.MainActivity" image="ic_e_rezept" />
+    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.core.MainActivity" image="ic_e_rezept" />
+    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivityAlias" image="ic_e_rezept" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
