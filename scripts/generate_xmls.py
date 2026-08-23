@@ -178,6 +178,10 @@ categories = {
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity"),
+        ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
+        ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
+        ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
+        ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),

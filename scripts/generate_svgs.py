@@ -1284,6 +1284,9 @@ icons = {
     # so in monochrome the ring stays an even thickness.)
     "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
     <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
+    # HelloFresh (the leaf of the meal-kit mark)
+    "ic_hellofresh": """<path d="M 96 40 C 56 62 44 100 60 132 C 66 144 78 152 96 156 C 114 152 126 144 132 132 C 148 100 136 62 96 40 Z" fill="#D6DDF7"/>
+    <path d="M 96 54 L 96 150" fill="none" stroke="#313133" stroke-width="8"/>""",
 }
 
 # Write SVGs out to directory.
