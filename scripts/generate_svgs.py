@@ -1248,6 +1248,14 @@ icons = {
         <path d="M 255 149 L 262 157 L 304 231 L 305 226 L 299 199 L 305 189 L 308 191 L 424 380 L 89 380 L 206 189 L 232 232 L 225 199 Z" fill="#313133"/>
         <path fill="#D6DDF7" fill-rule="evenodd" d="M 157 369 L 174 369 L 190.5 421 L 207 369 L 224 369 L 200 438 L 181 438 Z M 232 369 L 268 369 A 16 24 0 0 1 268 417 L 247 417 L 247 438 L 232 438 Z M 247 381 L 262 381 A 7 11.5 0 0 1 262 404 L 247 404 Z M 293 369 L 307 369 L 336 412 L 336 369 L 351 369 L 351 438 L 337 438 L 308 395 L 308 438 L 293 438 Z"/>
     </g>""",
+    # Opera (the official mark: a plain red "O" — a true circular disc with a
+    # tall elliptical counter punched out of it, both essentially centred;
+    # measured off the Play Store icon, where the outer edge is a circle of
+    # r=232 and the counter an ellipse of 121.5x170.5 on the 512 tile. The
+    # logo's left-heavy look comes from its gradient shading, not its shape,
+    # so in monochrome the ring stays an even thickness.)
+    "ic_opera": """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
+    <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>""",
 }
 
 # Write SVGs out to directory.

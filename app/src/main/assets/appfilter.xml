@@ -668,6 +668,18 @@
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity}" drawable="ic_samsung_internet" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Opera}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher1}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher2}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher3}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher4}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher5}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher6}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher7}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher8}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher9}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher10}" drawable="ic_opera" />
+    <item component="ComponentInfo{com.opera.browser/com.opera.Launcher11}" drawable="ic_opera" />
 
     <!-- System -->
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
