@@ -1239,9 +1239,15 @@ icons = {
         <path d="M 125.9 142.4 A 18 18 0 0 1 143.7 115.8 L 312.2 134.9 A 18 18 0 0 1 325.1 162.7 L 231.2 303.6 A 9 9 0 0 1 215.8 303 Z" fill="#D6DDF7"/>
         <path fill="#D6DDF7" fill-rule="evenodd" d="M 178 382.5 L 190 382.5 L 204.5 427.6 L 219 382.5 L 231 382.5 L 210.9 440.5 L 199.6 440.5 Z M 234.5 382.5 L 263 382.5 A 17.5 19.5 0 0 1 263 421.5 L 246.5 421.5 L 246.5 440.5 L 234.5 440.5 Z M 246.5 393 L 260 393 A 9.8 8 0 0 1 260 409 L 246.5 409 Z M 283.5 382.5 L 295.5 382.5 L 322.5 420 L 322.5 382.5 L 334.5 382.5 L 334.5 440.5 L 322.5 440.5 L 295.5 403 L 295.5 440.5 L 283.5 440.5 Z"/>
     </g>""",
-    # NordVPN (shield with the 'N')
-    "ic_nordvpn": """<path d="M96 38 L148 60 v42 c0 30-24 49-52 58 -28-9-52-28-52-58 V60 Z" fill="#D6DDF7"/>
-    <path d="M74 74 h12 l20 30 V74 h12 v46 h-12 l-20-30 v30 H74 Z" fill="#313133"/>""",
+    # NordVPN (the official mark: a filled disc whose lower half is carved away
+    # by a mountain range — a tall central peak with a smaller ridge to either
+    # side — over the "VPN" wordmark; all traced from the Play Store icon. The
+    # mountain is drawn in the circle colour so it reads as a cut-out.)
+    "ic_nordvpn": """<g transform="translate(96, 96) scale(0.301) translate(-255.5, -252)">
+        <circle cx="255.5" cy="216.5" r="150.5" fill="#D6DDF7"/>
+        <path d="M 255 149 L 262 157 L 304 231 L 305 226 L 299 199 L 305 189 L 308 191 L 424 380 L 89 380 L 206 189 L 232 232 L 225 199 Z" fill="#313133"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 157 369 L 174 369 L 190.5 421 L 207 369 L 224 369 L 200 438 L 181 438 Z M 232 369 L 268 369 A 16 24 0 0 1 268 417 L 247 417 L 247 438 L 232 438 Z M 247 381 L 262 381 A 7 11.5 0 0 1 262 404 L 247 404 Z M 293 369 L 307 369 L 336 412 L 336 369 L 351 369 L 351 438 L 337 438 L 308 395 L 308 438 L 293 438 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
