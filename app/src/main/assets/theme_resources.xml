@@ -475,6 +475,10 @@
     <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.MainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.LauncherActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.mainactivity.MainActivity" image="ic_threads" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
@@ -609,6 +613,10 @@
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.library.LibraryActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.UpgradePage" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.MainActivity" image="ic_kindle" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -679,6 +687,10 @@
     <AppIcon name="com.opera.browser/com.opera.Launcher9" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher10" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher11" image="ic_opera" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity" image="ic_duckduckgo" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
@@ -963,12 +975,24 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
+    <AppIcon name="com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.MainActivity" image="ic_xing" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity" image="ic_deutsche_bank" />
     <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity" image="ic_commerzbank" />
     <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity" image="ic_commerzbank" />
     <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity" image="ic_commerzbank" />
