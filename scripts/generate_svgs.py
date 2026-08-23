@@ -1288,6 +1288,22 @@ icons = {
     "ic_threads": """<g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
         <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.36-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/>
     </g>""",
+    # Proton Mail (the official mark: an open envelope whose flap wings rise to
+    # a point on either side, leaving a deep, rounded V notch in the top edge.
+    # Traced from the Play Store icon on its 512 tile: edges at x=82 and x=429,
+    # bottom at y=395.5, flap diagonals of slope 1.2, and a uniform r=35 round
+    # on the bottom corners and on the V. Two layers, as with the other Proton
+    # marks -- the whole envelope behind, and a front panel over it that sits
+    # flush along the left edge and the bottom but stops short of the right, so
+    # the back shows as a band down that side. The colour artwork holds the two
+    # apart by opacity, which monochrome cannot, so the back is drawn as an
+    # outline and the front filled -- the same trick as ic_proton_pass. The
+    # panel's top-right edge lies along the flap edge itself, so it vanishes
+    # into the outline there, exactly as it does in the original.)
+    "ic_proton_mail": """<g transform="translate(96, 96) scale(0.29) translate(-255.5, -251.4)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="18" stroke-linejoin="round" d="M 93.48 116.87 A 7 7 0 0 0 82 122.25 L 82 360.5 A 35 35 0 0 0 117 395.5 L 394 395.5 A 35 35 0 0 0 429 360.5 L 429 122.25 A 7 7 0 0 0 417.52 116.87 L 277.91 233.22 A 35 35 0 0 1 233.09 233.22 Z"/>
+        <path fill="#D6DDF7" d="M 82 184 L 193.65 276.88 A 26 26 0 0 0 226.95 276.88 L 355 169 L 355 395.5 L 117 395.5 A 35 35 0 0 1 82 360.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
