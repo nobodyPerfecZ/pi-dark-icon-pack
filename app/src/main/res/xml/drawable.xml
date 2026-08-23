@@ -149,6 +149,7 @@
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
+    <item drawable="ic_gmx_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />

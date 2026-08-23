@@ -966,6 +966,10 @@
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
+    <item component="ComponentInfo{de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity}" drawable="ic_gmx_mail" />
+    <item component="ComponentInfo{de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity}" drawable="ic_gmx_mail" />
+    <item component="ComponentInfo{de.gmx.mobile.android.mail/de.gmx.mobile.android.mail.MainActivity}" drawable="ic_gmx_mail" />
+    <item component="ComponentInfo{de.gmx.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity}" drawable="ic_gmx_mail" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />
