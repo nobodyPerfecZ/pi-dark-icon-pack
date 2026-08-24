@@ -1198,10 +1198,10 @@
     <item component="ComponentInfo{ch.protonvpn.android/ch.protonvpn.android.RoutingWeather}" drawable="ic_proton_vpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.MainActivity}" drawable="ic_nordvpn" />
     <item component="ComponentInfo{com.nordvpn.android/com.nordvpn.android.mobile.MainActivity}" drawable="ic_nordvpn" />
-    <item component="ComponentInfo{de.adac.mobile/de.adac.mobile.MainActivity}" drawable="ic_adac" />
-    <item component="ComponentInfo{de.adac.mobile/de.adac.mobile.ui.MainActivity}" drawable="ic_adac" />
-    <item component="ComponentInfo{de.adac.mobile/de.adac.mobile.splash.SplashActivity}" drawable="ic_adac" />
-    <item component="ComponentInfo{de.adac.mobile/de.adac.mobile.presentation.MainActivity}" drawable="ic_adac" />
+    <item component="ComponentInfo{de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.MainActivity}" drawable="ic_adac_pannenhilfe" />
+    <item component="ComponentInfo{de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity}" drawable="ic_adac_pannenhilfe" />
+    <item component="ComponentInfo{de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity}" drawable="ic_adac_pannenhilfe" />
+    <item component="ComponentInfo{de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity}" drawable="ic_adac_pannenhilfe" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

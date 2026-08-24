@@ -1195,10 +1195,10 @@
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
-    <AppIcon name="de.adac.mobile/de.adac.mobile.MainActivity" image="ic_adac" />
-    <AppIcon name="de.adac.mobile/de.adac.mobile.ui.MainActivity" image="ic_adac" />
-    <AppIcon name="de.adac.mobile/de.adac.mobile.splash.SplashActivity" image="ic_adac" />
-    <AppIcon name="de.adac.mobile/de.adac.mobile.presentation.MainActivity" image="ic_adac" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity" image="ic_adac_pannenhilfe" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

@@ -1462,8 +1462,28 @@ icons = {
         <path fill="#D6DDF7" d="M 83 88 L 281 88 L 281 154 L 221 154 L 221 250 L 143 250 L 143 154 L 83 154 Z"/>
         <path fill="#D6DDF7" d="M 428 153 L 328 153 L 234 247.5 L 328 342 L 428 342 L 334 247.5 Z"/>
     </g>""",
-    # ADAC (the wordmark)
-    "ic_adac": """<text x="96" y="114" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="46" fill="#D6DDF7" text-anchor="middle">ADAC</text>""",
+    # ADAC Pannenhilfe (the official mark: the front of a car -- roof arch over a
+    # trapezoidal windscreen, body with two round headlights, a leg dropped at
+    # either side -- with a warning triangle laid over its lower right corner,
+    # all traced from the Play Store icon on its 512 tile. There the triangle is
+    # the same white as the car and is held apart from it by a band of the
+    # background running parallel to the triangle's left edge; that band is
+    # reproduced by painting an outsized triangle in the background colour under
+    # the real one, which is invisible everywhere it does not overlap the car. It
+    # also severs the roof's right pillar, exactly as in the original. The car is
+    # drawn symmetric about x=239: its right flank sits under the band and the
+    # triangle, so only the left half is ever seen. The "ADAC" wordmark under the
+    # mark is dropped -- it is unreadable this small, and the car and triangle
+    # carry the app on their own.)
+    "ic_adac_pannenhilfe": """<g transform="translate(96, 96) scale(0.615) translate(-262.9, -234)">
+        <path fill="#D6DDF7" d="M 194 166 L 284 166 Q 291.9 166 294.5 173.6 L 311 221 L 311 288 Q 311 294 305 294 L 293 294 Q 287 294 287 288 L 287 278 L 191 278 L 191 288 Q 191 294 185 294 L 173 294 Q 167 294 167 288 L 167 221 L 183.5 173.6 Q 186.1 166 194 166 Z"/>
+        <path fill="#313133" d="M 195 178 L 283 178 L 295 214.5 L 183 214.5 Z"/>
+        <circle cx="203" cy="241.5" r="12" fill="#313133"/>
+        <circle cx="274" cy="241.5" r="12" fill="#313133"/>
+        <path fill="#313133" d="M 307 181.9 L 386.2 317.9 L 227.8 317.9 Z"/>
+        <path fill="#D6DDF7" d="M 307 213.5 L 358.5 302 L 255.5 302 Z"/>
+        <path fill="#313133" d="M 303 246 L 311 246 L 311 270 L 303 270 Z M 303 278 L 311 278 L 311 286 L 303 286 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
