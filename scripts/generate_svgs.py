@@ -1526,6 +1526,20 @@ icons = {
             M 271.0 125.2 L 267.8 128.5 L 231.8 185.0 L 232.0 186.8 L 233.2 187.2 L 261.5 187.8 L 261.8 220.0 L 262.5 221.2 L 264.0 220.8 L 266.0 218.0 L 302.2 161.5 L 302.2 160.2 L 300.5 159.5 L 272.2 159.0 L 272.2 127.0 Z
             M 382.5 163.5 L 378.2 164.8 L 373.8 168.2 L 370.8 174.5 L 370.8 180.0 L 373.8 186.0 L 378.5 189.8 L 383.8 190.8 L 389.2 190.2 L 393.0 188.0 L 396.2 184.2 L 398.2 179.5 L 398.0 174.0 L 396.2 170.0 L 392.2 165.8 L 388.2 163.8 Z"/>
     </g>""",
+    # ADAC Medical (the official mark: a first aid case -- a rounded rectangle body
+    # with a cross knocked out of it, under a handle drawn as a 17-wide stroke
+    # whose legs run down behind the body -- traced from the Play Store icon on its
+    # 512 tile. The cross is squared off at 110x110 with 31-wide arms; the original
+    # is a couple of units taller than it is wide, which reads as an error rather
+    # than as character. Scale 0.435 holds the mark to 93 wide, well under the
+    # pack's 58-66 band: it is a wholly solid block, the heaviest shape the pack
+    # has, so it is matched to its neighbours by weight, as on ic_adac_pannenhilfe.
+    # The "ADAC" wordmark is dropped.)
+    "ic_adac_medical": """<g transform="translate(96, 96) scale(0.435) translate(-255.5, -199)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="17" d="M 207.5 160 L 207.5 117.5 Q 207.5 108.5 216.5 108.5 L 294.5 108.5 Q 303.5 108.5 303.5 117.5 L 303.5 160"/>
+        <rect x="149" y="138" width="213" height="161" rx="18" fill="#D6DDF7"/>
+        <path fill="#313133" d="M 240 163.5 L 271 163.5 L 271 203 L 310.5 203 L 310.5 234 L 271 234 L 271 273.5 L 240 273.5 L 240 234 L 200.5 234 L 200.5 203 L 240 203 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

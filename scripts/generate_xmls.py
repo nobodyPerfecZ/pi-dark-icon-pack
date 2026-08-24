@@ -1219,6 +1219,10 @@ categories = {
         ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.ui.MainActivity"),
         ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.splash.SplashActivity"),
         ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.presentation.MainActivity"),
+        ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.MainActivity"),
+        ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.ui.MainActivity"),
+        ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.splash.SplashActivity"),
+        ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.presentation.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
