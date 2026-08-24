@@ -1269,6 +1269,9 @@
     <AppIcon name="de.myhermes.app/de.myhermes.app.ui.MainActivity" image="ic_hermes" />
     <AppIcon name="de.myhermes.app/de.myhermes.app.splash.SplashActivity" image="ic_hermes" />
     <AppIcon name="de.myhermes.app/de.myhermes.app.presentation.MainActivity" image="ic_hermes" />
+    <AppIcon name="com.sixt.reservation/com.sixt.reservation.MainActivity" image="ic_sixt" />
+    <AppIcon name="com.sixt.reservation/com.sixt.reservation.ui.MainActivity" image="ic_sixt" />
+    <AppIcon name="com.sixt.reservation/com.sixt.reservation.SplashActivity" image="ic_sixt" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

@@ -1281,6 +1281,15 @@ categories = {
         ("ic_hermes", "de.myhermes.app/de.myhermes.app.ui.MainActivity"),
         ("ic_hermes", "de.myhermes.app/de.myhermes.app.splash.SplashActivity"),
         ("ic_hermes", "de.myhermes.app/de.myhermes.app.presentation.MainActivity"),
+        # SIXT: package is com.sixt.reservation (de.sixt.reservation is a dead
+        # id -- the Play listing 404s on it, so the entries keyed to it could
+        # never match). Activity names below are still UNVERIFIED: no device was
+        # reachable when this was corrected, so they have not been read with
+        # `adb shell cmd package query-activities`. Confirm them on a device and
+        # replace this block before relying on the mapping.
+        ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.MainActivity"),
+        ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.ui.MainActivity"),
+        ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.SplashActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
