@@ -182,10 +182,8 @@ categories = {
         ("ic_lufthansa", "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity"),
         ("ic_lufthansa", "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity"),
         ("ic_lufthansa", "de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity"),
-        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.MainActivity"),
-        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.ui.MainActivity"),
-        ("ic_tk", "com.techniker.tkapp/de.techniker.tkapp.MainActivity"),
-        ("ic_tk", "com.techniker.tkapp/com.techniker.tkapp.SplashActivity"),
+        ("ic_tk", "de.tk.tkapp/de.tk.tkapp.start.StartActivity"),
+        ("ic_tk", "de.tk.tkapp/de.tk.tkapp.StartActivity"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),

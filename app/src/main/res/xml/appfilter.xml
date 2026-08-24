@@ -173,10 +173,8 @@
     <item component="ComponentInfo{de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity}" drawable="ic_lufthansa" />
     <item component="ComponentInfo{de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity}" drawable="ic_lufthansa" />
     <item component="ComponentInfo{de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity}" drawable="ic_lufthansa" />
-    <item component="ComponentInfo{com.techniker.tkapp/com.techniker.tkapp.MainActivity}" drawable="ic_tk" />
-    <item component="ComponentInfo{com.techniker.tkapp/com.techniker.tkapp.ui.MainActivity}" drawable="ic_tk" />
-    <item component="ComponentInfo{com.techniker.tkapp/de.techniker.tkapp.MainActivity}" drawable="ic_tk" />
-    <item component="ComponentInfo{com.techniker.tkapp/com.techniker.tkapp.SplashActivity}" drawable="ic_tk" />
+    <item component="ComponentInfo{de.tk.tkapp/de.tk.tkapp.start.StartActivity}" drawable="ic_tk" />
+    <item component="ComponentInfo{de.tk.tkapp/de.tk.tkapp.StartActivity}" drawable="ic_tk" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />
