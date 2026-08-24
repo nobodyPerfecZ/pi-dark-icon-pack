@@ -155,6 +155,7 @@
     <item drawable="ic_indeed" />
     <item drawable="ic_proton_mail" />
     <item drawable="ic_xing" />
+    <item drawable="ic_web_de_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />

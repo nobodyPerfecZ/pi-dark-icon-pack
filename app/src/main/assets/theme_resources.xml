@@ -987,6 +987,10 @@
     <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.core.navigation.MainActivity" image="ic_xing" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/de.web.mobile.android.mail.MainActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity" image="ic_web_de_mail" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />

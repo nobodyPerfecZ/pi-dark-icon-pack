@@ -999,6 +999,10 @@ categories = {
         ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.core.navigation.MainActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/de.web.mobile.android.mail.MainActivity"),
+        ("ic_web_de_mail", "de.web.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
