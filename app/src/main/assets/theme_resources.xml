@@ -1044,6 +1044,10 @@
     <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity" image="ic_vr_banking" />
     <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity" image="ic_vr_banking" />
     <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.ui.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.SplashActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.mobile.MainActivity" image="ic_comdirect" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

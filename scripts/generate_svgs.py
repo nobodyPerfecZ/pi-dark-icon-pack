@@ -1767,6 +1767,16 @@ icons = {
         <path fill-rule="evenodd" fill="#313133" d="M205.3 218.4A108.9 108.9 0 0 0 423.1 218.4L379.9 218.4A65.7 65.7 0 0 1 248.5 218.4Z"/>
         <path fill-rule="evenodd" fill="#D6DDF7" d="M219 218.4A95.2 95.2 0 0 0 409.4 218.4L391.7 218.4A77.5 77.5 0 0 1 236.7 218.4Z"/>
     </g>""",
+    # comdirect (the official mark: a single bold "C" -- a heavy ring with a 90
+    # degree wedge cut out of its right side. Measured off the Play Store icon,
+    # where the ring is centred (260, 256) on the 512 tile -- 4px right of the
+    # tile centre -- with outer r=168 and inner r=95, giving a stroke of 73. The
+    # two terminals are clean radial cuts at exactly +/-45 degrees, so the
+    # opening is symmetric about the horizontal. Scaled to an outer r=60, the
+    # pack's median for a round mark; the open wedge already lightens it, so it
+    # sits at the middle of the 58-66 band rather than the top. Anchored on the
+    # ring centre, not the glyph bounding box, so the counter reads centred.)
+    "ic_comdirect": """<path fill="#D6DDF7" d="M378.79 137.21A168 168 0 1 0 378.79 374.79L327.18 323.18A95 95 0 1 1 327.18 188.82Z" transform="translate(96, 96) scale(0.357) translate(-260, -256)"/>""",
 }
 
 # Write SVGs out to directory.

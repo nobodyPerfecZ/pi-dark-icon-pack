@@ -171,6 +171,7 @@
     <item drawable="ic_dkb" />
     <item drawable="ic_n26" />
     <item drawable="ic_vr_banking" />
+    <item drawable="ic_comdirect" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
