@@ -630,6 +630,10 @@
     <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.UpgradePage}" drawable="ic_kindle" />
     <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity}" drawable="ic_kindle" />
     <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.MainActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity}" drawable="ic_kicker" />
+    <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity}" drawable="ic_kicker" />
+    <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity}" drawable="ic_kicker" />
+    <item component="ComponentInfo{com.netbiscuits.kicker/de.kicker.news.MainActivity}" drawable="ic_kicker" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />

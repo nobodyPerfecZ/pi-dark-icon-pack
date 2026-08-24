@@ -627,6 +627,10 @@
     <AppIcon name="com.amazon.kindle/com.amazon.kindle.UpgradePage" image="ic_kindle" />
     <AppIcon name="com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity" image="ic_kindle" />
     <AppIcon name="com.amazon.kindle/com.amazon.kindle.MainActivity" image="ic_kindle" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/de.kicker.news.MainActivity" image="ic_kicker" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />

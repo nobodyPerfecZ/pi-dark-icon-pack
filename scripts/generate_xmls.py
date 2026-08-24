@@ -639,6 +639,10 @@ categories = {
         ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.UpgradePage"),
         ("ic_kindle", "com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity"),
         ("ic_kindle", "com.amazon.kindle/com.amazon.kindle.MainActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity"),
+        ("ic_kicker", "com.netbiscuits.kicker/de.kicker.news.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
