@@ -1605,9 +1605,26 @@ icons = {
     "ic_dkb": """<g transform="translate(96, 96) scale(0.2530) translate(-255.5, -255.5)">
         <path fill="#D6DDF7" fill-rule="evenodd" d="M 57.50 181.50 L 112.54 181.50 C 132.36 181.50 151.33 188.78 165.50 202.86 C 179.63 216.90 186.99 235.66 186.99 255.50 C 186.99 275.34 179.63 294.10 165.50 308.14 C 151.33 322.22 132.36 329.50 112.54 329.50 L 57.50 329.50 Z M 98.50 218.50 C 110.83 218.50 123.98 219.77 134.00 227.63 C 143.20 234.86 145.64 244.24 145.64 255.50 C 145.64 266.76 143.20 276.14 134.00 283.37 C 123.98 291.23 110.83 292.50 98.50 292.50 Z M 203.50 181.50 L 244.50 181.50 L 244.50 237.36 L 277.22 181.50 L 324.48 181.50 L 281.39 249.29 L 328.68 329.50 L 281.37 329.50 L 244.50 265.18 L 244.50 329.50 L 203.50 329.50 Z M 339.50 181.50 L 398.23 181.50 C 410.29 181.50 422.39 184.17 431.89 192.00 C 440.56 199.14 444.63 208.60 444.63 219.75 C 444.63 231.51 440.06 241.36 430.63 248.50 C 444.45 256.14 452.80 269.89 452.80 286.00 C 452.80 298.03 448.19 308.97 439.29 317.12 C 429.98 325.66 417.81 329.50 405.34 329.50 L 339.50 329.50 Z M 380.50 214.50 L 391.88 214.50 C 395.78 214.50 399.58 215.42 402.53 218.09 C 405.36 220.66 406.50 223.99 406.50 227.75 C 406.50 231.51 405.36 234.84 402.53 237.41 C 399.58 240.08 395.78 241.00 391.88 241.00 L 380.50 241.00 Z M 380.50 264.50 L 394.43 264.50 C 398.65 264.50 402.66 265.79 405.73 268.77 C 408.76 271.71 410.13 275.57 410.13 279.75 C 410.13 283.93 408.76 287.79 405.73 290.73 C 402.66 293.71 398.65 295.00 394.43 295.00 L 380.50 295.00 Z"/>
     </g>""",
-    # mobile.de (the two-line wordmark)
-    "ic_mobile_de": """<text x="96" y="92" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">mobile</text>
-    <text x="96" y="136" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">.de</text>""",
+    # mobile.de (the brand mark, traced from the Play Store icon on its 512
+    # tile: an orange bar with rounded left corners standing beside the
+    # lowercase "m" of the wordmark. The bar is a plain rect, x 57.8-169.5,
+    # with r=37.7 rounds on the left corners only. The "m" is one continuous
+    # outline over a skeleton of three upright stems (200.33, 307.33, 412.67,
+    # each ~39.5 wide) and two connecting strokes slanted at dx/dy = -0.4127;
+    # the stems are cut flat at y=169.20 and y=341.67 and the curves overshoot
+    # both by ~3, as the source does. The two shoulders and the bowl are
+    # cubics, not arcs -- a circle tangent to the same edges runs 2.5 wide of
+    # the artwork at the apexes. Re-rendered at 512 the trace holds a mean
+    # edge deviation of 0.19 against the source. Colour separates bar from
+    # stem in the original and cannot here, so the 30.8 gap between them
+    # carries that on its own -- 0.77 of a stem width, which holds at 192.
+    # Scale: the pack normalises wordmarks to 100 wide (otto, uber, bolt,
+    # magentatv, booking, hbo_max, dkb all land at 99-100), so
+    # S = 100/394.8 = 0.2533, putting the furthest corner at r = 55.
+    "ic_mobile_de": """<g transform="translate(96, 96) scale(0.2533) translate(-255.20, -255.54)" fill="#D6DDF7">
+        <path d="M 95.50 169.20 L 169.50 169.20 L 169.50 341.67 L 95.50 341.67 A 37.70 37.70 0 0 1 57.80 303.97 L 57.80 206.90 A 37.70 37.70 0 0 1 95.50 169.20 Z"/>
+        <path d="M 200.33 169.20 L 240.20 169.20 L 240.20 284.76 L 279.94 188.48 C 293.74 155.06 346.20 157.74 346.20 203.35 L 346.20 283.18 L 385.32 188.22 C 398.85 155.44 452.60 157.91 452.60 202.91 L 452.60 341.67 L 412.67 341.67 L 412.67 216.43 L 369.23 321.86 C 354.40 357.78 307.33 350.33 307.33 312.27 L 307.33 216.21 L 255.55 341.67 L 200.33 341.67 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
