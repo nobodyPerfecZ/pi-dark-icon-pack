@@ -1276,6 +1276,10 @@ categories = {
         ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.ui.MainActivity"),
         ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.splash.SplashActivity"),
         ("ic_adac_medical", "de.adac.ehealth/de.adac.ehealth.presentation.MainActivity"),
+        ("ic_hermes", "de.myhermes.app/de.myhermes.app.MainActivity"),
+        ("ic_hermes", "de.myhermes.app/de.myhermes.app.ui.MainActivity"),
+        ("ic_hermes", "de.myhermes.app/de.myhermes.app.splash.SplashActivity"),
+        ("ic_hermes", "de.myhermes.app/de.myhermes.app.presentation.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

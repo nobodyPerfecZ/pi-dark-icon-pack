@@ -250,6 +250,7 @@
     <item drawable="ic_adac_fuehrerschein" />
     <item drawable="ic_adac_drive" />
     <item drawable="ic_adac_medical" />
+    <item drawable="ic_hermes" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
