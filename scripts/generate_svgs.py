@@ -1777,6 +1777,22 @@ icons = {
     # sits at the middle of the 58-66 band rather than the top. Anchored on the
     # ring centre, not the glyph bounding box, so the counter reads centred.)
     "ic_comdirect": """<path fill="#D6DDF7" d="M378.79 137.21A168 168 0 1 0 378.79 374.79L327.18 323.18A95 95 0 1 1 327.18 188.82Z" transform="translate(96, 96) scale(0.357) translate(-260, -256)"/>""",
+    # Zalando (the official mark: the orange rounded triangle pointing right --
+    # NOT the lowercase wordmark, which is the web logo and never appears on the
+    # app tile. Traced off the Play Store 512 tile, where the outline is exactly
+    # six circular arcs and is mirror-symmetric about y=255.5. The three edges
+    # all bow outward: the left edge is an arc of r=418.75 centred (531, 255.5),
+    # and the two slanted edges are arcs of r=326.05 centred (144.38, 421.60)
+    # and its mirror. All three corners are filleted with the same r=37.45.
+    # Fitted numerically against the artwork -- the edge arcs land within 0.7px
+    # RMS and the whole outline reaches 0.988 IoU, so this is the real geometry
+    # rather than an eyeball. Scaled to S=0.29, putting the far corners at r=54:
+    # the mark is a solid convex mass, the heaviest kind of glyph in the pack,
+    # so sizing it by bounding box into the 58-66 band would have made it far
+    # denser than any neighbour. At this scale its area matches the pack's
+    # densest marks (ic_comdirect, ic_duckduckgo) instead. Anchored on the
+    # source tile centre, keeping Zalando's own slight rightward offset.)
+    "ic_zalando": """<path fill="#D6DDF7" d="M134.04 122.18A37.45 37.45 0 0 1 172.81 96.80A326.05 326.05 0 0 1 411.02 233.95A37.45 37.45 0 0 1 411.02 277.05A326.05 326.05 0 0 1 172.81 414.20A37.45 37.45 0 0 1 134.04 388.82A418.75 418.75 0 0 1 134.04 122.18Z" transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)"/>""",
 }
 
 # Write SVGs out to directory.

@@ -1189,6 +1189,10 @@ categories = {
         ("ic_douglas", "com.douglas.main/com.douglas.main.ui.MainActivity"),
         ("ic_douglas", "com.douglas.main/com.douglas.main.splash.SplashActivity"),
         ("ic_douglas", "com.douglas.main/de.douglas.app.MainActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.ui.start.StartActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.main.MainActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity"),
+        ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
