@@ -166,6 +166,16 @@
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity" image="ic_samsung_health" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.SplashActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity" image="ic_lufthansa" />
+    <AppIcon name="de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity" image="ic_lufthansa" />
+    <AppIcon name="de.tk.tkapp/de.tk.tkapp.start.StartActivity" image="ic_tk" />
+    <AppIcon name="de.tk.tkapp/de.tk.tkapp.StartActivity" image="ic_tk" />
+    <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity" image="ic_hellofresh" />
+    <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity" image="ic_hellofresh" />
+    <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity" image="ic_hellofresh" />
+    <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity" image="ic_hellofresh" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
@@ -475,6 +485,10 @@
     <AppIcon name="com.pinterest/com.pinterest.activity.ExperimentPinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.classic.activity.PinterestActivity" image="ic_pinterest" />
     <AppIcon name="com.pinterest/com.pinterest.activity.MainActivity" image="ic_pinterest" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaMainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.MainActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.LauncherActivity" image="ic_threads" />
+    <AppIcon name="com.instagram.barcelona/com.instagram.mainactivity.MainActivity" image="ic_threads" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
@@ -609,6 +623,18 @@
     <AppIcon name="de.apptelligence.sportschau.android/com.sportschaunext.SplashActivity" image="ic_sportschau" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.library.LibraryActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.UpgradePage" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kcp.redding.ReddingActivity" image="ic_kindle" />
+    <AppIcon name="com.amazon.kindle/com.amazon.kindle.MainActivity" image="ic_kindle" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity" image="ic_kicker" />
+    <AppIcon name="com.netbiscuits.kicker/de.kicker.news.MainActivity" image="ic_kicker" />
+    <AppIcon name="com.dazn/com.dazn.splash.view.SplashActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -636,6 +662,11 @@
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity" image="ic_ntv" />
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity" image="ic_ntv" />
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity" image="ic_ntv" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.ui.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity" image="ic_stiftung_warentest" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -679,6 +710,10 @@
     <AppIcon name="com.opera.browser/com.opera.Launcher9" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher10" image="ic_opera" />
     <AppIcon name="com.opera.browser/com.opera.Launcher11" image="ic_opera" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity" image="ic_duckduckgo" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
@@ -963,12 +998,56 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
+    <AppIcon name="com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />
+    <AppIcon name="com.xing.android/com.xing.android.core.navigation.MainActivity" image="ic_xing" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/de.web.mobile.android.mail.MainActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.web.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity" image="ic_web_de_mail" />
+    <AppIcon name="de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.HomeActivity" image="ic_gmx_mail" />
+    <AppIcon name="de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity" image="ic_gmx_mail" />
+    <AppIcon name="de.gmx.mobile.android.mail/de.gmx.mobile.android.mail.MainActivity" image="ic_gmx_mail" />
+    <AppIcon name="de.gmx.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity" image="ic_gmx_mail" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.overlay.cockpit.screen.CockpitActivity" image="ic_scalable_capital" />
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.cockpit.overlay.cockpit.gatekeeper.GatekeeperActivity" image="ic_scalable_capital" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.miba.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.ui.MainActivity" image="ic_deutsche_bank" />
+    <AppIcon name="com.db.pbc.mibanking.db/com.db.pbc.mibanking.db.SplashActivity" image="ic_deutsche_bank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity" image="ic_commerzbank" />
+    <AppIcon name="de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/com.ing.mobile.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity" image="ic_ing" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/de.dkb.banking.MainActivity" image="ic_dkb" />
+    <AppIcon name="de.number26.android/de.number26.android.MainActivity" image="ic_n26" />
+    <AppIcon name="de.number26.android/de.number26.android.splash.SplashActivity" image="ic_n26" />
+    <AppIcon name="de.number26.android/com.n26.MainActivity" image="ic_n26" />
+    <AppIcon name="de.number26.android/de.number26.android.ui.MainActivity" image="ic_n26" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.ui.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.app.SplashActivity" image="ic_comdirect" />
+    <AppIcon name="de.comdirect.app/de.comdirect.mobile.MainActivity" image="ic_comdirect" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
@@ -1082,6 +1161,26 @@
     <AppIcon name="de.toom.app/de.toom.app.features.main.MainActivity" image="ic_toom" />
     <AppIcon name="de.toom.app/de.toom.app.MainActivity" image="ic_toom" />
     <AppIcon name="de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity" image="ic_about_you" />
+    <AppIcon name="de.payback.client.android/de.payback.client.android.activity.SplashActivity" image="ic_payback" />
+    <AppIcon name="de.payback.client.android/de.payback.client.android.MainActivity" image="ic_payback" />
+    <AppIcon name="de.payback.client.android/payback.client.android.MainActivity" image="ic_payback" />
+    <AppIcon name="de.payback.client.android/de.payback.core.ui.MainActivity" image="ic_payback" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.MainActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.MainActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.ui.MainActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.SplashActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.app.MainActivity" image="ic_mueller" />
+    <AppIcon name="com.douglas.main/com.douglas.main.MainActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/com.douglas.main.ui.MainActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/com.douglas.main.splash.SplashActivity" image="ic_douglas" />
+    <AppIcon name="com.douglas.main/de.douglas.app.MainActivity" image="ic_douglas" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.start.StartActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.main.MainActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity" image="ic_zalando" />
+    <AppIcon name="de.zalando.mobile/de.zalando.mobile.MainActivity" image="ic_zalando" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
@@ -1149,6 +1248,22 @@
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.ui.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.splash.SplashActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.presentation.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.MainActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.ui.MainActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.splash.SplashActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.presentation.MainActivity" image="ic_adac_medical" />
     <AppIcon name="de.hermes.mobile/de.hermes.mobile.MainActivity" image="ic_hermes" />
     <AppIcon name="de.hermes.mobile/de.hermes.mobile.ui.MainActivity" image="ic_hermes" />
     <AppIcon name="de.hermes.mobile/de.hermes.mobile.SplashActivity" image="ic_hermes" />
