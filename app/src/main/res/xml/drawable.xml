@@ -156,6 +156,7 @@
     <item drawable="ic_proton_mail" />
     <item drawable="ic_xing" />
     <item drawable="ic_web_de_mail" />
+    <item drawable="ic_gmx_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
