@@ -1141,6 +1141,10 @@
     <AppIcon name="de.payback.client.android/de.payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/de.payback.core.ui.MainActivity" image="ic_payback" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mobile.android.app/de.mobile.android.app.MainActivity" image="ic_mobile_de" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

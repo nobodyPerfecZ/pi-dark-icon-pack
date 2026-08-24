@@ -1144,6 +1144,10 @@
     <item component="ComponentInfo{de.payback.client.android/de.payback.client.android.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/payback.client.android.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/de.payback.core.ui.MainActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity}" drawable="ic_mobile_de" />
+    <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity}" drawable="ic_mobile_de" />
+    <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.SplashActivity}" drawable="ic_mobile_de" />
+    <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.MainActivity}" drawable="ic_mobile_de" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

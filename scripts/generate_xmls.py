@@ -1153,6 +1153,10 @@ categories = {
         ("ic_payback", "de.payback.client.android/de.payback.client.android.MainActivity"),
         ("ic_payback", "de.payback.client.android/payback.client.android.MainActivity"),
         ("ic_payback", "de.payback.client.android/de.payback.core.ui.MainActivity"),
+        ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity"),
+        ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity"),
+        ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.SplashActivity"),
+        ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
