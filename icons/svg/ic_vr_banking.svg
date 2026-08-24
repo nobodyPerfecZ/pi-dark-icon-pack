@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <text x="96" y="124" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="74" fill="#D6DDF7" text-anchor="middle">VR</text>
+    <g transform="translate(96, 96) scale(0.222) translate(-256.5, -268.8)">
+        <path fill="#D6DDF7" d="M 14 140 L 195 140 L 253.6 397.5 L 155.8 397.5 L 118.2 229.8 L 35.2 229.7 Z
+        M 256.1 397.5 L 293 226.9 C 311.7 157.7 318.7 140 423.6 140 L 499 140 C 499 140 483.7 209 464.8 284 C 457.6 312.5 394.6 309.2 397.8 282.5 C 398.1 279.7 401.1 259.6 403.4 245.3 C 406.8 224.7 383 222.2 378.7 242.5 C 375.6 257.1 361.8 329.5 348.8 397.5 Z"/>
+    </g>
 </svg>

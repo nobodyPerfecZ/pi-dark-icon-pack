@@ -1643,8 +1643,25 @@ icons = {
         <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
         <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
     </g>""",
-    # VR Banking (the initials of the Volksbanken Raiffeisenbanken mark)
-    "ic_vr_banking": """<text x="96" y="124" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="74" fill="#D6DDF7" text-anchor="middle">VR</text>""",
+    # VR Banking (the official Volksbanken Raiffeisenbanken mark: a white "VR"
+    # ligature knocked out of the brand block -- a broad V whose right stroke
+    # sweeps up into the shoulder of an "r" and curls back down as its hook.
+    # Traced off the brand's own vector artwork rather than the raster tile, so
+    # the curves are the real ones; the coordinates below are that outline
+    # mapped onto the app's 512 tile, where the mark spans x=14..499 and
+    # y=140..397.5. Both strokes stop flat on y=397.5: in the logo the V is cut
+    # off by the bottom of the blue block and continues into the orange bar
+    # below it, so the mark has no closed point of its own -- the flat bottom
+    # is the logo's, not a crop. The two strokes are separate closed subpaths
+    # that meet at the V's vertex, exactly as in the source artwork. S=0.222
+    # puts the mark at 108x57, i.e. r=61 from the tile centre -- in family with
+    # the other bank marks it sits beside (ING 61, N26 60, Deutsche Bank 64);
+    # sizing it like the pack's wide wordmarks instead made it the largest icon
+    # in the Finance group by a clear margin.)
+    "ic_vr_banking": """<g transform="translate(96, 96) scale(0.222) translate(-256.5, -268.8)">
+        <path fill="#D6DDF7" d="M 14 140 L 195 140 L 253.6 397.5 L 155.8 397.5 L 118.2 229.8 L 35.2 229.7 Z
+        M 256.1 397.5 L 293 226.9 C 311.7 157.7 318.7 140 423.6 140 L 499 140 C 499 140 483.7 209 464.8 284 C 457.6 312.5 394.6 309.2 397.8 282.5 C 398.1 279.7 401.1 259.6 403.4 245.3 C 406.8 224.7 383 222.2 378.7 242.5 C 375.6 257.1 361.8 329.5 348.8 397.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
