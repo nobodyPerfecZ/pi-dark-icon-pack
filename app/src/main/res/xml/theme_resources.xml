@@ -1020,6 +1020,10 @@
     <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity" image="ic_ing" />
     <AppIcon name="de.ingdiba.bankingapp/com.ing.mobile.MainActivity" image="ic_ing" />
     <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity" image="ic_ing" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity" image="ic_dkb" />
+    <AppIcon name="com.dkbcodefactory.banking/de.dkb.banking.MainActivity" image="ic_dkb" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

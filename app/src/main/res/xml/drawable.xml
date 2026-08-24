@@ -165,6 +165,7 @@
     <item drawable="ic_deutsche_bank" />
     <item drawable="ic_commerzbank" />
     <item drawable="ic_ing" />
+    <item drawable="ic_dkb" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />

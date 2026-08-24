@@ -1032,6 +1032,10 @@ categories = {
         ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity"),
         ("ic_ing", "de.ingdiba.bankingapp/com.ing.mobile.MainActivity"),
         ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity"),
+        ("ic_dkb", "com.dkbcodefactory.banking/com.dkbcodefactory.banking.MainActivity"),
+        ("ic_dkb", "com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity"),
+        ("ic_dkb", "com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity"),
+        ("ic_dkb", "com.dkbcodefactory.banking/de.dkb.banking.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
