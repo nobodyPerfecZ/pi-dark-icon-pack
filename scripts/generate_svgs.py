@@ -1679,8 +1679,32 @@ icons = {
         <path fill-rule="evenodd" fill="#D6DDF7" d="M 106 175.7 L 107.5 176 L 107.5 205 L 108 206.5 L 120 205.2 L 132 202 L 132.3 201 L 132.3 177 L 133 175.7 L 154 175.7 L 155.3 176 L 155.3 250 L 133 250.4 L 132.3 250 L 132.3 221 L 132 219.7 L 123 222.3 L 108 224.3 L 107.5 225 L 107.5 250.4 L 85 250.4 L 84.7 176 L 86 175.7 Z M 219 175.7 L 219.4 192 L 219 193.2 L 187 193.3 L 187 205.2 L 214 205.1 L 214.2 220.4 L 187 220.4 L 186.9 233.3 L 219 233.3 L 219.4 234 L 219.4 250 L 164.8 250.4 L 164.8 176 L 166 175.7 Z M 250 175.7 L 251.5 176 L 251.5 231 L 280 231.1 L 280.1 250 L 229 250.4 L 228.8 176 Z M 310 175.7 L 311.2 176 L 311.3 231 L 340 231.1 L 340.5 233 L 340.5 250 L 289 250.4 L 288.8 176 Z M 391 174 L 400 175.7 L 407 178.8 L 413 182.7 L 418.3 188 L 422.2 194 L 425.9 202 L 425.8 224 L 423.3 230 L 419.3 237 L 414.7 242 L 409 246.4 L 401 250.3 L 392 252.4 L 378 252.4 L 372 251.2 L 364 248.1 L 359 245.1 L 353 239.6 L 348.8 234 L 345.6 227 L 343.9 218 L 343.9 208 L 345.7 199 L 349.6 191 L 352.6 187 L 360 180.6 L 367 176.9 L 374 174 Z M 379 193.8 L 376 194.7 L 371.5 198 L 367.8 203 L 367 206 L 367 220 L 367.6 223 L 370 226.7 L 374 230.4 L 376 231.5 L 381 233.2 L 392 233.1 L 396 230.4 L 398.8 228 L 401.3 225 L 402.4 221 L 402.2 203 L 399.5 199 L 394 194.7 L 391 193.8 Z
         M 137 261 L 137.9 262 L 137.9 279 L 137 278.3 L 108 278.3 L 107.5 281 L 107.5 293 L 108 293.7 L 131 293.7 L 131.4 310.4 L 108 310.4 L 107.5 311 L 107.5 335.5 L 85 335.7 L 84.7 335 L 84.7 261 Z M 146 261 L 189 261 L 198 264.8 L 201 266.7 L 206.4 272 L 209.6 277 L 209.9 293 L 207.3 297 L 204.6 300 L 200 303.4 L 194.4 306 L 194.3 307 L 197.9 312 L 201 314.5 L 210 318 L 210 336.7 L 202 336.8 L 197 335.3 L 192 333.3 L 187 330.4 L 179.8 324 L 174.7 317 L 171.6 311 L 168 310.6 L 168 335.7 L 145.7 335.7 L 145.7 262 Z M 169 278.3 L 168 278 L 168 294 L 169 293.7 L 183 293.4 L 186 291 L 186.9 289 L 186.9 283 L 185 279.7 L 182 278.3 Z M 272 261 L 272.8 277 L 272 278.3 L 242 278.3 L 241 279 L 241 289 L 242 290.3 L 268 290.3 L 268.3 291 L 268.3 305 L 242 305 L 241 306 L 241 317 L 242 319.2 L 273 319.2 L 272.9 335 L 273.2 335.7 L 220 335.7 L 219.4 335 L 219.4 261 Z M 319 258.5 L 329 261.9 L 336 266.7 L 341.3 274 L 340 275.4 L 325 283.1 L 323.3 279 L 319 275 L 306 275.2 L 303.7 278 L 304 283 L 305 284.2 L 309 286.3 L 326 289.8 L 333 291.7 L 337 293.6 L 340.5 296 L 344.4 300 L 346.9 304 L 346.8 319 L 343.4 325 L 341 327.7 L 337 331.2 L 331 334.4 L 325 335.7 L 307 335.7 L 298 335.3 L 293 333.3 L 285.3 328 L 281.6 324 L 279.4 320 L 280 318.9 L 297 310.3 L 298.5 314 L 300.8 317 L 304 319.3 L 322.7 319 L 325.2 316 L 325.4 314 L 324.6 312 L 322 309.7 L 320 308.7 L 300 304.3 L 294 302.3 L 290 300.2 L 283.8 294 L 281.7 289 L 281.7 277 L 283.7 272 L 287.4 267 L 291 263.7 L 299 259.8 L 304 258.5 Z M 376.8 261 L 376.9 291 L 378 291.7 L 390 290.3 L 401.9 287 L 402.4 286 L 402.4 262 L 403 261 L 424.8 261 L 424.8 335 L 424.2 335.7 L 402.9 335.7 L 402.4 335 L 402.4 306 L 402 305 L 393 307.4 L 376.4 310 L 376.4 335 L 376 335.7 L 354.9 335.7 L 354.6 335 L 354.6 261 Z"/>
     </g>""",
-    # kicker (the lowercase wordmark)
-    "ic_kicker": """<text x="96" y="112" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="44" fill="#D6DDF7" text-anchor="middle" letter-spacing="-1">kicker</text>""",
+    # kicker (the app icon is NOT the "kicker" wordmark -- it is a single
+    # lowercase k, white on red. Traced off the Play Store icon on its 512
+    # tile, where all four diagonals fit straight lines to within 0.09:
+    # the stem is a plain rect x 133.48-216.72 (83.2 wide), y 97.65-410.37;
+    # the arm is cut flat on top at y=204.47 and the leg flat on the baseline
+    # y=410.37; the arm and leg meet the stem at y=280.27 and y=329.50 and
+    # meet each other at the notch vertex (292.42, 302.25). The two inner
+    # edges run at dx/dy = -0.8410 and +0.8385 -- the same angle mirrored --
+    # but the two outer edges do not match them or each other (-0.9680 and
+    # +0.9257), so the arm is a shade heavier than the leg; that asymmetry is
+    # the face's and is kept rather than regularised. Drawn as ONE closed
+    # outline rather than a stem plus a separate arm/leg polygon, so the
+    # shared edge at x=216.72 leaves no antialiasing seam.
+    # The mark loses only its colour in monochrome -- it is a single solid
+    # shape with no parts to hold apart -- so no cutout or outline is needed.
+    # Scale: the glyph is angular and throws three of its four bbox corners to
+    # the full half-diagonal r=203.03, so per the pack's rule for angular
+    # marks it sits at the low end of the 58-66 band rather than the middle:
+    # S = 59/203.03 = 0.2906 puts those corners at a geometric r = 59, which
+    # measured the way the rest of the pack was (opaque glyph-coloured pixels
+    # only, so the antialiased corner is not counted) reads as 57.6 -- level
+    # with the pack median of 57.8. Recentred on the glyph's own bbox centre
+    # (262.99, 254.01), not the tile's, since the k sits right of centre there.
+    "ic_kicker": """<g transform="translate(96, 96) scale(0.2906) translate(-262.99, -254.01)">
+        <path fill="#D6DDF7" d="M 133.48 97.65 L 216.72 97.65 L 216.72 280.27 L 280.46 204.47 L 387.08 204.47 L 292.42 302.25 L 392.50 410.37 L 284.53 410.37 L 216.72 329.50 L 216.72 410.37 L 133.48 410.37 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
