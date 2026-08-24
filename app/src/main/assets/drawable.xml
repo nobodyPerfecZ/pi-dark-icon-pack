@@ -37,6 +37,7 @@
     <item drawable="ic_aok" />
     <item drawable="ic_lieferando" />
     <item drawable="ic_samsung_health" />
+    <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
 
     <category title="Education" />
@@ -65,6 +66,7 @@
     <item drawable="ic_linkedin" />
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
+    <item drawable="ic_threads" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
@@ -95,6 +97,7 @@
     <item drawable="ic_zattoo" />
     <item drawable="ic_sportschau" />
     <item drawable="ic_waipu_tv" />
+    <item drawable="ic_kindle" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -114,6 +117,7 @@
     <item drawable="ic_brave" />
     <item drawable="ic_samsung_internet" />
     <item drawable="ic_opera" />
+    <item drawable="ic_duckduckgo" />
 
     <category title="System" />
     <item drawable="ic_settings" />
@@ -150,9 +154,15 @@
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
+    <item drawable="ic_proton_mail" />
+    <item drawable="ic_xing" />
+    <item drawable="ic_web_de_mail" />
+    <item drawable="ic_gmx_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
+    <item drawable="ic_deutsche_bank" />
+    <item drawable="ic_commerzbank" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
@@ -194,6 +204,7 @@
     <item drawable="ic_hornbach" />
     <item drawable="ic_toom" />
     <item drawable="ic_about_you" />
+    <item drawable="ic_payback" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />
