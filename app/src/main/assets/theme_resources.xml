@@ -1028,6 +1028,10 @@
     <AppIcon name="de.number26.android/de.number26.android.splash.SplashActivity" image="ic_n26" />
     <AppIcon name="de.number26.android/com.n26.MainActivity" image="ic_n26" />
     <AppIcon name="de.number26.android/de.number26.android.ui.MainActivity" image="ic_n26" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity" image="ic_vr_banking" />
+    <AppIcon name="de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity" image="ic_vr_banking" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

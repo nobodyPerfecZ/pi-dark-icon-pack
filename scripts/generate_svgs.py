@@ -1643,6 +1643,8 @@ icons = {
         <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
         <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
     </g>""",
+    # VR Banking (the initials of the Volksbanken Raiffeisenbanken mark)
+    "ic_vr_banking": """<text x="96" y="124" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="74" fill="#D6DDF7" text-anchor="middle">VR</text>""",
 }
 
 # Write SVGs out to directory.

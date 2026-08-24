@@ -1040,6 +1040,10 @@ categories = {
         ("ic_n26", "de.number26.android/de.number26.android.splash.SplashActivity"),
         ("ic_n26", "de.number26.android/com.n26.MainActivity"),
         ("ic_n26", "de.number26.android/de.number26.android.ui.MainActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.MainActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
