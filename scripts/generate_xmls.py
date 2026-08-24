@@ -1181,6 +1181,10 @@ categories = {
         ("ic_mueller", "de.mueller.mueller/de.mueller.mueller.ui.MainActivity"),
         ("ic_mueller", "de.mueller.mueller/de.mueller.mueller.SplashActivity"),
         ("ic_mueller", "de.mueller.mueller/de.mueller.app.MainActivity"),
+        ("ic_douglas", "com.douglas.main/com.douglas.main.MainActivity"),
+        ("ic_douglas", "com.douglas.main/com.douglas.main.ui.MainActivity"),
+        ("ic_douglas", "com.douglas.main/com.douglas.main.splash.SplashActivity"),
+        ("ic_douglas", "com.douglas.main/de.douglas.app.MainActivity"),
     ],
     "Tools": [
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),

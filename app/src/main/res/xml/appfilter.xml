@@ -1172,6 +1172,10 @@
     <item component="ComponentInfo{de.mueller.mueller/de.mueller.mueller.ui.MainActivity}" drawable="ic_mueller" />
     <item component="ComponentInfo{de.mueller.mueller/de.mueller.mueller.SplashActivity}" drawable="ic_mueller" />
     <item component="ComponentInfo{de.mueller.mueller/de.mueller.app.MainActivity}" drawable="ic_mueller" />
+    <item component="ComponentInfo{com.douglas.main/com.douglas.main.MainActivity}" drawable="ic_douglas" />
+    <item component="ComponentInfo{com.douglas.main/com.douglas.main.ui.MainActivity}" drawable="ic_douglas" />
+    <item component="ComponentInfo{com.douglas.main/com.douglas.main.splash.SplashActivity}" drawable="ic_douglas" />
+    <item component="ComponentInfo{com.douglas.main/de.douglas.app.MainActivity}" drawable="ic_douglas" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
