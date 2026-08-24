@@ -1036,6 +1036,10 @@ categories = {
         ("ic_dkb", "com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity"),
         ("ic_dkb", "com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity"),
         ("ic_dkb", "com.dkbcodefactory.banking/de.dkb.banking.MainActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.MainActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.splash.SplashActivity"),
+        ("ic_n26", "de.number26.android/com.n26.MainActivity"),
+        ("ic_n26", "de.number26.android/de.number26.android.ui.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

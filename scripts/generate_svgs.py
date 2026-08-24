@@ -1625,6 +1625,24 @@ icons = {
         <path d="M 95.50 169.20 L 169.50 169.20 L 169.50 341.67 L 95.50 341.67 A 37.70 37.70 0 0 1 57.80 303.97 L 57.80 206.90 A 37.70 37.70 0 0 1 95.50 169.20 Z"/>
         <path d="M 200.33 169.20 L 240.20 169.20 L 240.20 284.76 L 279.94 188.48 C 293.74 155.06 346.20 157.74 346.20 203.35 L 346.20 283.18 L 385.32 188.22 C 398.85 155.44 452.60 157.91 452.60 202.91 L 452.60 341.67 L 412.67 341.67 L 412.67 216.43 L 369.23 321.86 C 354.40 357.78 307.33 350.33 307.33 312.27 L 307.33 216.21 L 255.55 341.67 L 200.33 341.67 Z"/>
     </g>""",
+    # N26 (the official mark: a single thin-stroke capital N held between a bar
+    # above and a bar below -- not the "N26" wordmark, which the app icon does
+    # not use. Traced off the Play Store icon on its 512 tile: stroke weight is
+    # a uniform 26 throughout. Both bars run x=183..329 (w=146), the top one
+    # y=89..115 and the bottom y=396..422. The N sits at y=162..350 with stems
+    # at x=183..209 and x=303..329; its diagonal is a parallelogram with
+    # vertical cuts, left edge (190.5,162)->(294.5,350) and right edge 27 to
+    # the right of it, which is why it meets the left stem at y=195.44 and the
+    # right stem at y=316.56. The gap above and below the N is 48 either side,
+    # so the whole mark is symmetric about the tile centre. Drawn as one closed
+    # outline for the N plus a rect per bar. S=0.335 puts the bar corners --
+    # the furthest points, at r=182 on the tile -- at r=61, mid-range for the
+    # pack and a match for the other bank marks it sits beside.)
+    "ic_n26": """<g transform="translate(96, 96) scale(0.335) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 183 89 L 329 89 L 329 115 L 183 115 Z"/>
+        <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
+        <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
