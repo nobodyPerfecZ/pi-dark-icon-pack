@@ -111,6 +111,7 @@
     <item drawable="ic_bild" />
     <item drawable="ic_tagesschau" />
     <item drawable="ic_ntv" />
+    <item drawable="ic_stiftung_warentest" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />

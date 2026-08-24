@@ -662,6 +662,11 @@ categories = {
         ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity"),
         ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity"),
         ("ic_ntv", "de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity"),
+        ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.MainActivity"),
+        ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.ui.MainActivity"),
+        ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity"),
+        ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity"),
+        ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

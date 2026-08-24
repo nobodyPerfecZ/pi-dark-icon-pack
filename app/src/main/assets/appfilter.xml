@@ -653,6 +653,11 @@
     <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity}" drawable="ic_ntv" />
     <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity}" drawable="ic_ntv" />
     <item component="ComponentInfo{de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity}" drawable="ic_ntv" />
+    <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.MainActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.ui.MainActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity}" drawable="ic_stiftung_warentest" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />

@@ -650,6 +650,11 @@
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.SplashScreenActivity" image="ic_ntv" />
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.lit.ntv.android.MainTabActivity" image="ic_ntv" />
     <AppIcon name="de.lineas.lit.ntv.android/de.lineas.ntv.tablet.MainActivity" image="ic_ntv" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.ui.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity" image="ic_stiftung_warentest" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
