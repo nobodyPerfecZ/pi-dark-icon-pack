@@ -1264,10 +1264,10 @@
     <AppIcon name="de.adac.ehealth/de.adac.ehealth.ui.MainActivity" image="ic_adac_medical" />
     <AppIcon name="de.adac.ehealth/de.adac.ehealth.splash.SplashActivity" image="ic_adac_medical" />
     <AppIcon name="de.adac.ehealth/de.adac.ehealth.presentation.MainActivity" image="ic_adac_medical" />
-    <AppIcon name="de.hermes.mobile/de.hermes.mobile.MainActivity" image="ic_hermes" />
-    <AppIcon name="de.hermes.mobile/de.hermes.mobile.ui.MainActivity" image="ic_hermes" />
-    <AppIcon name="de.hermes.mobile/de.hermes.mobile.SplashActivity" image="ic_hermes" />
-    <AppIcon name="de.hermes.mobile/com.hermes.mobile.MainActivity" image="ic_hermes" />
+    <AppIcon name="de.myhermes.app/de.myhermes.app.MainActivity" image="ic_hermes" />
+    <AppIcon name="de.myhermes.app/de.myhermes.app.ui.MainActivity" image="ic_hermes" />
+    <AppIcon name="de.myhermes.app/de.myhermes.app.splash.SplashActivity" image="ic_hermes" />
+    <AppIcon name="de.myhermes.app/de.myhermes.app.presentation.MainActivity" image="ic_hermes" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

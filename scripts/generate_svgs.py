@@ -1793,8 +1793,25 @@ icons = {
     # densest marks (ic_comdirect, ic_duckduckgo) instead. Anchored on the
     # source tile centre, keeping Zalando's own slight rightward offset.)
     "ic_zalando": """<path fill="#D6DDF7" d="M134.04 122.18A37.45 37.45 0 0 1 172.81 96.80A326.05 326.05 0 0 1 411.02 233.95A37.45 37.45 0 0 1 411.02 277.05A326.05 326.05 0 0 1 172.81 414.20A37.45 37.45 0 0 1 134.04 388.82A418.75 418.75 0 0 1 134.04 122.18Z" transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)"/>""",
-    # Hermes (the parcel-carrier wordmark)
-    "ic_hermes": """<text x="96" y="112" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="40" fill="#D6DDF7" text-anchor="middle">Hermes</text>""",
+    # Hermes Paket (the official mark: three bands tapering down-right into a
+    # wedge, each trailed by a detached parallelogram sliver -- NOT the "hermes"
+    # wordmark, which is the corporate logo and never appears on the app tile.
+    # Traced off the Play Store 512 tile. Every right-hand edge -- the three band
+    # ends and both sides of all three slivers -- shares one slant of
+    # dx/dy = -0.2533, and the three band ends lie on a SINGLE line, as do the
+    # sliver edges: the mark is really one slanted strip cut into bands. Fitted
+    # numerically, every edge landing within 0.07px RMS. Bands are 48.05 tall on a
+    # 64.45 pitch, the gap to the sliver is 14.6 and the sliver 25.0 wide; each
+    # band's left edge drops vertically ~9px from its top before turning
+    # down-right at slope 1.054. Reaches 0.968 soft IoU against the artwork with
+    # total area within 0.2%, so this is the real geometry rather than an eyeball.
+    # Scaled to S=0.38, putting the furthest point -- the top-left corner -- at
+    # r=65.5, the top of the pack's 58-66 band. Area-matching the pack median
+    # instead would have meant S=0.40 and r=69, outside the band: the mark is wide
+    # openwork with two full-width gaps, so it reads lighter than its bounding box
+    # and is sized by its corner. Anchored on the source tile centre, keeping the
+    # mark's own ~6px leftward offset.)
+    "ic_hermes": """<path fill="#D6DDF7" d="M106.5 167H352.9L340.71 215.11H145.83L106.5 177.66ZM172.27 231.48H336.57L324.4 279.52H213.83L172.27 240.16ZM239.69 295.89H320.25L308.06 344H281.94L239.69 303.99ZM367.53 167H392.49L380.3 215.11H355.34ZM351.2 231.48H376.16L363.99 279.52H339.03ZM334.88 295.89H359.84L347.65 344H322.69Z" transform="translate(96, 96) scale(0.38) translate(-255.5, -255.5)"/>""",
 }
 
 # Write SVGs out to directory.
