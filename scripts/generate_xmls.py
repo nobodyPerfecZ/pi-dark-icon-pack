@@ -1215,6 +1215,10 @@ categories = {
         ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity"),
         ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity"),
         ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity"),
+        ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.MainActivity"),
+        ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.ui.MainActivity"),
+        ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.splash.SplashActivity"),
+        ("ic_adac_drive", "com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.presentation.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

@@ -235,6 +235,7 @@
     <item drawable="ic_nordvpn" />
     <item drawable="ic_adac_pannenhilfe" />
     <item drawable="ic_adac_fuehrerschein" />
+    <item drawable="ic_adac_drive" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

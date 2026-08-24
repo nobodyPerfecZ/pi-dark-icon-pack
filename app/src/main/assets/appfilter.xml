@@ -1206,6 +1206,10 @@
     <item component="ComponentInfo{de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity}" drawable="ic_adac_fuehrerschein" />
     <item component="ComponentInfo{de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity}" drawable="ic_adac_fuehrerschein" />
     <item component="ComponentInfo{de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity}" drawable="ic_adac_fuehrerschein" />
+    <item component="ComponentInfo{com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.MainActivity}" drawable="ic_adac_drive" />
+    <item component="ComponentInfo{com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.ui.MainActivity}" drawable="ic_adac_drive" />
+    <item component="ComponentInfo{com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.splash.SplashActivity}" drawable="ic_adac_drive" />
+    <item component="ComponentInfo{com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.presentation.MainActivity}" drawable="ic_adac_drive" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />
