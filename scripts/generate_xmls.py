@@ -1028,6 +1028,10 @@ categories = {
         ("ic_commerzbank", "de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity"),
         ("ic_commerzbank", "de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity"),
         ("ic_commerzbank", "de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/com.ing.mobile.MainActivity"),
+        ("ic_ing", "de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

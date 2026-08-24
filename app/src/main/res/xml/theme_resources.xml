@@ -1016,6 +1016,10 @@
     <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity" image="ic_commerzbank" />
     <AppIcon name="de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity" image="ic_commerzbank" />
     <AppIcon name="de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity" image="ic_commerzbank" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/com.ing.mobile.MainActivity" image="ic_ing" />
+    <AppIcon name="de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity" image="ic_ing" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

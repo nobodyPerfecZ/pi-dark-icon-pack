@@ -1019,6 +1019,10 @@
     <item component="ComponentInfo{de.commerzbanking.mobil/de.commerzbanking.mobil.ui.MainActivity}" drawable="ic_commerzbank" />
     <item component="ComponentInfo{de.commerzbanking.mobil/de.commerzbanking.mobil.SplashActivity}" drawable="ic_commerzbank" />
     <item component="ComponentInfo{de.commerzbanking.mobil/com.commerzbank.mobile.MainActivity}" drawable="ic_commerzbank" />
+    <item component="ComponentInfo{de.ingdiba.bankingapp/de.ingdiba.bankingapp.MainActivity}" drawable="ic_ing" />
+    <item component="ComponentInfo{de.ingdiba.bankingapp/de.ingdiba.bankingapp.ui.MainActivity}" drawable="ic_ing" />
+    <item component="ComponentInfo{de.ingdiba.bankingapp/com.ing.mobile.MainActivity}" drawable="ic_ing" />
+    <item component="ComponentInfo{de.ingdiba.bankingapp/de.ingdiba.bankingapp.SplashActivity}" drawable="ic_ing" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
