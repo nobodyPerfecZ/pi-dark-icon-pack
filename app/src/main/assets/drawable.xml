@@ -233,6 +233,10 @@
     <item drawable="ic_mein_vodafone" />
     <item drawable="ic_proton_vpn" />
     <item drawable="ic_nordvpn" />
+    <item drawable="ic_adac_pannenhilfe" />
+    <item drawable="ic_adac_fuehrerschein" />
+    <item drawable="ic_adac_drive" />
+    <item drawable="ic_adac_medical" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

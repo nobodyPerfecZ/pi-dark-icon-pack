@@ -1195,6 +1195,22 @@
     <AppIcon name="ch.protonvpn.android/ch.protonvpn.android.RoutingWeather" image="ic_proton_vpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.MainActivity" image="ic_nordvpn" />
     <AppIcon name="com.nordvpn.android/com.nordvpn.android.mobile.MainActivity" image="ic_nordvpn" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.ui.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.splash.SplashActivity" image="ic_adac_drive" />
+    <AppIcon name="com.ptvag.android.adacgasprices/com.ptvag.android.adacgasprices.presentation.MainActivity" image="ic_adac_drive" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.MainActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.ui.MainActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.splash.SplashActivity" image="ic_adac_medical" />
+    <AppIcon name="de.adac.ehealth/de.adac.ehealth.presentation.MainActivity" image="ic_adac_medical" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

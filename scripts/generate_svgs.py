@@ -1462,6 +1462,84 @@ icons = {
         <path fill="#D6DDF7" d="M 83 88 L 281 88 L 281 154 L 221 154 L 221 250 L 143 250 L 143 154 L 83 154 Z"/>
         <path fill="#D6DDF7" d="M 428 153 L 328 153 L 234 247.5 L 328 342 L 428 342 L 334 247.5 Z"/>
     </g>""",
+    # ADAC Pannenhilfe (the official mark: the front of a car -- roof arch over a
+    # trapezoidal windscreen, body with two round headlights, a leg dropped at
+    # either side -- with a warning triangle laid over its lower right corner,
+    # all traced from the Play Store icon on its 512 tile. There the triangle is
+    # the same white as the car and is held apart from it by a band of the
+    # background running parallel to the triangle's left edge; that band is
+    # reproduced by painting an outsized triangle in the background colour under
+    # the real one, which is invisible everywhere it does not overlap the car. It
+    # also severs the roof's right pillar, exactly as in the original. The car is
+    # drawn symmetric about x=239: its right flank sits under the band and the
+    # triangle, so only the left half is ever seen. The "ADAC" wordmark under the
+    # mark is dropped -- it is unreadable this small, and the car and triangle
+    # carry the app on their own. Scale 0.545 holds the mark to 105 wide, so it
+    # sits at r=52 rather than in the pack's 58-66 band: it is a solid filled mass
+    # spanning the full width of its box, which reads heavier than an outline or a
+    # glyph of the same extent, so it is matched to its neighbours by weight rather
+    # than by bounding box.)
+    "ic_adac_pannenhilfe": """<g transform="translate(96, 96) scale(0.545) translate(-262.9, -234)">
+        <path fill="#D6DDF7" d="M 194 166 L 284 166 Q 291.9 166 294.5 173.6 L 311 221 L 311 288 Q 311 294 305 294 L 293 294 Q 287 294 287 288 L 287 278 L 191 278 L 191 288 Q 191 294 185 294 L 173 294 Q 167 294 167 288 L 167 221 L 183.5 173.6 Q 186.1 166 194 166 Z"/>
+        <path fill="#313133" d="M 195 178 L 283 178 L 295 214.5 L 183 214.5 Z"/>
+        <circle cx="203" cy="241.5" r="12" fill="#313133"/>
+        <circle cx="274" cy="241.5" r="12" fill="#313133"/>
+        <path fill="#313133" d="M 307 181.9 L 386.2 317.9 L 227.8 317.9 Z"/>
+        <path fill="#D6DDF7" d="M 307 213.5 L 358.5 302 L 255.5 302 Z"/>
+        <path fill="#313133" d="M 303 246 L 311 246 L 311 270 L 303 270 Z M 303 278 L 311 278 L 311 286 L 303 286 Z"/>
+    </g>""",
+    # ADAC Fuehrerschein (the official mark: three road signs overlapped -- an
+    # outlined warning triangle carrying an exclamation mark, an outlined circle
+    # behind and to its right, and a filled octagon with "STOP" knocked out of it
+    # laid over both -- traced from the Play Store icon on its 512 tile. There the
+    # octagon is separated from the other two by a 17-wide band of the background;
+    # that band is reproduced by painting an outsized octagon in the background
+    # colour under the real one, invisible everywhere it does not overlap them.
+    # Both outlines are 15-wide strokes; the triangle's centreline corners are
+    # rounded at r=9, which is what gives its apex the blunt tip of the original.
+    # Scale 0.325 puts the mark's widest points -- the triangle's bottom left corner
+    # and the circle's right edge -- at r=65 in the 192 tile, inside the pack's 58-66
+    # band. The "ADAC" wordmark is dropped, as on ic_adac_pannenhilfe.)
+    "ic_adac_fuehrerschein": """<g transform="translate(96, 96) scale(0.325) translate(-256, -207.5)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="15" d="M 157.6 93 L 234.2 229.1 Q 241.7 242.5 226.3 242.5 L 73.2 242.5 Q 57.8 242.5 65.4 229.1 L 141.9 93 Q 149.75 79.1 157.6 93 Z"/>
+        <path fill="#D6DDF7" d="M 143.7 141 L 155.3 141 L 152.5 192 L 146.5 192 Z"/>
+        <circle cx="149.5" cy="207.5" r="7" fill="#D6DDF7"/>
+        <circle cx="364.5" cy="171.5" r="83" fill="none" stroke="#D6DDF7" stroke-width="15"/>
+        <path fill="#313133" d="M 214.7 157 L 296.3 157 L 354 214.7 L 354 296.3 L 296.3 354 L 214.7 354 L 157 296.3 L 157 214.7 Z"/>
+        <path fill="#D6DDF7" d="M 214.75 174 L 296.25 174 L 337 214.75 L 337 296.25 L 296.25 337 L 214.75 337 L 174 296.25 L 174 214.75 Z"/>
+        <path fill="#313133" fill-rule="evenodd" d="M 193 219 L 204 220 L 210 225 L 212 229 L 212 238 L 203 238 L 203 232 L 199 228 L 194 228 L 191 231 L 192 248 L 205 251 L 211 257 L 212 260 L 212 279 L 207 286 L 200 289 L 193 289 L 188 287 L 183 282 L 181 277 L 181 270 L 191 270 L 191 277 L 195 280 L 201 279 L 203 275 L 202 261 L 200 259 L 191 258 L 188 255 L 186 255 L 181 246 L 182 228 L 188 221 Z M 219 219 L 250 219 L 250 228 L 239 228 L 239 289 L 230 289 L 230 228 L 219 228 Z M 268 219 L 277 219 L 281 221 L 282 223 L 284 223 L 288 230 L 288 278 L 281 287 L 276 289 L 269 289 L 264 287 L 257 278 L 257 230 L 259 226 Z M 271 228 L 267 231 L 267 277 L 270 280 L 275 280 L 278 277 L 278 230 L 275 228 Z M 299 219 L 323 219 L 329 224 L 330 227 L 330 251 L 328 255 L 320 259 L 308 259 L 308 289 L 299 289 Z M 309 228 L 308 249 L 319 249 L 320 230 L 318 228 Z"/>
+    </g>""",
+    # ADAC Drive (the official mark: three overlapped signs -- a rounded diamond
+    # route sign with a turn arrow knocked out, a rounded rectangle charging
+    # station with a lightning bolt knocked out, and a fuel nozzle whose hose runs
+    # back into the station's right flank -- traced from the Play Store icon on its
+    # 512 tile. The diamond and the nozzle are each held off the station by a
+    # 20-wide band of the background, which the trace already carries: the whole
+    # mark is one even-odd path, so the bands are simply where no ring covers.
+    # Scale 0.34 puts it at r=59 in the 192 tile, inside the pack's 58-66 band. The
+    # "ADAC" wordmark is dropped, as on ic_adac_pannenhilfe.)
+    "ic_adac_drive": """<g transform="translate(96, 96) scale(0.34) translate(-243.4, -228.7)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M 159.0 179.2 L 162.5 179.5 L 167.5 182.8 L 245.5 260.8 L 249.5 266.8 L 249.2 271.0 L 246.5 275.2 L 168.5 353.2 L 163.0 357.5 L 157.0 357.5 L 152.8 354.2 L 74.0 275.5 L 70.5 269.5 L 70.5 267.0 L 73.0 262.5 L 153.2 182.2 L 155.2 180.5 Z
+            M 179.2 227.0 L 177.8 228.5 L 177.5 249.5 L 130.8 249.5 L 127.2 250.5 L 124.5 252.8 L 121.8 258.2 L 121.8 296.0 L 122.8 297.5 L 139.8 297.8 L 141.8 297.0 L 142.2 270.5 L 143.0 269.8 L 177.0 269.8 L 177.8 270.5 L 178.0 276.2 L 177.8 290.8 L 178.5 292.0 L 179.8 292.0 L 210.2 262.0 L 211.5 258.5 L 185.2 232.0 Z
+            M 225.5 99.8 L 308.5 99.8 L 315.0 100.5 L 319.5 102.5 L 327.5 109.8 L 329.5 113.2 L 331.8 121.0 L 331.8 215.5 L 333.0 216.8 L 346.0 216.8 L 354.8 218.5 L 363.2 224.2 L 367.8 230.2 L 370.5 240.0 L 370.5 302.8 L 373.5 309.5 L 376.0 312.0 L 380.2 314.2 L 388.5 314.2 L 392.2 312.2 L 396.2 308.2 L 398.2 303.2 L 398.2 208.2 L 397.5 207.0 L 395.8 207.0 L 387.2 209.0 L 381.8 209.0 L 373.8 207.5 L 363.8 201.8 L 356.5 193.2 L 352.5 182.0 L 352.5 172.2 L 354.5 165.0 L 360.5 155.5 L 366.5 150.5 L 372.0 148.0 L 372.8 146.0 L 350.0 123.5 L 346.8 120.0 L 346.8 118.5 L 359.2 106.8 L 405.8 152.8 L 410.5 158.5 L 415.5 169.0 L 416.2 176.0 L 416.2 302.8 L 415.5 309.2 L 413.5 314.5 L 409.8 320.5 L 405.0 325.5 L 399.5 329.2 L 394.0 331.5 L 388.8 332.5 L 379.8 332.5 L 374.2 331.5 L 369.2 329.2 L 362.5 324.5 L 358.8 320.2 L 354.5 313.0 L 352.5 306.0 L 352.2 236.0 L 350.5 235.2 L 333.2 235.2 L 331.8 236.2 L 331.5 313.8 L 329.5 319.5 L 323.0 327.5 L 316.0 331.5 L 309.5 332.8 L 224.2 332.8 L 220.5 331.2 L 273.8 278.0 L 276.2 275.0 L 278.0 269.2 L 277.2 264.5 L 274.2 259.5 L 202.5 188.0 L 202.8 120.0 L 206.5 110.5 L 212.5 104.2 L 219.2 100.8 Z
+            M 271.0 125.2 L 267.8 128.5 L 231.8 185.0 L 232.0 186.8 L 233.2 187.2 L 261.5 187.8 L 261.8 220.0 L 262.5 221.2 L 264.0 220.8 L 266.0 218.0 L 302.2 161.5 L 302.2 160.2 L 300.5 159.5 L 272.2 159.0 L 272.2 127.0 Z
+            M 382.5 163.5 L 378.2 164.8 L 373.8 168.2 L 370.8 174.5 L 370.8 180.0 L 373.8 186.0 L 378.5 189.8 L 383.8 190.8 L 389.2 190.2 L 393.0 188.0 L 396.2 184.2 L 398.2 179.5 L 398.0 174.0 L 396.2 170.0 L 392.2 165.8 L 388.2 163.8 Z"/>
+    </g>""",
+    # ADAC Medical (the official mark: a first aid case -- a rounded rectangle body
+    # with a cross knocked out of it, under a handle drawn as a 17-wide stroke
+    # whose legs run down behind the body -- traced from the Play Store icon on its
+    # 512 tile. The cross is squared off at 110x110 with 31-wide arms; the original
+    # is a couple of units taller than it is wide, which reads as an error rather
+    # than as character. Scale 0.435 holds the mark to 93 wide, well under the
+    # pack's 58-66 band: it is a wholly solid block, the heaviest shape the pack
+    # has, so it is matched to its neighbours by weight, as on ic_adac_pannenhilfe.
+    # The "ADAC" wordmark is dropped.)
+    "ic_adac_medical": """<g transform="translate(96, 96) scale(0.435) translate(-255.5, -199)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="17" d="M 207.5 160 L 207.5 117.5 Q 207.5 108.5 216.5 108.5 L 294.5 108.5 Q 303.5 108.5 303.5 117.5 L 303.5 160"/>
+        <rect x="149" y="138" width="213" height="161" rx="18" fill="#D6DDF7"/>
+        <path fill="#313133" d="M 240 163.5 L 271 163.5 L 271 203 L 310.5 203 L 310.5 234 L 271 234 L 271 273.5 L 240 273.5 L 240 234 L 200.5 234 L 200.5 203 L 240 203 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
