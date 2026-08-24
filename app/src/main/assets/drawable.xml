@@ -214,6 +214,7 @@
     <item drawable="ic_about_you" />
     <item drawable="ic_payback" />
     <item drawable="ic_mobile_de" />
+    <item drawable="ic_mueller" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />

@@ -1165,6 +1165,10 @@
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.MainActivity" image="ic_mobile_de" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.MainActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.ui.MainActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.mueller.SplashActivity" image="ic_mueller" />
+    <AppIcon name="de.mueller.mueller/de.mueller.app.MainActivity" image="ic_mueller" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />

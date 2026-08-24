@@ -1168,6 +1168,10 @@
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.SplashActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.MainActivity}" drawable="ic_mobile_de" />
+    <item component="ComponentInfo{de.mueller.mueller/de.mueller.mueller.MainActivity}" drawable="ic_mueller" />
+    <item component="ComponentInfo{de.mueller.mueller/de.mueller.mueller.ui.MainActivity}" drawable="ic_mueller" />
+    <item component="ComponentInfo{de.mueller.mueller/de.mueller.mueller.SplashActivity}" drawable="ic_mueller" />
+    <item component="ComponentInfo{de.mueller.mueller/de.mueller.app.MainActivity}" drawable="ic_mueller" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
