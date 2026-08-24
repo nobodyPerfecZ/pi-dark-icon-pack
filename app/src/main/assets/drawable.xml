@@ -39,6 +39,7 @@
     <item drawable="ic_samsung_health" />
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
+    <item drawable="ic_hellofresh" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />
