@@ -1812,10 +1812,32 @@ icons = {
     # and is sized by its corner. Anchored on the source tile centre, keeping the
     # mark's own ~6px leftward offset.)
     "ic_hermes": """<path fill="#D6DDF7" d="M106.5 167H352.9L340.71 215.11H145.83L106.5 177.66ZM172.27 231.48H336.57L324.4 279.52H213.83L172.27 240.16ZM239.69 295.89H320.25L308.06 344H281.94L239.69 303.99ZM367.53 167H392.49L380.3 215.11H355.34ZM351.2 231.48H376.16L363.99 279.52H339.03ZM334.88 295.89H359.84L347.65 344H322.69Z" transform="translate(96, 96) scale(0.38) translate(-255.5, -255.5)"/>""",
-    # Das E-Rezept (a prescription sheet with the medical cross)
-    "ic_e_rezept": """<rect x="52" y="40" width="88" height="112" rx="12" fill="none" stroke="#D6DDF7" stroke-width="10"/>
-    <rect x="86" y="66" width="20" height="60" rx="4" fill="#D6DDF7"/>
-    <rect x="66" y="86" width="60" height="20" rx="4" fill="#D6DDF7"/>""",
+    # Das E-Rezept (the official mark: two rounded bars crossed at right angles
+    # into an X, like a sticking plaster -- NOT a prescription sheet with a
+    # medical cross, which is what this icon used to be and was never the app's
+    # artwork. Traced off the Play Store 512 tile. Both bars are true stadiums:
+    # fitting the unoccluded upper bar gives radius 78.15 and cap centres 105.7
+    # from the tile centre along the diagonal, and its area matches the stadium
+    # formula to 0.02%, so the caps really are semicircular rather than a
+    # squircle. The bars sit at exactly +/-45 degrees on the tile centre, and the
+    # two-stadium union reaches 0.991 IoU against the artwork -- the residual is
+    # the antialiased edge, so this is the real geometry.
+    # In the source the bars are separated by transparency, the top one showing
+    # lighter where they overlap. Flat monochrome cannot do that, and the plain
+    # union reads as a four-lobed blob with the crossing lost entirely, so the
+    # upper bar is held apart by a 14-unit cutout in the background colour -- the
+    # narrowest gap that still reads at 48px without severing the lower bar.
+    # Scaled to S=0.295, putting the furthest point at r=54.2. The mark fills
+    # 0.752 of its circumscribed circle, which is unusually solid for its span:
+    # sizing it to the pack's usual 58-66 reach band would have put its area at
+    # 7970, above the pack's 90th percentile. Matching icons of the SAME fill
+    # instead -- YouTube is 0.751 -- gives reach 54.2 and area 6938, and sizing
+    # by reach and by area then agree on S=0.295 to four decimals.)
+    "ic_e_rezept": """<g transform="translate(96, 96) scale(0.295) translate(-255.5, -255.5)">
+        <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(45 255.5 255.5)" fill="#D6DDF7"/>
+        <rect x="57.65" y="163.35" width="395.7" height="184.3" rx="92.15" transform="rotate(-45 255.5 255.5)" fill="#313133"/>
+        <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(-45 255.5 255.5)" fill="#D6DDF7"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

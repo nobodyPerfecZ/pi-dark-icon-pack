@@ -179,10 +179,7 @@
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity}" drawable="ic_hellofresh" />
-    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivity}" drawable="ic_e_rezept" />
-    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.erezept.app.MainActivity}" drawable="ic_e_rezept" />
-    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.core.MainActivity}" drawable="ic_e_rezept" />
-    <item component="ComponentInfo{de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivityAlias}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity}" drawable="ic_e_rezept" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.IntentHandler}" drawable="ic_ankidroid" />

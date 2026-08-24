@@ -176,10 +176,7 @@
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity" image="ic_hellofresh" />
-    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
-    <AppIcon name="de.gematik.erezept.app/de.gematik.erezept.app.MainActivity" image="ic_e_rezept" />
-    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.core.MainActivity" image="ic_e_rezept" />
-    <AppIcon name="de.gematik.erezept.app/de.gematik.ti.erp.app.MainActivityAlias" image="ic_e_rezept" />
+    <AppIcon name="de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
