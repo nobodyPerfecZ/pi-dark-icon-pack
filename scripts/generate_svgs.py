@@ -1546,7 +1546,9 @@ icons = {
     # "t" would need invented terminations for the stem and the crossbar's right
     # arm. Measured off the 512 PNG: stem right edge x=320 and stem left x=208
     # (112 wide); crossbar y=224..288 (64 tall), left arm ending flat at x=88 with
-    # its own top at y=240; ascender flat top y=80 running x=276..320. The
+    # its own top at y=240, right arm running off the tile at x=512; ascender flat
+    # top y=80 running x=276..320. The crossbar and the stem both bleed out, which
+    # leaves the square in three disconnected pieces, exactly as in the source. The
     # ascender's left flank is one cubic from (276,80) leaving vertically to
     # (88,240) arriving horizontally -- fitted to twelve measured edge samples,
     # max deviation 2.9 units on the 512. Scale 0.172 makes the square 88 wide,
@@ -1557,7 +1559,7 @@ icons = {
     # so the "t" still separates at 48px.)
     "ic_stiftung_warentest": """<g transform="translate(96, 96) scale(0.172) translate(-256, -256)">
         <rect x="0" y="0" width="512" height="512" fill="#D6DDF7"/>
-        <path fill="#313133" d="M 276 80 L 320 80 L 320 512 L 208 512 L 208 288 L 88 288 L 88 240 C 224 240, 276 120, 276 80 Z"/>
+        <path fill="#313133" d="M 276 80 L 320 80 L 320 224 L 512 224 L 512 288 L 320 288 L 320 512 L 208 512 L 208 288 L 88 288 L 88 240 C 224 240, 276 120, 276 80 Z"/>
     </g>""",
 }
 
