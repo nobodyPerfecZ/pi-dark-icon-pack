@@ -40,6 +40,7 @@
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
     <item drawable="ic_hellofresh" />
+    <item drawable="ic_e_rezept" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />

@@ -188,6 +188,7 @@ categories = {
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity"),
+        ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
     ],
     "Education": [
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
