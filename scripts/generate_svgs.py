@@ -1474,8 +1474,12 @@ icons = {
     # drawn symmetric about x=239: its right flank sits under the band and the
     # triangle, so only the left half is ever seen. The "ADAC" wordmark under the
     # mark is dropped -- it is unreadable this small, and the car and triangle
-    # carry the app on their own.)
-    "ic_adac_pannenhilfe": """<g transform="translate(96, 96) scale(0.615) translate(-262.9, -234)">
+    # carry the app on their own. Scale 0.545 holds the mark to 105 wide, so it
+    # sits at r=52 rather than in the pack's 58-66 band: it is a solid filled mass
+    # spanning the full width of its box, which reads heavier than an outline or a
+    # glyph of the same extent, so it is matched to its neighbours by weight rather
+    # than by bounding box.)
+    "ic_adac_pannenhilfe": """<g transform="translate(96, 96) scale(0.545) translate(-262.9, -234)">
         <path fill="#D6DDF7" d="M 194 166 L 284 166 Q 291.9 166 294.5 173.6 L 311 221 L 311 288 Q 311 294 305 294 L 293 294 Q 287 294 287 288 L 287 278 L 191 278 L 191 288 Q 191 294 185 294 L 173 294 Q 167 294 167 288 L 167 221 L 183.5 173.6 Q 186.1 166 194 166 Z"/>
         <path fill="#313133" d="M 195 178 L 283 178 L 295 214.5 L 183 214.5 Z"/>
         <circle cx="203" cy="241.5" r="12" fill="#313133"/>
