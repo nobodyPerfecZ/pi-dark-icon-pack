@@ -1705,6 +1705,35 @@ icons = {
     "ic_kicker": """<g transform="translate(96, 96) scale(0.2906) translate(-262.99, -254.01)">
         <path fill="#D6DDF7" d="M 133.48 97.65 L 216.72 97.65 L 216.72 280.27 L 280.46 204.47 L 387.08 204.47 L 292.42 302.25 L 392.50 410.37 L 284.53 410.37 L 216.72 329.50 L 216.72 410.37 L 133.48 410.37 Z"/>
     </g>""",
+    # DAZN (the official mark: a square outline frame with a chevron notch
+    # driven into the middle of the left and right sides, holding the wordmark
+    # set two letters over two -- DA above ZN. Traced from the Play Store icon
+    # on its 512 tile: outer square 95.5..415.5 with a 20-wide stroke, notch
+    # legs at a true 45 degrees (outer apex 18 deep and sharp, inner apex 28
+    # deep and filleted r=8, which is what pulls it back to x=140). The
+    # letterforms are the brand's own grotesque, not a stock face, so each is
+    # measured rather than typeset: 19-20 wide stems, the D bowl a flat top
+    # and bottom joined by generous corners (fitted cubics, k=0.60, to within
+    # 0.11px of the artwork) around a straight right edge, the A a 0.313-slope
+    # triangle with a crossbar at y=206..222.5, and the Z and N plain polygons.
+    # One path, evenodd, so the frame ring and the D/A counters read as holes.
+    # Scale: the square throws all four corners to the half-diagonal r=225.03,
+    # so per the pack's rule for angular marks it sits at the low end of the
+    # 58-66 band rather than the middle: S = 58.5/225.03 = 0.26 puts them at a
+    # geometric r = 58.5, which measured the way the rest of the pack was
+    # (opaque glyph-coloured pixels only, so the antialiased corner is not
+    # counted) reads as 57.3 -- level with ic_kicker's 57.6.
+    "ic_dazn": """<g transform="translate(96, 96) scale(0.26) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 98.5 95.5 H 412.5 A 3 3 0 0 1 415.5 98.5 V 237.5 L 397.5 255.5 L 415.5 273.5 V 412.5 A 3 3 0 0 1 412.5 415.5 H 98.5 A 3 3 0 0 1 95.5 412.5 V 273.5 L 113.5 255.5 L 95.5 237.5 V 98.5 A 3 3 0 0 1 98.5 95.5 Z
+        M 115.5 115.5 V 227.5 L 137.84 249.84 A 8 8 0 0 1 137.84 261.16 L 115.5 283.5 V 395.5 H 395.5 V 283.5 L 373.16 261.16 A 8 8 0 0 1 373.16 249.84 L 395.5 227.5 V 115.5 Z
+        M 175.5 150.5 H 208.45 C 228.95 150.5 242.5 163.98 242.5 184.9 V 207.1 C 242.5 228.02 228.95 241.5 208.45 241.5 H 175.5 Z
+        M 196.6 168.2 H 206.75 C 221.44 168.2 221.35 178.92 221.35 195 V 196.7 C 221.35 212.78 221.44 223.5 206.75 223.5 H 196.6 Z
+        M 291.5 150.5 H 315.5 L 344 241.5 H 263 Z
+        M 303.5 174.77 L 313.28 206 H 293.72 Z
+        M 288.55 222.5 H 318.45 L 324.4 241.5 H 282.6 Z
+        M 175.5 269.2 H 240.7 V 288.4 L 202.7 340.6 H 242.5 V 360.7 H 175.5 V 340.6 L 214.64 288.4 H 175.5 Z
+        M 269.5 269.2 H 289.5 L 316.5 321.76 V 269.2 H 336.5 V 360.7 H 316.5 L 289.5 308.14 V 360.7 H 269.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

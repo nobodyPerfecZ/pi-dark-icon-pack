@@ -631,6 +631,10 @@
     <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity" image="ic_kicker" />
     <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity" image="ic_kicker" />
     <AppIcon name="com.netbiscuits.kicker/de.kicker.news.MainActivity" image="ic_kicker" />
+    <AppIcon name="com.dazn/com.dazn.splash.view.SplashActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
+    <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />

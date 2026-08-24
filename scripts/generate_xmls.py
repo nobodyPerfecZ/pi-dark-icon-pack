@@ -643,6 +643,10 @@ categories = {
         ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity"),
         ("ic_kicker", "com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity"),
         ("ic_kicker", "com.netbiscuits.kicker/de.kicker.news.MainActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.splash.view.SplashActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
+        ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
