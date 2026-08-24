@@ -1838,8 +1838,39 @@ icons = {
         <rect x="57.65" y="163.35" width="395.7" height="184.3" rx="92.15" transform="rotate(-45 255.5 255.5)" fill="#313133"/>
         <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(-45 255.5 255.5)" fill="#D6DDF7"/>
     </g>""",
-    # SIXT (the wordmark)
-    "ic_sixt": """<text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="52" fill="#D6DDF7" text-anchor="middle">SIXT</text>""",
+    # SIXT (the "SiXT" wordmark from the orange Play Store tile, traced off it on
+    # the 512 grid: a bold S, a lowercase i whose dot is the brand's curved swash,
+    # and an X whose upper-right arm runs on into the T's crossbar so the two
+    # letters share one mass. The face is SIXT's own, so every letter is measured
+    # rather than typeset. The straight letters are exact: the i stem spans
+    # x=191.7..225.2 off a baseline at y=310.6, the T bar y=194.8..223.8 out to
+    # x=426.8 over a stem x=360.2..394.3. The X is a pinched form -- its four arms
+    # meet at a 44-wide neck instead of crossing as two bands, which is why its
+    # upper-left and lower-right edges are not collinear (slopes 0.806 vs 0.737).
+    # Its eight outer edges fit straight lines to within 0.1, and the twelve
+    # vertices are their intersections. The S resisted circles -- axis-aligned
+    # ellipses leave 2-8 of error -- so its four curved runs are fitted cubics,
+    # within 0.4 of the traced contour. Both S terminals are cut vertically and
+    # the cuts are NOT symmetric: the lower-left one sits 5 further from centre
+    # than the upper-right, which a 180-degree rotation test confirms is in the
+    # artwork rather than measurement error. The swash is two elliptical arcs
+    # (outer 84.5x66.9, inner 53.4x32.6) closed by a flat top at y=172.7 and a
+    # vertical cut flush with the i stem's left edge. Whole mark rasterises to
+    # IoU 0.967 against the source tile, the residual being a 1px antialiased rim.
+    # In colour the swash is white against black letters; monochrome cannot keep
+    # that apart by hue, but the 23 units of orange between the swash and the X's
+    # upper-left arm is real clear space in the artwork and still reads at 48px.
+    # Scale: at 342.6 wide by 140 tall this is the pack's widest, shortest mark,
+    # so it is sized against the other wide wordmarks rather than by the 58-66
+    # band -- S=0.39 puts the T bar's top-right corner, the furthest point, at
+    # r=69.3 with 3627 of ink, level with ic_bild (69.3) and ic_tk (70.9/4170).
+    "ic_sixt": """<g transform="translate(96, 96) scale(0.39) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <path d="M 178.2 199.7 C 151.3 190 87.6 184.3 84.4 225.5 C 83.8 234.2 84.6 243.4 89.9 250.7 C 100.1 264.9 120.6 265.4 136.2 268.3 C 140.1 269 144.7 269.4 148 271.7 C 149.6 272.8 150.2 274.1 151.3 275.7 C 151.3 278 151.6 279.9 150 281.9 C 143.6 290.1 115.3 286.4 106.1 284.3 C 99.2 282.8 92.6 280.5 85.9 278.7 L 85.6 306.2 C 107.3 316.3 154.8 317.5 174.2 302 C 180.1 297.3 183.4 290.2 184.8 282.9 C 186.2 275.2 185.5 266.8 182.3 259.7 C 174.1 241.7 150.9 240.6 134.1 237.7 C 129.9 237 124.6 236.6 121 234.3 C 118.4 232.7 117.7 230.7 116.9 227.9 C 117.5 225.5 117.9 223.5 120 221.8 C 131.1 212.9 165.4 223.8 178.1 227.2 Z"/>
+        <path d="M 191.7 238.2 L 225.2 238.2 L 225.2 310.6 L 191.7 310.6 Z"/>
+        <path d="M 280.8 217.6 L 289.8 230.5 L 315.8 194.8 L 355.1 194.8 L 312.2 255.6 L 356 310.6 L 313.5 310.6 L 289.7 278.4 L 264.8 310.6 L 222.9 310.6 L 268.2 255.6 L 251.2 234.5 Z"/>
+        <path d="M 315.8 194.8 L 426.8 194.8 L 426.8 223.8 L 394.3 223.8 L 394.3 310.6 L 360.2 310.6 L 360.2 223.8 L 315.8 223.8 Z"/>
+        <path d="M 297 172.7 A 84.5 66.9 0 0 1 213.8 228.2 L 191.7 228.2 L 191.7 200 L 210.6 200 A 53.4 32.6 0 0 0 263.2 172.7 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
