@@ -1484,6 +1484,27 @@ icons = {
         <path fill="#D6DDF7" d="M 307 213.5 L 358.5 302 L 255.5 302 Z"/>
         <path fill="#313133" d="M 303 246 L 311 246 L 311 270 L 303 270 Z M 303 278 L 311 278 L 311 286 L 303 286 Z"/>
     </g>""",
+    # ADAC Fuehrerschein (the official mark: three road signs overlapped -- an
+    # outlined warning triangle carrying an exclamation mark, an outlined circle
+    # behind and to its right, and a filled octagon with "STOP" knocked out of it
+    # laid over both -- traced from the Play Store icon on its 512 tile. There the
+    # octagon is separated from the other two by a 17-wide band of the background;
+    # that band is reproduced by painting an outsized octagon in the background
+    # colour under the real one, invisible everywhere it does not overlap them.
+    # Both outlines are 15-wide strokes; the triangle's centreline corners are
+    # rounded at r=9, which is what gives its apex the blunt tip of the original.
+    # Scale 0.325 puts the mark's widest points -- the triangle's bottom left corner
+    # and the circle's right edge -- at r=65 in the 192 tile, inside the pack's 58-66
+    # band. The "ADAC" wordmark is dropped, as on ic_adac_pannenhilfe.)
+    "ic_adac_fuehrerschein": """<g transform="translate(96, 96) scale(0.325) translate(-256, -207.5)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="15" d="M 157.6 93 L 234.2 229.1 Q 241.7 242.5 226.3 242.5 L 73.2 242.5 Q 57.8 242.5 65.4 229.1 L 141.9 93 Q 149.75 79.1 157.6 93 Z"/>
+        <path fill="#D6DDF7" d="M 143.7 141 L 155.3 141 L 152.5 192 L 146.5 192 Z"/>
+        <circle cx="149.5" cy="207.5" r="7" fill="#D6DDF7"/>
+        <circle cx="364.5" cy="171.5" r="83" fill="none" stroke="#D6DDF7" stroke-width="15"/>
+        <path fill="#313133" d="M 214.7 157 L 296.3 157 L 354 214.7 L 354 296.3 L 296.3 354 L 214.7 354 L 157 296.3 L 157 214.7 Z"/>
+        <path fill="#D6DDF7" d="M 214.75 174 L 296.25 174 L 337 214.75 L 337 296.25 L 296.25 337 L 214.75 337 L 174 296.25 L 174 214.75 Z"/>
+        <path fill="#313133" fill-rule="evenodd" d="M 193 219 L 204 220 L 210 225 L 212 229 L 212 238 L 203 238 L 203 232 L 199 228 L 194 228 L 191 231 L 192 248 L 205 251 L 211 257 L 212 260 L 212 279 L 207 286 L 200 289 L 193 289 L 188 287 L 183 282 L 181 277 L 181 270 L 191 270 L 191 277 L 195 280 L 201 279 L 203 275 L 202 261 L 200 259 L 191 258 L 188 255 L 186 255 L 181 246 L 182 228 L 188 221 Z M 219 219 L 250 219 L 250 228 L 239 228 L 239 289 L 230 289 L 230 228 L 219 228 Z M 268 219 L 277 219 L 281 221 L 282 223 L 284 223 L 288 230 L 288 278 L 281 287 L 276 289 L 269 289 L 264 287 L 257 278 L 257 230 L 259 226 Z M 271 228 L 267 231 L 267 277 L 270 280 L 275 280 L 278 277 L 278 230 L 275 228 Z M 299 219 L 323 219 L 329 224 L 330 227 L 330 251 L 328 255 L 320 259 L 308 259 L 308 289 L 299 289 Z M 309 228 L 308 249 L 319 249 L 320 230 L 318 228 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

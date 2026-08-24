@@ -1199,6 +1199,10 @@
     <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity" image="ic_adac_pannenhilfe" />
     <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity" image="ic_adac_pannenhilfe" />
     <AppIcon name="de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity" image="ic_adac_pannenhilfe" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity" image="ic_adac_fuehrerschein" />
+    <AppIcon name="de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity" image="ic_adac_fuehrerschein" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

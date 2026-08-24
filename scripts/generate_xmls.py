@@ -1211,6 +1211,10 @@ categories = {
         ("ic_adac_pannenhilfe", "de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.ui.MainActivity"),
         ("ic_adac_pannenhilfe", "de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity"),
         ("ic_adac_pannenhilfe", "de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity"),
+        ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.MainActivity"),
+        ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.ui.MainActivity"),
+        ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.splash.SplashActivity"),
+        ("ic_adac_fuehrerschein", "de.adac.Fuehrerschein/de.adac.Fuehrerschein.presentation.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
