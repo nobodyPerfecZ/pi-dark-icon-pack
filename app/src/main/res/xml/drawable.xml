@@ -37,6 +37,9 @@
     <item drawable="ic_aok" />
     <item drawable="ic_lieferando" />
     <item drawable="ic_samsung_health" />
+    <item drawable="ic_lufthansa" />
+    <item drawable="ic_tk" />
+    <item drawable="ic_hellofresh" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />
@@ -64,6 +67,7 @@
     <item drawable="ic_linkedin" />
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
+    <item drawable="ic_threads" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
@@ -94,6 +98,9 @@
     <item drawable="ic_zattoo" />
     <item drawable="ic_sportschau" />
     <item drawable="ic_waipu_tv" />
+    <item drawable="ic_kindle" />
+    <item drawable="ic_kicker" />
+    <item drawable="ic_dazn" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -107,12 +114,14 @@
     <item drawable="ic_bild" />
     <item drawable="ic_tagesschau" />
     <item drawable="ic_ntv" />
+    <item drawable="ic_stiftung_warentest" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
     <item drawable="ic_brave" />
     <item drawable="ic_samsung_internet" />
     <item drawable="ic_opera" />
+    <item drawable="ic_duckduckgo" />
 
     <category title="System" />
     <item drawable="ic_settings" />
@@ -149,9 +158,19 @@
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
     <item drawable="ic_indeed" />
+    <item drawable="ic_proton_mail" />
+    <item drawable="ic_xing" />
+    <item drawable="ic_web_de_mail" />
+    <item drawable="ic_gmx_mail" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
+    <item drawable="ic_deutsche_bank" />
+    <item drawable="ic_commerzbank" />
+    <item drawable="ic_ing" />
+    <item drawable="ic_dkb" />
+    <item drawable="ic_n26" />
+    <item drawable="ic_vr_banking" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
@@ -193,6 +212,9 @@
     <item drawable="ic_hornbach" />
     <item drawable="ic_toom" />
     <item drawable="ic_about_you" />
+    <item drawable="ic_payback" />
+    <item drawable="ic_mobile_de" />
+    <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />
 
     <category title="Tools" />
@@ -222,6 +244,10 @@
     <item drawable="ic_mein_vodafone" />
     <item drawable="ic_proton_vpn" />
     <item drawable="ic_nordvpn" />
+    <item drawable="ic_adac_pannenhilfe" />
+    <item drawable="ic_adac_fuehrerschein" />
+    <item drawable="ic_adac_drive" />
+    <item drawable="ic_adac_medical" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
