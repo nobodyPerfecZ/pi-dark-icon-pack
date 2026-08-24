@@ -1125,6 +1125,10 @@
     <item component="ComponentInfo{de.toom.app/de.toom.app.features.main.MainActivity}" drawable="ic_toom" />
     <item component="ComponentInfo{de.toom.app/de.toom.app.MainActivity}" drawable="ic_toom" />
     <item component="ComponentInfo{de.aboutyou.mobile.app/de.aboutyou.mobile.app.MainActivity}" drawable="ic_about_you" />
+    <item component="ComponentInfo{de.payback.client.android/de.payback.client.android.activity.SplashActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{de.payback.client.android/de.payback.client.android.MainActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{de.payback.client.android/payback.client.android.MainActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{de.payback.client.android/de.payback.core.ui.MainActivity}" drawable="ic_payback" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

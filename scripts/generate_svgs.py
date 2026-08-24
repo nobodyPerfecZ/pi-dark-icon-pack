@@ -1431,6 +1431,24 @@ icons = {
     "ic_gmx_mail": """<g transform="translate(96, 96) scale(0.37) translate(-254, -253)">
         <path fill-rule="evenodd" fill="#D6DDF7" d="M 128 195 L 118 196 L 105 201.5 L 95 208.5 L 86.5 218 L 81 227 L 77 240 L 76 259 L 77.5 267 L 80.5 277 L 86.5 288 L 94 296.5 L 102 303 L 112 307.5 L 124 311 L 146 310.5 L 157 307.5 L 165 304 L 172 298.5 L 180.5 289 L 188.5 272 L 190.5 261 L 191 246.5 L 134.5 246.5 L 134.5 268.5 L 157 268.5 L 156 275 L 150 283 L 140 287 L 130 287 L 119 282 L 114 277 L 109 268 L 107 260 L 107 247 L 113 231 L 120 224 L 129 220 L 143 221 L 153 228 L 158 237 L 185 225 L 179.5 215 L 169 204 L 163 200.5 L 148 195 Z M 205.5 197.5 L 187 307.5 L 216 307.5 L 225 246 L 250 307.5 L 262 307.5 L 287 246 L 295.5 307.5 L 324 307.5 L 308 197.5 L 280 197.5 L 256 255.5 L 234 197.5 Z M 325 197.5 L 360 249 L 325.5 307.5 L 359 307.5 L 379 275.5 L 402 307.5 L 432.5 307.5 L 394.5 249 L 425 197.5 L 393 197.5 L 377 223 L 359 197.5 Z"/>
     </g>""",
+    # PAYBACK (the current app mark is not the wordmark but the four-dot square:
+    # a 2x2 grid of circles, three drawn as rings and the top-right one filled.
+    # Measured off the 512 tile, where the geometry is exact and symmetric about
+    # the tile centre: every circle is 107 across (r=53.5), the ring stroke is 11
+    # wide (counter 85 across, so the stroke centreline sits at r=48), and the
+    # centres form a square of side 121 at (195|316, 195|316). The rings are
+    # stroked rather than cut out because the gaps already hold the four lobes
+    # apart, so no background-coloured cutout is needed. Scale 0.4315 puts the
+    # cluster's furthest point -- the outer corner of a diagonal circle -- at
+    # r = 60 in the 192 tile: the mark reaches on its diagonal like a square
+    # does, so it is held below a disc-shaped glyph's radius to match the pack's
+    # 58-66 band by weight rather than by bounding box.)
+    "ic_payback": """<g transform="translate(96, 96) scale(0.4315) translate(-255.5, -255.5)">
+        <circle cx="195" cy="195" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+        <circle cx="316" cy="195" r="53.5" fill="#D6DDF7"/>
+        <circle cx="195" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+        <circle cx="316" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
