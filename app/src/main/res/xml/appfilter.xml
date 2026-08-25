@@ -1052,6 +1052,26 @@
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.app.ui.MainActivity}" drawable="ic_comdirect" />
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.app.SplashActivity}" drawable="ic_comdirect" />
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.mobile.MainActivity}" drawable="ic_comdirect" />
+    <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.MainActivity}" drawable="ic_wiso_steuer" />
+    <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity}" drawable="ic_wiso_steuer" />
+    <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.SplashActivity}" drawable="ic_wiso_steuer" />
+    <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity}" drawable="ic_wiso_steuer" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.MainActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.ui.MainActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.SplashActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wiso.gehalt.MainActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.MainActivity}" drawable="ic_wiso_meinbuero_dokumente" />
+    <item component="ComponentInfo{com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.ui.MainActivity}" drawable="ic_wiso_meinbuero_dokumente" />
+    <item component="ComponentInfo{com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.SplashActivity}" drawable="ic_wiso_meinbuero_dokumente" />
+    <item component="ComponentInfo{com.BuhlData.MeinBueroScan/com.buhldata.meinbueroscan.MainActivity}" drawable="ic_wiso_meinbuero_dokumente" />
+    <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.MainActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity}" drawable="ic_wiso_meinbuero" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

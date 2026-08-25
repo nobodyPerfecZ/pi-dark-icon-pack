@@ -1891,6 +1891,102 @@ icons = {
         <path d="M67.2753 72.1572C67.6461 66.6821 69.1967 60.9782 70.2475 55.2624C72.3839 43.6233 74.6691 32.0083 77.3394 20.484C77.7861 18.5598 78.1294 16.6025 78.9072 14.7786C79.8101 12.6612 81.2736 11.7973 83.3937 12.3447C86.5321 13.1624 89.7929 13.0839 92.9272 13.8704C94.4247 14.2492 95.5367 15.7532 95.5088 17.3531C95.485 18.5219 95.3174 19.6618 94.9865 20.7878C91.3409 33.3365 88.5203 46.1048 85.7351 58.879C84.5069 64.5135 83.3427 70.1595 82.1441 75.7997C81.4953 78.8632 80.0306 79.7791 77.0897 79.0221C75.4489 78.5991 73.8023 78.2118 72.1396 77.8865C70.8827 77.6426 69.8331 76.9764 68.7836 76.3053C67.3464 75.3874 67.3107 73.8464 67.2758 72.1568L67.2753 72.1572Z"/>
         <path d="M185.39 23.7253C184.054 15.1884 189.252 8.56522 189.998 7.64396C193.084 3.83531 197.457 1.2095 201.333 0.325375C204.527 -0.403013 207.606 0.060716 210.274 2.02652C212.787 3.87708 215.321 5.7023 217.304 8.09245C218.856 9.96121 219.698 12.0761 219.974 14.7991L219.979 14.799C220.089 17.5043 219.763 20.5511 218.808 23.5025C217.845 26.4777 215.706 27.5312 212.444 26.7873C211.489 26.5692 210.561 26.2698 209.605 26.0515C207.257 25.5067 206.15 24.0048 205.856 21.8721C205.659 20.4488 205.908 19.0496 206.226 17.658C206.451 16.6733 206.609 15.6951 206.098 14.736C205.493 13.5912 204.597 13.4047 203.535 14.225C200.442 16.6032 199.507 20.3361 201.199 23.8976C202.726 27.1221 205.4 29.5278 208.021 31.9475L208.919 32.73C211.842 35.5029 213.119 39.3554 213.682 43.4361C214.511 49.4403 213.022 54.7852 209.117 59.528C206.202 63.07 202.534 65.7835 197.801 66.8723C194.609 67.6079 191.529 67.1512 188.856 65.1913C186.339 63.3464 183.8 61.5274 181.81 59.1412C180.254 57.2761 179.405 55.163 179.122 52.4409H179.117C179 49.736 179.318 46.6885 180.266 43.7347C181.221 40.7575 183.357 39.6991 186.621 40.4355C187.576 40.652 188.506 40.9485 189.461 41.1649C191.811 41.7046 192.922 43.2037 193.222 45.3357C193.422 46.7588 193.178 48.1584 192.864 49.5503C192.64 50.5356 192.486 51.5143 192.999 52.4721C193.606 53.6151 194.504 53.7999 195.563 52.9773C196.9 51.9439 197.831 50.658 198.32 49.2431C198.66 48.257 199.022 46.2199 197.874 43.2994C196.345 39.4092 193.797 38.3175 191.031 35.2651C190.5 34.6795 186.377 30.0237 185.39 23.7242V23.7253Z"/>
     </g>""",
+    # WISO Steuer (the official mark: three stacked rounded bars reading as the
+    # lines of a tax form -- a full-width bar, a short one, and a bottom row
+    # split into a long bar and a detached stub. Traced from the Play Store
+    # icon on its 512 tile, whose artwork is a seasonal "Abgabefrist" promo;
+    # only the bar glyph at the top is the persistent brand mark, so the
+    # campaign lettering below it is dropped. Bars at x=156.5..354.5, rows on a
+    # pitch of 66 starting at y=57.5, each 39.5 tall with r=8 ends. The colour
+    # artwork makes the bottom row orange against the blue of the upper two,
+    # which monochrome cannot hold apart -- but unlike the Proton marks these
+    # bars never overlap, so the silhouette still reads and all four are drawn
+    # filled rather than splitting them into outline and fill.)
+    "ic_wiso_steuer": """<g transform="translate(96, 96) scale(0.5) translate(-255.5, -143.5)">
+        <rect fill="#D6DDF7" x="156.5" y="57.5" width="198" height="39.5" rx="8"/>
+        <rect fill="#D6DDF7" x="156.5" y="123.5" width="118" height="39.5" rx="8"/>
+        <rect fill="#D6DDF7" x="156.5" y="189.5" width="119" height="40" rx="8"/>
+        <rect fill="#D6DDF7" x="301.5" y="189.5" width="53" height="40" rx="8"/>
+    </g>""",
+    # WISO Steuer-Scan (the official mark: the same three-bar form glyph as
+    # ic_wiso_steuer, framed by four scanner corner brackets. Traced from the
+    # Play Store 512 tile, which -- unlike its sibling's -- carries the
+    # permanent artwork rather than a seasonal promo. Brackets sit on a frame
+    # of x=103.5..402.5 by y=103.5..407.5 (the artwork is genuinely 5px taller
+    # than wide), each an L of 86 arm length and 26 thickness, with r=6 on the
+    # outer corner and both arm caps and a sharp inner corner. Bars are 34.2
+    # tall on a pitch of 57.25 from y=180, left edge x=169.9, ends r=6.6.
+    # The bottom-right bracket is orange against the blue of the other three;
+    # as in ic_wiso_steuer nothing overlaps, so all of it is drawn filled
+    # rather than split into outline and fill.)
+    "ic_wiso_steuer_scan": """<g transform="translate(96, 96) scale(0.298) translate(-253, -255.5)">
+        <path fill="#D6DDF7" d="M 103.5 109.5 A 6 6 0 0 1 109.5 103.5 L 183.5 103.5 A 6 6 0 0 1 189.5 109.5 L 189.5 123.5 A 6 6 0 0 1 183.5 129.5 L 129.5 129.5 L 129.5 183.5 A 6 6 0 0 1 123.5 189.5 L 109.5 189.5 A 6 6 0 0 1 103.5 183.5 Z"/>
+        <path fill="#D6DDF7" d="M 402.5 183.5 A 6 6 0 0 1 396.5 189.5 L 382.5 189.5 A 6 6 0 0 1 376.5 183.5 L 376.5 129.5 L 322.5 129.5 A 6 6 0 0 1 316.5 123.5 L 316.5 109.5 A 6 6 0 0 1 322.5 103.5 L 396.5 103.5 A 6 6 0 0 1 402.5 109.5 Z"/>
+        <path fill="#D6DDF7" d="M 103.5 327.5 A 6 6 0 0 1 109.5 321.5 L 123.5 321.5 A 6 6 0 0 1 129.5 327.5 L 129.5 381.5 L 183.5 381.5 A 6 6 0 0 1 189.5 387.5 L 189.5 401.5 A 6 6 0 0 1 183.5 407.5 L 109.5 407.5 A 6 6 0 0 1 103.5 401.5 Z"/>
+        <path fill="#D6DDF7" d="M 402.5 401.5 A 6 6 0 0 1 396.5 407.5 L 322.5 407.5 A 6 6 0 0 1 316.5 401.5 L 316.5 387.5 A 6 6 0 0 1 322.5 381.5 L 376.5 381.5 L 376.5 327.5 A 6 6 0 0 1 382.5 321.5 L 396.5 321.5 A 6 6 0 0 1 402.5 327.5 Z"/>
+        <rect fill="#D6DDF7" x="169.9" y="180" width="171.7" height="34.5" rx="6.6"/>
+        <rect fill="#D6DDF7" x="169.9" y="237.5" width="103.2" height="34.2" rx="6.6"/>
+        <rect fill="#D6DDF7" x="169.9" y="294.5" width="103.2" height="34.2" rx="6.6"/>
+        <rect fill="#D6DDF7" x="295.9" y="294.5" width="45.9" height="34.2" rx="6.6"/>
+    </g>""",
+    # WISO Gehalt - Brutto Netto (the official mark: a wallet seen face on,
+    # with two banknotes fanning out behind its top edge. Traced from the Play
+    # Store 512 tile. Body is a rounded rect x=136..373.8 by y=184..360.1 with
+    # r=11.7; the card slot on the right is a second rounded rect of the same
+    # radius that bulges past the body edge to x=386.3, held off the body by a
+    # uniform 11.1 gap. In the colour artwork that gap and the stud inside the
+    # slot are the yellow background showing through, so both are knocked back
+    # out in #313133 -- fill, knockout, fill, knockout. The notes are plain
+    # triangles (tip, top-right, bottom-right) whose long edges fit to within
+    # 0.1px; note 1's lower edge is parallel to note 2's upper edge, so the
+    # two read as a fan of identical cards. They are orange against the blue
+    # of the wallet, but a 10px band of background separates them from it, so
+    # as with the other WISO marks everything is drawn filled.)
+    "ic_wiso_gehalt": """<g transform="translate(96, 96) scale(0.363) translate(-260.5, -234.5)">
+        <path fill="#D6DDF7" d="M 136.01 195.65 A 11.7 11.7 0 0 1 147.71 183.95 L 362.12 183.95 A 11.7 11.7 0 0 1 373.82 195.65 L 373.82 348.37 A 11.7 11.7 0 0 1 362.12 360.07 L 147.71 360.07 A 11.7 11.7 0 0 1 136.01 348.37 Z"/>
+        <path fill="#313133" d="M 292.3 257.45 A 22.85 22.85 0 0 1 315.15 234.6 L 374.6 234.6 A 22.85 22.85 0 0 1 397.45 257.45 L 397.45 286.9 A 22.85 22.85 0 0 1 374.6 309.75 L 315.15 309.75 A 22.85 22.85 0 0 1 292.3 286.9 Z"/>
+        <path fill="#D6DDF7" d="M 303.4 257.2 A 11.7 11.7 0 0 1 315.1 245.5 L 374.6 245.5 A 11.7 11.7 0 0 1 386.3 257.2 L 386.3 287 A 11.7 11.7 0 0 1 374.6 298.7 L 315.1 298.7 A 11.7 11.7 0 0 1 303.4 287 Z"/>
+        <circle fill="#313133" cx="328.65" cy="272.1" r="12.47"/>
+        <path fill="#D6DDF7" d="M 164.03 166.51 L 262.78 111.61 A 11 11 0 0 1 277.56 115.57 L 290.97 137.95 A 2 2 0 0 1 289.65 140.93 Z"/>
+        <path fill="#D6DDF7" d="M 184.05 173.36 L 312.43 147.28 A 11 11 0 0 1 325.28 155.34 L 329.55 172.13 A 1 1 0 0 1 328.58 173.38 Z"/>
+    </g>""",
+    # WISO MeinBuero Dokumente (the official mark: a document with its top
+    # right corner turned down, drawn as a thick outline rather than a filled
+    # sheet. Traced from the Play Store 512 tile; every edge is axis aligned
+    # or an exact 45 degree diagonal, so the whole mark is two straight-sided
+    # polygons and nothing needed fitting. The body is a ten-vertex ring --
+    # outer bounds x=125.25..385.75 by y=88.75..422.25, with the stroke
+    # running 67.75 wide -- whose upper right is left open for the fold. The
+    # fold is a five-vertex wedge on the diagonal x=y+215.13. It is orange
+    # against the blue of the body, and as with the other WISO marks the two
+    # never touch (19 clear either side of the body's top arm, 18 above the
+    # right arm), so both are drawn filled.)
+    "ic_wiso_meinbuero_dokumente": """<g transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 125.25 88.75 L 237 88.75 L 237 156.5 L 193 156.5 L 193 354.5 L 318 354.5 L 318 235.75 L 385.75 235.75 L 385.75 422.25 L 125.25 422.25 Z"/>
+        <path fill="#D6DDF7" d="M 255.75 88.75 L 303.88 88.75 L 385.75 170.62 L 385.75 217.25 L 255.75 217.25 Z"/>
+    </g>""",
+    # WISO MeinBuero (the official mark: four blocks in a 2x2 grid, each a
+    # square with one corner scooped out by a concave arc. Traced from the
+    # Play Store 512 tile. Squares are 140.2 on a side at x/y 91.9..232.1 and
+    # 278.8..419.1, so the gap between them is 46.7. The notches do NOT run as
+    # a 90 degree pinwheel: they sit at the top left block's outer corner, the
+    # top right and bottom left blocks' inner corners, and the bottom right
+    # block's outer corner -- 180 degree symmetry, two shape types twice over.
+    # Both inner arcs are struck from the tile centre itself (fitted R=128.95
+    # and 128.55 with 0.08 spread, so they are two arcs of one circle). The
+    # two outer arcs are not quite each other's mirror: the bottom right fits
+    # cleanly at R=126.9 about (441.25,441.25) and holds that across a wide
+    # range of colour thresholds, while the top left is shallower at R=129.
+    # Forcing them symmetric costs 0.4 points of IoU, so the asymmetry is in
+    # the artwork and is traced as measured. The bottom right block is orange
+    # against the blue of the other three; nothing touches across the 46.7
+    # gaps, so as with the other WISO marks everything is drawn filled.)
+    "ic_wiso_meinbuero": """<g transform="translate(96, 96) scale(0.267) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 195.95 91.9 L 232.1 91.9 L 232.1 232.1 L 91.9 232.1 L 91.9 195.95 A 129 129 0 0 0 195.95 91.9 Z"/>
+        <path fill="#D6DDF7" d="M 278.8 91.9 L 419.1 91.9 L 419.1 232.1 L 382.11 232.1 A 128.75 128.75 0 0 0 278.8 128.88 Z"/>
+        <path fill="#D6DDF7" d="M 91.9 278.8 L 128.89 278.8 A 128.75 128.75 0 0 0 232.1 382.12 L 232.1 419.1 L 91.9 419.1 Z"/>
+        <path fill="#D6DDF7" d="M 278.8 278.8 L 419.1 278.8 L 419.1 316.92 A 126 126 0 0 0 316.92 419.1 L 278.8 419.1 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

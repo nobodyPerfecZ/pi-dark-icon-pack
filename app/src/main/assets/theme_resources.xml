@@ -1049,6 +1049,26 @@
     <AppIcon name="de.comdirect.app/de.comdirect.app.ui.MainActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.app.SplashActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.mobile.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.SplashActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerscan/de.buhl.steuerscan.MainActivity" image="ic_wiso_steuer_scan" />
+    <AppIcon name="de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity" image="ic_wiso_steuer_scan" />
+    <AppIcon name="de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity" image="ic_wiso_steuer_scan" />
+    <AppIcon name="de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity" image="ic_wiso_steuer_scan" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.MainActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.ui.MainActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.SplashActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wiso.gehalt.MainActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.MainActivity" image="ic_wiso_meinbuero_dokumente" />
+    <AppIcon name="com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.ui.MainActivity" image="ic_wiso_meinbuero_dokumente" />
+    <AppIcon name="com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.SplashActivity" image="ic_wiso_meinbuero_dokumente" />
+    <AppIcon name="com.BuhlData.MeinBueroScan/com.buhldata.meinbueroscan.MainActivity" image="ic_wiso_meinbuero_dokumente" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity" image="ic_wiso_meinbuero" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
