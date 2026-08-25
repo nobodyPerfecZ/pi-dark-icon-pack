@@ -5,12 +5,13 @@ This file provides guidance to AI systems when working on the code in this repos
 ## Project Overview
 
 **nobodyPerfecZ Dark Icon Pack** — an Android icon pack: flat charcoal circles with soft periwinkle
-glyphs, Android 5.0+ (API 21), targeting SDK 36.
+glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
-The app itself is a thin reskin of the [CandyBar](https://github.com/zixpo/candybar) dashboard
-library. Only ~600 lines of Java exist; the library supplies every screen. Customisation happens by
-**overriding library resources** (a local `res/` file with the same name wins) and by subclassing
-four CandyBar entry points.
+The app is a self-contained **Kotlin + Jetpack Compose (Material 3)** dashboard, ~2000 lines, with no
+dashboard library behind it. It has one activity, one Compose `NavHost`, and three repositories held
+by a hand-rolled `AppContainer` — no DI framework, no tests. It previously reskinned the
+[CandyBar](https://github.com/zixpo/candybar) library; that dependency is gone, and with it the ~25
+transitive libraries it pulled in for features this pack never used.
 
 The icons are the actual product. They are **not drawn in a vector editor** — every glyph is a path
 literal inside `scripts/generate_svgs.py`, and the launcher mapping files are emitted from a table in
@@ -22,48 +23,45 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 ```text
 .
 ├── app/
-│   ├── build.gradle            # SDK levels, CandyBar dep, and the `copyXMLs` task —
-│   │                           #   copies appfilter/drawable into assets/ on assemble.
-│   │                           #   NOT theme_resources.xml; the generator does that one.
+│   ├── build.gradle            # SDK levels, Compose deps. AGP 9 supplies Kotlin support
+│   │                           #   itself — do NOT add the kotlin-android plugin.
 │   └── src/main/
-│       ├── AndroidManifest.xml # One activity + ~40 launcher intent filters (Nova, ADW,
-│       │                       #   Lawnchair, Solo, Sony …). Widget + Muzei services.
+│       ├── AndroidManifest.xml # One activity + ~24 launcher intent filters (Nova, ADW,
+│       │                       #   Lawnchair, Solo, Sony …), plus the load-bearing
+│       │                       #   <queries> block. No permissions at all.
 │       ├── assets/             # Launcher-readable copies. See READ_ME_IMPORTANT.txt.
 │       │   ├── appfilter.xml, drawable.xml, theme_resources.xml  # GENERATED — see scripts/
-│       │   ├── themecfg.xml, desk.xml, app_func_theme.xml    # CandyBar stock, still
+│       │   ├── themecfg.xml, desk.xml, app_func_theme.xml    # GO Launcher stock, still
 │       │   └── READ_ME_IMPORTANT.txt                         #   placeholder values
 │       ├── java/com/nobodyperfecz/nobodydark/
-│       │   ├── applications/CandyBar.java      # onInit() config; getDrawableClass() points
-│       │   │                                   #   the library at R.drawable
-│       │   ├── activities/MainActivity.java    # Swaps the drawer for a BottomNavigationView
-│       │   │                                   #   and adds the custom Start tab
-│       │   ├── fragments/StartFragment.java    # The Start page: parses appfilter.xml against
-│       │   │                                   #   installed launcher activities for coverage %
-│       │   ├── licenses/License.java           # Licence/donation config — ALL PLACEHOLDERS,
-│       │   │                                   #   checker disabled
-│       │   ├── services/                       # Empty subclasses the manifest requires
-│       │   │   └── ClockWidget.java, MuzeiService.java
-│       │   └── utils/SystemLanguage.java       # Resolves the zz_SYS "System" language sentinel
+│       │   ├── IconPackApplication.kt / AppContainer.kt  # Application + the repository holder
+│       │   ├── activities/MainActivity.kt  # The ONLY activity. Its FQCN is part of the
+│       │   │                               #   launcher contract — never rename it.
+│       │   ├── ui/                # AppRoot (Scaffold + NavHost), Destinations, theme/,
+│       │   │                      #   components/, and one package per screen:
+│       │   │                      #   home, icons, apply, request, settings, about, faqs
+│       │   ├── data/              # IconPackRepository (parses the generated XMLs),
+│       │   │                      #   InstalledAppsRepository (coverage + missing apps),
+│       │   │                      #   SettingsRepository, LauncherCatalog
+│       │   ├── domain/            # IconRequestBuilder (the request zip), LauncherApplier
+│       │   └── util/              # drawable-by-name lookup, HTML text, icon mask shapes
 │       └── res/
-│           ├── xml/            # appfilter/drawable/theme_resources GENERATED; themecfg,
-│           │                   #   themeinfo, shortcuts, contributors hand-kept
+│           ├── xml/            # appfilter/drawable/theme_resources GENERATED; shortcuts,
+│           │                   #   file_provider_paths, themecfg, themeinfo hand-kept
 │           ├── drawable-nodpi/ # ic_*.png — GENERATED from icons/svg/ (192×192)
-│           │                   #   plus dashboard art (home_image, nav_head, about_image,
-│           │                   #   profile_picture) and CandyBar's clock_*/icon_1..10
-│           ├── drawable/       # The few real vector drawables (ripples, tiles, shadow)
-│           ├── layout/         # OVERRIDES of CandyBar layouts — view IDs are load-bearing
+│           │                   #   plus dashboard art (home_image, about_image,
+│           │                   #   profile_picture)
+│           ├── drawable/       # The app's own nav/shortcut/donate vectors
 │           ├── values/
-│           │   ├── dashboard_configurations.xml    # CandyBar's config file, copied and edited
-│           │   ├── strings_overrides.xml           # Library string overrides + Start page copy
-│           │   ├── arrays_language.xml             # Adds the "System" entry (zz_SYS sentinel);
-│           │   │                                   #   both arrays MUST stay index-aligned
-│           │   ├── themes.xml, colors.xml, dimens.xml
-│           │   └── launchers.xml, apex_settings.xml, changelog.xml,
-│           │       dashboard_icon_pack.xml, dashboard_icon_name_replacer.xml
-│           ├── values-de-rDE/  # German — THE one that ships (language code is de_DE)
-│           ├── values-de/      # Fallback for other German regions; currently lags
-│           ├── values-night/, values-v31/, values-night-v31/   # Dark + Material You
-│           └── color/, font/, menu/, mipmap-*/
+│           │   ├── strings.xml   # ALL user-facing copy
+│           │   ├── arrays_faq.xml # FAQ Q/A + changelog; the two FAQ arrays MUST stay
+│           │   │                  #   index-aligned, in every locale
+│           │   ├── themes.xml    # ONLY the splash/window themes — the app is themed in Compose
+│           │   ├── colors.xml    # Only what XML needs (splash, shortcut icons, glyph)
+│           │   └── apex_settings.xml, dashboard_icon_pack.xml   # launcher protocol, keep
+│           ├── values-de/      # German — covers de, de-AT, de-CH …
+│           ├── values-night/   # Dark splash + glyph colour
+│           └── font/, mipmap-*/
 ├── scripts/                    # THE SOURCE OF TRUTH for every icon and mapping
 │   ├── generate_svgs.py        # `icons` dict: drawable name → glyph markup. Emits icons/svg/.
 │   │                           #   ⚠️ No args = full regeneration = clobbers hand-edited SVGs
@@ -97,7 +95,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 ## Commands
 
 - **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease` (what CI builds)
-- **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Java = google-java-format AOSP, plus `*.gradle` whitespace)
+- **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
 - **Python lint:** `ruff check scripts` · **Format:** `ruff format scripts`
 - **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
 - **Regenerate mappings:** `python3 scripts/generate_xmls.py`
@@ -105,8 +103,9 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 - **Render one PNG:** `inkscape -w 192 -h 192 icons/svg/ic_foo.svg -o app/src/main/res/drawable-nodpi/ic_foo.png`
 - **Verify components on a device:** `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`
 
-Requires **JDK 17** and the Android SDK. There are no tests — `app/src/test` and `app/src/androidTest`
-do not exist, so there is no test command; changes are verified by building and installing.
+Requires **JDK 17** (JDK 21 also works locally) and the Android SDK. There are no tests —
+`app/src/test` and `app/src/androidTest` do not exist, so there is no test command; changes are
+verified by building and installing.
 
 ## CI/CD Pipelines
 
@@ -130,27 +129,40 @@ No issue or pull request templates exist yet. Add them under `.github/ISSUE_TEMP
   hand-edited away from the generator.
 - **PNG regeneration:** For a one-icon change, run Inkscape on that single file. NEVER run the bulk
   converters for one icon — they rewrite 200+ PNGs and bury the change.
-- **Both directories:** `appfilter.xml` and `drawable.xml` live in BOTH `res/xml/` and `assets/`, and
-  `theme_resources.xml` too. `generate_xmls.py` writes all of them; the Gradle `copyXMLs` task only
-  covers the first two. NEVER sync them by hand.
+- **Both directories:** `appfilter.xml`, `drawable.xml` and `theme_resources.xml` live in BOTH
+  `res/xml/` and `assets/`. `generate_xmls.py` writes all six; launchers read the `assets/` copies and
+  the app reads the `res/xml/` ones. NEVER sync them by hand and NEVER add a Gradle task to copy them
+  — the generator already does it, and a build-time copy into a source directory breaks Gradle's
+  up-to-date checking.
 - **Components:** Component names MUST be read off a real device with `adb ... query-activities`,
   never guessed or inferred from a package name. One app usually needs SEVERAL launcher activities —
   missing one means the icon silently does not apply.
-- **Resource overrides:** When overriding a CandyBar layout, KEEP every view ID and widget type — the
-  library's adapters look them up by ID and cast them. ALWAYS leave a header comment saying what the
-  file overrides and why, as the existing ones do.
-- **Localization:** German strings go in `values-de-rDE/`. NEVER add a user-facing string without its
-  German counterpart. `languages_name` and `languages_code` in `arrays_language.xml` MUST stay
-  index-aligned.
-- **Java:** Formatted by Spotless (google-java-format, AOSP style). ALWAYS run `./gradlew
-  spotlessApply` before committing — `spotlessCheck` gates CI.
+- **The launcher contract:** `applicationId`, `@string/iconpack`, the ~24 launcher `<intent-filter>`
+  blocks, and the activity's fully-qualified name
+  `com.nobodyperfecz.nobodydark.activities.MainActivity` are all baked into launchers that have
+  applied the pack. NEVER rename or move any of them.
+- **`<queries>`:** the MAIN/LAUNCHER entry in `AndroidManifest.xml` is load-bearing. Without it
+  `queryIntentActivities` returns a filtered subset on API 30+, and the coverage percentage and the
+  icon-request list both go silently wrong — no crash, just wrong numbers.
+- **Apply screen:** `data/LauncherCatalog.kt` holds one entry per launcher. Only add a
+  `DIRECT_INTENT` entry whose apply intent you have verified on a device — a wrong action string
+  fails silently and reads as a broken pack. Unverified launchers belong in `MANUAL`.
+- **Compose, not XML:** the app is themed and laid out entirely in `ui/theme/` and the screen
+  packages. `res/layout/` and `res/menu/` do not exist. `values/themes.xml` holds ONLY the splash and
+  window themes; add colours to `ui/theme/Color.kt`, not to `colors.xml`.
+- **Localization:** German strings go in `values-de/` (no region qualifier, so it covers de-AT and
+  de-CH too). NEVER add a user-facing string without its German counterpart. The two arrays in
+  `arrays_faq.xml` MUST stay index-aligned, in every locale.
+- **Kotlin:** formatted by Spotless (ktfmt, kotlinlang style). ALWAYS run `./gradlew spotlessApply`
+  before committing — `spotlessCheck` gates CI. AGP 9 provides Kotlin support itself; do NOT add the
+  `org.jetbrains.kotlin.android` plugin, it is rejected.
 - **Python:** Linted and formatted by ruff. The big data tables in `scripts/` are wrapped in
   `# fmt: off` — KEEP one `(icon, component)` entry per line and leave that guard in place.
 - **Comments:** An icon entry MUST carry a comment recording what was measured off the source artwork
   and why its scale was chosen. This is the only record of the trace; it is what makes a later
   retrace possible.
-- **Secrets:** `License.java` holds placeholders and the licence checker is off. NEVER commit a real
-  licence key or product ID here; `local.properties` is untracked and stays that way.
+- **Secrets:** the app has no licence checker, billing, or network access of any kind.
+  `local.properties` is untracked and stays that way.
 
 ## Icon Style Guide
 
@@ -210,20 +222,19 @@ in the background colour. Check that the result still reads at 48 px, not just a
 
 ### Core Stack
 
-- [CandyBar dashboard](https://github.com/zixpo/candybar)
+- [Jetpack Compose](https://developer.android.com/jetpack/compose) · [Navigation Compose](https://developer.android.com/jetpack/compose/navigation)
 - [Android Gradle Plugin](https://developer.android.com/build)
-- [Material Components for Android](https://m3.material.io/develop/android/mdc-android)
+- [Material 3 for Compose](https://developer.android.com/jetpack/compose/designsystems/material3)
 - [AndroidX](https://developer.android.com/jetpack/androidx)
 
 ### Icon Pack Formats
 
 - [Adding icons and making them work](https://github.com/zixpo/candybar-sample/wiki/Adding-icons-and-making-them-work)
-- [Advanced dashboard configurations](https://github.com/zixpo/candybar-sample/wiki/Advanced-dashboard-configurations)
 - [Adaptive icons](https://developer.android.com/develop/ui/views/launch/icon_design_adaptive)
 - [SVG paths](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/d)
 
 ### Code Quality & Tooling
 
-- [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-gradle) · [google-java-format](https://github.com/google/google-java-format)
+- [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-gradle) · [ktfmt](https://github.com/facebook/ktfmt)
 - [ruff](https://docs.astral.sh/ruff/)
 - [Inkscape CLI](https://inkscape.org/doc/inkscape-man.html) · [cairosvg](https://cairosvg.org/documentation/)

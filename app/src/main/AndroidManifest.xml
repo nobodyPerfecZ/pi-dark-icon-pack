@@ -3,14 +3,27 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:installLocation="auto">
 
-    <!-- If you are not using donation and premium request, you need to remove BILLING permission -->
-    <uses-permission android:name="com.android.vending.BILLING" />
-
-    <!-- If you are not using license checker, you need to remove CHECK_LICENSE permission -->
-    <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
-
-    <!-- If you are using OneSignal then you need to uncomment this line -->
-    <!--<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />-->
+    <!--
+        Package visibility. The app has no permissions to declare, but on API 30+ it cannot see other
+        apps without these: the MAIN/LAUNCHER query drives BOTH the themed-coverage percentage on the
+        home screen AND the icon-request list, and the Apply screen uses it to tell which launchers
+        are installed. Without it queryIntentActivities() silently returns a filtered subset — no
+        crash, just wrong numbers.
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
 
     <supports-screens
         android:smallScreens="true"
@@ -20,10 +33,9 @@
 
     <application
         tools:ignore="GoogleAppIndexingWarning,GoogleAppIndexingUrlError"
-        android:name=".applications.CandyBar"
+        android:name=".IconPackApplication"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:networkSecurityConfig="@xml/network_config"
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.App.Starting"
@@ -34,7 +46,7 @@
             android:name=".activities.MainActivity"
             android:launchMode="singleTop"
             android:theme="@style/Theme.App.Starting"
-            android:configChanges="uiMode|orientation|keyboardHidden|screenSize"
+            android:configChanges="uiMode"
             android:exported="true">
             <meta-data
                 android:name="android.app.shortcuts"
@@ -175,51 +187,7 @@
             </intent-filter>
         </activity>
 
-        <provider
-            android:name=".services.MuzeiService"
-            android:authorities="${applicationId}.ArtProvider"
-            android:label="@string/muzei_art_source_name"
-            android:description="@string/muzei_art_source_desc"
-            android:exported="true"
-            android:permission="com.google.android.apps.muzei.api.ACCESS_PROVIDER">
-            <intent-filter>
-                <action android:name="com.google.android.apps.muzei.api.MuzeiArtProvider" />
-            </intent-filter>
-            <meta-data
-                android:name="color"
-                android:value="@color/muzei_color" />
-        </provider>
-
-        <!--
-            Uncomment the following code to enable Clock Widget.
-        -->
-        <!--<receiver
-            android:name=".services.ClockWidget"
-            android:label="Clock Widget"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-            </intent-filter>
-            <meta-data android:name="android.appwidget.provider" android:resource="@xml/analog_clock" />
-        </receiver>-->
-
-        <!--
-            Uncomment the following code to enable Kustom.
-            Also remove the `<action ... />`s that you don't want.
-        -->
-        <!--<provider
-            android:name="org.kustom.api.Provider"
-            android:authorities="${applicationId}.kustom.provider"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="org.kustom.provider.WIDGETS" />
-                <action android:name="org.kustom.provider.WALLPAPERS" />
-                <action android:name="org.kustom.provider.LOCKSCREENS" />
-                <action android:name="org.kustom.provider.KOMPONENTS" />
-            </intent-filter>
-        </provider>-->
-
-        <!-- This is important -->
+        <!-- Backs sharing the icon-request archive out of cacheDir. -->
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileProvider"
