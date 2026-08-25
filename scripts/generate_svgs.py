@@ -755,8 +755,32 @@ icons = {
     # S Pushtan
     "ic_s_pushtan": """<g transform="translate(98.5, 95.0) scale(0.9083) translate(-98.5, -95.0)"><g transform="translate(36, 64) scale(3.0)" fill="#D6DDF7"><path d="M7.0602 12.3061v1.8455h14.175v6.7773c.0296 1.6615-1.4064 3.1066-3.0705 3.0705H5.8352c-1.6582.0306-3.1011-1.4121-3.0705-3.0705v-1.225H16.908v-1.8455H2.7648v-6.7773c-.0307-1.6579 1.4123-3.1012 3.0704-3.0704h12.3295c1.6641-.0363 3.1 1.4095 3.0705 3.0705v1.225H7.0602zm4.9241-6.1486c1.7003 0 3.0787-1.3784 3.0787-3.0787S13.6847 0 11.9843 0 8.9055 1.3784 8.9055 3.0788s1.3785 3.0787 3.0788 3.0787z"/></g>
     <text x="130" y="74" font-family="sans-serif" font-weight="bold" font-size="26" fill="#D6DDF7" text-anchor="middle">TAN</text></g>""",
-    # Sim De
-    "ic_sim_de": """<g transform="translate(95.5, 91.5) scale(0.7444) translate(-95.5, -91.5)"><text x="96" y="108" font-family="sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">sim.de</text></g>""",
+    # sim.de (the sim.de wordmark off the 512 store tile, replacing the old <text>
+    # placeholder. The tag is a plain rectangle 184.5,31.5-274.5,90.5 with a 13-unit
+    # 45-degree chamfer on the bottom-right corner, measured off the orange mask. The
+    # lettering is Inter Black, identified by fitting every heavy sans on this machine
+    # to the wordmark's coverage map -- it scored 0.91/0.90 against "sim." and "de"
+    # where the next best (Inter ExtraBold, Roboto Black) reached only 0.82/0.84 --
+    # then set at 40px, letter-spacing -1.8, baseline y=73.3, pens x=192.84 and
+    # x=279.33, and converted to outlines. Monochrome: the tag carries the glyph
+    # colour with "sim." knocked out of it in the background colour, and "de" is
+    # filled, which keeps the two halves apart the way the orange/blue split does.
+    # The logo sits in the tile's top band, not its centre, so the recentring
+    # translate is -255.5,-61 rather than the usual -255.5,-255.5. Bbox
+    # 184.5,31.5-326.5,90.5 -> half-extents 71 x 29.5, half-diagonal 76.9, so
+    # scale 0.833 puts the corners at r=64 -- a wide bar needs a smaller scale than a
+    # disc to carry the same weight.
+    "ic_sim_de": """<g transform="translate(96, 96) scale(0.833) translate(-255.5, -61)" fill="#D6DDF7">
+        <path d="M 184.5 31.5 H 274.5 V 77.5 L 261 90.5 H 184.5 Z"/>
+        <g fill="#313133">
+            <path d="m 204.58,73.69 c 6.23,0 10.76,-2.93 10.76,-7.62 0,-3.22 -2.19,-5.12 -6.64,-5.9 l -4.45,-0.78 c -1.64,-0.29 -2.07,-0.92 -2.07,-1.56 0,-0.9 1.07,-1.41 2.42,-1.41 1.52,0 2.77,0.64 3.12,2.07 l 6.91,-1 c -0.68,-3.96 -4.41,-6.31 -10.2,-6.31 -6.25,0 -10.08,2.56 -10.08,7.11 0,3.44 2.21,5.61 6.64,6.41 l 3.87,0.7 c 1.72,0.31 2.5,0.76 2.5,1.6 0,0.9 -0.9,1.37 -2.44,1.37 -2.23,0 -3.3,-0.96 -3.81,-2.68 l -7.27,1.05 c 0.74,4.3 4.79,6.93 10.72,6.93 z"/>
+            <path d="m 216.55,73.3 h 7.85 V 51.46 h -7.85 z m 3.91,-24.06 c 2.13,0 3.87,-1.6 3.87,-3.59 0,-1.99 -1.74,-3.59 -3.87,-3.59 -2.13,0 -3.87,1.6 -3.87,3.59 0,1.99 1.74,3.59 3.87,3.59 z"/>
+            <path d="m 226.58,73.3 h 7.85 V 60.57 c 0,-1.89 0.98,-3.05 2.62,-3.05 1.6,0 2.66,1.15 2.66,3.05 v 12.73 h 7.5 V 60.57 c 0,-1.89 1,-3.05 2.62,-3.05 1.62,0 2.66,1.15 2.66,3.05 v 12.73 h 7.85 V 58.57 c 0,-4.47 -2.87,-7.38 -7.03,-7.38 -2.91,0 -5.76,1.43 -7.15,5.27 -1.19,-3.85 -2.91,-5.27 -5.66,-5.27 -2.66,0 -5.12,1.35 -6.35,4.75 l -0.39,-4.47 h -7.17 z"/>
+            <path d="m 267.99,73.77 c 2.29,0 4.02,-1.7 4.02,-3.96 0,-2.27 -1.74,-3.96 -4.02,-3.96 -2.29,0 -4.02,1.7 -4.02,3.96 0,2.27 1.74,3.96 4.02,3.96 z"/>
+        </g>
+        <path d="m 289.13,73.57 c 3.07,0 5.16,-1.64 6.05,-3.87 h 0.2 v 3.59 h 7.77 V 44.2 h -7.85 v 11.09 h -0.12 c -0.84,-2.23 -2.89,-4.1 -6.13,-4.1 -4.32,0 -8.52,3.3 -8.52,11.21 0,7.54 3.93,11.17 8.59,11.17 z m 2.89,-6.02 c -2.17,0 -3.4,-1.93 -3.4,-5.16 0,-3.24 1.23,-5.2 3.4,-5.2 2.15,0 3.48,1.95 3.48,5.2 0,3.16 -1.33,5.16 -3.48,5.16 z"/>
+        <path d="m 315.81,73.69 c 5.57,0 9.24,-2.46 10.35,-6.39 l -6.91,-1.02 c -0.47,1.21 -1.68,1.89 -3.28,1.89 -2.17,0 -3.61,-1.29 -3.71,-3.98 h 14.22 v -1.8 c 0,-6.95 -4.26,-11.21 -10.86,-11.21 -6.76,0 -11.05,4.49 -11.05,11.25 0,7.07 4.24,11.25 11.25,11.25 z m -3.5,-13.79 c 0.23,-2.07 1.39,-3.2 3.38,-3.2 1.99,0 3.14,1.13 3.38,3.2 z"/>
+    </g>""",
     # Sparkasse
     "ic_sparkasse": """<g transform="translate(95.5, 95.5) scale(0.9083) translate(-95.5, -95.5)"><g transform="translate(41.00, 41.00) scale(4.583)" fill="#D6DDF7">
         <path d="M7.0602 12.3061v1.8455h14.175v6.7773c.0296 1.6615-1.4064 3.1066-3.0705 3.0705H5.8352c-1.6582.0306-3.1011-1.4121-3.0705-3.0705v-1.225H16.908v-1.8455H2.7648v-6.7773c-.0307-1.6579 1.4123-3.1012 3.0704-3.0704h12.3295c1.6641-.0363 3.1 1.4095 3.0705 3.0705v1.225H7.0602zm4.9241-6.1486c1.7003 0 3.0787-1.3784 3.0787-3.0787S13.6847 0 11.9843 0 8.9055 1.3784 8.9055 3.0788s1.3785 3.0787 3.0788 3.0787z"/>
