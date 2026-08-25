@@ -415,8 +415,28 @@ icons = {
     "ic_wikipedia": """<g transform="translate(94.5, 100.0) scale(0.7557) translate(-95.5, -95.5)"><g transform="translate(30, 30) scale(5.5)" fill="#D6DDF7">
         <path d="M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z"/>
     </g></g>""",
-    # 90. ZDF
-    "ic_zdf": """<text x="96" y="112" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="52" fill="#D6DDF7" text-anchor="middle">ZDF</text>""",
+    # 90. ZDF (the "2DF" mark: the orange disc with the 2 reversed out of it and
+    # "DF" running off its right edge. Traced off the Play Store 512 tile, where
+    # the mark's own bbox centre is (255.5, 255.5), the tile centre, so it needs
+    # no recentring. Measured there: disc centre (172.5, 255.5) r=111; the
+    # letters share cap line y=206.5 and baseline y=306.5 (height 100); the D is
+    # a 38.5-radius round-sided slab with a 19.5-radius counter (x 297.5..348.5,
+    # y 224.5..288.5), its left flank left at x=265 because the disc swallows it;
+    # the F has a 29-radius top-left corner, a 21-wide stem (x 369.5..390.5), a
+    # 14-radius fillet under the top arm and arms ending at x=449.5 and 441.5.
+    # The 2 is the only white part of the artwork, so here it is a cutout in the
+    # background colour -- its four curves were least-squares fitted as cubics to
+    # the subpixel contour. The model rasterises at IoU 0.958 against the source
+    # mask at 1:1, the residual being a one-pixel antialias rim. S=0.295 puts the
+    # reach at 58.1 and the ink area at 3501 in the 192 tile, against pack
+    # medians of 57.9 and 3751. Replaces a <text> "ZDF" that rendered in whatever
+    # the build machine substituted for Arial and was not the brand mark at all.)
+    "ic_zdf": """<g transform="translate(96, 96) scale(0.295) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <circle cx="172.5" cy="255.5" r="111"/>
+        <path fill-rule="evenodd" d="M 265 206.5 H 330 A 38.5 38.5 0 0 1 368.5 245 V 268 A 38.5 38.5 0 0 1 330 306.5 H 265 Z M 297.5 224.5 H 329 A 19.5 19.5 0 0 1 348.5 244 V 269 A 19.5 19.5 0 0 1 329 288.5 H 297.5 Z"/>
+        <path d="M 369.5 306.5 V 235.5 A 29 29 0 0 1 398.5 206.5 H 449.5 V 224.5 H 404.5 A 14 14 0 0 0 390.5 238.5 V 249.5 H 441.5 V 266.5 H 390.5 V 306.5 Z"/>
+        <path fill="#313133" d="M 191 206.5 H 256 C 292.5 217.8 281.7 261.9 254.5 265.5 H 225.5 C 218 266.5 212.5 270.7 212.5 278 V 290.5 H 275.5 V 306.5 H 191 V 290 C 189.9 272.9 192.4 253.8 212.5 248.5 H 248 C 259.3 245.4 260.7 229.2 251 224.5 H 191 Z"/>
+    </g>""",
     # 93. Meta AI
     "ic_meta_ai": """<clipPath id="left-half">
       <rect x="0" y="0" width="400" height="800"/>
