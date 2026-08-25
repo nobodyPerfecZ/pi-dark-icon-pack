@@ -23,6 +23,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.nobodydark.R
+import com.nobodyperfecz.nobodydark.data.LauncherEntry
 import com.nobodyperfecz.nobodydark.domain.ApplyResult
 import com.nobodyperfecz.nobodydark.domain.LauncherApplier
 import com.nobodyperfecz.nobodydark.ui.components.Tile
@@ -30,7 +31,7 @@ import com.nobodyperfecz.nobodydark.ui.components.Tile
 @Composable
 fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
     val context = LocalContext.current
-    var instructions by remember { mutableStateOf<Int?>(null) }
+    var instructions by remember { mutableStateOf<Instructions?>(null) }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize().padding(contentPadding),
@@ -50,7 +51,8 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
                 onClick = {
                     val result = LauncherApplier.apply(context, row.entry)
                     if (result is ApplyResult.ShowInstructions)
-                        instructions = result.instructionsRes
+                        instructions =
+                            Instructions(row.entry, result.instructionsRes, result.canOpenLauncher)
                 },
             ) {
                 Text(
@@ -89,16 +91,35 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
         }
     }
 
-    instructions?.let { res ->
+    instructions?.let { shown ->
         AlertDialog(
             onDismissRequest = { instructions = null },
             confirmButton = {
+                if (shown.canOpenLauncher) {
+                    TextButton(
+                        onClick = {
+                            instructions = null
+                            LauncherApplier.openLauncher(context, shown.entry)
+                        }
+                    ) {
+                        Text(stringResource(R.string.apply_open_launcher))
+                    }
+                }
+            },
+            dismissButton = {
                 TextButton(onClick = { instructions = null }) {
                     Text(stringResource(R.string.close))
                 }
             },
             title = { Text(stringResource(R.string.apply_how_to)) },
-            text = { Text(stringResource(res)) },
+            text = { Text(stringResource(shown.instructionsRes)) },
         )
     }
 }
+
+/** The launcher whose instructions the dialog is showing, plus whether we can open it. */
+private data class Instructions(
+    val entry: LauncherEntry,
+    val instructionsRes: Int,
+    val canOpenLauncher: Boolean,
+)

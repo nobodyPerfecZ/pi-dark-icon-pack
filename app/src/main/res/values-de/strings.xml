@@ -39,6 +39,7 @@
     <string name="apply_installed">Installiert</string>
     <string name="apply_not_installed">Nicht installiert</string>
     <string name="apply_how_to">So wendest du es an</string>
+    <string name="apply_open_launcher">Launcher öffnen</string>
     <string name="apply_other_title">Ein anderer Launcher?</string>
     <string name="apply_manual_generic">Öffne die Einstellungen deines Launchers und suche nach „Icon Pack“, „Design“ oder „Aussehen“ und wähle dort nobodyPerfecZ Dark Icon Pack aus.</string>
     <string name="apply_manual_nova">In Nova Launcher: Einstellungen → Aussehen &amp; Verhalten → Icon-Stil → Icon-Design.</string>

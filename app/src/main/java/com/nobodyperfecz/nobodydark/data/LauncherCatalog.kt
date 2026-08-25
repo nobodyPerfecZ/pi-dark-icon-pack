@@ -139,8 +139,13 @@ object LauncherCatalog {
                 id = "niagara",
                 name = "Niagara Launcher",
                 packages = listOf("bitpit.launcher"),
-                strategy = ApplyStrategy.MANUAL,
+                strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_niagara,
+                intentFactory = { pack ->
+                    Intent("bitpit.launcher.APPLY_ICONS")
+                        .setPackage("bitpit.launcher")
+                        .putExtra("packageName", pack)
+                },
             ),
             LauncherEntry(
                 id = "microsoft",

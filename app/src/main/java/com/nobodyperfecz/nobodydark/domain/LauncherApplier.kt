@@ -9,8 +9,14 @@ import com.nobodyperfecz.nobodydark.data.LauncherEntry
 sealed interface ApplyResult {
     data object Applied : ApplyResult
 
-    /** Show the launcher's instructions — either it has no apply intent, or the intent bounced. */
-    data class ShowInstructions(val instructionsRes: Int) : ApplyResult
+    /**
+     * Show the launcher's instructions — either it has no apply intent, or the intent bounced.
+     * [canOpenLauncher] is true when the launcher is installed, so the dialog can offer to open it.
+     * Nothing is started before the dialog: launching the launcher backgrounds this app, and the
+     * instructions would then be sitting behind it, unread.
+     */
+    data class ShowInstructions(val instructionsRes: Int, val canOpenLauncher: Boolean) :
+        ApplyResult
 }
 
 object LauncherApplier {
@@ -23,28 +29,31 @@ object LauncherApplier {
         }
 
     fun apply(context: Context, entry: LauncherEntry): ApplyResult {
+        val installed = installedPackage(context, entry)
         val factory = entry.intentFactory
-        if (entry.strategy != ApplyStrategy.DIRECT_INTENT || factory == null) {
-            openLauncher(context, entry)
-            return ApplyResult.ShowInstructions(entry.instructionsRes)
+        if (entry.strategy != ApplyStrategy.DIRECT_INTENT || factory == null || installed == null) {
+            return instructions(entry, installed)
         }
         val intent = factory(context.packageName).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        // ADW and Smart Launcher listen for a broadcast; the rest expose an activity. Try the
-        // activity first and fall back, rather than hard-coding which is which per launcher.
-        return runCatching { context.startActivity(intent) }
-            .recoverCatching { context.sendBroadcast(intent) }
-            .fold(
-                onSuccess = { ApplyResult.Applied },
-                onFailure = {
-                    openLauncher(context, entry)
-                    ApplyResult.ShowInstructions(entry.instructionsRes)
-                },
-            )
+        // ADW and Smart Launcher listen for a broadcast; the rest expose an activity. Resolve
+        // first rather than hard-coding which is which per launcher — and never fall back to
+        // sendBroadcast blindly, because it succeeds even when nobody is listening, which would
+        // report "applied" for an intent that did nothing.
+        val started =
+            if (intent.resolveActivity(context.packageManager) != null) {
+                runCatching { context.startActivity(intent) }.isSuccess
+            } else {
+                runCatching { context.sendBroadcast(intent) }.isSuccess
+            }
+        return if (started) ApplyResult.Applied else instructions(entry, installed)
     }
 
-    private fun openLauncher(context: Context, entry: LauncherEntry) {
+    fun openLauncher(context: Context, entry: LauncherEntry) {
         val pkg = installedPackage(context, entry) ?: return
         val intent = context.packageManager.getLaunchIntentForPackage(pkg) ?: return
         runCatching { context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
     }
+
+    private fun instructions(entry: LauncherEntry, installed: String?) =
+        ApplyResult.ShowInstructions(entry.instructionsRes, canOpenLauncher = installed != null)
 }

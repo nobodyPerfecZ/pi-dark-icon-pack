@@ -37,6 +37,7 @@
     <string name="apply_installed">Installed</string>
     <string name="apply_not_installed">Not installed</string>
     <string name="apply_how_to">How to apply</string>
+    <string name="apply_open_launcher">Open launcher</string>
     <string name="apply_other_title">Another launcher?</string>
     <string name="apply_manual_generic">Open your launcher\'s settings and look for “Icon pack”, “Theme” or “Look and feel”, then pick nobodyPerfecZ Dark Icon Pack.</string>
     <string name="apply_manual_nova">In Nova Launcher: Settings → Look &amp; feel → Icon style → Icon theme.</string>
