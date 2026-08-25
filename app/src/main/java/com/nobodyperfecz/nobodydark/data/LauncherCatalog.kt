@@ -15,6 +15,10 @@ enum class ApplyStrategy {
  *   counts as installed if any of them resolves.
  * @param intentFactory built with the icon pack's own package name; only for
  *   [ApplyStrategy.DIRECT_INTENT].
+ * @param iconRes the pack's own icon for this launcher, shown on the Apply screen. It is the pack
+ *   drawable and not the launcher's real app icon on purpose: an installed launcher would then draw
+ *   in full colour next to a monochrome stand-in for every launcher the user does not have, and the
+ *   list would read as two different things. Every launcher here has one.
  */
 data class LauncherEntry(
     val id: String,
@@ -22,6 +26,7 @@ data class LauncherEntry(
     val packages: List<String>,
     val strategy: ApplyStrategy,
     val instructionsRes: Int,
+    val iconRes: Int,
     val intentFactory: ((iconPackPackage: String) -> Intent)? = null,
 )
 
@@ -45,6 +50,7 @@ object LauncherCatalog {
                 packages = listOf("com.teslacoilsw.launcher", "com.teslacoilsw.launcher.prime"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_nova,
+                iconRes = R.drawable.ic_nova_launcher,
                 intentFactory = { pack ->
                     Intent("com.teslacoilsw.launcher.APPLY_ICON_THEME")
                         .setPackage("com.teslacoilsw.launcher")
@@ -58,6 +64,7 @@ object LauncherCatalog {
                 packages = listOf("com.anddoes.launcher", "com.anddoes.launcher.pro"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_apex,
+                iconRes = R.drawable.ic_apex_launcher,
                 intentFactory = { pack ->
                     Intent("com.anddoes.launcher.SET_THEME")
                         .setPackage("com.anddoes.launcher")
@@ -71,6 +78,7 @@ object LauncherCatalog {
                     listOf("com.actionlauncher.playstore", "com.chrislacy.actionlauncher.pro"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_action_launcher,
                 intentFactory = { pack ->
                     Intent("com.actionlauncher.APPLY_ICON_PACK")
                         .setPackage("com.actionlauncher.playstore")
@@ -83,6 +91,7 @@ object LauncherCatalog {
                 packages = listOf("org.adw.launcher", "org.adwfreak.launcher"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_adw_launcher,
                 intentFactory = { pack ->
                     Intent("org.adw.launcher.SET_THEME")
                         .putExtra("org.adw.launcher.theme.NAME", pack)
@@ -94,6 +103,7 @@ object LauncherCatalog {
                 packages = listOf("home.solo.launcher.free"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_solo_launcher,
                 intentFactory = { pack ->
                     Intent("home.solo.launcher.free.APPLY_THEME")
                         .setPackage("home.solo.launcher.free")
@@ -112,6 +122,7 @@ object LauncherCatalog {
                     ),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_smart_launcher,
                 intentFactory = { pack ->
                     Intent("ginlemon.smartlauncher.setGSLTHEME").putExtra("package", pack)
                 },
@@ -127,6 +138,7 @@ object LauncherCatalog {
                     ),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_lawnchair,
+                iconRes = R.drawable.ic_lawnchair,
             ),
             LauncherEntry(
                 id = "pixel",
@@ -134,6 +146,7 @@ object LauncherCatalog {
                 packages = listOf("com.google.android.apps.nexuslauncher"),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_unsupported,
+                iconRes = R.drawable.ic_pixel_launcher,
             ),
             LauncherEntry(
                 id = "niagara",
@@ -141,6 +154,7 @@ object LauncherCatalog {
                 packages = listOf("bitpit.launcher"),
                 strategy = ApplyStrategy.DIRECT_INTENT,
                 instructionsRes = R.string.apply_manual_niagara,
+                iconRes = R.drawable.ic_niagara_launcher,
                 intentFactory = { pack ->
                     Intent("bitpit.launcher.APPLY_ICONS")
                         .setPackage("bitpit.launcher")
@@ -153,6 +167,7 @@ object LauncherCatalog {
                 packages = listOf("com.microsoft.launcher"),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_microsoft_launcher,
             ),
             LauncherEntry(
                 id = "samsung_one_ui",
@@ -160,6 +175,7 @@ object LauncherCatalog {
                 packages = listOf("com.sec.android.app.launcher"),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_samsung,
+                iconRes = R.drawable.ic_one_ui_home,
             ),
             LauncherEntry(
                 id = "poco",
@@ -167,6 +183,7 @@ object LauncherCatalog {
                 packages = listOf("com.mi.android.globallauncher"),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_generic,
+                iconRes = R.drawable.ic_poco_launcher,
             ),
             LauncherEntry(
                 id = "nothing",
@@ -174,6 +191,7 @@ object LauncherCatalog {
                 packages = listOf("com.nothing.launcher"),
                 strategy = ApplyStrategy.MANUAL,
                 instructionsRes = R.string.apply_manual_unsupported,
+                iconRes = R.drawable.ic_nothing_launcher,
             ),
         )
 }

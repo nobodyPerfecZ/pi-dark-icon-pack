@@ -1373,6 +1373,24 @@ drawable_only = {
         "ic_folder_shopping",
         "ic_folder_social",
     ],
+    # The Apply screen draws one of these next to every launcher it offers, installed or not,
+    # so the pack has to carry them all. They stay picker-only: their launcher components can
+    # only be read off a device that has the launcher installed, and guessing one would map the
+    # icon to nothing at best. Move an entry into the "Launchers" category once its components
+    # have been verified with `adb ... query-activities`.
+    "Launchers": [
+        "ic_action_launcher",
+        "ic_adw_launcher",
+        "ic_apex_launcher",
+        "ic_lawnchair",
+        "ic_microsoft_launcher",
+        "ic_nothing_launcher",
+        "ic_one_ui_home",
+        "ic_pixel_launcher",
+        "ic_poco_launcher",
+        "ic_smart_launcher",
+        "ic_solo_launcher",
+    ],
 }
 
 # 1. Generate appfilter.xml
@@ -1403,6 +1421,8 @@ drawable_content = """<?xml version="1.0" encoding="utf-8"?>
     <version>1</version>
 
 """
+# A drawable_only key that names an existing category is folded into it: the picker must
+# show one heading per category, not a second copy of it further down the list.
 for cat, items in categories.items():
     drawable_content += f'    <category title="{cat}" />\n'
     seen = set()
@@ -1411,8 +1431,15 @@ for cat, items in categories.items():
             continue
         seen.add(drawable)
         drawable_content += f'    <item drawable="{drawable}" />\n'
+    for drawable in drawable_only.get(cat, []):
+        if drawable in seen:
+            continue
+        seen.add(drawable)
+        drawable_content += f'    <item drawable="{drawable}" />\n'
     drawable_content += "\n"
 for cat, drawables in drawable_only.items():
+    if cat in categories:
+        continue
     drawable_content += f'    <category title="{cat}" />\n'
     for drawable in drawables:
         drawable_content += f'    <item drawable="{drawable}" />\n'

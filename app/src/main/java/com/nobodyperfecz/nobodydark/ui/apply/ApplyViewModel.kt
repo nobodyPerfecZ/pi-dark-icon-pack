@@ -10,7 +10,7 @@ data class LauncherRow(val entry: LauncherEntry, val installed: Boolean)
 
 class ApplyViewModel(app: Application) : AndroidViewModel(app) {
 
-    /** Installed launchers first — that is the one the user almost certainly wants. */
+    /** Installed launchers first - that is the one the user almost certainly wants. */
     val launchers: List<LauncherRow> =
         LauncherCatalog.entries
             .map { LauncherRow(it, LauncherApplier.installedPackage(app, it) != null) }

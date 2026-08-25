@@ -1,12 +1,17 @@
 package com.nobodyperfecz.nobodydark.ui.apply
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
@@ -18,8 +23,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.nobodydark.R
@@ -55,23 +63,29 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
                             Instructions(row.entry, result.instructionsRes, result.canOpenLauncher)
                 },
             ) {
-                Text(
-                    text = row.entry.name,
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
-                Spacer(Modifier.height(2.dp))
-                Text(
-                    text =
-                        stringResource(
-                            if (row.installed) R.string.apply_installed
-                            else R.string.apply_not_installed
-                        ),
-                    style = MaterialTheme.typography.bodySmall,
-                    color =
-                        if (row.installed) MaterialTheme.colorScheme.primary
-                        else MaterialTheme.colorScheme.onSurfaceVariant,
-                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    LauncherIcon(row)
+                    Spacer(Modifier.width(16.dp))
+                    Column {
+                        Text(
+                            text = row.entry.name,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Spacer(Modifier.height(2.dp))
+                        Text(
+                            text =
+                                stringResource(
+                                    if (row.installed) R.string.apply_installed
+                                    else R.string.apply_not_installed
+                                ),
+                            style = MaterialTheme.typography.bodySmall,
+                            color =
+                                if (row.installed) MaterialTheme.colorScheme.primary
+                                else MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
             }
         }
         item {
@@ -123,3 +137,17 @@ private data class Instructions(
     val instructionsRes: Int,
     val canOpenLauncher: Boolean,
 )
+
+/**
+ * The pack's own icon for this launcher. Not installed launchers get the same treatment as
+ * installed ones, only dimmed, so the list reads as one set rather than a mix of full-colour app
+ * icons and stand-ins.
+ */
+@Composable
+private fun LauncherIcon(row: LauncherRow) {
+    Image(
+        painter = painterResource(row.entry.iconRes),
+        contentDescription = null,
+        modifier = Modifier.size(44.dp).alpha(if (row.installed) 1f else 0.45f),
+    )
+}
