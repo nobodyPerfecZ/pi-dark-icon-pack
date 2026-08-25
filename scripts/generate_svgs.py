@@ -386,16 +386,21 @@ icons = {
     <rect x="66" y="66" width="60" height="55" rx="14" fill="#313133"/>
     <rect x="100" y="80" width="26" height="24" rx="3" fill="#D6DDF7"/></g>""",
     # 77. BahnBonus
-    "ic_bahnbonus": """<g transform="translate(96.0, 96.0) scale(0.7163) translate(-99.0, -98.5)"><g fill="#D6DDF7">
-        <!-- DB logo -->
-        <g transform="translate(66, 19) scale(2.5)">
+    # Traced from the 512 Play tile: DB keeper rectangle x 183-328.5, y 44-144.5
+    # (145.5 x 100.5); the simple-icons DB path is 24 x 16.8 in its own units, so
+    # scale 6.02 and place at (183.5, 22.33). Bonus dots measured off the same tile:
+    # (204, 286.5) r 35.75, (295.5, 323.5) r 47, (246, 398) r 24.5. Content spans
+    # x 168.5-342.5, y 44-422.5 -> centre (255.5, 233.25); the furthest point is a
+    # keeper corner at r 203, so scale 0.306 puts it at r 62 in the 192 tile — the
+    # mark is tall and narrow, so it can reach the upper end of the 58-66 band.
+    "ic_bahnbonus": """<g transform="translate(96, 96) scale(0.306) translate(-255.5, -233.25)" fill="#D6DDF7">
+        <g transform="translate(183.5, 22.33) scale(6.02)">
             <path d="M21.6 3.6H2.4C1.08 3.6 0 4.68 0 6v12c0 1.32 1.08 2.4 2.4 2.4h19.2c1.32 0 2.4-1.08 2.4-2.424V6c0-1.32-1.08-2.4-2.4-2.4zm.648 14.376c.024.36-.264.672-.648.696H2.4c-.36 0-.648-.312-.648-.672V6a.667.667 0 0 1 .624-.696H21.6c.36 0 .648.312.648.672v12zM7.344 6.504H3.312v10.992h4.032c3.336-.024 4.416-2.376 4.416-5.544 0-3.672-1.56-5.448-4.416-5.448zm-.456 9.216h-.936V8.232h.528c2.376 0 2.616 1.728 2.616 3.936 0 2.424-.816 3.552-2.208 3.552zm11.832-3.984c1.128-.336 1.896-1.368 1.92-2.568 0-.24-.048-2.688-3.144-2.688h-4.584v10.992H16.8c1.032 0 4.248 0 4.248-3.096 0-.744-.336-2.208-2.328-2.64zm-2.352-3.528c1.176 0 1.656.408 1.656 1.32 0 .72-.528 1.32-1.44 1.32h-1.032v-2.64h.816zm.24 7.512h-1.08v-2.832h1.152c1.368 0 1.704.792 1.704 1.416 0 1.416-1.344 1.416-1.776 1.416z"/>
         </g>
-        <!-- Bonus dots -->
-        <circle cx="78" cy="108" r="16"/>
-        <circle cx="116" cy="128" r="20"/>
-        <circle cx="95" cy="158" r="11"/>
-    </g></g>""",
+        <circle cx="204" cy="286.5" r="35.75"/>
+        <circle cx="295.5" cy="323.5" r="47"/>
+        <circle cx="246" cy="398" r="24.5"/>
+    </g>""",
     # 78. benefits (corporate benefits "CB" monogram)
     "ic_benefits": """<g>
         <!-- C shape (light blue/grey) -->

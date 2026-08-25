@@ -937,6 +937,10 @@
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityEaster" image="ic_bahnbonus" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityInitial" image="ic_bahnbonus" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityTwentyYearsBabo" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityDefault" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityEaster" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityInitial" image="ic_bahnbonus" />
+    <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityTwentyYearsBabo" image="ic_bahnbonus" />
     <AppIcon name="com.deutschebahn.bahnbonus/de.db.kubi.ui.LauncherActivity" image="ic_bahnbonus" />
     <AppIcon name="de.hafas.android.db/db.vendo.android.vendigator.view.main.MainActivity" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity" image="ic_db_navigator" />
