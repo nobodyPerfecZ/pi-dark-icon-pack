@@ -1310,10 +1310,6 @@
     <AppIcon name="com.driveby.app/com.driveby.app.ui.MainActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
-    <AppIcon name="de.bund.bundid/de.bund.bundid.MainActivity" image="ic_bundid" />
-    <AppIcon name="de.bund.bundid/de.bund.bundid.ui.MainActivity" image="ic_bundid" />
-    <AppIcon name="de.bundid.app/de.bundid.app.MainActivity" image="ic_bundid" />
-    <AppIcon name="de.bund.digitalservice.bundid/de.bund.digitalservice.bundid.MainActivity" image="ic_bundid" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

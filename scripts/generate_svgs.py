@@ -2085,9 +2085,6 @@ icons = {
               L 299.3 219.0 L 301.3 213.0 L 301.9 206.0 L 301.6 193.0 L 299.5 189.0 L 296.0 185.8 L 293.0 184.4
               Z"/>
     </g>""",
-    # BundID (the two-line wordmark)
-    "ic_bundid": """<text x="96" y="92" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">Bund</text>
-    <text x="96" y="136" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">ID</text>""",
 }
 
 # Write SVGs out to directory.

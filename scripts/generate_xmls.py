@@ -1334,10 +1334,6 @@ categories = {
         ("ic_miles", "com.driveby.app/com.driveby.app.ui.MainActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.SplashActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.presentation.MainActivity"),
-        ("ic_bundid", "de.bund.bundid/de.bund.bundid.MainActivity"),
-        ("ic_bundid", "de.bund.bundid/de.bund.bundid.ui.MainActivity"),
-        ("ic_bundid", "de.bundid.app/de.bundid.app.MainActivity"),
-        ("ic_bundid", "de.bund.digitalservice.bundid/de.bund.digitalservice.bundid.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
