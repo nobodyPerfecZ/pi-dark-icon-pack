@@ -1057,6 +1057,10 @@
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.app.ui.MainActivity}" drawable="ic_comdirect" />
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.app.SplashActivity}" drawable="ic_comdirect" />
     <item component="ComponentInfo{de.comdirect.app/de.comdirect.mobile.MainActivity}" drawable="ic_comdirect" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.MainActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.ui.MainActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{de.consorsbank/de.consorsbank.SplashActivity}" drawable="ic_consorsbank" />
+    <item component="ComponentInfo{com.consorsbank.mobile/com.consorsbank.mobile.MainActivity}" drawable="ic_consorsbank" />
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.MainActivity}" drawable="ic_wiso_steuer" />
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity}" drawable="ic_wiso_steuer" />
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.SplashActivity}" drawable="ic_wiso_steuer" />

@@ -1054,6 +1054,10 @@
     <AppIcon name="de.comdirect.app/de.comdirect.app.ui.MainActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.app.SplashActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.mobile.MainActivity" image="ic_comdirect" />
+    <AppIcon name="de.consorsbank/de.consorsbank.MainActivity" image="ic_consorsbank" />
+    <AppIcon name="de.consorsbank/de.consorsbank.ui.MainActivity" image="ic_consorsbank" />
+    <AppIcon name="de.consorsbank/de.consorsbank.SplashActivity" image="ic_consorsbank" />
+    <AppIcon name="com.consorsbank.mobile/com.consorsbank.mobile.MainActivity" image="ic_consorsbank" />
     <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.MainActivity" image="ic_wiso_steuer" />
     <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity" image="ic_wiso_steuer" />
     <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.SplashActivity" image="ic_wiso_steuer" />
