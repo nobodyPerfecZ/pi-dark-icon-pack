@@ -286,8 +286,34 @@ icons = {
     # 69. Airbnb
     "ic_airbnb": """<path d="M 96 48 C 88 48 80 60 72 76 L 56 108 C 52 116 52 128 60 136 C 68 144 80 144 88 136 L 96 120 L 104 136 C 112 144 124 144 132 136 C 140 128 140 116 136 108 L 120 76 C 112 60 104 48 96 48 Z M 96 80 L 108 104 C 108 104 104 112 96 112 C 88 112 84 104 84 104 Z" fill="none" stroke="#D6DDF7" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>""",
     # 70. ARD Mediathek
-    "ic_ard_mediathek": """<g transform="translate(95.5, 95.5) scale(0.7122) translate(-95.5, -95.5)"><g transform="translate(26, 76) scale(0.01455)" fill="#D6DDF7">
-        <path d="M8694.6,0c511.4,0,926.2,414.7,926.2,926.3c0,511.4-414.8,926.2-926.2,926.2s-926.2-414.8-926.2-926.2C7768.4,414.7,8183.2,0,8694.6,0 M9066.4,1301.2V374.1l-932.2,334.7v230.4l308.8-111.6v696.9L9066.4,1301.2z M8694.6,135.9c-436.4,0-790.3,353.8-790.3,790.4c0,436.4,353.9,790.3,790.3,790.3s790.2-353.9,790.2-790.3C9484.8,489.7,9131,135.9,8694.6,135.9 M1323.1,1811.2H814.5l244.1-835.1L1323.1,1811.2z M4697.1,2684.1l-27.5-257.8c-319.6,61.9-223.4-787-594.5-831.6c267.9-85.9,460.5-288.7,460.5-598c0-426.2-319.7-622-855.8-622c-329.9,0-756,17.1-841.9,17.1h-261.2v216.5c85.9,51.6,188.9,120.3,285.2,147.8v1591c-106.5,27.7-199.3,89.4-285.2,144.5v219.9h1061.8v-219.9c-58.4-51.6-120.3-106.6-199.3-144.5v-573.8h103.1c357.4,0,233.7,976.1,759.5,976.1C4429,2749.4,4580.2,2732.1,4697.1,2684.1 M3937.6,1075.7c0,226.8-113.4,367.7-343.7,367.7h-154.6V721.8c30.8-6.9,85.9-13.8,137.5-13.8C3837.9,708,3937.6,879.8,3937.6,1075.7 M7376.6,1502c0-811.1-412.3-1123.9-1158.1-1123.9c-312.8,0-701,13.8-886.7,13.8h-278.3v216.5c85.9,51.6,189,120.3,285.3,151.2v1584.2c-106.5,27.5-199.4,92.8-285.3,147.8v219.9h288.7c103.1,0,467.3,13.8,718.4,13.8C6809.5,2725.3,7376.6,2295.7,7376.6,1502 M6768.3,1553.4c0,560.2-244,807.7-556.7,807.7c-137.4,0-223.4-10.4-295.6-34.4V718.3c61.9-6.9,130.5-10.3,206.2-10.3C6637.7,708,6768.3,1099.8,6768.3,1553.4 M2285.4,2711.5v-219.9c-41.3-51.6-99.7-99.6-165-140.9l-677-1965.8h-567l-677,1965.8C123.8,2385,55,2436.6,0,2491.6v219.9h855.8v-219.9c-58.4-55-123.7-103-199.3-140.9l65.3-216.5h697.6l72.2,216.5c-75.7,34.3-147.8,85.8-209.7,140.9v219.9L2285.4,2711.5L2285.4,2711.5z"/>
+    # Traced off the 512 Play tile: the ARD wordmark plus the Das-Erste ring-and-1, all white,
+    # so nothing needs a monochrome workaround. Measured -- cap height y 217-295 (78), stems 15
+    # wide; A x 71-143 with its crossbar at y 266-279, R x 153-213 (bowl out to x 209 at y 241,
+    # counter 168-192, leg from (177,265) to (213,295)), D x 224-288 (counter 239-271).
+    # The ring is centred (356.5, 255.5), r 84.5 outer / 69 inner, with ONE gap on the left
+    # closed by radial cuts at +/-144.2 deg -- outer ends (288, 206) and (288, 305) -- which is
+    # the notch the D nests into. The 1 is two parallelograms sharing a -2.875 dx/dy slant: body
+    # x 337-383 (verticals y 228-297 and 212-281) and the flag out to x 314 at y 236-253.
+    # The old glyph packed the lockup into 99 x 28 and the 1 collapsed into a blob; scale 0.34
+    # gives 124 x 56 and a 26 px cap height. Furthest pixel is the A's bottom-left corner at
+    # r = 62.8, level with the pack's other wordmarks (sim.de 63.0, zdf 58.1, bild 69.3).
+    "ic_ard_mediathek": """<g transform="translate(96, 96) scale(0.34) translate(-256, -255.5)"><g fill="#D6DDF7">
+        <!-- A: silhouette with the two counters knocked out around the crossbar -->
+        <path fill-rule="evenodd" d="M 97 217 L 117 217 L 143 295 L 71 295 Z
+                 M 106 232 L 117 266 L 95 266 Z
+                 M 92 279 L 121 279 L 126 295 L 86 295 Z"/>
+        <!-- R: stem, bowl, leg; counter knocked out -->
+        <path fill-rule="evenodd" d="M 153 217 L 190 217 C 202 217 210 227 210 241
+                 C 210 255 203 265 194 265 L 213 295 L 194 295 L 177 265 L 168 265 L 168 295 L 153 295 Z
+                 M 168 230 L 180 230 C 187 230 192 234 192 241 C 192 248 187 252 180 252 L 168 252 Z"/>
+        <!-- D -->
+        <path fill-rule="evenodd" d="M 224 217 L 260 217 C 275 217 288 230 288 256
+                 C 288 282 275 295 257 295 L 224 295 Z
+                 M 239 230 L 252 230 C 263 230 271 240 271 256 C 271 271 263 281 252 281 L 239 281 Z"/>
+        <!-- Ring, open on the left where the D sits -->
+        <path d="M 288 206 A 84.5 84.5 0 1 1 288 305 L 300.6 295.9 A 69 69 0 1 0 300.6 215.1 Z"/>
+        <!-- The 1: body plus flag -->
+        <path d="M 314 236 L 383 212 L 383 281 L 337 297 L 337 245 L 314 253 Z"/>
     </g></g>""",
     # 70b. Post & DHL
     "ic_post_dhl": """<g transform="translate(96.0, 94.0) scale(0.9167) translate(-96.0, -94.0)"><!-- Posthorn -->
