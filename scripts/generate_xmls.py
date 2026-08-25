@@ -1091,6 +1091,10 @@ categories = {
         ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity"),
         ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity"),
         ("ic_targobank", "com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.MainActivity"),
+        ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity"),
+        ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

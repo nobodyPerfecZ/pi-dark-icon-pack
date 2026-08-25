@@ -1082,6 +1082,10 @@
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity}" drawable="ic_targobank" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{io.bitpanda.app/io.bitpanda.app.MainActivity}" drawable="ic_bitpanda" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
