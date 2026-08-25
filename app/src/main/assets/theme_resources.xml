@@ -1049,10 +1049,10 @@
     <AppIcon name="de.comdirect.app/de.comdirect.app.ui.MainActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.app.SplashActivity" image="ic_comdirect" />
     <AppIcon name="de.comdirect.app/de.comdirect.mobile.MainActivity" image="ic_comdirect" />
-    <AppIcon name="de.buhl.steuer/de.buhl.steuer.MainActivity" image="ic_wiso_steuer" />
-    <AppIcon name="de.buhl.steuer/de.buhl.steuer.ui.MainActivity" image="ic_wiso_steuer" />
-    <AppIcon name="de.buhl.steuer/de.buhl.steuer.SplashActivity" image="ic_wiso_steuer" />
-    <AppIcon name="de.buhl.steuer/de.buhl.wiso.steuer.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.steuer.SplashActivity" image="ic_wiso_steuer" />
+    <AppIcon name="de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity" image="ic_wiso_steuer" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
