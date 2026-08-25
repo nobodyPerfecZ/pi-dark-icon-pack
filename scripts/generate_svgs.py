@@ -1987,10 +1987,24 @@ icons = {
         <path fill="#D6DDF7" d="M 91.9 278.8 L 128.89 278.8 A 128.75 128.75 0 0 0 232.1 382.12 L 232.1 419.1 L 91.9 419.1 Z"/>
         <path fill="#D6DDF7" d="M 278.8 278.8 L 419.1 278.8 L 419.1 316.92 A 126 126 0 0 0 316.92 419.1 L 278.8 419.1 Z"/>
     </g>""",
-    # StepStone (the rising steps of the mark)
-    "ic_stepstone": """<rect x="40" y="110" width="32" height="34" rx="6" fill="#D6DDF7"/>
-    <rect x="80" y="82" width="32" height="62" rx="6" fill="#D6DDF7"/>
-    <rect x="120" y="48" width="32" height="96" rx="6" fill="#D6DDF7"/>""",
+    # StepStone (the official mark: three stepping stones climbing to the right,
+    # traced from the Play Store icon on its 512 tile. They are NOT ellipses --
+    # fitting one leaves a 1.8px residual and only 0.95 IoU. Each stone is an
+    # ellipse carrying a three-fold radial wobble, which is what gives them
+    # their pebble look: in the ellipse's own frame the boundary radius is
+    # 1 + ~0.03..0.05*cos(3*phi + psi), with every other harmonic under 0.01.
+    # Measured axes/rotation: large 127.1x71.5 at -11.5 deg, centre (214.9,318.7);
+    # mid 91.4x39.3 at +2.4 deg, centre (330.5,182.3); small 58.9x25.0 at
+    # -7.3 deg, centre (175.8,146.2). Each outline is 8 cubic segments fitted to
+    # that curve (worst deviation 0.08px); the result rasterises at IoU 0.9988
+    # against the source. The mark's own bbox centre is (255.5,255.5), the tile
+    # centre, so it needs no recentring. S=0.30 puts the reach at 58.0 and the
+    # ink area at 3988 in the 192 tile, against pack medians of 58.2 and 3979.)
+    "ic_stepstone": """<g transform="translate(96, 96) scale(0.30) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 86.19 344.96 C 82.21 322.69, 102.10 300.57, 117.99 287.69 C 141.23 268.85, 171.05 256.22, 199.94 249.15 C 229.21 242.00, 265.26 238.89, 294.08 249.31 C 315.42 257.02, 330.41 271.44, 333.72 294.42 C 336.80 315.78, 329.84 336.02, 314.77 351.41 C 293.15 373.48, 258.29 384.34, 228.44 388.73 C 199.14 393.03, 167.02 392.43, 138.29 384.85 C 118.23 379.57, 90.33 368.10, 86.19 344.96 Z"/>
+        <path fill="#D6DDF7" d="M 245.96 179.02 C 247.69 165.90, 256.63 157.38, 267.99 151.56 C 287.12 141.77, 312.28 140.44, 333.31 142.40 C 353.56 144.29, 375.60 149.60, 394.11 158.19 C 404.77 163.14, 422.74 173.58, 425.11 186.26 C 427.98 201.63, 405.07 209.51, 393.96 212.72 C 373.26 218.69, 351.63 220.61, 330.16 220.39 C 309.73 220.17, 280.78 218.75, 262.47 209.42 C 249.57 202.85, 244.09 193.31, 245.96 179.02 Z"/>
+        <path fill="#D6DDF7" d="M 115.73 153.93 C 116.76 145.89, 127.40 138.28, 133.80 134.46 C 145.43 127.54, 158.75 122.99, 172.10 120.92 C 185.45 118.85, 201.42 118.85, 214.28 123.45 C 221.85 126.17, 229.43 130.80, 231.04 139.29 C 232.75 148.30, 228.70 154.88, 220.98 159.44 C 209.83 166.03, 191.25 168.77, 178.37 170.31 C 164.21 172.00, 150.81 171.88, 136.81 169.01 C 129.66 167.55, 114.46 163.89, 115.73 153.93 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
