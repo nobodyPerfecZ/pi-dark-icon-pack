@@ -176,6 +176,7 @@
     <item drawable="ic_wiso_steuer" />
     <item drawable="ic_wiso_steuer_scan" />
     <item drawable="ic_wiso_gehalt" />
+    <item drawable="ic_wiso_meinbuero_dokumente" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />

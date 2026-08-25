@@ -1950,6 +1950,21 @@ icons = {
         <path fill="#D6DDF7" d="M 164.03 166.51 L 262.78 111.61 A 11 11 0 0 1 277.56 115.57 L 290.97 137.95 A 2 2 0 0 1 289.65 140.93 Z"/>
         <path fill="#D6DDF7" d="M 184.05 173.36 L 312.43 147.28 A 11 11 0 0 1 325.28 155.34 L 329.55 172.13 A 1 1 0 0 1 328.58 173.38 Z"/>
     </g>""",
+    # WISO MeinBuero Dokumente (the official mark: a document with its top
+    # right corner turned down, drawn as a thick outline rather than a filled
+    # sheet. Traced from the Play Store 512 tile; every edge is axis aligned
+    # or an exact 45 degree diagonal, so the whole mark is two straight-sided
+    # polygons and nothing needed fitting. The body is a ten-vertex ring --
+    # outer bounds x=125.25..385.75 by y=88.75..422.25, with the stroke
+    # running 67.75 wide -- whose upper right is left open for the fold. The
+    # fold is a five-vertex wedge on the diagonal x=y+215.13. It is orange
+    # against the blue of the body, and as with the other WISO marks the two
+    # never touch (19 clear either side of the body's top arm, 18 above the
+    # right arm), so both are drawn filled.)
+    "ic_wiso_meinbuero_dokumente": """<g transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 125.25 88.75 L 237 88.75 L 237 156.5 L 193 156.5 L 193 354.5 L 318 354.5 L 318 235.75 L 385.75 235.75 L 385.75 422.25 L 125.25 422.25 Z"/>
+        <path fill="#D6DDF7" d="M 255.75 88.75 L 303.88 88.75 L 385.75 170.62 L 385.75 217.25 L 255.75 217.25 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
