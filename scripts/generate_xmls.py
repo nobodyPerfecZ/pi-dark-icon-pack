@@ -1090,10 +1090,7 @@ categories = {
         ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity"),
         ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity"),
         ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity"),
-        ("ic_targobank", "de.targobank.mobile/de.targobank.mobile.MainActivity"),
-        ("ic_targobank", "de.targobank.mobile/de.targobank.mobile.ui.MainActivity"),
-        ("ic_targobank", "com.targo.mobilebanking/com.targo.mobilebanking.MainActivity"),
-        ("ic_targobank", "com.targobank.mbank/com.targobank.mbank.MainActivity"),
+        ("ic_targobank", "com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

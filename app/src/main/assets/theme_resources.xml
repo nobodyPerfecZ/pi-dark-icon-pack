@@ -1078,10 +1078,7 @@
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity" image="ic_wiso_meinbuero" />
-    <AppIcon name="de.targobank.mobile/de.targobank.mobile.MainActivity" image="ic_targobank" />
-    <AppIcon name="de.targobank.mobile/de.targobank.mobile.ui.MainActivity" image="ic_targobank" />
-    <AppIcon name="com.targo.mobilebanking/com.targo.mobilebanking.MainActivity" image="ic_targobank" />
-    <AppIcon name="com.targobank.mbank/com.targobank.mbank.MainActivity" image="ic_targobank" />
+    <AppIcon name="com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity" image="ic_targobank" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
