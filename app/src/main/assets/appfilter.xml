@@ -1018,6 +1018,11 @@
     <item component="ComponentInfo{de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity}" drawable="ic_gmx_mail" />
     <item component="ComponentInfo{de.gmx.mobile.android.mail/de.gmx.mobile.android.mail.MainActivity}" drawable="ic_gmx_mail" />
     <item component="ComponentInfo{de.gmx.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity}" drawable="ic_gmx_mail" />
+    <item component="ComponentInfo{com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivityGlobalBrand}" drawable="ic_stepstone" />
+    <item component="ComponentInfo{com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivityCustomBrand}" drawable="ic_stepstone" />
+    <item component="ComponentInfo{com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity}" drawable="ic_stepstone" />
+    <item component="ComponentInfo{com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity}" drawable="ic_stepstone" />
+    <item component="ComponentInfo{com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity}" drawable="ic_stepstone" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />

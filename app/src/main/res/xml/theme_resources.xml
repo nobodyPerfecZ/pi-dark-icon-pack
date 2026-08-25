@@ -1015,6 +1015,11 @@
     <AppIcon name="de.gmx.mobile.android.mail/com.unitedinternet.portal.ui.LoginActivity" image="ic_gmx_mail" />
     <AppIcon name="de.gmx.mobile.android.mail/de.gmx.mobile.android.mail.MainActivity" image="ic_gmx_mail" />
     <AppIcon name="de.gmx.mobile.android.mail/com.unitedinternet.portal.android.mail.MainActivity" image="ic_gmx_mail" />
+    <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivityGlobalBrand" image="ic_stepstone" />
+    <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivityCustomBrand" image="ic_stepstone" />
+    <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity" image="ic_stepstone" />
+    <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity" image="ic_stepstone" />
+    <AppIcon name="com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity" image="ic_stepstone" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
