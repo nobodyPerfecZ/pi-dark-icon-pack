@@ -222,10 +222,24 @@ icons = {
     "ic_authenticator": """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="10" fill="none"/>
     <path d="M 96 48 L 96 64 M 96 128 L 96 144 M 48 96 L 64 96 M 128 96 L 144 96" stroke="#D6DDF7" stroke-width="10" stroke-linecap="round"/>
     <path d="M 96 96 L 96 68 L 120 96 Z" fill="#D6DDF7"/>""",
-    # 58. Nova Launcher
-    "ic_nova_launcher": """<g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><rect x="52" y="52" width="88" height="88" rx="20" fill="#D6DDF7"/>
-    <path d="M 96 64 L 68 88 L 68 124 L 124 124 L 124 88 Z" fill="#313133"/>
-    <circle cx="96" cy="96" r="12" fill="#D6DDF7"/></g>""",
+    # 58. Nova Launcher (official mark from the 512px Play Store artwork:
+    # three layered hexagonal swatches/ribbons with the central vertical swatch flanked by
+    # two angled swatches, carrying the house mark with chimney.
+    # Geometry in 512 space: central ribbon width 204 (x 154-358), height 466 (y 18-484) with apex points;
+    # angled swatches tilted at ~38.6° with tips at (22, 204), (490, 292), (489, 204), and (23, 292);
+    # house vertically centred on ribbon (x 185-327, y 176-315, apex 256, 176, stroke width 16, chimney 290-306,
+    # U-shaped body x 207-305, y 263-315).
+    # Scale 0.285 centred at (256, 251) places the furthest points at r ≈ 65.5 inside the r = 84 circle.)
+    "ic_nova_launcher": """<g transform="translate(96, 96) scale(0.285) translate(-256, -251)">
+        <polygon points="115,133 22,204 110,275 397,363 490,292 402,221" fill="#D6DDF7"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="miter"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="#D6DDF7"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="none" stroke="#313133" stroke-width="16" stroke-linejoin="miter"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="#D6DDF7"/>
+        <path d="M 256 176 L 327 247 L 315 259 L 256 200 L 197 259 L 185 247 Z" fill="#313133"/>
+        <polygon points="290,194 306,194 306,226 290,210" fill="#313133"/>
+        <path d="M 207 263 H 223 V 299 H 289 V 263 H 305 V 315 H 207 Z" fill="#313133"/>
+    </g>""",
     # 58b. Nova Launcher Prime (official mark from the 512px Play Store artwork:
     # three layered hexagonal swatches/ribbons with the central vertical swatch flanked by
     # two angled swatches, carrying the house mark with chimney and bold "PRIME" wordmark.
