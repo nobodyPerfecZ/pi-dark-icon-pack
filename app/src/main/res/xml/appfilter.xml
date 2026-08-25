@@ -1081,6 +1081,7 @@
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity}" drawable="ic_targobank" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
