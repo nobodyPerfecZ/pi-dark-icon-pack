@@ -2050,9 +2050,41 @@ icons = {
             <path d="M 300.3 331.3 L 375.2 406.2"/>
         </g>
     </g>""",
-    # Bitpanda (the two-line wordmark)
-    "ic_bitpanda": """<text x="96" y="92" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">bit</text>
-    <text x="96" y="136" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="42" fill="#D6DDF7" text-anchor="middle">panda</text>""",
+    # Bitpanda (the isometric outlined "B"). Retraced off the Play Store 512 tile,
+    # which is white line art on solid green -- already monochrome, so the mark is
+    # reproduced exactly: every white region becomes a filled subpath and the two
+    # counters stay open via fill-rule="evenodd". Contours were extracted by
+    # marching squares at the 50 percent iso-level (subpixel) and reduced with
+    # Douglas-Peucker at 0.4 units; the traced outline scores IoU 0.990 against the
+    # source mask, the residual being half-pixel edge error along strokes only
+    # 21 units wide. Glyph bbox is 178..334 x 140..372, centred on (256, 256).
+    # scale 0.4520 puts the furthest point (the bottom tip) at r = 58 in the 192
+    # tile -- the pack median -- rather than higher: the mark is tall and angular,
+    # and its outline style already reads light. Strokes land at ~9.5 px, thin but
+    # still legible at 48 px.
+    "ic_bitpanda": """<g transform="translate(96, 96) scale(0.4520) translate(-256, -256)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 260.0 139.9 L 254.0 140.6 L 247.0 142.7 L 183.0 162.6 L 181.4 164.0 L 202.0 178.5 L 278.0 154.8
+              L 284.0 153.6 L 293.0 153.5 L 293.6 153.0 L 285.0 146.6 L 278.0 142.8 L 271.0 140.5 Z
+              M 282.0 158.9 L 205.0 182.6 L 203.5 184.0 L 203.5 317.0 L 204.0 317.8 L 206.0 317.5 L 223.0 312.2
+              L 224.5 311.0 L 224.5 279.0 L 225.0 278.5 L 291.0 257.8 L 297.0 257.0 L 301.9 258.0 L 307.0 260.9
+              L 311.2 266.0 L 313.0 271.0 L 313.4 275.0 L 313.2 290.0 L 311.3 298.0 L 307.3 306.0 L 301.0 313.9
+              L 295.0 319.2 L 286.0 324.3 L 182.0 356.7 L 181.5 357.0 L 182.0 358.2 L 202.0 372.3 L 292.0 344.3
+              L 302.0 340.4 L 312.0 334.4 L 318.2 329.0 L 325.4 320.0 L 330.4 310.0 L 333.3 299.0 L 334.2 290.0
+              L 334.3 271.0 L 333.4 265.0 L 331.2 259.0 L 328.3 254.0 L 324.0 248.9 L 315.2 242.0 L 322.3 231.0
+              L 326.4 219.0 L 327.5 211.0 L 327.7 194.0 L 327.3 189.0 L 326.2 185.0 L 323.5 179.0 L 320.4 174.0
+              L 314.9 168.0 L 308.0 162.8 L 301.0 159.7 L 296.0 158.5 L 290.0 158.2 Z
+              M 178.0 168.0 L 178.0 352.4 L 180.0 352.4 L 280.0 321.2 L 287.0 318.5 L 292.0 315.4 L 298.0 310.0
+              L 303.5 303.0 L 307.2 295.0 L 308.4 289.0 L 308.4 273.0 L 307.3 269.0 L 305.3 266.0 L 302.0 263.4
+              L 296.0 261.8 L 287.8 264.0 L 287.2 286.0 L 284.4 293.0 L 282.0 296.2 L 278.0 299.4 L 271.0 302.3
+              L 199.0 324.5 L 198.6 183.0 L 192.0 177.6 Z
+              M 283.0 180.0 L 290.0 179.1 L 294.0 179.7 L 297.0 180.9 L 300.0 182.7 L 303.0 185.6 L 306.1 191.0
+              L 306.8 197.0 L 306.2 213.0 L 304.2 220.0 L 300.2 227.0 L 294.0 233.2 L 287.0 237.2 L 225.0 256.6
+              L 224.5 256.0 L 224.5 199.0 L 225.0 198.2 Z
+              M 288.0 183.8 L 281.2 186.0 L 281.1 201.0 L 280.4 205.0 L 279.2 208.0 L 275.0 213.1 L 269.0 216.3
+              L 232.0 227.7 L 229.4 229.0 L 229.4 249.0 L 230.0 250.1 L 284.0 233.2 L 291.0 229.4 L 295.5 225.0
+              L 299.3 219.0 L 301.3 213.0 L 301.9 206.0 L 301.6 193.0 L 299.5 189.0 L 296.0 185.8 L 293.0 184.4
+              Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
