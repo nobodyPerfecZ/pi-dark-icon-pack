@@ -1275,6 +1275,10 @@
     <item component="ComponentInfo{com.sixt.reservation/com.sixt.reservation.MainActivity}" drawable="ic_sixt" />
     <item component="ComponentInfo{com.sixt.reservation/com.sixt.reservation.ui.MainActivity}" drawable="ic_sixt" />
     <item component="ComponentInfo{com.sixt.reservation/com.sixt.reservation.SplashActivity}" drawable="ic_sixt" />
+    <item component="ComponentInfo{com.driveby.app/com.driveby.app.MainActivity}" drawable="ic_miles" />
+    <item component="ComponentInfo{com.driveby.app/com.driveby.app.ui.MainActivity}" drawable="ic_miles" />
+    <item component="ComponentInfo{com.driveby.app/com.driveby.app.SplashActivity}" drawable="ic_miles" />
+    <item component="ComponentInfo{com.driveby.app/com.driveby.app.presentation.MainActivity}" drawable="ic_miles" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

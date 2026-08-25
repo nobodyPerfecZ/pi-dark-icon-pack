@@ -1290,6 +1290,16 @@ categories = {
         ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.MainActivity"),
         ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.ui.MainActivity"),
         ("ic_sixt", "com.sixt.reservation/com.sixt.reservation.SplashActivity"),
+        # MILES: package is com.driveby.app (com.milesmobility.miles was a guess
+        # and does not exist -- the Play listing for MILES Car & Van Sharing is
+        # id=com.driveby.app). Activity names below are UNVERIFIED: no device was
+        # reachable when this was corrected, so they have not been read with
+        # `adb shell cmd package query-activities`. Confirm them on a device and
+        # replace this block before relying on the mapping.
+        ("ic_miles", "com.driveby.app/com.driveby.app.MainActivity"),
+        ("ic_miles", "com.driveby.app/com.driveby.app.ui.MainActivity"),
+        ("ic_miles", "com.driveby.app/com.driveby.app.SplashActivity"),
+        ("ic_miles", "com.driveby.app/com.driveby.app.presentation.MainActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
