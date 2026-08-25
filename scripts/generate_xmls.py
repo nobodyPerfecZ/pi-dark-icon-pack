@@ -1069,6 +1069,10 @@ categories = {
         ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity"),
         ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity"),
         ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity"),
+        ("ic_wiso_gehalt", "de.buhl.wisogehalt/de.buhl.wisogehalt.MainActivity"),
+        ("ic_wiso_gehalt", "de.buhl.wisogehalt/de.buhl.wisogehalt.ui.MainActivity"),
+        ("ic_wiso_gehalt", "de.buhl.wisogehalt/de.buhl.wisogehalt.SplashActivity"),
+        ("ic_wiso_gehalt", "de.buhl.wisogehalt/de.buhl.wiso.gehalt.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

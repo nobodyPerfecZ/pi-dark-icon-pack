@@ -175,6 +175,7 @@
     <item drawable="ic_comdirect" />
     <item drawable="ic_wiso_steuer" />
     <item drawable="ic_wiso_steuer_scan" />
+    <item drawable="ic_wiso_gehalt" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />

@@ -1057,6 +1057,10 @@
     <AppIcon name="de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity" image="ic_wiso_steuer_scan" />
     <AppIcon name="de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity" image="ic_wiso_steuer_scan" />
     <AppIcon name="de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity" image="ic_wiso_steuer_scan" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.MainActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.ui.MainActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wisogehalt.SplashActivity" image="ic_wiso_gehalt" />
+    <AppIcon name="de.buhl.wisogehalt/de.buhl.wiso.gehalt.MainActivity" image="ic_wiso_gehalt" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

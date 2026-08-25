@@ -1060,6 +1060,10 @@
     <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity}" drawable="ic_wiso_steuer_scan" />
     <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity}" drawable="ic_wiso_steuer_scan" />
     <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.MainActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.ui.MainActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wisogehalt.SplashActivity}" drawable="ic_wiso_gehalt" />
+    <item component="ComponentInfo{de.buhl.wisogehalt/de.buhl.wiso.gehalt.MainActivity}" drawable="ic_wiso_gehalt" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
