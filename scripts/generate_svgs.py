@@ -714,17 +714,21 @@ icons = {
         <!-- dm letters -->
         <path d="m 7.42,4.1430142 c -0.91,0 -1.43,1.27 -1.43,2.17 0,0.37 0.09,0.53 0.28,0.53 0.51,0 1.38,-1.48 1.56,-2.4 l 0.05,-0.24 c -0.13,-0.03 -0.27,-0.06 -0.46,-0.06 m 1.08,3.82 H 7.17 c 0.06,-0.35 0.17,-0.73 0.36,-1.25 H 7.51 c -0.42,0.7 -1.01,1.37 -1.76,1.37 -0.77,0 -1.16,-0.5 -1.16,-1.54 0,-1.83 0.95,-3.5 3.07,-3.5 0.12,0 0.24,0.01 0.42,0.04 l 0.22,-1.11 v -0.01 c -0.21,-0.04 -0.53,-0.08 -0.82,-0.1 l 0.19,-0.91 c 0.67,-0.07 1.36,-0.12 2.17,-0.09 z m 7.97,0 h -1.32 l 0.48,-2.96 c 0.1,-0.48 0.03,-0.67 -0.19,-0.67 -0.45,0 -1.25,1.18 -1.44,2.34 l -0.21,1.29 h -1.32 l 0.49,-2.96 c 0.1,-0.48 0.03,-0.67 -0.19,-0.67 -0.45,0 -1.23,1.17 -1.45,2.31 l -0.25,1.32 H 9.75 l 0.71,-3.72 v -0.03 c -0.21,-0.04 -0.53,-0.08 -0.82,-0.1 l 0.19,-0.91 c 0.7,-0.08 1.36,-0.12 2.09,-0.09 -0.08,0.38 -0.21,0.82 -0.37,1.25 h 0.02 c 0.44,-0.75 0.91,-1.32 1.76,-1.32 0.57,0 0.95,0.3 0.95,0.96 0,0.12 -0.03,0.24 -0.08,0.44 l 0.01,0.01 c 0.44,-0.8 0.99,-1.4 1.84,-1.4 0.94,0 1.14,0.68 0.96,1.59 z"/>
     </g></g>""",
-    # Meinelster
-    "ic_meinelster": """<g stroke="#D6DDF7" stroke-linecap="round" fill="none">
-        <g stroke-width="13">
-            <path d="M88 56 L88 144"/>
-            <path d="M52 79 L124 121"/>
-            <path d="M124 79 L52 121"/>
-        </g>
-        <g stroke-width="8">
-            <path d="M134 52 L134 74"/>
-            <path d="M123 63 L145 63"/>
-        </g>
+    # MeinELSTER+ (de.elster.elsterapp.release)
+    # Traced off the 512 Play tile: white disc with top-right circular cutout badge,
+    # green 5-point asterisk knocked out of the center, and a white plus sign in the badge.
+    # Measured on the 512 tile:
+    # - Main disc: centred (256, 256), r = 154.5.
+    # - Cutout badge: centred (355.5, 126.5), r = 59.0.
+    # - Intersections of main disc and cutout circle: (299.55, 107.77) and (388.01, 175.73).
+    # - Asterisk: regular 5-pointed star centred at (256, 256), arm width W = 38, arm length L = 97,
+    #   5 arms at angles -90°, -18°, 54°, 126°, 198°.
+    # - Plus sign: cross centred at (355.5, 126.5), bar thickness 20, bar length 76.
+    # Scale S = 0.35 places the main disc at r = 54.1 and the furthest tip of the plus badge at r = 66.1.
+    "ic_meinelster": """<g transform="translate(96, 96) scale(0.35) translate(-256, -256)" fill="#D6DDF7" fill-rule="evenodd">
+        <path d="M 388.01 175.73 A 154.5 154.5 0 1 1 299.55 107.77 A 59 59 0 0 0 388.01 175.73 Z
+                 M 237.00 229.85 L 237.00 159.00 L 275.00 159.00 L 275.00 229.85 L 342.38 207.96 L 354.12 244.10 L 286.74 265.99 L 328.39 323.31 L 297.64 345.64 L 256.00 288.32 L 214.36 345.64 L 183.61 323.31 L 225.26 265.99 L 157.88 244.10 L 169.62 207.96 Z
+                 M 345.50 88.50 L 365.50 88.50 L 365.50 116.50 L 393.50 116.50 L 393.50 136.50 L 365.50 136.50 L 365.50 164.50 L 345.50 164.50 L 345.50 136.50 L 317.50 136.50 L 317.50 116.50 L 345.50 116.50 Z"/>
     </g>""",
     # Mi Fitness
     "ic_mi_fitness": """<g transform="translate(95.5, 95.5) scale(0.8761) translate(-95.5, -95.5)"><circle cx="96" cy="96" r="48" fill="none" stroke="#D6DDF7" stroke-width="18"/></g>""",
