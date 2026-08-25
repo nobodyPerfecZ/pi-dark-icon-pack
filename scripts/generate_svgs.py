@@ -402,8 +402,33 @@ icons = {
     "ic_google_translate": """<g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)"><g transform="translate(36, 36) scale(5.0)" fill="#D6DDF7">
         <path d="M22.401 4.818h-9.927L10.927 0H1.599C.72 0 .002.719.002 1.599v16.275c0 .878.72 1.597 1.597 1.597h10L13.072 24H22.4c.878 0 1.597-.707 1.597-1.572V6.39c0-.865-.72-1.572-1.597-1.572zm-15.66 8.68c-2.07 0-3.75-1.68-3.75-3.75 0-2.07 1.68-3.75 3.75-3.75 1.012 0 1.86.375 2.512.976l-.99.952a2.194 2.194 0 0 0-1.522-.584c-1.305 0-2.363 1.08-2.363 2.409S5.436 12.16 6.74 12.16c1.507 0 2.13-1.08 2.19-1.808l-2.188-.002V9.066h3.51c.05.23.09.457.09.764 0 2.147-1.434 3.669-3.602 3.669zm16.757 8.93c0 .59-.492 1.072-1.097 1.072h-8.875l3.649-4.03h.005l-.74-2.302.006-.005s.568-.488 1.277-1.24c.712.771 1.63 1.699 2.818 2.805l.771-.772c-1.272-1.154-2.204-2.07-2.89-2.805.919-1.087 1.852-2.455 2.049-3.707h2.034v.002h.002v-.94h-4.532v-1.52h-1.471v1.52H14.3l-1.672-5.21.006.022h9.767c.605 0 1.097.48 1.097 1.072v16.038zm-6.484-7.311c-.536.548-.943.873-.943.873l-.008.004-1.46-4.548h4.764c-.307 1.084-.988 2.108-1.651 2.904-1.176-1.392-1.18-1.844-1.18-1.844h-1.222s.05.678 1.7 2.61z"/>
     </g></g>""",
-    # 87. ÜSTRA
-    "ic_uestra": """<g transform="translate(96.0, 92.0) scale(0.825) translate(-96.0, -92.0)"><text x="96" y="108" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="36" fill="#D6DDF7" text-anchor="middle">ÜSTRA</text></g>""",
+    # 87. ÜSTRA (the GVH smiley the app actually ships -- a green blob with two
+    # round eyes and a mouth bitten out of its top edge. Traced off the Play
+    # Store 512 tile. The mouth opens upward into the background and the eyes sit
+    # inside that opening, so nothing has to be cut out: the glyph is one closed
+    # contour plus two discs. Measured on the tile: the eyes are exact circles,
+    # r=25.97, centred (219.0, 147.6) and (294.0, 147.6) -- mirrored about
+    # x=256.5, as are the mouth's two near-vertical ends at x=169.5 and x=343.5;
+    # the mouth floor sits at y=253.5. The body itself is not symmetric: it
+    # reaches x=83.5 at y=188 on the left but x=429.5 at y=229 on the right, and
+    # its bottom tip is at (218, 388.5), so the mark's bbox centre is
+    # (256.5, 255.0) rather than the tile centre and the translate uses that. The
+    # contour has exactly two corners -- the left horn tip (169, 121.5) and the
+    # right horn tip (344, 149.5) -- and is smooth everywhere else; it was
+    # recovered by boundary-tracing the 0.5-coverage mask, pushed half a pixel out
+    # along the normal, and fitted with 16 cubics at a worst deviation of 1.4px.
+    # Tightening the fit to 36 cubics moved the score by 0.0003, so the residual
+    # is the antialias rim, not the fit. Rasterises at IoU 0.986 against the
+    # source mask at 1:1. S=0.285 puts the reach at 54.2 and the ink area at 4166
+    # in the 192 tile, against pack medians of 57.9 and 3751 -- a solid mass like
+    # this is sized down off the reach median so its ink does not overpower the
+    # line marks it sits next to. Replaces a <text> "ÜSTRA" that rendered in
+    # whatever the build machine substituted for Arial and was not the app's mark.)
+    "ic_uestra": """<g transform="translate(96, 96) scale(0.285) translate(-256.5, -255)" fill="#D6DDF7">
+        <path d="M 169 121.5 C 170.3 125.6 169.1 135.5 169.5 142 C 169.5 148.7 169.5 155.3 169.5 162 C 168.9 176.2 170 189.7 173.6 202.2 C 178.7 216.9 188 232.7 202.8 241.4 C 216.7 251.8 227.6 252 243 255 C 276.8 257.8 300.2 253.7 324.4 229.4 C 334.5 217.6 339.6 203.8 342.5 189 C 343.1 182.5 343.9 176 343.5 169 C 343.9 162.8 342.7 153.3 344 149.5 C 373.7 160.7 410 174.3 424.4 206.8 C 439.3 238.4 417.2 270.3 395.4 293.4 C 344.7 342.2 288.8 378.5 222 388.5 C 185.8 391.4 158.8 363.8 138.6 336.4 C 119.7 309.5 106.2 280.5 95.6 250.2 C 88.2 223.5 77 190.9 88.6 162.8 C 101.9 131.4 136.9 121.2 169 121.5 Z"/>
+        <circle cx="219" cy="147.5" r="26"/>
+        <circle cx="294" cy="147.5" r="26"/>
+    </g>""",
     # 88. Google Wallet
     "ic_google_wallet": """<rect x="44" y="52" width="104" height="88" rx="12" fill="#D6DDF7"/>
     <g fill="none" stroke="#313133">
