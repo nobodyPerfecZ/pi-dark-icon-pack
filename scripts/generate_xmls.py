@@ -1065,6 +1065,10 @@ categories = {
         ("ic_wiso_steuer", "de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity"),
         ("ic_wiso_steuer", "de.buhl.steuerphone/de.buhl.steuer.SplashActivity"),
         ("ic_wiso_steuer", "de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity"),
+        ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.steuerscan.MainActivity"),
+        ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity"),
+        ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity"),
+        ("ic_wiso_steuer_scan", "de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

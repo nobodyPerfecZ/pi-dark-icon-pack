@@ -1056,6 +1056,10 @@
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity}" drawable="ic_wiso_steuer" />
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.steuer.SplashActivity}" drawable="ic_wiso_steuer" />
     <item component="ComponentInfo{de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity}" drawable="ic_wiso_steuer" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.ui.MainActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.steuerscan.SplashActivity}" drawable="ic_wiso_steuer_scan" />
+    <item component="ComponentInfo{de.buhl.steuerscan/de.buhl.wiso.steuerscan.MainActivity}" drawable="ic_wiso_steuer_scan" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
