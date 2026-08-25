@@ -1065,6 +1065,10 @@
     <AppIcon name="com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.ui.MainActivity" image="ic_wiso_meinbuero_dokumente" />
     <AppIcon name="com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.SplashActivity" image="ic_wiso_meinbuero_dokumente" />
     <AppIcon name="com.BuhlData.MeinBueroScan/com.buhldata.meinbueroscan.MainActivity" image="ic_wiso_meinbuero_dokumente" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity" image="ic_wiso_meinbuero" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

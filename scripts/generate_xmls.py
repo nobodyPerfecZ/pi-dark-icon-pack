@@ -1077,6 +1077,10 @@ categories = {
         ("ic_wiso_meinbuero_dokumente", "com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.ui.MainActivity"),
         ("ic_wiso_meinbuero_dokumente", "com.BuhlData.MeinBueroScan/com.BuhlData.MeinBueroScan.SplashActivity"),
         ("ic_wiso_meinbuero_dokumente", "com.BuhlData.MeinBueroScan/com.buhldata.meinbueroscan.MainActivity"),
+        ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.MainActivity"),
+        ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity"),
+        ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity"),
+        ("ic_wiso_meinbuero", "com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),

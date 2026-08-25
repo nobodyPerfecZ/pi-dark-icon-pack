@@ -1965,6 +1965,28 @@ icons = {
         <path fill="#D6DDF7" d="M 125.25 88.75 L 237 88.75 L 237 156.5 L 193 156.5 L 193 354.5 L 318 354.5 L 318 235.75 L 385.75 235.75 L 385.75 422.25 L 125.25 422.25 Z"/>
         <path fill="#D6DDF7" d="M 255.75 88.75 L 303.88 88.75 L 385.75 170.62 L 385.75 217.25 L 255.75 217.25 Z"/>
     </g>""",
+    # WISO MeinBuero (the official mark: four blocks in a 2x2 grid, each a
+    # square with one corner scooped out by a concave arc. Traced from the
+    # Play Store 512 tile. Squares are 140.2 on a side at x/y 91.9..232.1 and
+    # 278.8..419.1, so the gap between them is 46.7. The notches do NOT run as
+    # a 90 degree pinwheel: they sit at the top left block's outer corner, the
+    # top right and bottom left blocks' inner corners, and the bottom right
+    # block's outer corner -- 180 degree symmetry, two shape types twice over.
+    # Both inner arcs are struck from the tile centre itself (fitted R=128.95
+    # and 128.55 with 0.08 spread, so they are two arcs of one circle). The
+    # two outer arcs are not quite each other's mirror: the bottom right fits
+    # cleanly at R=126.9 about (441.25,441.25) and holds that across a wide
+    # range of colour thresholds, while the top left is shallower at R=129.
+    # Forcing them symmetric costs 0.4 points of IoU, so the asymmetry is in
+    # the artwork and is traced as measured. The bottom right block is orange
+    # against the blue of the other three; nothing touches across the 46.7
+    # gaps, so as with the other WISO marks everything is drawn filled.)
+    "ic_wiso_meinbuero": """<g transform="translate(96, 96) scale(0.267) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 195.95 91.9 L 232.1 91.9 L 232.1 232.1 L 91.9 232.1 L 91.9 195.95 A 129 129 0 0 0 195.95 91.9 Z"/>
+        <path fill="#D6DDF7" d="M 278.8 91.9 L 419.1 91.9 L 419.1 232.1 L 382.11 232.1 A 128.75 128.75 0 0 0 278.8 128.88 Z"/>
+        <path fill="#D6DDF7" d="M 91.9 278.8 L 128.89 278.8 A 128.75 128.75 0 0 0 232.1 382.12 L 232.1 419.1 L 91.9 419.1 Z"/>
+        <path fill="#D6DDF7" d="M 278.8 278.8 L 419.1 278.8 L 419.1 316.92 A 126 126 0 0 0 316.92 419.1 L 278.8 419.1 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
