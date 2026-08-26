@@ -2394,22 +2394,33 @@ icons = {
               C388.5 263.5 369.4 288.1 347.3 315.7C310.9 361.0 306.7 366.0 303.3 366.9
               C299.4 368.0 214.9 368.4 212.0 367.3Z"/>
     </g>""",
-    # 286. One Ui Home. Traced off the 512 Play tile for com.sec.android.app.launcher (not on
-    #   Play; adaptive icon extracted from TouchWizHome_2017.apk on-device) by masking white
-    #   house on the charcoal background layer, then vectorising that mask - the geometry is
-    #   measured from the artwork, not eyeballed. Traced outline spans x 161-351, y 164-341,
-    #   centred on (256.0, 252.3); its furthest point is at r 122, so scale 0.4583 lands it at r
-    #   56 in the 192 tile.
-    "ic_one_ui_home": """<g transform="translate(96, 96) scale(0.4583) translate(-256.0, -252.3)" fill="#D6DDF7">
-        <path fill-rule="evenodd" d="M171.5 339.4C160.8 333.9 161.0 334.9 161.0 276.8L161.0 227.0L163.7 222.7
-              C165.1 220.4 167.1 217.9 168.1 217.2C169.1 216.5 170.5 215.4 171.2 214.7
-              C171.9 214.0 176.1 210.5 180.5 206.9C184.9 203.3 193.2 196.6 198.9 192.0
-              C204.6 187.3 212.0 181.2 215.5 178.5C218.9 175.8 227.3 169.0 234.1 163.5
-              C256.8 145.2 255.1 144.7 296.5 178.5C302.6 183.5 321.5 198.8 333.9 208.8
-              C343.9 216.9 348.2 221.1 349.6 224.7C350.7 227.3 351.0 237.9 351.0 277.2
-              C351.0 332.7 351.1 331.8 343.4 337.6L339.7 340.5L311.3 340.8L283.0 341.1L283.0 302.7L283.0 264.3
-              L280.4 261.9C277.9 259.6 277.3 259.5 259.3 259.2C238.1 258.8 234.7 259.2 231.4 262.5L229.0 264.9
-              L229.0 303.0L229.0 341.0L201.8 341.0C179.0 341.0 174.0 340.7 171.5 339.4Z"/>
+    # 286. One Ui Home. Traced off the 512 Play tile for com.sec.android.app.launcher by
+    #   masking the white house on the Samsung-blue background, then vectorising that mask - the
+    #   geometry is measured from the artwork, not eyeballed. The earlier trace came from the
+    #   on-device TouchWizHome_2017 adaptive icon, which is a plain house with a doorway; the
+    #   shipping Play mark is a house with the Samsung "S" knocked out of it, so the doorway is
+    #   replaced by the S as an even-odd cutout. Traced outline spans x 115-392, y 104-393,
+    #   centred on (253.0, 248.0); its furthest point (the rounded bottom corners) is at r 175,
+    #   so scale 0.3313 lands it at r 58 in the 192 tile - blocky like ic_microsoft_launcher
+    #   (r 57.5) rather than the r 62 the pack gives thin, angular marks.
+    "ic_one_ui_home": """<g transform="translate(96, 96) scale(0.3313) translate(-253.0, -248.0)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M160.6 391.4C145.2 387.6 128.7 374.3 121.7 359.9C114.8 345.9 115.0 348.3 115.0 269.9L115.0 199.3
+              L117.2 196.0C119.1 193.2 180.1 149.7 235.6 111.4C244.9 105.0 249.6 103.5 254.9 105.4
+              C259.1 106.8 384.4 190.6 387.7 194.1C388.9 195.4 390.3 197.8 390.9 199.3
+              C391.7 201.2 392.0 224.1 392.0 269.1C392.0 326.3 391.8 337.2 390.4 343.7
+              C386.1 364.6 372.2 381.2 352.5 389.3L344.5 392.5L255.5 392.7C181.3 392.8 165.5 392.6 160.6 391.4
+              Z M270.5 342.5C279.6 340.6 290.4 335.2 295.9 329.8C298.3 327.4 301.7 322.6 303.4 319.0
+              C306.2 313.1 306.4 311.6 306.4 303.0C306.3 289.7 303.9 283.7 295.1 274.9
+              C287.1 267.0 274.8 260.4 255.9 254.1C242.3 249.6 233.9 245.1 230.6 240.7
+              C225.9 234.3 229.3 223.5 237.3 219.3C241.4 217.2 255.9 216.4 261.8 217.9
+              C268.2 219.7 273.5 225.4 275.1 232.4L276.3 238.0L291.7 238.0C300.1 238.0 307.0 237.7 307.0 237.2
+              C307.0 236.8 306.5 233.6 306.0 230.1C302.9 211.6 288.9 198.2 267.6 193.5
+              C258.0 191.4 239.7 191.9 231.0 194.5C207.2 201.8 194.4 219.4 198.0 239.8
+              C201.2 258.2 214.4 268.7 249.5 281.0C263.2 285.8 268.7 288.7 272.3 293.0
+              C278.7 300.5 275.9 312.2 266.6 317.0C262.3 319.1 260.4 319.4 252.6 319.4
+              C234.4 319.2 224.0 311.4 224.0 297.8L224.0 295.0L208.5 295.0L193.0 295.0L193.0 298.8
+              C193.0 304.1 195.3 312.0 198.6 318.0C205.0 329.8 220.3 339.4 238.1 342.9
+              C245.2 344.3 262.9 344.1 270.5 342.5Z"/>
     </g>""",
     # 287. Poco Launcher. Traced off the 512 Play tile for com.mi.android.globallauncher by
     #   masking the saturated P on the white tile; the '2.0' banner below y=385 is release

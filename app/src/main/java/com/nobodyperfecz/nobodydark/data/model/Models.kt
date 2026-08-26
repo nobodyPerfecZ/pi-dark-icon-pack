@@ -3,7 +3,7 @@ package com.nobodyperfecz.nobodydark.data.model
 import androidx.annotation.DrawableRes
 
 /** One icon in the pack, as listed by `res/xml/drawable.xml`. */
-data class IconItem(val drawableName: String, @DrawableRes val resId: Int) {
+data class IconItem(val drawableName: String, @param:DrawableRes val resId: Int) {
     /** `ic_google_calendar` -> `Google Calendar`. The pack has no separate label table. */
     val displayName: String =
         drawableName
