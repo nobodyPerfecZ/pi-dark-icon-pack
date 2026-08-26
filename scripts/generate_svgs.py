@@ -2670,6 +2670,218 @@ icons = {
                  339.3 226.8 338.9 227.4 338.3 227.9 C 337.7 228.4 337.0 228.7 336.2
                  228.7 H 325.5"/>
     </g>""",
+    # 302. Perplexity. Official vector asset extracted from ai.perplexity.app.android
+    #   (ic_perplexity_logo.xml). The mark is the Perplexity knot/asterisk icon.
+    #   Bounding box spans x 81.0..431.0, y 36.0..476.0, centered on (256.0, 256.0).
+    #   Furthest point from center is at r 250.2; scale 0.2500 lands it at r 62.6
+    #   in the 192 tile.
+    "ic_perplexity": """<g transform="translate(96, 96) scale(0.2500) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 249.8 337.4 L 144.2 443.0 V 291.4 L 249.8 185.8 V 337.4 Z
+                 M 249.8 155.7 L 131.7 37.6 V 164.5 H 81.0 V 345.6 H 131.7 V 473.1
+                 L 249.8 355.1 V 476.0 H 262.2 V 355.1 L 380.3 473.1 V 345.6 H 431.0
+                 V 164.5 H 380.3 V 37.6 L 262.2 155.7 V 36.0 H 249.8 V 155.7 Z
+                 M 240.9 164.5 H 144.2 V 67.7 L 240.9 164.5 Z
+                 M 367.8 164.5 H 271.1 L 367.8 67.7 V 164.5 Z
+                 M 380.3 333.1 H 418.5 V 177.0 H 271.1 L 380.3 286.2 V 333.1 Z
+                 M 131.7 286.2 L 240.9 177.0 H 93.5 V 333.1 H 131.7 V 286.2 Z
+                 M 262.2 337.4 V 185.8 L 367.8 291.4 V 443.0 L 262.2 337.4 Z"/>
+    </g>""",
+    # 303. Subway. Official vector mark for Subway / Subway Deutschland
+    #   (com.subway.mobile.emea.germany). The mark is the interlocking arrows
+    #   forming an "S" via negative space. Bounding box spans x 87.5..424.5,
+    #   y 38.4..473.6, centered on (256.0, 256.0). Furthest point from center is at
+    #   r 217.6; scale 0.2850 lands it at r 62.0 in the 192 tile.
+    "ic_subway": """<g transform="translate(96, 96) scale(0.2850) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <path d="M 142.9 305.8 L 264.5 305.8 C 264.5 305.8 274.2 305.6 274.2 297.4 C 274.2 290.1 264.1 285.9 264.1 285.9 L 222.0 264.6 C 222.0 264.6 187.4 251.1 187.4 216.0 C 187.4 160.3 249.5 163.8 249.5 163.8 L 317.3 163.8 L 317.3 206.1 L 418.6 122.2 L 317.4 38.4 L 317.4 80.7 L 228.9 80.7 C 228.9 80.7 161.7 83.0 123.0 121.6 C 100.9 143.8 87.5 171.6 87.5 208.7 C 87.5 230.3 94.1 251.7 104.7 270.2 C 118.1 293.4 142.9 305.8 142.9 305.8 Z
+                 M 366.1 206.2 L 244.6 206.2 C 244.6 206.2 234.8 206.4 234.8 214.6 C 234.8 221.9 245.0 226.1 245.0 226.1 L 287.0 247.4 C 287.0 247.4 321.6 260.9 321.6 296.0 C 321.6 351.7 259.5 348.2 259.5 348.2 L 191.7 348.2 L 191.7 305.9 L 90.4 389.8 L 191.6 473.6 L 191.6 431.3 L 280.2 431.3 C 280.2 431.3 347.4 432.3 388.6 391.1 C 410.8 368.9 424.5 337.4 424.5 300.3 C 424.5 278.7 417.9 263.6 407.3 245.2 C 393.9 222.0 366.1 206.2 366.1 206.2 Z"/>
+    </g>""",
+    # 304. ZDFheute (de.heute.mobile). Official 2020 brand mark: lowercase "zdf"
+    #   wordmark stacked above "heute" with underline under "h". Combined bounding
+    #   box spans 501.1 x 327.4, centered on (250.55, 163.7). Furthest corner from
+    #   center is at r 299.2; scale 0.2100 lands outer edge at r 62.8 in the 192 tile.
+    "ic_zdf_heute": """<g transform="translate(96, 96) scale(0.2100) translate(-250.55, -163.7)" fill="#D6DDF7">
+        <path d="M77.7,34.8V49l-52.3,61.3h54.9v15.9H0V112l50.5-61.3h-47V34.8L77.7,34.8z M181.1,0v126.1H162v-12.4h-0.4c-5.3,9.9-14.7,14.8-28.3,14.8c-13.2,0-23.6-4.4-31.3-13.3 c-7.7-8.8-11.5-20.7-11.5-35.5c0-14.4,3.6-25.9,10.8-34.5c7.2-8.7,16.8-13,28.8-13c6.2-0.1,12.4,1.2,18.1,3.8 c5.1,2.2,9.3,5.8,12.3,10.5h0.4V0L181.1,0z M110.8,81.5c0,9.1,2.3,16.5,6.9,22.4c8.1,10.2,22.9,11.8,33.1,3.7 c1.5-1.2,2.9-2.6,4-4.1c4.6-6.2,6.9-13.9,6.9-23.1c0-10-2.2-17.9-6.6-23.6c-4.4-5.7-10.7-8.6-18.8-8.6c-7.3-0.2-14.2,3.1-18.5,9 C113.1,63.3,110.8,71.4,110.8,81.5z M238.9,0c6.4,0,11,0.4,14,1.2V17c-3-0.8-6.1-1.2-9.2-1.1c-6.7,0-10.1,2.9-10.1,8.7v10.2h17.1v15h-17.1v76.3 h-20.1V49.8h-15v-15h15v-8.3c0-9.4,2.1-16.2,6.3-20.3C223.9,2.1,230.3,0,238.9,0z"/>
+        <g transform="translate(-280.2, 155.8)">
+            <path d="M310.2,0v47h0.4c2.7-4.8,6.7-8.6,11.7-11c5.1-2.7,10.7-4.1,16.4-4.2c21.9,0,32.9,11.6,32.9,34.8v59.5h-30V71.9 c0-10.2-5-15.4-15-15.4c-4.6-0.2-9,1.9-11.8,5.4c-3,3.9-4.6,8.7-4.4,13.6v50.6h-30V0H310.2z M436.6,31.8c14.5,0,26.1,4.7,34.8,14s13.1,22,13.1,38.1v3.7h-67.3c0.3,6.7,2.4,11.9,6,15.5 c3.7,3.6,8.5,5.4,14.5,5.4c3.7,0.1,7.4-0.9,10.6-2.7c2.9-1.7,5.2-4.2,6.5-7.3h28.1c-2.7,10-8.2,17.6-16.4,22.7 c-8.2,5.1-18,7.7-29.2,7.6c-15.2,0-27.4-4.4-36.5-13.2c-9.1-8.8-13.7-20.6-13.6-35.5c0-13.8,4.8-25.3,14.4-34.5 C411.1,36.4,422.8,31.8,436.6,31.8z M454.4,70.9c-0.2-4.9-2.1-9.6-5.4-13.3c-3.2-3.6-7.8-5.6-12.6-5.4c-4.7-0.1-9.3,1.7-12.7,4.9 c-3.4,3.3-5.6,7.9-6.5,13.8H454.4z M529.3,34.5v53.9c0,10.5,4.9,15.7,14.8,15.7c4.5,0.1,8.9-1.9,11.7-5.4c3.1-3.6,4.7-8.4,4.7-14.6V34.5h30v91.7 h-29.1v-12.5h-0.3c-3,4.8-7.3,8.6-12.4,11.1c-4.8,2.6-10.2,4-15.7,4.1c-11.4,0-19.9-3-25.4-9.1c-5.5-6.1-8.3-15.7-8.3-29.1V34.5 H529.3z M652,6.7v27.7h18.5v19.4H652v41.9c0,3.2,0.9,5.4,2.7,6.7c1.8,1.3,4.5,1.9,8.1,1.9c2.6,0,5.2-0.1,7.8-0.3v22.1 c-6.2,0.5-12.1,0.8-17.7,0.9c-8.5,0-14.9-1.1-19.3-3.2c-4.3-2.1-7.6-5.8-9.1-10.3c-1.8-5.7-2.7-11.7-2.6-17.8V53.9h-15.2V34.5h15.2 V6.7H652z M733.4,31.8c14.5,0,26.1,4.7,34.8,14c8.7,9.3,13.1,22,13.1,38.1v3.7h-67.3c0.3,6.7,2.4,11.9,6,15.5 c3.7,3.6,8.5,5.4,14.5,5.4c3.7,0.1,7.4-0.9,10.6-2.7c2.9-1.7,5.2-4.2,6.5-7.3h28.1c-2.7,10-8.2,17.6-16.4,22.7 c-8.2,5.1-18,7.7-29.2,7.6c-15.2,0-27.4-4.4-36.5-13.2c-9.1-8.8-13.7-20.6-13.7-35.6c0-13.8,4.8-25.3,14.4-34.5 S719.6,31.8,733.4,31.8z M751.2,70.9c-0.2-4.9-2.2-9.7-5.4-13.3c-3.2-3.6-7.8-5.6-12.6-5.4c-4.7-0.1-9.3,1.7-12.7,4.9 c-3.4,3.3-5.6,7.9-6.5,13.8H751.2z"/>
+            <rect x="280.2" y="155.1" width="91.3" height="16.5"/>
+        </g>
+    </g>""",
+    # 305. Apple TV (com.apple.atve.androidtv.appletv). Traced off the Play 512 tile: the
+    #   Apple mark plus the "tv" wordmark, masked at L > 110 to drop the tile's dark
+    #   background and the glyph's own gradient. Measured at x 77.0-435.0, y 152.0-332.0
+    #   (358.0 x 180.0), so the mark sits 13.5 above the tile centre - re-centred on
+    #   (255.5, 255.5). Furthest point is the apple's left edge at r 183.3, so scale 0.3437
+    #   lands it at r 63.0 in the 192 tile, the same reach as the other wordmarks
+    #   (ARTE 63.0, sim.de 63.0, Ecosia 62.4). The mark is wide rather than tall, so the
+    #   corner-throw penalty that angular marks pay does not apply here.
+    "ic_apple_tv": """<g transform="translate(96, 96) scale(0.3437) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <!-- apple body (the bite is a concavity, not a hole) -->
+        <path d="M 180.5 209 L 190.5 209.5 L 203.5 213.5 L 210.5 218 L 218 225.5 L 218 227.5 L 215 229
+              L 208.5 235 L 202.5 244 L 199 255.5 L 199 266.5 L 201.5 276.5 L 202.5 277 L 203.5 280.5
+              L 207.5 286.5 L 213.5 292.5 L 216 293.5 L 218.5 296 L 222.5 297.5 L 222.5 300 L 218.5 310
+              L 211.5 322.5 L 210 323.5 L 208.5 327 L 203.5 332.5 L 203.5 333.5 L 196.5 340.5 L 189.5 344.5
+              L 179.5 345.5 L 159 338.5 L 147.5 338.5 L 142.5 339.5 L 127.5 345.5 L 119.5 345.5 L 118.5 344.5
+              L 116.5 344.5 L 110 340.5 L 103.5 334 L 103.5 333 L 95.5 323.5 L 89.5 312 L 88.5 311.5
+              L 87.5 308 L 86.5 307.5 L 82.5 297 L 78.5 282.5 L 76.5 269.5 L 76.5 256.5 L 77.5 249.5
+              L 82.5 234.5 L 89 224.5 L 91 223.5 L 93.5 220 L 100.5 215 L 112 210.5 L 125 209.5 L 139 213.5
+              L 145.5 216.5 L 152.5 217.5 L 171.5 210.5 Z"/>
+        <!-- leaf -->
+        <path d="M 183 165.5 L 185.5 165.5 L 186 166.5 L 185.5 176.5 L 184.5 178 L 183.5 183 L 182.5 183.5
+              L 182.5 185 L 180.5 189 L 176.5 193.5 L 176.5 194.5 L 170.5 200.5 L 161.5 205.5 L 152 207.5
+              L 149.5 207 L 149.5 198 L 150.5 196.5 L 150.5 194 L 156 182.5 L 163.5 174.5 L 164.5 174.5
+              L 167.5 171.5 L 169 171.5 L 169.5 170.5 L 174.5 168 Z"/>
+        <!-- t -->
+        <path d="M 254 185.5 L 280.5 185.5 L 281 215 L 305 216 L 304.5 238 L 281.5 238 L 281 239.5 L 281.5 314.5
+              L 283.5 318.5 L 291 322.5 L 304.5 322 L 304.5 344 L 297 345 L 283 345 L 272 343 L 266.5 340.5
+              L 266 339.5 L 264.5 339.5 L 258.5 333 L 255.5 326.5 L 253.5 316 L 253.5 238 L 235 237.5
+              L 235 216.5 L 236 215.5 L 253.5 215.5 Z"/>
+        <!-- v -->
+        <path d="M 316.5 215.5 L 344.5 216 L 375 314.5 L 376.5 314 L 376.5 310.5 L 405.5 217 L 407 215.5
+              L 434.5 216 L 389.5 344 L 361.5 344 L 360.5 343 L 330.5 256.5 L 323.5 239.5 L 323 235.5
+              L 316 217.5 Z"/>
+    </g>""",
+    # 306. YouTube Kids (com.google.android.apps.youtube.kids). Traced off the Play 512 tile,
+    #   which is three flats - white ground, #FF0033 body, black outline - so the silhouette is
+    #   just "not white" with the interior hole flood-filled back. Measured at x 79.5-432.5,
+    #   y 115.0-397.0 (353.0 x 282.0), already centred on the tile. The outline is ~10 units
+    #   thick, which lands under 1px at 48px, so it cannot survive as a drawn ring: the glyph is
+    #   the OUTER edge of the black outline filled solid, which keeps the hand-drawn wobble and
+    #   the dipped bottom edge that tell it apart from ic_youtube's clean rounded rect.
+    #   The play triangle is cut at the outer edge of ITS outline too, so it reads full size
+    #   rather than as the smaller white interior.
+    #   Furthest point is the top-right corner at r 188.2. Sized by weight, not bbox: at the
+    #   wordmark reach of r 63 the solid block came out 8365 lit px, the 2nd heaviest icon in
+    #   the pack (median 3988, p90 6466). Scale 0.3188 lands it at r 60.0 - the pack median
+    #   reach - for 7588 px, close to its sibling ic_youtube (6926) so the two read at the same
+    #   weight side by side on a home screen.
+    "ic_youtube_kids": """<g transform="translate(96, 96) scale(0.3188) translate(-255.5, -255.5)">
+        <!-- body: outer edge of the hand-drawn outline -->
+        <path fill="#D6DDF7" d="M 338.5 114.5 L 349.5 114.5 L 364.5 116.5 L 376.5 120.5 L 386 125.5 L 394.5 131.5 L 406 144
+              L 411.5 153 L 417.5 166.5 L 423.5 196.5 L 429.5 243 L 432 272 L 432 296 L 428.5 319
+              L 422.5 333.5 L 416.5 342.5 L 409 350.5 L 394.5 360.5 L 377 367.5 L 363.5 370.5 L 354.5 371.5
+              L 299.5 372.5 L 269 375.5 L 231.5 382.5 L 190.5 393.5 L 169.5 396.5 L 152.5 396.5 L 138 394.5
+              L 127.5 390.5 L 118 384 L 106.5 370.5 L 100.5 358.5 L 97.5 349.5 L 90.5 314 L 80.5 243.5
+              L 79 227 L 79 213 L 80.5 201.5 L 83.5 191.5 L 88.5 181.5 L 94.5 173.5 L 103.5 164.5 L 119 153.5
+              L 136.5 145 L 151.5 140.5 L 232.5 127.5 Z"/>
+        <!-- play triangle, cut in the background colour -->
+        <path fill="#313133" d="M 211 201.5 L 218.5 201.5 L 228 204.5 L 300.5 231.5 L 321 241.5 L 323 245.5 L 322.5 250
+              L 319.5 253.5 L 306.5 261.5 L 303.5 264.5 L 293.5 270.5 L 290.5 273.5 L 280.5 279.5
+              L 277.5 282.5 L 267.5 288.5 L 237 310.5 L 229 314.5 L 225 314.5 L 221.5 308 L 216.5 272
+              L 209.5 212 L 209.5 203.5 Z"/>
+    </g>""",
+    # 307. Dropbox (com.dropbox.android). Traced off the Play 512 tile: a blue ground with the
+    #   mark in a single flat off-white, so the glyph is just "not blue" - no colour separation
+    #   to reconstruct, and the five rhombi already stand apart in the source (they meet only at
+    #   vertices, never overlapping), so monochrome costs nothing here.
+    #   Measured at x 94-417, y 120-391 (323 x 271), centred on the tile. The edges are perfectly
+    #   straight - no corner rounding at all - so the whole mark reduces to two coordinate sets:
+    #   x = 93.5 / 174.5 / 255.5 / 336.5 / 417.5 (81 apart) and y = 119.5 / 170.3 / 221.1 / 271.9
+    #   / 288.9 / 322.7 / 339.7 / 390.5. Rhombus half-diagonals are 81 x 50.8, i.e. 1.594:1 - the
+    #   tile is very slightly flatter than the 1.570:1 of the simple-icons form, which is why the
+    #   y values are measured rather than derived from the x grid.
+    #   Furthest point is a side vertex at r 183.0 - the four outer points at y 170.3 / 271.9,
+    #   not the top or bottom apex. Sized by weight: scale 0.3388 puts that reach at r 62.0,
+    #   just over the pack median of 59.6, for 4774 lit px against a median of 4136. The extra
+    #   reach is deliberate - the far points are needle-thin vertices carrying almost no ink, so
+    #   at the median r 59.6 the mark reads noticeably lighter than its neighbours.
+    "ic_dropbox": """<g transform="translate(96, 96) scale(0.3388) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <!-- top-left rhombus -->
+        <path d="M 93.5 170.3 L 174.5 119.5 L 255.5 170.3 L 174.5 221.1 Z"/>
+        <!-- top-right rhombus -->
+        <path d="M 255.5 170.3 L 336.5 119.5 L 417.5 170.3 L 336.5 221.1 Z"/>
+        <!-- bottom-left rhombus -->
+        <path d="M 93.5 271.9 L 174.5 221.1 L 255.5 271.9 L 174.5 322.7 Z"/>
+        <!-- bottom-right rhombus -->
+        <path d="M 255.5 271.9 L 336.5 221.1 L 417.5 271.9 L 336.5 322.7 Z"/>
+        <!-- lower centre rhombus -->
+        <path d="M 174.5 339.7 L 255.5 288.9 L 336.5 339.7 L 255.5 390.5 Z"/>
+    </g>""",
+    # 308. Wero (eu.epicompany.wero.wallet). Traced off the Play 512 tile, which is a wordmark
+    #   lockup - no symbol at all: a yellow ground (#FFF48E) with the lowercase "wero" in near
+    #   black. Measured at x 29.54-484.60, y 204.04-309.35 (455.1 x 105.3, aspect 4.32),
+    #   re-centred from (257.07, 256.69) onto (255.5, 255.5). Contours were taken at the 0.5
+    #   coverage isoline and reduced to 96 points; past that the polygon error is well under the
+    #   quarter-pixel the final render resolves, so the curves are drawn with straight segments
+    #   the way ic_arte is.
+    #   The "e" bowl is open at the upper left on the real artwork, so it has no counter - only
+    #   the "r" bowl and the "o" do, and both are reverse-wound subpaths rather than
+    #   background-coloured cutouts, so they stay holes on any launcher background.
+    #   Furthest point is the "w" top-left corner at r 232.9. Scale 0.26966 lands it at r 62.8,
+    #   matching the other wordmarks in the pack (arte 62.8, sim.de 63.4, Ecosia 62.4) - this is
+    #   a width-bound mark, so it is sized off that shared wordmark reach rather than off ink:
+    #   at 2209 lit px it is light against the pack median of 4136, exactly as ic_arte (2021) is.
+    #   Component came from the Arcticons appfilter, not a device - Wero is too new to be installed
+    #   here and appears in no other pack. Only MainActivity is attested; re-check on a device.
+    "ic_wero": """<g transform="translate(96, 96) scale(0.26966) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <!-- w -->
+        <path d="M 28 205.75 L 63.5 304.75 L 89.5 304.25 L 105.5 252.5 L 122.25 304.75 L 147.75 304.75
+              L 183.25 205.75 L 152.5 205.75 L 135.5 263 L 117.5 205.75 L 94.5 205.25
+              L 76.5 263.75 L 59 205.75 Z"/>
+        <!-- e -->
+        <path d="M 190.75 216.75 L 181.25 230.75 L 191.75 241.75 L 206.5 243 L 215.5 233.5 L 228.5 230
+              L 241.5 233.75 L 250 244.75 L 175.5 245.75 L 174.75 261.75 L 176.75 271.75
+              L 188.5 291.5 L 204.5 303 L 227.5 307.75 L 249.5 304.25 L 265.75 293.75
+              L 272.75 283.75 L 255.25 268.75 L 250.25 267.75 L 237.5 279 L 225.5 280.25
+              L 215.5 277 L 206.25 265.75 L 280.5 265.5 L 282.25 258.75 L 281 243.75
+              L 276 229.75 L 269 219.75 L 254.5 208.5 L 230.5 202.75 L 209.5 205.5 Z"/>
+        <!-- r (outer, then the reverse-wound bowl counter) -->
+        <path d="M 287.5 205.75 L 287.25 304.75 L 316.5 305.25 L 317 280.75 L 321.5 280 L 339.5 305.25
+              L 373.5 305 L 354.5 274.75 L 365 265.75 L 372 248.75 L 371 231.75 L 364 218.75
+              L 354.5 210.5 L 343.5 206.25 Z M 333.5 229.5 L 338.5 232.75 L 342.25
+              242.75 L 337.25 253.75 L 331.5 256.5 L 317.5 256.75 L 317.5 229 Z"/>
+        <!-- o (outer, then the reverse-wound counter) -->
+        <path d="M 391.5 216.5 L 379.25 233.75 L 375 253.75 L 378.5 274.75 L 390 292.75 L 407.5 304.25
+              L 427.5 308.25 L 448.5 305 L 466.5 294.5 L 478.75 276.75 L 483 256.75
+              L 479.75 236.75 L 469.75 219.75 L 454.5 208.25 L 432.5 203 L 410.5 205.5 Z M 423.5
+              230.75 L 432.5 230.25 L 441.5 233.5 L 447.5 239 L 451.75 247.75 L 452.75
+              258.75 L 450 267.75 L 443.5 276 L 435.5 280 L 423.5 280.25 L 410.25
+              271.75 L 406.25 264.75 L 405 251.75 L 407.25 243.75 L 413.5 235.5 Z"/>
+    </g>""",
+    # 309. Sketchbook (com.adsk.sketchbook). The Play 512 tile is an orange gradient ground with
+    #   the pencil standing on it and a long drop shadow thrown to the lower right. The shadow is
+    #   an effect, so it is dropped; the ground becomes the circle; the pencil is the glyph.
+    #   Separating the two was the only awkward part of the read - the shadow is dark enough to
+    #   pass any luminance test - but it stays warm: r-b is 121 on the shadow and 174 on the
+    #   ground, against 82 or less for every tone on the pencil, so the silhouette is r-b < 100.
+    #   The pencil bleeds off the bottom edge and no uncropped brand art exists (simple-icons has
+    #   only the Autodesk "A", Wikimedia only a screenshot), so the tile's crop IS the mark and is
+    #   kept, as with ic_stiftung_warentest - a free-floating pencil would need an invented
+    #   ferrule and eraser that the brand has never drawn.
+    #   Geometry, all measured off the 512: axis x=255, cone flanks x = 268.94 -/+ 0.32285y by
+    #   least squares over y 90..300 (max deviation 0.81), giving a virtual apex at (255, 43.2).
+    #   The drawn tip is a circular cap, r 9.67 centred (255, 74.67), tangent to both flanks at
+    #   y 71.7 and cresting at y 65.0 - which is exactly where the artwork's tip starts, so the
+    #   cap is measured rather than fitted. Cone meets the barrel at y 347.5; the barrel is
+    #   parallel at x 157..353 down to the crop at y 512. The silhouette matches the source at
+    #   IoU 0.9901.
+    #   Inside, the source separates everything by colour alone, so every internal line here is a
+    #   cut with no counterpart width in the artwork: the graphite/wood boundary at y 150.5 (flat
+    #   to within 2 units across the cone, under what the final render resolves) and the three
+    #   facet arches, crests at y 302/306/302 on axes 183.5/254.3/324.7, traced as one scalloped
+    #   line of 28 points with the facet dividers at x 213 and 294 carrying on to the crop.
+    #   Those cuts are incisions (7 and 12 units, 1.8 and 3.1 px in the 192 tile), NOT gaps: at
+    #   gap width the three arches stop reading as one faceted barrel and turn into three legs.
+    #   The graphite line is the wider of the two because it is the primary structural read - at
+    #   48 px the arches soften to a suggestion while the silhouette and that line still carry.
+    #   Furthest points are the two bottom corners at r 244.1, so scale 0.26 lands the reach at
+    #   62.5, a little over the pack median of 59.6. That is deliberate: those corners are a crop
+    #   edge rather than a formed extremity, so they do not throw the way ic_stiftung_warentest's
+    #   square corners do, and the mark is narrow enough (50 x 116) that 3759 lit px still sits
+    #   under the median 4136.
+    "ic_sketchbook": """<g transform="translate(96, 96) scale(0.26) translate(-255, -288.5)">
+        <!-- pencil silhouette: circular tip cap, cone flanks, parallel barrel, flat bottom crop -->
+        <path fill="#D6DDF7" d="M 245.8 71.7 A 9.67 9.67 0 0 1 264.2 71.7 L 353 347.5 L 353 512
+              L 157 512 L 157 347.5 Z"/>
+        <!-- graphite/wood boundary -->
+        <path fill="none" stroke="#313133" stroke-width="12" d="M 214 150.5 L 296 150.5"/>
+        <!-- the three facet arches, one scalloped cut -->
+        <path fill="none" stroke="#313133" stroke-width="7" stroke-linejoin="round" d="M 153 359 L 157 347 L 165 320 L 171 311 L 177 305 L 181 303 L 185 303 L 189 305 L 197 314 L 204 329
+L 213 359 L 227 328 L 233 319 L 241 311 L 249 307 L 262 308 L 269 312 L 275 318 L 286 337
+L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 L 349 339
+              L 352 353 L 355 365"/>
+        <!-- facet dividers, from the arch valleys to the crop -->
+        <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

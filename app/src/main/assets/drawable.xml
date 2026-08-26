@@ -25,6 +25,7 @@
     <item drawable="ic_google_translate" />
     <item drawable="ic_google_wallet" />
     <item drawable="ic_google_files" />
+    <item drawable="ic_youtube_kids" />
 
     <category title="Lifestyle" />
     <item drawable="ic_airbnb" />
@@ -39,6 +40,7 @@
     <item drawable="ic_mcdonalds" />
     <item drawable="ic_burger_king" />
     <item drawable="ic_kfc" />
+    <item drawable="ic_subway" />
     <item drawable="ic_samsung_health" />
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
@@ -108,6 +110,7 @@
     <item drawable="ic_kindle" />
     <item drawable="ic_kicker" />
     <item drawable="ic_dazn" />
+    <item drawable="ic_apple_tv" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -122,6 +125,7 @@
     <item drawable="ic_tagesschau" />
     <item drawable="ic_ntv" />
     <item drawable="ic_stiftung_warentest" />
+    <item drawable="ic_zdf_heute" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
@@ -172,6 +176,7 @@
     <item drawable="ic_web_de_mail" />
     <item drawable="ic_gmx_mail" />
     <item drawable="ic_stepstone" />
+    <item drawable="ic_dropbox" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
@@ -192,6 +197,7 @@
     <item drawable="ic_targobank" />
     <item drawable="ic_bitpanda" />
     <item drawable="ic_finanztip" />
+    <item drawable="ic_wero" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
@@ -258,6 +264,7 @@
     <item drawable="ic_easypark" />
     <item drawable="ic_amazon_alexa" />
     <item drawable="ic_meta_ai" />
+    <item drawable="ic_perplexity" />
     <item drawable="ic_smartthings" />
     <item drawable="ic_samsung_creative_studio" />
     <item drawable="ic_samsung_smart_tutor" />
@@ -275,6 +282,7 @@
     <item drawable="ic_hermes" />
     <item drawable="ic_sixt" />
     <item drawable="ic_miles" />
+    <item drawable="ic_sketchbook" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

@@ -130,6 +130,9 @@ categories = {
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity"),
         ("ic_google_files", "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.splash.SplashScreenActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.activities.SplashScreenActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.browse.BrowseActivity"),
     ],
     "Lifestyle": [
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity"),
@@ -189,6 +192,10 @@ categories = {
         ("ic_kfc", "com.yum.kfc/com.yum.kfc.MainActivity"),
         ("ic_kfc", "com.kfc.global/com.kfc.global.MainActivity"),
         ("ic_kfc", "com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity"),
+        ("ic_subway", "com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity"),
+        ("ic_subway", "com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity"),
+        ("ic_subway", "com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity"),
+        ("ic_subway", "com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity"),
         ("ic_samsung_health", "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity"),
@@ -671,6 +678,7 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
+        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
@@ -703,6 +711,9 @@ categories = {
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity"),
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity"),
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.ui.web.WebActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),
@@ -1065,6 +1076,8 @@ categories = {
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity"),
+        ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DbxMainActivity"),
+        ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
@@ -1133,6 +1146,7 @@ categories = {
         ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity"),
         ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
         ("ic_finanztip", "de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity"),
+        ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
@@ -1321,6 +1335,10 @@ categories = {
         ("ic_meta_ai", "com.facebook.stella/com.facebook.stella.LauncherActivity"),
         ("ic_meta_ai", "com.facebook.stella/com.facebook.stella.ui.MainActivity"),
         ("ic_meta_ai", "com.facebook.stella/com.facebook.stella.app.MainActivity"),
+        ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity"),
+        ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias"),
+        ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity"),
+        ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity"),
@@ -1386,6 +1404,12 @@ categories = {
         ("ic_miles", "com.driveby.app/com.driveby.app.ui.MainActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.SplashActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.presentation.MainActivity"),
+        # Sketchbook: not installed on the device (com.samsung.android.app.sketchbook is
+        # Samsung's unrelated app), so the component comes from the Arcticons appfilter
+        # rather than `adb ... query-activities`. Only this one is attested; Arcticons also
+        # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
+        # which is left out because the pack maps no other app's archive stub.
+        ("ic_sketchbook", "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

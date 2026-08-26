@@ -118,6 +118,9 @@
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" image="ic_google_files" />
+    <AppIcon name="com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.splash.SplashScreenActivity" image="ic_youtube_kids" />
+    <AppIcon name="com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.activities.SplashScreenActivity" image="ic_youtube_kids" />
+    <AppIcon name="com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.browse.BrowseActivity" image="ic_youtube_kids" />
 
     <!-- Lifestyle -->
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity" image="ic_airbnb" />
@@ -177,6 +180,10 @@
     <AppIcon name="com.yum.kfc/com.yum.kfc.MainActivity" image="ic_kfc" />
     <AppIcon name="com.kfc.global/com.kfc.global.MainActivity" image="ic_kfc" />
     <AppIcon name="com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity" image="ic_subway" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
@@ -659,6 +666,7 @@
     <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
+    <AppIcon name="com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity" image="ic_apple_tv" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -691,6 +699,9 @@
     <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity" image="ic_stiftung_warentest" />
     <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity" image="ic_stiftung_warentest" />
     <AppIcon name="de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity" image="ic_zdf_heute" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.ui.web.WebActivity" image="ic_zdf_heute" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.MainActivity" image="ic_zdf_heute" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
@@ -1053,6 +1064,8 @@
     <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity" image="ic_stepstone" />
     <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity" image="ic_stepstone" />
     <AppIcon name="com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity" image="ic_stepstone" />
+    <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DbxMainActivity" image="ic_dropbox" />
+    <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DropboxBrowser" image="ic_dropbox" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
@@ -1121,6 +1134,7 @@
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity" image="ic_bitpanda" />
     <AppIcon name="io.bitpanda.app/io.bitpanda.app.MainActivity" image="ic_bitpanda" />
     <AppIcon name="de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity" image="ic_finanztip" />
+    <AppIcon name="eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity" image="ic_wero" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
@@ -1309,6 +1323,10 @@
     <AppIcon name="com.facebook.stella/com.facebook.stella.LauncherActivity" image="ic_meta_ai" />
     <AppIcon name="com.facebook.stella/com.facebook.stella.ui.MainActivity" image="ic_meta_ai" />
     <AppIcon name="com.facebook.stella/com.facebook.stella.app.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity" image="ic_perplexity" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
@@ -1362,6 +1380,7 @@
     <AppIcon name="com.driveby.app/com.driveby.app.ui.MainActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
+    <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
