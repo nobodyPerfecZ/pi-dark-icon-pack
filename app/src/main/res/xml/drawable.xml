@@ -25,6 +25,7 @@
     <item drawable="ic_google_translate" />
     <item drawable="ic_google_wallet" />
     <item drawable="ic_google_files" />
+    <item drawable="ic_youtube_kids" />
 
     <category title="Lifestyle" />
     <item drawable="ic_airbnb" />
