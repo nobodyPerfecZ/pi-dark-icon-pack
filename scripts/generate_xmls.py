@@ -1238,6 +1238,10 @@ categories = {
         ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.MainActivity"),
     ],
     "Tools": [
+        ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"),
+        ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity"),
+        ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity"),
+        ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),

@@ -1226,6 +1226,10 @@
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.MainActivity" image="ic_zalando" />
 
     <!-- Tools -->
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity" image="ic_deepl" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity" image="ic_google_authenticator" />
     <AppIcon name="com.github.android/com.github.android.activities.MainActivity" image="ic_github" />
