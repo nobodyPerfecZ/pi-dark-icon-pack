@@ -680,6 +680,9 @@ categories = {
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity"),
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity"),
         ("ic_stiftung_warentest", "de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.ui.web.WebActivity"),
+        ("ic_zdf_heute", "de.heute.mobile/de.heute.mobile.MainActivity"),
     ],
     "Browsers": [
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.fenix.HomeActivity"),

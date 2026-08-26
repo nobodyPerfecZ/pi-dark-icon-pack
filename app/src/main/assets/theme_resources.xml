@@ -668,6 +668,9 @@
     <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity" image="ic_stiftung_warentest" />
     <AppIcon name="de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity" image="ic_stiftung_warentest" />
     <AppIcon name="de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity" image="ic_stiftung_warentest" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity" image="ic_zdf_heute" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.ui.web.WebActivity" image="ic_zdf_heute" />
+    <AppIcon name="de.heute.mobile/de.heute.mobile.MainActivity" image="ic_zdf_heute" />
 
     <!-- Browsers -->
     <AppIcon name="org.mozilla.firefox/org.mozilla.fenix.HomeActivity" image="ic_firefox" />
