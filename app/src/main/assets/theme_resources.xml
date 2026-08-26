@@ -162,6 +162,10 @@
     <AppIcon name="com.yopeso.lieferando/com.takeaway.android.activity.Splash" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.MainActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.MainActivity" image="ic_mcdonalds" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />

@@ -2505,6 +2505,14 @@ icons = {
               L 295.0 251.5 L 295.0 279.5 L 238.0 279.5 L 238.0 307.5 L 326.5 307.5
               L 326.5 381.5 L 185.0 381.5 Z"/>
     </g>""",
+    # 291. McDonald's. Traced off the 512 Play tile and official vector asset for
+    #   de.mcdonalds.mcdonaldsinfoapp. The mark is the Golden Arches "M" silhouette.
+    #   Glyph spans x 73.1..438.9, y 96.0..416.0, centered on (256.0, 256.0).
+    #   Furthest points from center are the bottom-left and bottom-right corners
+    #   at r 243.0; scale 0.2550 lands them at r 62.0 in the 192 tile.
+    "ic_mcdonalds": """<g transform="translate(96, 96) scale(0.2550) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <path d="M 336.0 118.9 C 367.6 118.9 393.1 251.9 393.1 416.0 H 438.9 C 438.9 239.3 392.8 96.0 336.0 96.0 C 303.7 96.0 274.8 139.1 256.0 206.4 C 237.2 139.1 208.3 96.0 176.0 96.0 C 119.2 96.0 73.1 239.3 73.1 416.0 H 118.9 C 118.9 251.9 144.5 118.9 176.0 118.9 C 207.6 118.9 233.1 241.7 233.1 393.1 H 278.9 C 278.9 241.7 304.4 118.9 336.0 118.9 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
