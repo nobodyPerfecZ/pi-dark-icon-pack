@@ -165,6 +165,25 @@
     <item component="ComponentInfo{com.yopeso.lieferando/com.takeaway.android.activity.Splash}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity}" drawable="ic_lieferando" />
+    <item component="ComponentInfo{de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity}" drawable="ic_mcdonalds" />
+    <item component="ComponentInfo{de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.MainActivity}" drawable="ic_mcdonalds" />
+    <item component="ComponentInfo{de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity}" drawable="ic_mcdonalds" />
+    <item component="ComponentInfo{de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.MainActivity}" drawable="ic_mcdonalds" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.Launcher}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.Launcher.bk_grandking}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.BluecodeMainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.SplashActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.burgerking.emea.germany/com.burgerking.emea.germany.MainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.kfc.de.mobileapp/com.kfc.de.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.de.mobileapp/com.kfc.de.mobileapp.WelcomeActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc/com.yum.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.global/com.kfc.global.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity}" drawable="ic_subway" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
@@ -547,6 +566,10 @@
     <item component="ComponentInfo{ch.threema.app/ch.threema.app.activities.HomeActivity}" drawable="ic_threema" />
 
     <!-- Media -->
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Splash}" drawable="ic_kodi" />
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Main}" drawable="ic_kodi" />
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.MainActivity}" drawable="ic_kodi" />
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.SplashActivity}" drawable="ic_kodi" />
     <item component="ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}" drawable="ic_spotify" />
     <item component="ComponentInfo{com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity}" drawable="ic_spotify" />
     <item component="ComponentInfo{com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity}" drawable="ic_spotify" />
@@ -578,6 +601,9 @@
     <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.LauncherActivity}" drawable="ic_soundcloud" />
     <item component="ComponentInfo{de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity}" drawable="ic_ard_mediathek" />
     <item component="ComponentInfo{de.swr.avp.ard/de.swr.avp.ard.MainActivity}" drawable="ic_ard_mediathek" />
+    <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile}" drawable="ic_arte" />
+    <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile}" drawable="ic_arte" />
+    <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.leanback.MainActivity}" drawable="ic_arte" />
     <item component="ComponentInfo{com.audible.application/com.audible.application.SplashScreen}" drawable="ic_audible" />
     <item component="ComponentInfo{com.audible.application/com.audible.application.MainLauncher}" drawable="ic_audible" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="ic_prime_video" />
@@ -602,6 +628,7 @@
     <item component="ComponentInfo{com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity}" drawable="ic_zdf" />
     <item component="ComponentInfo{com.zdf.android.mediathek/com.zdf.android.mediathek.PlatformSwitch}" drawable="ic_zdf" />
     <item component="ComponentInfo{com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity}" drawable="ic_zdf" />
+    <item component="ComponentInfo{com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity}" drawable="ic_3sat" />
     <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity}" drawable="ic_magentatv" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity}" drawable="ic_joyn" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity}" drawable="ic_joyn" />
@@ -672,6 +699,9 @@
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity}" drawable="ic_stiftung_warentest" />
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity}" drawable="ic_stiftung_warentest" />
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity}" drawable="ic_zdf_heute" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.ui.web.WebActivity}" drawable="ic_zdf_heute" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.MainActivity}" drawable="ic_zdf_heute" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />
@@ -1008,6 +1038,8 @@
     <item component="ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher}" drawable="ic_teams" />
     <item component="ComponentInfo{notion.id/notion.local.id.MainActivity}" drawable="ic_notion" />
     <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
+    <item component="ComponentInfo{com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity}" drawable="ic_goodnotes" />
+    <item component="ComponentInfo{com.goodnotes.android.app/com.goodnotes.android.app.MainActivity}" drawable="ic_goodnotes" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />
@@ -1090,11 +1122,16 @@
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.MainActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.ui.MainActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.SplashActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/com.taxfix.MainActivity}" drawable="ic_taxfix" />
     <item component="ComponentInfo{com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity}" drawable="ic_targobank" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.MainActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{io.bitpanda.app/io.bitpanda.app.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity}" drawable="ic_finanztip" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
@@ -1228,8 +1265,16 @@
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.main.MainActivity}" drawable="ic_zalando" />
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity}" drawable="ic_zalando" />
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.MainActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.SplashActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.MainActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity}" drawable="ic_kaufda" />
 
     <!-- Tools -->
+    <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity}" drawable="ic_deepl" />
+    <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity}" drawable="ic_deepl" />
+    <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity}" drawable="ic_deepl" />
+    <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity}" drawable="ic_deepl" />
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}" drawable="ic_google_authenticator" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_github" />
@@ -1269,6 +1314,16 @@
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.meta.ai/com.meta.ai.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.SplashActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.StartActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.LauncherActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.ui.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.app.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity}" drawable="ic_perplexity" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity}" drawable="ic_samsung_creative_studio" />
