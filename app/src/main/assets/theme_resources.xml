@@ -166,6 +166,12 @@
     <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.MainActivity" image="ic_mcdonalds" />
     <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity" image="ic_mcdonalds" />
     <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.MainActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.Launcher" image="ic_burger_king" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.Launcher.bk_grandking" image="ic_burger_king" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.BluecodeMainActivity" image="ic_burger_king" />
+    <AppIcon name="com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity" image="ic_burger_king" />
+    <AppIcon name="com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.SplashActivity" image="ic_burger_king" />
+    <AppIcon name="com.burgerking.emea.germany/com.burgerking.emea.germany.MainActivity" image="ic_burger_king" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
