@@ -1265,6 +1265,10 @@
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity" image="ic_perplexity" />
+    <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity" image="ic_perplexity" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
