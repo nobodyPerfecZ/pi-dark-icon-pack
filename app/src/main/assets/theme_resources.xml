@@ -544,6 +544,10 @@
     <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
     <!-- Media -->
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.Splash" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.Main" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.MainActivity" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.SplashActivity" image="ic_kodi" />
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />
     <AppIcon name="com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_spotify" />
     <AppIcon name="com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity" image="ic_spotify" />

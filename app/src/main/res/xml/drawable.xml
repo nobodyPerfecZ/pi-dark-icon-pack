@@ -78,6 +78,7 @@
     <item drawable="ic_threema" />
 
     <category title="Media" />
+    <item drawable="ic_kodi" />
     <item drawable="ic_spotify" />
     <item drawable="ic_youtube_music" />
     <item drawable="ic_netflix" />

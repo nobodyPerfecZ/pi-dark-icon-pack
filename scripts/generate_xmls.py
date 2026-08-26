@@ -556,6 +556,10 @@ categories = {
         ("ic_threema", "ch.threema.app/ch.threema.app.activities.HomeActivity"),
     ],
     "Media": [
+        ("ic_kodi", "org.xbmc.kodi/org.xbmc.kodi.Splash"),
+        ("ic_kodi", "org.xbmc.kodi/org.xbmc.kodi.Main"),
+        ("ic_kodi", "org.xbmc.kodi/org.xbmc.kodi.MainActivity"),
+        ("ic_kodi", "org.xbmc.kodi/org.xbmc.kodi.SplashActivity"),
         ("ic_spotify", "com.spotify.music/com.spotify.music.SpotifyMainActivity"),
         ("ic_spotify", "com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity"),
         ("ic_spotify", "com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity"),
