@@ -727,6 +727,10 @@ categories = {
         ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity"),
         ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity"),
         ("ic_duckduckgo", "com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity"),
+        ("ic_ecosia", "com.ecosia.android/com.google.android.apps.chrome.Main"),
+        ("ic_ecosia", "com.ecosia.android/com.ecosia.android.MainActivity"),
+        ("ic_ecosia", "com.ecosia.android/com.ecosia.android.Main"),
+        ("ic_ecosia", "com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity"),
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),

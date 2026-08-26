@@ -718,6 +718,10 @@
     <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity}" drawable="ic_duckduckgo" />
     <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity}" drawable="ic_duckduckgo" />
     <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.ecosia.android/com.google.android.apps.chrome.Main}" drawable="ic_ecosia" />
+    <item component="ComponentInfo{com.ecosia.android/com.ecosia.android.MainActivity}" drawable="ic_ecosia" />
+    <item component="ComponentInfo{com.ecosia.android/com.ecosia.android.Main}" drawable="ic_ecosia" />
+    <item component="ComponentInfo{com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity}" drawable="ic_ecosia" />
 
     <!-- System -->
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
