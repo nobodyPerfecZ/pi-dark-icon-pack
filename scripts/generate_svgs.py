@@ -2769,6 +2769,33 @@ icons = {
               L 277.5 282.5 L 267.5 288.5 L 237 310.5 L 229 314.5 L 225 314.5 L 221.5 308 L 216.5 272
               L 209.5 212 L 209.5 203.5 Z"/>
     </g>""",
+    # 307. Dropbox (com.dropbox.android). Traced off the Play 512 tile: a blue ground with the
+    #   mark in a single flat off-white, so the glyph is just "not blue" - no colour separation
+    #   to reconstruct, and the five rhombi already stand apart in the source (they meet only at
+    #   vertices, never overlapping), so monochrome costs nothing here.
+    #   Measured at x 94-417, y 120-391 (323 x 271), centred on the tile. The edges are perfectly
+    #   straight - no corner rounding at all - so the whole mark reduces to two coordinate sets:
+    #   x = 93.5 / 174.5 / 255.5 / 336.5 / 417.5 (81 apart) and y = 119.5 / 170.3 / 221.1 / 271.9
+    #   / 288.9 / 322.7 / 339.7 / 390.5. Rhombus half-diagonals are 81 x 50.8, i.e. 1.594:1 - the
+    #   tile is very slightly flatter than the 1.570:1 of the simple-icons form, which is why the
+    #   y values are measured rather than derived from the x grid.
+    #   Furthest point is a side vertex at r 183.0 - the four outer points at y 170.3 / 271.9,
+    #   not the top or bottom apex. Sized by weight: scale 0.3388 puts that reach at r 62.0,
+    #   just over the pack median of 59.6, for 4774 lit px against a median of 4136. The extra
+    #   reach is deliberate - the far points are needle-thin vertices carrying almost no ink, so
+    #   at the median r 59.6 the mark reads noticeably lighter than its neighbours.
+    "ic_dropbox": """<g transform="translate(96, 96) scale(0.3388) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <!-- top-left rhombus -->
+        <path d="M 93.5 170.3 L 174.5 119.5 L 255.5 170.3 L 174.5 221.1 Z"/>
+        <!-- top-right rhombus -->
+        <path d="M 255.5 170.3 L 336.5 119.5 L 417.5 170.3 L 336.5 221.1 Z"/>
+        <!-- bottom-left rhombus -->
+        <path d="M 93.5 271.9 L 174.5 221.1 L 255.5 271.9 L 174.5 322.7 Z"/>
+        <!-- bottom-right rhombus -->
+        <path d="M 255.5 271.9 L 336.5 221.1 L 417.5 271.9 L 336.5 322.7 Z"/>
+        <!-- lower centre rhombus -->
+        <path d="M 174.5 339.7 L 255.5 288.9 L 336.5 339.7 L 255.5 390.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

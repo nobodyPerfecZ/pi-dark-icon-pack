@@ -1064,6 +1064,8 @@
     <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity" image="ic_stepstone" />
     <AppIcon name="com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity" image="ic_stepstone" />
     <AppIcon name="com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity" image="ic_stepstone" />
+    <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DbxMainActivity" image="ic_dropbox" />
+    <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DropboxBrowser" image="ic_dropbox" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
