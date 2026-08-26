@@ -401,22 +401,40 @@ icons = {
         <circle cx="295.5" cy="323.5" r="47"/>
         <circle cx="246" cy="398" r="24.5"/>
     </g>""",
-    # 78. benefits (corporate benefits "CB" monogram)
-    "ic_benefits": """<g>
-        <!-- C shape (light blue/grey) -->
-        <path d="M 100 142 A 46 46 0 0 1 100 50 Z" fill="#D6DDF7" opacity="0.8"/>
-        
-        <!-- B shape (darker blue/grey) -->
-        <path d="M86 66 L116 66 C131 66 138 74 138 85 C138 94 132 100 124 102 C133 104 142 110 142 122 C142 135 133 146 117 146 L86 146 Z" fill="#D6DDF7" opacity="0.5"/>
-        
-        <!-- Holes of B -->
-        <g fill="#313133">
-            <path d="M100 80 L114 80 C120 80 120 90 114 90 L100 90 Z"/>
-            <path d="M100 108 L116 108 C122 108 122 120 116 120 L100 120 Z"/>
-        </g>
-        
-        <!-- Overlap darkening rectangle -->
-        <rect x="86" y="66" width="14" height="76" fill="#313133" opacity="0.6"/>
+    # 78. Corporate Benefits
+    #   Retraced from the 512 Play tile (de.corporatebenefits.app); the previous entry was a
+    #   hand-guessed "CB" monogram built out of opacity layers, which the pack does not allow and
+    #   which did not match the real mark. Measured off the tile by least-squares circle fits
+    #   (max residual < 1 px in 512 space):
+    #     C  = circle c(234.9, 210.9) r 133, squared off on the right at x = 305 -- the flat right
+    #          edge runs the full height of the circle, so the top-right corner is a hard corner.
+    #     B  = two rounded bars sharing the left edge x = 204: upper c(333.4, 238.2) r 67.8
+    #          (y 170.4-306), lower c(336.7, 358.2) r 72.5 (y 285.7-430.7). The lobes overlap by
+    #          20 units, which is what cuts the waist notch at y ~ 300.
+    #   The tile separates the two letters by tone: light C, mid B, and a THIRD, darkest tone where
+    #   they cross -- that cell is both letters at once, not a hole. So the union is filled solid
+    #   and the crossing is outlined instead: a 14-unit background hairline (3.9 px in the 192
+    #   tile, ~1 px at 48) traced round the intersection x 204-305, y 170.4-343.9, its bottom-left
+    #   corner following the C's arc. Cutting that cell out instead was tried first and read as a
+    #   punched hole, which inverts what the logo says. The hairline keeps both outlines legible:
+    #   the C is arc + right edge, the B is the x = 204 stem + the two lobes.
+    #   The three fills are separate <path> elements on purpose -- as subpaths of one path the C
+    #   (drawn counterclockwise) and the bars (clockwise) would cancel to a nonzero hole exactly
+    #   over the crossing.
+    #   Furthest point is the lower lobe at r 203.4, so scale 0.28 puts the reach at 56.9, just
+    #   under the pack median of 60.3. Weight, not reach, is binding: the mark is a solid blob and
+    #   the filled crossing adds ~460 lit px over the cutout version, so 0.28 holds it at 5624,
+    #   level with the pack p75 of 5537. 0.29 was the alternative and looked crowded in the tile.
+    "ic_benefits": """<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
+        <!-- C: circle with its right side squared off at x = 305 -->
+        <path fill="#D6DDF7" d="M 305 77.9 L 234.9 77.9 A 133 133 0 0 0 234.9 343.9 L 305 343.9 Z"/>
+        <!-- B: upper bar -->
+        <path fill="#D6DDF7" d="M 204 170.4 L 333.4 170.4 A 67.8 67.8 0 0 1 333.4 306 L 204 306 Z"/>
+        <!-- B: lower bar -->
+        <path fill="#D6DDF7" d="M 204 285.7 L 336.7 285.7 A 72.5 72.5 0 0 1 336.7 430.7 L 204 430.7 Z"/>
+        <!-- the crossing, held apart by a hairline rather than cut away -->
+        <path fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="round"
+              d="M 204 170.4 H 305 V 343.9 H 234.9 A 133 133 0 0 1 204 340.3 Z"/>
     </g>""",
     # 79. BZST IBAN+
     "ic_bzst_iban": """<g transform="translate(95.5, 100.0) scale(0.8182) translate(-95.5, -100.0)"><text x="96" y="90" font-family="sans-serif" font-weight="bold" font-size="32" fill="#D6DDF7" text-anchor="middle">BZSt</text>
