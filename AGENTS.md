@@ -9,9 +9,9 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
 The app is a self-contained **Kotlin + Jetpack Compose (Material 3)** dashboard, ~2000 lines, with no
 dashboard library behind it. It has one activity, one Compose `NavHost`, and three repositories held
-by a hand-rolled `AppContainer` — no DI framework, no tests. It previously reskinned the
-[CandyBar](https://github.com/zixpo/candybar) library; that dependency is gone, and with it the ~25
-transitive libraries it pulled in for features this pack never used.
+by a hand-rolled `AppContainer` — no DI framework, no tests. It previously reskinned a third-party
+dashboard library; that dependency is gone, and with it the ~25 transitive libraries it pulled in for
+features this pack never used.
 
 The icons are the actual product. They are **not drawn in a vector editor** — every glyph is a path
 literal inside `scripts/generate_svgs.py`, and the launcher mapping files are emitted from a table in
@@ -229,7 +229,6 @@ in the background colour. Check that the result still reads at 48 px, not just a
 
 ### Icon Pack Formats
 
-- [Adding icons and making them work](https://github.com/zixpo/candybar-sample/wiki/Adding-icons-and-making-them-work)
 - [Adaptive icons](https://developer.android.com/develop/ui/views/launch/icon_design_adaptive)
 - [SVG paths](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/d)
 

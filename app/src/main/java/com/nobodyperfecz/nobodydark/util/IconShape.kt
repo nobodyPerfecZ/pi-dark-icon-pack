@@ -11,8 +11,8 @@ import com.nobodyperfecz.nobodydark.R
  * Mask shapes for the icon browser preview.
  *
  * The pack's own glyphs are already flat charcoal circles on a transparent canvas, so this masks
- * the *tile behind* the glyph rather than the glyph itself — the same thing CandyBar's shape
- * chooser did. Purely a preview aid; it has no effect on what launchers draw.
+ * the *tile behind* the glyph rather than the glyph itself. Purely a preview aid; it has no effect
+ * on what launchers draw.
  */
 enum class IconShape(val labelRes: Int) {
     CIRCLE(R.string.icon_shape_circle),

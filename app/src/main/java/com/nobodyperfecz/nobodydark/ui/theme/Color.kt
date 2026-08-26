@@ -4,15 +4,15 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-// The pack palette. These are the exact values the CandyBar `cb_*` theme attributes used to carry,
-// so the app keeps looking like itself after the dashboard rewrite.
+// The pack palette. These are the exact values the old XML dashboard theme carried, so the
+// app keeps looking like itself after the Compose rewrite.
 //
-//   cb_mainBackground   -> background / surface
-//   cb_cardBackground   -> surfaceContainer / surfaceVariant
-//   cb_colorAccent      -> primary
-//   cb_primaryText      -> onBackground / onSurface
-//   cb_secondaryText    -> onSurfaceVariant
-//   cb_dividerList      -> outlineVariant
+//   Background     -> background / surface
+//   Surface        -> surfaceContainer / surfaceVariant
+//   Accent         -> primary
+//   PrimaryText    -> onBackground / onSurface
+//   SecondaryText  -> onSurfaceVariant
+//   Divider        -> outlineVariant
 
 private val LightBackground = Color(0xFFF4F5FB)
 private val LightSurface = Color(0xFFFFFFFF)
