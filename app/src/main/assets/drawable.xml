@@ -282,6 +282,7 @@
     <item drawable="ic_hermes" />
     <item drawable="ic_sixt" />
     <item drawable="ic_miles" />
+    <item drawable="ic_sketchbook" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

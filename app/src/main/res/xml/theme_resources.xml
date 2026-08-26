@@ -1380,6 +1380,7 @@
     <AppIcon name="com.driveby.app/com.driveby.app.ui.MainActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
+    <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

@@ -1404,6 +1404,12 @@ categories = {
         ("ic_miles", "com.driveby.app/com.driveby.app.ui.MainActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.SplashActivity"),
         ("ic_miles", "com.driveby.app/com.driveby.app.presentation.MainActivity"),
+        # Sketchbook: not installed on the device (com.samsung.android.app.sketchbook is
+        # Samsung's unrelated app), so the component comes from the Arcticons appfilter
+        # rather than `adb ... query-activities`. Only this one is attested; Arcticons also
+        # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
+        # which is left out because the pack maps no other app's archive stub.
+        ("ic_sketchbook", "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
