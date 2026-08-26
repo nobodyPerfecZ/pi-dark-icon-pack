@@ -1238,6 +1238,10 @@ categories = {
         ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.main.MainActivity"),
         ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity"),
         ("ic_zalando", "de.zalando.mobile/de.zalando.mobile.MainActivity"),
+        ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.SplashActivity"),
+        ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity"),
+        ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.MainActivity"),
+        ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
     ],
     "Tools": [
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"),
