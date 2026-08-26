@@ -162,6 +162,11 @@
     <AppIcon name="com.yopeso.lieferando/com.takeaway.android.activity.Splash" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
+    <AppIcon name="com.kfc.de.mobileapp/com.kfc.de.mobileapp.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.de.mobileapp/com.kfc.de.mobileapp.WelcomeActivity" image="ic_kfc" />
+    <AppIcon name="com.yum.kfc/com.yum.kfc.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.global/com.kfc.global.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity" image="ic_kfc" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
