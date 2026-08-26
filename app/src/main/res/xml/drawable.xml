@@ -229,6 +229,7 @@
     <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />
     <item drawable="ic_zalando" />
+    <item drawable="ic_kaufda" />
 
     <category title="Tools" />
     <item drawable="ic_google_authenticator" />

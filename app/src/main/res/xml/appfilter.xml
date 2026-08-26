@@ -1227,6 +1227,10 @@
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.main.MainActivity}" drawable="ic_zalando" />
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity}" drawable="ic_zalando" />
     <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.MainActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.SplashActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.MainActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity}" drawable="ic_kaufda" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />

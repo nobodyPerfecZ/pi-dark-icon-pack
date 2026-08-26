@@ -1224,6 +1224,10 @@
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.main.MainActivity" image="ic_zalando" />
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity" image="ic_zalando" />
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.MainActivity" image="ic_zalando" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.SplashActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.MainActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
 
     <!-- Tools -->
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
