@@ -17,7 +17,7 @@
     <string name="home_title">nobodyPerfecZ Dark Icon Pack</string>
     <string name="home_description">
         <![CDATA[
-            A hand-crafted <b>dark icon pack</b> &#8212; flat charcoal circles with soft periwinkle glyphs,
+            A script-generated <b>dark icon pack</b> &#8212; flat charcoal circles with soft periwinkle glyphs,
             designed to keep your home screen calm and consistent.
         ]]>
     </string>
@@ -75,7 +75,7 @@
     <string name="about_desc">
         <![CDATA[
             Maker of <b>nobodyPerfecZ Dark Icon Pack</b> &#8212; a minimal dark icon pack.
-            Every icon is drawn by hand as a vector, so it stays crisp at any size.
+            Every icon is generated as a vector by a script, so it stays crisp at any size.
             Missing an icon? Send a request right from this app.
         ]]>
     </string>
