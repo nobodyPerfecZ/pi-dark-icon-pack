@@ -1265,6 +1265,12 @@
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.SplashActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.StartActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.LauncherActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.ui.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.app.MainActivity" image="ic_meta_ai" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />

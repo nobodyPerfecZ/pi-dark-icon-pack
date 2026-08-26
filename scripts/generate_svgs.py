@@ -517,27 +517,18 @@ icons = {
         <path d="M 369.5 306.5 V 235.5 A 29 29 0 0 1 398.5 206.5 H 449.5 V 224.5 H 404.5 A 14 14 0 0 0 390.5 238.5 V 249.5 H 441.5 V 266.5 H 390.5 V 306.5 Z"/>
         <path fill="#313133" d="M 191 206.5 H 256 C 292.5 217.8 281.7 261.9 254.5 265.5 H 225.5 C 218 266.5 212.5 270.7 212.5 278 V 290.5 H 275.5 V 306.5 H 191 V 290 C 189.9 272.9 192.4 253.8 212.5 248.5 H 248 C 259.3 245.4 260.7 229.2 251 224.5 H 191 Z"/>
     </g>""",
-    # 93. Meta AI
-    "ic_meta_ai": """<clipPath id="left-half">
-      <rect x="0" y="0" width="400" height="800"/>
-    </clipPath>
-    <g transform="translate(96, 96) scale(0.14) translate(-407, -392)">
-      <!-- Path 6 -->
-      <path d="M502 172C502 213 480 243 439 243C370 243 303 157 303 87C303 47 325 15 367 15C436 15 502 101 502 172Z" fill="#D6DDF7"/>
-      <!-- Path 5 -->
-      <path d="M596 356C550 356 525 310 525 261C525 195 570 109 632 109C678 109 702 157 702 205C702 269 659 356 596 356Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 4 -->
-      <path d="M785 439C785 505 695 555 627 555C575 555 542 525 542 486C542 422 630 371 700 371C751 371 785 398 785 439Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 3 -->
-      <path d="M553 742C482 742 398 680 398 614C398 571 434 550 476 550C548 550 633 613 633 677C633 719 596 742 553 742Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 2 -->
-      <path d="M365 660C365 712 338 769 290 769C234 769 194 691 194 626C194 573 221 518 269 518C327 518 365 599 365 660Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 1 -->
-      <path d="M95 567C55 567 29 540 29 499C29 429 105 349 175 349C216 349 240 376 240 416C240 488 164 567 95 567Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 0 -->
-      <path d="M197 313C131 313 63 277 63 225C63 177 120 145 182 145C248 145 316 181 316 234C316 284 256 313 197 313Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
-      <!-- Path 6 (again, clipped to left half, to overlap Path 0) -->
-      <path clip-path="url(#left-half)" d="M502 172C502 213 480 243 439 243C370 243 303 157 303 87C303 47 325 15 367 15C436 15 502 101 502 172Z" fill="#D6DDF7" stroke="#313133" stroke-width="16" stroke-linejoin="round"/>
+    # 93. Meta AI. Traced off the 512 Play tile for com.facebook.stella (Meta AI).
+    #   The mark is the 7-ellipsoid rotating ring (IoU 0.976 against Play tile).
+    #   The ring is centered on (256.0, 256.0) with outer extent at r 187.0; scale
+    #   0.3300 lands it at r 61.7 in the 192 tile.
+    "ic_meta_ai": """<g transform="translate(96, 96) scale(0.3300) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <ellipse cx="256.7" cy="125.5" rx="40.1" ry="60.5" transform="rotate(145.6 256.7 125.5)"/>
+        <ellipse cx="358.0" cy="175.3" rx="40.4" ry="60.6" transform="rotate(15.8 358.0 175.3)"/>
+        <ellipse cx="154.6" cy="173.5" rx="60.8" ry="40.1" transform="rotate(3.7 154.6 173.5)"/>
+        <ellipse cx="128.2" cy="283.3" rx="40.5" ry="60.4" transform="rotate(42.6 128.2 283.3)"/>
+        <ellipse cx="381.9" cy="285.7" rx="40.5" ry="61.0" transform="rotate(68.0 381.9 285.7)"/>
+        <ellipse cx="197.7" cy="372.2" rx="40.1" ry="60.6" transform="rotate(170.8 197.7 372.2)"/>
+        <ellipse cx="310.8" cy="373.5" rx="40.4" ry="60.4" transform="rotate(118.9 310.8 373.5)"/>
     </g>""",
     # --- Additional app icons (synced from icons/svg) ---
     # Check24
