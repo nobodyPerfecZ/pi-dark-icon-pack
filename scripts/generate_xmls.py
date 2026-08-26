@@ -1040,6 +1040,8 @@ categories = {
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity"),
+        ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DbxMainActivity"),
+        ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
