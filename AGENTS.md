@@ -102,6 +102,8 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 - **Regenerate icons:** `python3 scripts/generate_svgs.py ic_foo ic_bar` — **ALWAYS pass explicit names**
 - **Render one PNG:** `inkscape -w 192 -h 192 icons/svg/ic_foo.svg -o app/src/main/res/drawable-nodpi/ic_foo.png`
 - **Verify components on a device:** `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`
+- **Look a component up when the app is not installed:** fetch a maintained pack's appfilter and
+  grep the package — `curl -sL https://raw.githubusercontent.com/Donnnno/Arcticons/main/app/src/main/assets/appfilter.xml | grep -i '<pkg>'`
 
 Requires **JDK 17** (JDK 21 also works locally) and the Android SDK. There are no tests —
 `app/src/test` and `app/src/androidTest` do not exist, so there is no test command; changes are
@@ -134,9 +136,26 @@ No issue or pull request templates exist yet. Add them under `.github/ISSUE_TEMP
   the app reads the `res/xml/` ones. NEVER sync them by hand and NEVER add a Gradle task to copy them
   — the generator already does it, and a build-time copy into a source directory breaks Gradle's
   up-to-date checking.
-- **Components:** Component names MUST be read off a real device with `adb ... query-activities`,
-  never guessed or inferred from a package name. One app usually needs SEVERAL launcher activities —
-  missing one means the icon silently does not apply.
+- **Components:** Component names MUST be observed, never guessed or inferred from a package name.
+  One app usually needs SEVERAL launcher activities — missing one means the icon silently does not
+  apply. Two sources count as observed, in this order:
+  1. **The device** — install the app and run `adb ... query-activities` (see Commands). Always
+     preferred: it is authoritative, current, and returns the complete set in one shot.
+  2. **Published appfilters** — when the app is not installed and installing it is not practical.
+     Take the component out of a maintained icon pack's `appfilter.xml`, which records real
+     `ComponentInfo{…}` strings submitted by device icon requests. Fetch the raw file and grep the
+     package, rather than trusting a search-result summary. Cross-check at least two packs where
+     the app is old enough to appear in several, and prefer entries from actively-maintained ones:
+     - [Arcticons](https://github.com/Donnnno/Arcticons) `app/src/main/assets/appfilter.xml` — the
+       broadest and most current; carries new apps the others miss. Too large for GitHub code
+       search to index, so fetch the raw file directly.
+     - [CandyBar](https://github.com/zixpo/candybar), [MaterialOS](https://github.com/materialos/android-icon-pack),
+       [snow](https://github.com/baitmooth/snow), [frost](https://github.com/dkanada/frost) — useful
+       for corroboration, and for the legacy aliases an app still exposes.
+
+     Record in the icon's comment that the component came from appfilters rather than a device, and
+     note that a launcher activity added since could be missing. Confirm on the device the next time
+     the app is installed.
 - **The launcher contract:** `applicationId`, `@string/iconpack`, the ~24 launcher `<intent-filter>`
   blocks, and the activity's fully-qualified name
   `com.nobodyperfecz.nobodydark.activities.MainActivity` are all baked into launchers that have
