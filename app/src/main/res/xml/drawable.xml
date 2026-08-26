@@ -25,6 +25,7 @@
     <item drawable="ic_google_translate" />
     <item drawable="ic_google_wallet" />
     <item drawable="ic_google_files" />
+    <item drawable="ic_youtube_kids" />
 
     <category title="Lifestyle" />
     <item drawable="ic_airbnb" />
@@ -36,6 +37,10 @@
     <item drawable="ic_mi_fitness" />
     <item drawable="ic_aok" />
     <item drawable="ic_lieferando" />
+    <item drawable="ic_mcdonalds" />
+    <item drawable="ic_burger_king" />
+    <item drawable="ic_kfc" />
+    <item drawable="ic_subway" />
     <item drawable="ic_samsung_health" />
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
@@ -78,18 +83,21 @@
     <item drawable="ic_threema" />
 
     <category title="Media" />
+    <item drawable="ic_kodi" />
     <item drawable="ic_spotify" />
     <item drawable="ic_youtube_music" />
     <item drawable="ic_netflix" />
     <item drawable="ic_twitch" />
     <item drawable="ic_soundcloud" />
     <item drawable="ic_ard_mediathek" />
+    <item drawable="ic_arte" />
     <item drawable="ic_audible" />
     <item drawable="ic_prime_video" />
     <item drawable="ic_steam" />
     <item drawable="ic_crunchyroll" />
     <item drawable="ic_wikipedia" />
     <item drawable="ic_zdf" />
+    <item drawable="ic_3sat" />
     <item drawable="ic_magentatv" />
     <item drawable="ic_joyn" />
     <item drawable="ic_hbo_max" />
@@ -102,6 +110,7 @@
     <item drawable="ic_kindle" />
     <item drawable="ic_kicker" />
     <item drawable="ic_dazn" />
+    <item drawable="ic_apple_tv" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -116,6 +125,7 @@
     <item drawable="ic_tagesschau" />
     <item drawable="ic_ntv" />
     <item drawable="ic_stiftung_warentest" />
+    <item drawable="ic_zdf_heute" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
@@ -159,6 +169,7 @@
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
+    <item drawable="ic_goodnotes" />
     <item drawable="ic_indeed" />
     <item drawable="ic_proton_mail" />
     <item drawable="ic_xing" />
@@ -182,8 +193,10 @@
     <item drawable="ic_wiso_gehalt" />
     <item drawable="ic_wiso_meinbuero_dokumente" />
     <item drawable="ic_wiso_meinbuero" />
+    <item drawable="ic_taxfix" />
     <item drawable="ic_targobank" />
     <item drawable="ic_bitpanda" />
+    <item drawable="ic_finanztip" />
 
     <category title="Shopping" />
     <item drawable="ic_amazon" />
@@ -230,8 +243,10 @@
     <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />
     <item drawable="ic_zalando" />
+    <item drawable="ic_kaufda" />
 
     <category title="Tools" />
+    <item drawable="ic_deepl" />
     <item drawable="ic_google_authenticator" />
     <item drawable="ic_github" />
     <item drawable="ic_ledger" />
@@ -248,6 +263,7 @@
     <item drawable="ic_easypark" />
     <item drawable="ic_amazon_alexa" />
     <item drawable="ic_meta_ai" />
+    <item drawable="ic_perplexity" />
     <item drawable="ic_smartthings" />
     <item drawable="ic_samsung_creative_studio" />
     <item drawable="ic_samsung_smart_tutor" />
