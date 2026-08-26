@@ -79,7 +79,7 @@
             Missing an icon? Send a request right from this app.
         ]]>
     </string>
-    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ</string>
+    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack</string>
     <string name="about_github">GitHub</string>
     <string name="about_github_desc">Source code, issues and releases</string>
     <string name="about_rate">Rate and review</string>
