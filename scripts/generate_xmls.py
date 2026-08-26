@@ -130,6 +130,9 @@ categories = {
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity"),
         ("ic_google_wallet", "com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity"),
         ("ic_google_files", "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.splash.SplashScreenActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.activities.SplashScreenActivity"),
+        ("ic_youtube_kids", "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.browse.BrowseActivity"),
     ],
     "Lifestyle": [
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity"),
