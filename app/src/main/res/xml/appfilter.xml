@@ -165,6 +165,12 @@
     <item component="ComponentInfo{com.yopeso.lieferando/com.takeaway.android.activity.Splash}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity}" drawable="ic_lieferando" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.Launcher}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.Launcher.bk_grandking}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{de.burgerking.kingfinder/rbi.android.app.BluecodeMainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.SplashActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.burgerking.emea.germany/com.burgerking.emea.germany.MainActivity}" drawable="ic_burger_king" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
