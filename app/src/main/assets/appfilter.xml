@@ -1089,6 +1089,10 @@
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity}" drawable="ic_wiso_meinbuero" />
     <item component="ComponentInfo{com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity}" drawable="ic_wiso_meinbuero" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.MainActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.ui.MainActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/de.taxfix.SplashActivity}" drawable="ic_taxfix" />
+    <item component="ComponentInfo{de.taxfix/com.taxfix.MainActivity}" drawable="ic_taxfix" />
     <item component="ComponentInfo{com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity}" drawable="ic_targobank" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.MainActivity}" drawable="ic_bitpanda" />

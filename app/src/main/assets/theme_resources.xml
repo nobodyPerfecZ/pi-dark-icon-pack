@@ -1086,6 +1086,10 @@
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="de.taxfix/de.taxfix.MainActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/de.taxfix.ui.MainActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/de.taxfix.SplashActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/com.taxfix.MainActivity" image="ic_taxfix" />
     <AppIcon name="com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity" image="ic_targobank" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity" image="ic_bitpanda" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.MainActivity" image="ic_bitpanda" />
