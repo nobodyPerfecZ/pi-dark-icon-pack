@@ -1312,6 +1312,10 @@
     <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.LauncherActivity}" drawable="ic_meta_ai" />
     <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.ui.MainActivity}" drawable="ic_meta_ai" />
     <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.app.MainActivity}" drawable="ic_meta_ai" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity}" drawable="ic_perplexity" />
+    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity}" drawable="ic_perplexity" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity}" drawable="ic_samsung_creative_studio" />

@@ -2670,6 +2670,22 @@ icons = {
                  339.3 226.8 338.9 227.4 338.3 227.9 C 337.7 228.4 337.0 228.7 336.2
                  228.7 H 325.5"/>
     </g>""",
+    # 302. Perplexity. Official vector asset extracted from ai.perplexity.app.android
+    #   (ic_perplexity_logo.xml). The mark is the Perplexity knot/asterisk icon.
+    #   Bounding box spans x 81.0..431.0, y 36.0..476.0, centered on (256.0, 256.0).
+    #   Furthest point from center is at r 250.2; scale 0.2500 lands it at r 62.6
+    #   in the 192 tile.
+    "ic_perplexity": """<g transform="translate(96, 96) scale(0.2500) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 249.8 337.4 L 144.2 443.0 V 291.4 L 249.8 185.8 V 337.4 Z
+                 M 249.8 155.7 L 131.7 37.6 V 164.5 H 81.0 V 345.6 H 131.7 V 473.1
+                 L 249.8 355.1 V 476.0 H 262.2 V 355.1 L 380.3 473.1 V 345.6 H 431.0
+                 V 164.5 H 380.3 V 37.6 L 262.2 155.7 V 36.0 H 249.8 V 155.7 Z
+                 M 240.9 164.5 H 144.2 V 67.7 L 240.9 164.5 Z
+                 M 367.8 164.5 H 271.1 L 367.8 67.7 V 164.5 Z
+                 M 380.3 333.1 H 418.5 V 177.0 H 271.1 L 380.3 286.2 V 333.1 Z
+                 M 131.7 286.2 L 240.9 177.0 H 93.5 V 333.1 H 131.7 V 286.2 Z
+                 M 262.2 337.4 V 185.8 L 367.8 291.4 V 443.0 L 262.2 337.4 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
