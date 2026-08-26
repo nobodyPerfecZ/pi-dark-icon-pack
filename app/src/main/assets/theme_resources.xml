@@ -162,6 +162,21 @@
     <AppIcon name="com.yopeso.lieferando/com.takeaway.android.activity.Splash" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity" image="ic_lieferando" />
     <AppIcon name="com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity" image="ic_lieferando" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.SplashActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/com.mcdonalds.mcdcoreapp.common.activity.MainActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.MainActivity" image="ic_mcdonalds" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.Launcher" image="ic_burger_king" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.Launcher.bk_grandking" image="ic_burger_king" />
+    <AppIcon name="de.burgerking.kingfinder/rbi.android.app.BluecodeMainActivity" image="ic_burger_king" />
+    <AppIcon name="com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity" image="ic_burger_king" />
+    <AppIcon name="com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.SplashActivity" image="ic_burger_king" />
+    <AppIcon name="com.burgerking.emea.germany/com.burgerking.emea.germany.MainActivity" image="ic_burger_king" />
+    <AppIcon name="com.kfc.de.mobileapp/com.kfc.de.mobileapp.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.de.mobileapp/com.kfc.de.mobileapp.WelcomeActivity" image="ic_kfc" />
+    <AppIcon name="com.yum.kfc/com.yum.kfc.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.global/com.kfc.global.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity" image="ic_kfc" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />
@@ -544,6 +559,10 @@
     <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
     <!-- Media -->
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.Splash" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.Main" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.MainActivity" image="ic_kodi" />
+    <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.SplashActivity" image="ic_kodi" />
     <AppIcon name="com.spotify.music/com.spotify.music.SpotifyMainActivity" image="ic_spotify" />
     <AppIcon name="com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_spotify" />
     <AppIcon name="com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity" image="ic_spotify" />
@@ -575,6 +594,9 @@
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.LauncherActivity" image="ic_soundcloud" />
     <AppIcon name="de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity" image="ic_ard_mediathek" />
     <AppIcon name="de.swr.avp.ard/de.swr.avp.ard.MainActivity" image="ic_ard_mediathek" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile" image="ic_arte" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile" image="ic_arte" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.leanback.MainActivity" image="ic_arte" />
     <AppIcon name="com.audible.application/com.audible.application.SplashScreen" image="ic_audible" />
     <AppIcon name="com.audible.application/com.audible.application.MainLauncher" image="ic_audible" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
@@ -599,6 +621,7 @@
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.MainActivity" image="ic_zdf" />
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.PlatformSwitch" image="ic_zdf" />
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity" image="ic_zdf" />
+    <AppIcon name="com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity" image="ic_3sat" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity" image="ic_magentatv" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity" image="ic_joyn" />
@@ -1004,6 +1027,8 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
+    <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />
+    <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.MainActivity" image="ic_goodnotes" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
@@ -1086,11 +1111,16 @@
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.ui.MainActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity" image="ic_wiso_meinbuero" />
     <AppIcon name="com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity" image="ic_wiso_meinbuero" />
+    <AppIcon name="de.taxfix/de.taxfix.MainActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/de.taxfix.ui.MainActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/de.taxfix.SplashActivity" image="ic_taxfix" />
+    <AppIcon name="de.taxfix/com.taxfix.MainActivity" image="ic_taxfix" />
     <AppIcon name="com.targo_prod.bad/com.e_i.bad.controls.activities.StartActivity" image="ic_targobank" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.MainActivity" image="ic_bitpanda" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.MainActivity" image="ic_bitpanda" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity" image="ic_bitpanda" />
     <AppIcon name="io.bitpanda.app/io.bitpanda.app.MainActivity" image="ic_bitpanda" />
+    <AppIcon name="de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity" image="ic_finanztip" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
@@ -1224,8 +1254,16 @@
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.main.MainActivity" image="ic_zalando" />
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity" image="ic_zalando" />
     <AppIcon name="de.zalando.mobile/de.zalando.mobile.MainActivity" image="ic_zalando" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.SplashActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.MainActivity" image="ic_kaufda" />
+    <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
 
     <!-- Tools -->
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity" image="ic_deepl" />
+    <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity" image="ic_deepl" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity" image="ic_google_authenticator" />
     <AppIcon name="com.github.android/com.github.android.activities.MainActivity" image="ic_github" />
@@ -1265,6 +1303,12 @@
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.meta.ai/com.meta.ai.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.SplashActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.StartActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.LauncherActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.ui.MainActivity" image="ic_meta_ai" />
+    <AppIcon name="com.facebook.stella/com.facebook.stella.app.MainActivity" image="ic_meta_ai" />
     <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity" image="ic_perplexity" />
     <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.SamsungAiKeyAlias" image="ic_perplexity" />
     <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity" image="ic_perplexity" />
