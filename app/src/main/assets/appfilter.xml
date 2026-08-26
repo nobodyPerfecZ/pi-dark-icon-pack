@@ -175,6 +175,11 @@
     <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.MainActivity}" drawable="ic_burger_king" />
     <item component="ComponentInfo{com.emn8.mobilem8.nativeapp.bk/com.emn8.mobilem8.nativeapp.bk.SplashActivity}" drawable="ic_burger_king" />
     <item component="ComponentInfo{com.burgerking.emea.germany/com.burgerking.emea.germany.MainActivity}" drawable="ic_burger_king" />
+    <item component="ComponentInfo{com.kfc.de.mobileapp/com.kfc.de.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.de.mobileapp/com.kfc.de.mobileapp.WelcomeActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc/com.yum.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.global/com.kfc.global.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity}" drawable="ic_kfc" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
