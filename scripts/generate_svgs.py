@@ -2477,6 +2477,34 @@ icons = {
               C244.4 131.8 194.0 148.3 163.5 190.2C139.7 222.9 135.7 270.6 153.7 307.8
               C170.8 343.5 204.3 367.3 244.5 372.5C257.6 374.2 256.7 374.2 270.5 372.6Z"/>
     </g>""",
+    # 290. Ecosia. Traced off the 512 Play tile for com.ecosia.android by extracting
+    #   the dark green tree silhouette and its rectilinear block "E" cutout. The "E"
+    #   geometry is measured directly (bbox spans x 185.0..326.5, y 149.5..381.5,
+    #   stem width 53.0, bar heights 74.0 and 28.0) and the outer tree contour spans
+    #   x 54.0..458.7, y 53.0..511.0, centred on (256.4, 282.0). The model scores
+    #   IoU 0.990 against the source mask; its furthest point is at r 231.8, so scale
+    #   0.2700 lands it at r 62.6 in the 192 tile, consistent with the pack's round
+    #   and organic marks.
+    "ic_ecosia": """<g transform="translate(96, 96) scale(0.2700) translate(-256.4, -282.0)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 232.9 53.4 L 254.1 53.0 L 282.2 58.0 L 303.4 66.4 L 321.5 77.2
+              L 331.4 85.6 L 345.8 101.4 L 357.7 122.7 L 362.8 138.8 L 365.0 152.9
+              L 364.0 178.0 L 372.7 172.1 L 385.8 166.1 L 395.9 164.0 L 410.2 165.0
+              L 424.5 171.1 L 433.4 178.6 L 439.7 187.6 L 444.0 201.9 L 443.0 225.2
+              L 434.9 246.4 L 426.8 258.6 L 417.6 268.8 L 393.0 287.0 L 406.1 286.0
+              L 424.4 290.1 L 439.5 298.1 L 450.7 309.5 L 456.8 321.7 L 458.7 333.0
+              L 456.9 350.2 L 450.9 366.4 L 437.9 387.5 L 428.7 397.7 L 413.4 409.6
+              L 394.4 419.9 L 371.3 428.0 L 342.2 433.8 L 322.1 436.0 L 280.0 436.0
+              L 279.0 442.0 L 281.0 459.0 L 292.0 511.0 L 215.0 511.0 L 214.0 501.9
+              L 216.0 478.9 L 223.0 437.0 L 177.9 435.0 L 155.8 431.8 L 123.7 423.0
+              L 104.5 413.9 L 85.6 399.4 L 70.3 380.4 L 61.0 359.3 L 55.0 334.1
+              L 54.0 301.9 L 56.2 289.7 L 64.1 269.6 L 73.3 257.3 L 85.5 247.1
+              L 103.9 240.0 L 120.2 240.0 L 127.3 242.1 L 140.0 249.0 L 134.2 231.3
+              L 129.2 207.2 L 126.0 164.9 L 128.0 143.8 L 132.1 126.7 L 143.1 102.5
+              L 158.7 83.7 L 178.6 69.1 L 202.7 59.0 L 232.9 53.4 Z
+              M 185.0 149.5 L 326.5 149.5 L 326.5 223.5 L 238.0 223.5 L 238.0 251.5
+              L 295.0 251.5 L 295.0 279.5 L 238.0 279.5 L 238.0 307.5 L 326.5 307.5
+              L 326.5 381.5 L 185.0 381.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

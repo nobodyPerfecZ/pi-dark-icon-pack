@@ -715,6 +715,10 @@
     <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.browser.BrowserActivity" image="ic_duckduckgo" />
     <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.systemsearch.SystemSearchActivity" image="ic_duckduckgo" />
     <AppIcon name="com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchBridgeActivity" image="ic_duckduckgo" />
+    <AppIcon name="com.ecosia.android/com.google.android.apps.chrome.Main" image="ic_ecosia" />
+    <AppIcon name="com.ecosia.android/com.ecosia.android.MainActivity" image="ic_ecosia" />
+    <AppIcon name="com.ecosia.android/com.ecosia.android.Main" image="ic_ecosia" />
+    <AppIcon name="com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity" image="ic_ecosia" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
