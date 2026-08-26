@@ -648,6 +648,7 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
+        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
