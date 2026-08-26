@@ -165,6 +165,10 @@
     <item component="ComponentInfo{com.yopeso.lieferando/com.takeaway.android.activity.Splash}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.SplashActivity}" drawable="ic_lieferando" />
     <item component="ComponentInfo{com.yopeso.lieferando/com.yopeso.lieferando.ui.MainActivity}" drawable="ic_lieferando" />
+    <item component="ComponentInfo{com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity}" drawable="ic_subway" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
