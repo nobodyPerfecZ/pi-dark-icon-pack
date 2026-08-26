@@ -1,78 +1,40 @@
-<shortcuts xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    tools:targetApi="25">
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Long-press shortcuts on the launcher icon. `nd_destination` is read by MainActivity and matches a
+    route in ui/Destinations.kt.
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
 
-
-    <!-- Shortcut For Apply -->
     <shortcut
         android:enabled="true"
         android:icon="@drawable/ic_shortcut_apply"
-        android:shortcutId="nav_apply"
-        android:shortcutShortLabel="@string/navigation_view_apply">
-
-        <!-- Make sure to check targetPackage and targetClass (below) it match to your app package name
-        * If one of them doesn't match with your app package name, shortcut will not works -->
-
+        android:shortcutId="apply"
+        android:shortcutLongLabel="@string/nav_apply"
+        android:shortcutShortLabel="@string/shortcut_apply">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="com.candybar.sample"
-            android:targetClass="com.candybar.sample.activities.MainActivity">
-
+            android:targetClass="com.nobodyperfecz.nobodydark.activities.MainActivity"
+            android:targetPackage="com.nobodyperfecz.nobodydark">
             <extra
-                android:name="position"
-                android:value="1" />
-
+                android:name="nd_destination"
+                android:value="apply" />
         </intent>
-
-        <categories android:name="android.shortcut.conversation" />
     </shortcut>
 
-
-    <!-- Shortcut For Icon Request -->
     <shortcut
         android:enabled="true"
         android:icon="@drawable/ic_shortcut_request"
-        android:shortcutId="nav_request"
-        android:shortcutShortLabel="@string/navigation_view_request">
-
-        <!-- Make sure to check targetPackage and targetClass (below) it match to your app package name
-        * If one of them doesn't match with your app package name, shortcut will not works -->
-
+        android:shortcutId="request"
+        android:shortcutLongLabel="@string/nav_request"
+        android:shortcutShortLabel="@string/shortcut_request">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="com.candybar.sample"
-            android:targetClass="com.candybar.sample.activities.MainActivity">
-
+            android:targetClass="com.nobodyperfecz.nobodydark.activities.MainActivity"
+            android:targetPackage="com.nobodyperfecz.nobodydark">
             <extra
-                android:name="position"
-                android:value="3" />
-
+                android:name="nd_destination"
+                android:value="request" />
         </intent>
-
-        <categories android:name="android.shortcut.conversation" />
     </shortcut>
 
-    <!-- Shortcut For Wallpapers -->
-    <shortcut
-        android:enabled="true"
-        android:icon="@drawable/ic_shortcut_wallpapers"
-        android:shortcutId="nav_wallpapers"
-        android:shortcutShortLabel="@string/navigation_view_wallpapers">
-
-        <!-- Make sure to check targetPackage and targetClass (below) it match to your app package name
-        * If one of them doesn't match with your app package name, shortcut will not works -->
-
-        <intent
-            android:action="android.intent.action.VIEW"
-            android:targetPackage="com.candybar.sample"
-            android:targetClass="com.candybar.sample.activities.MainActivity">
-
-            <extra
-                android:name="position"
-                android:value="4" />
-
-        </intent>
-
-        <categories android:name="android.shortcut.conversation" />
-    </shortcut>
 </shortcuts>

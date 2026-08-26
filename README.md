@@ -13,9 +13,9 @@
     <a href="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml">
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
-    <img src="https://img.shields.io/badge/android-5.0%2B%20(API%2021)-3DDC84?logo=android&logoColor=white" alt="Android Version">
+    <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
     <img src="https://img.shields.io/badge/icons-247-d6def8" alt="Icon Count">
-    <img src="https://img.shields.io/badge/built%20on-CandyBar-ff9800" alt="Built on CandyBar">
+    <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">
   <img src="docs/images/preview.png" alt="Icon Preview" width="700" />
@@ -33,10 +33,10 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 - **247 hand-drawn icons**, with new ones added by request
 - **Icon requests from inside the app** — missing an icon? Send a request in a few taps
 - **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
-- **Dark, light, and Material You** theming
+- **Dark and light** theming, plus an icon-shape preview
 - **English and German** localization
 - Works with all major launchers (Nova, Lawnchair, Niagara, Smart Launcher, and more)
-- Supports Android 5.0 (API 21) and up
+- Supports Android 7.0 (API 24) and up
 
 ## Installation ⚙️
 
@@ -80,4 +80,4 @@ emulator before submitting.
 
 The icon designs, wallpapers, branding, vector files, and custom configuration are **proprietary** — see [LICENSE](LICENSE). You may not redistribute or reuse the artwork.
 
-The app is built on [CandyBar](https://github.com/zixpo/candybar), an open-source icon pack dashboard licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
+The app is built with [Jetpack Compose](https://developer.android.com/jetpack/compose) and [Material 3](https://m3.material.io), licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). It uses [Space Grotesk](https://floriankarsten.github.io/space-grotesk/), licensed under the [SIL Open Font License 1.1](docs/fonts).

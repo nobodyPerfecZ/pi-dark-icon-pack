@@ -940,6 +940,10 @@
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityEaster}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityInitial}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.login.LoginActivityTwentyYearsBabo}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityDefault}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityEaster}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityInitial}" drawable="ic_bahnbonus" />
+    <item component="ComponentInfo{com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.NavigationActivityTwentyYearsBabo}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{com.deutschebahn.bahnbonus/de.db.kubi.ui.LauncherActivity}" drawable="ic_bahnbonus" />
     <item component="ComponentInfo{de.hafas.android.db/db.vendo.android.vendigator.view.main.MainActivity}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity}" drawable="ic_db_navigator" />

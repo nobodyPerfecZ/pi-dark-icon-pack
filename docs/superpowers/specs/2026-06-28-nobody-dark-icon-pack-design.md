@@ -6,7 +6,7 @@
 
 ## Overview
 
-An Android icon pack app called **"Nobody Dark Icon Pack"** built on the CandyBar dashboard library. The pack features dark circular icons with cornflower blue filled glyphs, inspired by the "Pix You Cornflower Dark" icon pack aesthetic. Icons are hand-crafted as SVGs and batch-converted to PNG for the CandyBar build.
+An Android icon pack app called **"Nobody Dark Icon Pack"** built on a third-party dashboard library. The pack features dark circular icons with cornflower blue filled glyphs, inspired by the "Pix You Cornflower Dark" icon pack aesthetic. Icons are hand-crafted as SVGs and batch-converted to PNG for the build.
 
 ## Visual Design
 
@@ -102,17 +102,16 @@ nobody-dark/
 └── gradle/wrapper/
 ```
 
-## CandyBar Integration
+## Dashboard Integration
 
 ### Library
 
-- **CandyBar version:** 3.23.0
-- **Source:** JitPack (`com.github.zixpo:candybar:3.23.0`)
-- **Base project:** Clone from `zixpo/candybar-sample`, then customize
+- **Dashboard:** a third-party icon-pack dashboard library, pulled from JitPack
+- **Base project:** clone the library's sample app, then customize
 
 ### Dashboard Theming
 
-The CandyBar dashboard UI should match the icon aesthetic:
+The dashboard UI should match the icon aesthetic:
 
 | Element | Color |
 |---------|-------|
@@ -199,7 +198,7 @@ Nova, Lawnchair, Niagara
 
 ## Out of Scope (for v1)
 
-- Wallpapers (CandyBar supports cloud wallpapers — can be added later)
+- Wallpapers (the dashboard library supports cloud wallpapers — can be added later)
 - Kustom/KWGT widgets
 - Muzei live wallpaper integration
 - Play Store listing / publishing

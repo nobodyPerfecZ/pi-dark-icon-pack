@@ -11,15 +11,15 @@ buildscript {
 
 plugins {
     id 'com.diffplug.spotless' version '8.8.0'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.2.20' apply false
 }
 
 // Code formatting rules, checked in CI via `spotlessCheck`.
 // Run `./gradlew spotlessApply` to auto-format.
 spotless {
-    java {
-        target 'app/src/main/java/**/*.java'
-        googleJavaFormat().aosp()
-        removeUnusedImports()
+    kotlin {
+        target 'app/src/main/java/**/*.kt'
+        ktfmt('0.54').kotlinlangStyle()
         trimTrailingWhitespace()
         endWithNewline()
     }
@@ -32,7 +32,7 @@ spotless {
 
 allprojects {
     rootProject.ext {
-        MinSdk = 21
+        MinSdk = 24
         TargetSdk = 36
         CompileSdk = 36
     }

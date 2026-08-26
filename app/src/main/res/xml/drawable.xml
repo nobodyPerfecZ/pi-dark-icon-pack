@@ -269,6 +269,17 @@
     <item drawable="ic_nova_launcher_prime" />
     <item drawable="ic_nobodyperfecz" />
     <item drawable="ic_niagara_launcher" />
+    <item drawable="ic_action_launcher" />
+    <item drawable="ic_adw_launcher" />
+    <item drawable="ic_apex_launcher" />
+    <item drawable="ic_lawnchair" />
+    <item drawable="ic_microsoft_launcher" />
+    <item drawable="ic_nothing_launcher" />
+    <item drawable="ic_one_ui_home" />
+    <item drawable="ic_pixel_launcher" />
+    <item drawable="ic_poco_launcher" />
+    <item drawable="ic_smart_launcher" />
+    <item drawable="ic_solo_launcher" />
 
     <category title="Ordner" />
     <item drawable="ic_folder_bildung" />

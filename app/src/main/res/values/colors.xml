@@ -1,20 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    The app's palette lives in ui/theme/Color.kt. These are the few colours the platform reads out
+    of XML before Compose is running, or that XML drawables need.
+-->
 <resources>
-    <!-- Splash Screen -->
+    <!-- Splash / window background -->
     <color name="splashColor">#F4F5FB</color>
-    <!-- Shortcut Icons -->
+
+    <!-- Launcher shortcut icons -->
     <color name="shortcutIconBackground">#313133</color>
     <color name="shortcutIconForeground">#D6DDF7</color>
 
-    <color name="colorPrimary">#313133</color>
-    <color name="colorPrimaryDark">#232325</color>
-    <color name="colorAccent">#5867B5</color>
-
-    <!-- Redesign palette -->
-    <color name="tileBackground">#FFFFFF</color>
-    <color name="progressTrack">#E4E6F0</color>
-    <color name="progressFill">#5867B5</color>
-    <color name="heroTitle">#1D1F24</color>
-    <color name="bottomNavUnchecked">#5F6470</color>
-    <color name="bottomNavIndicator">#1F5867B5</color>
+    <!-- The pack's glyph colour, used by the app's own vector drawables -->
+    <color name="glyph">#5867B5</color>
 </resources>
