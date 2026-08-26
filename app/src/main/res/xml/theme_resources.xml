@@ -1004,6 +1004,8 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
+    <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />
+    <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.MainActivity" image="ic_goodnotes" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
