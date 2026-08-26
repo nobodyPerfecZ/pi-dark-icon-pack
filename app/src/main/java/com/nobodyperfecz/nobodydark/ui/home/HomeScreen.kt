@@ -5,9 +5,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
@@ -18,15 +16,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.ui.components.StatTile
-import com.nobodyperfecz.nobodydark.ui.components.Tile
-import com.nobodyperfecz.nobodydark.util.openUrl
 import com.nobodyperfecz.nobodydark.util.rememberHtmlText
 
 /** A taste of the pack, shown above the numbers. */
@@ -45,8 +40,6 @@ private val showcase =
 @Composable
 fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    val context = LocalContext.current
-    val donateUrl = stringResource(R.string.start_donate_url)
 
     Column(
         modifier =
@@ -92,26 +85,11 @@ fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues) {
                 value = "${coverage.percent}%",
                 description = stringResource(R.string.start_coverage),
                 modifier = Modifier.fillMaxWidth(),
-                progress = coverage.percent / 100f,
             )
             StatTile(
                 value = coverage.missing.toString(),
                 description = stringResource(R.string.start_missing_apps),
                 modifier = Modifier.fillMaxWidth(),
-            )
-        }
-
-        Tile(modifier = Modifier.fillMaxWidth(), onClick = { context.openUrl(donateUrl) }) {
-            Text(
-                text = stringResource(R.string.start_donate_title),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-            Spacer(Modifier.height(4.dp))
-            Text(
-                text = stringResource(R.string.start_donate_desc),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
     }

@@ -1,23 +1,16 @@
 package com.nobodyperfecz.nobodydark.ui.components
 
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-/** A big accent number over a line of explanatory copy, optionally with a progress bar. */
+/** A big accent number over a line of explanatory copy. */
 @Composable
-fun StatTile(
-    value: String,
-    description: String,
-    modifier: Modifier = Modifier,
-    progress: Float? = null,
-) {
+fun StatTile(value: String, description: String, modifier: Modifier = Modifier) {
     Tile(modifier = modifier) {
         Text(
             text = value,
@@ -30,16 +23,5 @@ fun StatTile(
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        if (progress != null) {
-            Spacer(Modifier.height(12.dp))
-            LinearProgressIndicator(
-                progress = { progress },
-                modifier = Modifier.fillMaxWidth().height(10.dp),
-                color = MaterialTheme.colorScheme.primary,
-                trackColor = MaterialTheme.colorScheme.outlineVariant,
-                gapSize = 0.dp,
-                drawStopIndicator = {},
-            )
-        }
     }
 }

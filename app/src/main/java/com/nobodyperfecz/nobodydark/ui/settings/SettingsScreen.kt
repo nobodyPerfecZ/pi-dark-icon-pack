@@ -18,12 +18,17 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -34,6 +39,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -42,20 +48,43 @@ import com.nobodyperfecz.nobodydark.BuildConfig
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.data.SettingsRepository
 import com.nobodyperfecz.nobodydark.data.ThemeMode
-import com.nobodyperfecz.nobodydark.ui.components.Tile
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceDivider
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceGroup
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceRow
 import com.nobodyperfecz.nobodydark.ui.theme.DarkColors
 import com.nobodyperfecz.nobodydark.ui.theme.IconTileCharcoal
 import com.nobodyperfecz.nobodydark.ui.theme.LightColors
 import com.nobodyperfecz.nobodydark.util.IconShape
+import com.nobodyperfecz.nobodydark.util.openUrl
 
+/**
+ * A grouped settings list: every entry sits under the heading it belongs to, carries its own icon
+ * and shows its current value as the subtitle. The two pickers open as dialogs rather than as
+ * sub-screens — with a handful of options each, a screen per setting would be emptier than the row
+ * that led to it. About holds only the author and the build; the project links and the legal ones
+ * live here, one tap from anywhere in the app rather than two.
+ */
 @Composable
 fun SettingsScreen(
     settings: SettingsRepository,
     contentPadding: PaddingValues,
+    onOpenFaqs: () -> Unit,
     onOpenAbout: () -> Unit,
+    onOpenLicenses: () -> Unit,
 ) {
+    val context = LocalContext.current
+
+    // The Play Store links are templates; the old dashboard expanded {{packageName}} itself.
+    val rateLink = stringResource(R.string.rate_and_review_link, BuildConfig.APPLICATION_ID)
+    val shareLink = stringResource(R.string.share_link, BuildConfig.APPLICATION_ID)
+    val githubUrl = stringResource(R.string.about_github_url)
+    val privacyLink = stringResource(R.string.privacy_policy_link)
+    val donateUrl = stringResource(R.string.donate_url)
+
     val themeMode by settings.themeMode.collectAsStateWithLifecycle()
     val iconShape by settings.iconShape.collectAsStateWithLifecycle()
+
+    var picker by remember { mutableStateOf<Picker?>(null) }
 
     Column(
         modifier =
@@ -63,67 +92,159 @@ fun SettingsScreen(
                 .verticalScroll(rememberScrollState())
                 .padding(contentPadding)
                 .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(24.dp),
     ) {
-        Tile(modifier = Modifier.fillMaxWidth()) {
-            SectionTitle(stringResource(R.string.settings_theme))
-            for (mode in ThemeMode.entries) {
-                OptionRow(
-                    label = stringResource(mode.labelRes),
-                    selected = mode == themeMode,
-                    onClick = { settings.setThemeMode(mode) },
-                    preview = { ThemePreview(mode) },
-                )
-            }
-        }
-
-        Tile(modifier = Modifier.fillMaxWidth()) {
-            SectionTitle(stringResource(R.string.settings_icon_shape))
-            Text(
-                text = stringResource(R.string.settings_icon_shape_desc),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+        PreferenceGroup(stringResource(R.string.group_appearance)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_theme,
+                title = stringResource(R.string.settings_theme),
+                subtitle = stringResource(themeMode.labelRes),
+                onClick = { picker = Picker.THEME },
+                trailing = { ThemePreview(themeMode) },
             )
-            Spacer(Modifier.height(8.dp))
-            for (shape in IconShape.entries) {
-                OptionRow(
-                    label = stringResource(shape.labelRes),
-                    selected = shape == iconShape,
-                    onClick = { settings.setIconShape(shape) },
-                    preview = { IconShapePreview(shape) },
-                )
-            }
-        }
-
-        // About lives here rather than in the overflow menu: it is reference material, not a tab.
-        Tile(modifier = Modifier.fillMaxWidth(), onClick = onOpenAbout) {
-            SectionTitle(stringResource(R.string.nav_about))
-            Text(
-                text = stringResource(R.string.settings_about_desc),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_shape,
+                title = stringResource(R.string.settings_icon_shape),
+                subtitle = stringResource(iconShape.labelRes),
+                onClick = { picker = Picker.SHAPE },
+                trailing = { IconShapePreview(iconShape) },
             )
         }
 
-        Tile(modifier = Modifier.fillMaxWidth()) {
-            SectionTitle(stringResource(R.string.settings_version))
-            Text(
-                text = "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+        PreferenceGroup(stringResource(R.string.group_help)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_faq,
+                title = stringResource(R.string.nav_faqs),
+                subtitle = stringResource(R.string.settings_faqs_desc),
+                onClick = onOpenFaqs,
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_about,
+                title = stringResource(R.string.nav_about),
+                subtitle = stringResource(R.string.settings_about_desc),
+                onClick = onOpenAbout,
+            )
+        }
+
+        // Rate and Share are one tap each and ask nothing of the reader; GitHub is for the few who
+        // want the source or an issue tracker, so it goes last.
+        PreferenceGroup(stringResource(R.string.group_project)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_rate,
+                title = stringResource(R.string.about_rate),
+                subtitle = stringResource(R.string.about_rate_desc),
+                onClick = { context.openUrl(rateLink) },
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_share,
+                title = stringResource(R.string.about_share),
+                subtitle = stringResource(R.string.about_share_desc),
+                onClick = { context.openUrl(shareLink) },
+            )
+            PreferenceDivider()
+            // Was a tile on the start page; it reads as an ask, and an ask belongs next to the
+            // other ways to give something back rather than under the coverage numbers.
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_donate,
+                title = stringResource(R.string.donate_title),
+                subtitle = stringResource(R.string.donate_desc),
+                onClick = { context.openUrl(donateUrl) },
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_github,
+                title = stringResource(R.string.about_github),
+                subtitle = stringResource(R.string.about_github_desc),
+                onClick = { context.openUrl(githubUrl) },
+            )
+        }
+
+        // Privacy is what someone opens this group looking for; the licence list is reference.
+        PreferenceGroup(stringResource(R.string.group_legal)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_privacy,
+                title = stringResource(R.string.about_privacy),
+                subtitle = stringResource(R.string.about_privacy_desc),
+                onClick = { context.openUrl(privacyLink) },
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_licenses,
+                title = stringResource(R.string.nav_licenses),
+                subtitle = stringResource(R.string.about_licenses_desc),
+                onClick = onOpenLicenses,
             )
         }
     }
+
+    when (picker) {
+        Picker.THEME ->
+            PickerDialog(
+                title = stringResource(R.string.settings_theme),
+                onDismiss = { picker = null },
+            ) {
+                for (mode in ThemeMode.entries) {
+                    OptionRow(
+                        label = stringResource(mode.labelRes),
+                        selected = mode == themeMode,
+                        onClick = { settings.setThemeMode(mode) },
+                        preview = { ThemePreview(mode) },
+                    )
+                }
+            }
+        Picker.SHAPE ->
+            PickerDialog(
+                title = stringResource(R.string.settings_icon_shape),
+                description = stringResource(R.string.settings_icon_shape_desc),
+                onDismiss = { picker = null },
+            ) {
+                for (shape in IconShape.entries) {
+                    OptionRow(
+                        label = stringResource(shape.labelRes),
+                        selected = shape == iconShape,
+                        onClick = { settings.setIconShape(shape) },
+                        preview = { IconShapePreview(shape) },
+                    )
+                }
+            }
+        null -> Unit
+    }
+}
+
+/** The settings that open a chooser instead of navigating somewhere. */
+private enum class Picker {
+    THEME,
+    SHAPE,
 }
 
 @Composable
-private fun SectionTitle(text: String) {
-    Text(
-        text = text,
-        style = MaterialTheme.typography.titleMedium,
-        color = MaterialTheme.colorScheme.onSurface,
+private fun PickerDialog(
+    title: String,
+    onDismiss: () -> Unit,
+    description: String? = null,
+    content: @Composable () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column {
+                if (description != null) {
+                    Text(
+                        text = description,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                }
+                content()
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
     )
-    Spacer(Modifier.height(8.dp))
 }
 
 @Composable

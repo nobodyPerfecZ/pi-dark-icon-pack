@@ -19,7 +19,13 @@
     </string-array>
 
     <string-array name="changelog">
-        <item>1.0 — Erste Veröffentlichung.</item>
+        <item>1.0.3</item>
+        <item>• Neues Dashboard: eigene Oberfläche in Kotlin und Compose statt CandyBar.</item>
+        <item>• Einstellungen neu geordnet — Darstellung, Hilfe, Projekt und Rechtliches, jede Zeile mit eigenem Icon.</item>
+        <item>• „Über“ enthält jetzt die Version und diesen Änderungsverlauf.</item>
+        <item>• 31 neue App-Icons — 278 im Pack.</item>
+        <item>• Icon-Korrekturen, unter anderem Corporate Benefits, BahnBonus und Samsung One UI.</item>
+        <item>• „Anwenden“: Launcher-Icons ergänzt, Niagara Launcher korrigiert.</item>
     </string-array>
 
 </resources>

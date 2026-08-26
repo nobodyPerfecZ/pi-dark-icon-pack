@@ -24,9 +24,9 @@
     <string name="start_icon_count">icons in the pack</string>
     <string name="start_coverage">of the apps on your device are covered</string>
     <string name="start_missing_apps">apps on your device are not covered yet</string>
-    <string name="start_donate_title">Enjoying the icon pack?</string>
-    <string name="start_donate_desc">Support development with a coffee on Ko-fi</string>
-    <string name="start_donate_url" translatable="false">https://ko-fi.com/nobodyperfecz</string>
+    <string name="donate_title">Support the pack</string>
+    <string name="donate_desc">Support development with a coffee on Ko-fi</string>
+    <string name="donate_url" translatable="false">https://ko-fi.com/nobodyperfecz</string>
 
     <!-- ==== Icons ==== -->
     <string name="icons_search_hint">Search icons</string>
@@ -57,6 +57,12 @@
     <string name="request_all_covered">Every app on your device already has an icon. Nothing to request.</string>
 
     <!-- ==== Settings ==== -->
+    <string name="group_appearance">Appearance</string>
+    <string name="group_help">Help &amp; info</string>
+    <string name="group_app">App</string>
+    <string name="group_project">Project</string>
+    <string name="group_legal">Legal</string>
+    <string name="settings_faqs_desc">Applying the pack, missing icons, and what changed.</string>
     <string name="settings_theme">Theme</string>
     <string name="theme_system">Follow system</string>
     <string name="theme_light">Light</string>
@@ -69,7 +75,7 @@
     <string name="icon_shape_square">Square</string>
     <string name="icon_shape_teardrop">Teardrop</string>
     <string name="settings_version">Version</string>
-    <string name="settings_about_desc">The pack, the author and the links.</string>
+    <string name="settings_about_desc">The pack, the author and the build you are on.</string>
 
     <!-- ==== About ==== -->
     <string name="about_title">NobodyPerfecZ</string>

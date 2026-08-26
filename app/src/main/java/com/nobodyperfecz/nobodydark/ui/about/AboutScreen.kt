@@ -2,6 +2,7 @@ package com.nobodyperfecz.nobodydark.ui.about
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
@@ -11,8 +12,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -22,27 +25,21 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.nobodydark.BuildConfig
 import com.nobodyperfecz.nobodydark.R
-import com.nobodyperfecz.nobodydark.ui.components.Tile
-import com.nobodyperfecz.nobodydark.util.openUrl
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceDivider
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceGroup
+import com.nobodyperfecz.nobodydark.ui.components.PreferenceRow
 import com.nobodyperfecz.nobodydark.util.rememberHtmlText
 
 @Composable
-fun AboutScreen(contentPadding: PaddingValues, onOpenLicenses: () -> Unit) {
-    val context = LocalContext.current
+fun AboutScreen(contentPadding: PaddingValues) {
     var showChangelog by remember { mutableStateOf(false) }
-
-    // The Play Store links are templates; the old dashboard expanded {{packageName}} itself.
-    val rateLink = stringResource(R.string.rate_and_review_link, BuildConfig.APPLICATION_ID)
-    val shareLink = stringResource(R.string.share_link, BuildConfig.APPLICATION_ID)
-    val githubUrl = stringResource(R.string.about_github_url)
-    val privacyLink = stringResource(R.string.privacy_policy_link)
 
     Column(
         modifier =
@@ -50,69 +47,68 @@ fun AboutScreen(contentPadding: PaddingValues, onOpenLicenses: () -> Unit) {
                 .verticalScroll(rememberScrollState())
                 .padding(contentPadding)
                 .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        verticalArrangement = Arrangement.spacedBy(24.dp),
     ) {
-        Image(
-            painter = painterResource(R.drawable.about_image),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxWidth().height(160.dp).clip(MaterialTheme.shapes.large),
-        )
-
-        Tile(modifier = Modifier.fillMaxWidth()) {
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                modifier = Modifier.fillMaxWidth(),
-            ) {
+        // The pi wallpaper used to be a banner above this card. It is the author's mark, so it now
+        // sits behind the author block itself instead of taking a strip of its own. The artwork is
+        // dark: on a light theme it drops to a watermark rather than swallowing the text on it.
+        val onDarkSurface = MaterialTheme.colorScheme.surface.luminance() < 0.5f
+        Surface(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(20.dp),
+            color = MaterialTheme.colorScheme.surfaceVariant,
+        ) {
+            Box {
                 Image(
-                    painter = painterResource(R.drawable.profile_picture),
+                    painter = painterResource(R.drawable.about_image),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
-                    modifier = Modifier.size(88.dp).clip(CircleShape),
+                    alpha = if (onDarkSurface) 1f else 0.08f,
+                    modifier = Modifier.matchParentSize(),
                 )
-                Spacer(Modifier.height(12.dp))
-                Text(
-                    text = stringResource(R.string.about_title),
-                    style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    text = rememberHtmlText(R.string.about_desc),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    modifier = Modifier.fillMaxWidth().padding(20.dp),
+                ) {
+                    Image(
+                        painter = painterResource(R.drawable.profile_picture),
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.size(88.dp).clip(CircleShape),
+                    )
+                    Spacer(Modifier.height(12.dp))
+                    Text(
+                        text = stringResource(R.string.about_title),
+                        style = MaterialTheme.typography.titleLarge,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = rememberHtmlText(R.string.about_desc),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
             }
         }
 
-        LinkTile(R.string.about_github, R.string.about_github_desc) { context.openUrl(githubUrl) }
-        LinkTile(R.string.about_rate, R.string.about_rate_desc) { context.openUrl(rateLink) }
-        LinkTile(R.string.about_share, R.string.about_share_desc) { context.openUrl(shareLink) }
-        LinkTile(R.string.about_changelog, R.string.about_changelog_desc) { showChangelog = true }
-        LinkTile(R.string.nav_licenses, R.string.about_licenses_desc, onOpenLicenses)
-        LinkTile(R.string.about_privacy, R.string.about_privacy_desc) {
-            context.openUrl(privacyLink)
+        PreferenceGroup(stringResource(R.string.group_app)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_version,
+                title = stringResource(R.string.settings_version),
+                subtitle = BuildConfig.VERSION_NAME,
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_changelog,
+                title = stringResource(R.string.about_changelog),
+                subtitle = stringResource(R.string.about_changelog_desc),
+                onClick = { showChangelog = true },
+            )
         }
     }
 
     if (showChangelog) {
         ChangelogDialog(onDismiss = { showChangelog = false })
-    }
-}
-
-@Composable
-private fun LinkTile(titleRes: Int, descRes: Int, onClick: () -> Unit) {
-    Tile(modifier = Modifier.fillMaxWidth(), onClick = onClick) {
-        Text(
-            text = stringResource(titleRes),
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onSurface,
-        )
-        Spacer(Modifier.height(2.dp))
-        Text(
-            text = stringResource(descRes),
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
     }
 }

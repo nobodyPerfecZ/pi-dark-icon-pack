@@ -85,16 +85,14 @@ fun AppRoot(startDestination: Destination = Destination.HOME) {
                         expanded = moreExpanded,
                         onDismissRequest = { moreExpanded = false },
                     ) {
-                        // ABOUT is reached from inside Settings, not from this menu.
-                        for (destination in listOf(Destination.SETTINGS, Destination.FAQS)) {
-                            DropdownMenuItem(
-                                text = { Text(stringResource(destination.titleRes)) },
-                                onClick = {
-                                    moreExpanded = false
-                                    navController.navigateSingleTop(destination)
-                                },
-                            )
-                        }
+                        // Settings is the hub: FAQs and About are reached from inside it.
+                        DropdownMenuItem(
+                            text = { Text(stringResource(Destination.SETTINGS.titleRes)) },
+                            onClick = {
+                                moreExpanded = false
+                                navController.navigateSingleTop(Destination.SETTINGS)
+                            },
+                        )
                     }
                 },
             )
@@ -143,14 +141,16 @@ fun AppRoot(startDestination: Destination = Destination.HOME) {
                 RequestScreen(viewModel(factory = requestFactory), padding)
             }
             composable(Destination.SETTINGS.route) {
-                SettingsScreen(container.settings, padding) {
-                    navController.navigate(Destination.ABOUT.route)
-                }
+                SettingsScreen(
+                    settings = container.settings,
+                    contentPadding = padding,
+                    onOpenFaqs = { navController.navigate(Destination.FAQS.route) },
+                    onOpenAbout = { navController.navigate(Destination.ABOUT.route) },
+                    onOpenLicenses = { navController.navigate(Destination.LICENSES.route) },
+                )
             }
             composable(Destination.FAQS.route) { FaqsScreen(padding) }
-            composable(Destination.ABOUT.route) {
-                AboutScreen(padding) { navController.navigate(Destination.LICENSES.route) }
-            }
+            composable(Destination.ABOUT.route) { AboutScreen(padding) }
             composable(Destination.LICENSES.route) { LicensesScreen(padding) }
         }
     }
