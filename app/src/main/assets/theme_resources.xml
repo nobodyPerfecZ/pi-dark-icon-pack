@@ -583,6 +583,9 @@
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.LauncherActivity" image="ic_soundcloud" />
     <AppIcon name="de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity" image="ic_ard_mediathek" />
     <AppIcon name="de.swr.avp.ard/de.swr.avp.ard.MainActivity" image="ic_ard_mediathek" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile" image="ic_arte" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile" image="ic_arte" />
+    <AppIcon name="tv.arte.plus7/tv.arte.plus7.leanback.MainActivity" image="ic_arte" />
     <AppIcon name="com.audible.application/com.audible.application.SplashScreen" image="ic_audible" />
     <AppIcon name="com.audible.application/com.audible.application.MainLauncher" image="ic_audible" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
