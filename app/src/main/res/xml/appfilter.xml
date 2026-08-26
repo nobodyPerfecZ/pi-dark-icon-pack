@@ -698,6 +698,9 @@
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.SplashActivity}" drawable="ic_stiftung_warentest" />
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/de.stiftungwarentest.ePaper.splash.SplashActivity}" drawable="ic_stiftung_warentest" />
     <item component="ComponentInfo{de.stiftungwarentest.ePaper/com.twipeappv4.MainActivity}" drawable="ic_stiftung_warentest" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.ui.splash.SplashActivity}" drawable="ic_zdf_heute" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.ui.web.WebActivity}" drawable="ic_zdf_heute" />
+    <item component="ComponentInfo{de.heute.mobile/de.heute.mobile.MainActivity}" drawable="ic_zdf_heute" />
 
     <!-- Browsers -->
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.fenix.HomeActivity}" drawable="ic_firefox" />

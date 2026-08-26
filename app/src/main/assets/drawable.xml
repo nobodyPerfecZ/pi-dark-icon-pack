@@ -123,6 +123,7 @@
     <item drawable="ic_tagesschau" />
     <item drawable="ic_ntv" />
     <item drawable="ic_stiftung_warentest" />
+    <item drawable="ic_zdf_heute" />
 
     <category title="Browsers" />
     <item drawable="ic_firefox" />
