@@ -1094,6 +1094,7 @@
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.MainActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{io.bitpanda.app/io.bitpanda.app.MainActivity}" drawable="ic_bitpanda" />
+    <item component="ComponentInfo{eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity}" drawable="ic_wero" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />

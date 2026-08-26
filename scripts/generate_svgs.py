@@ -2505,6 +2505,47 @@ icons = {
               L 295.0 251.5 L 295.0 279.5 L 238.0 279.5 L 238.0 307.5 L 326.5 307.5
               L 326.5 381.5 L 185.0 381.5 Z"/>
     </g>""",
+    # 295. Wero (eu.epicompany.wero.wallet). Traced off the Play 512 tile, which is a wordmark
+    #   lockup - no symbol at all: a yellow ground (#FFF48E) with the lowercase "wero" in near
+    #   black. Measured at x 29.54-484.60, y 204.04-309.35 (455.1 x 105.3, aspect 4.32),
+    #   re-centred from (257.07, 256.69) onto (255.5, 255.5). Contours were taken at the 0.5
+    #   coverage isoline and reduced to 96 points; past that the polygon error is well under the
+    #   quarter-pixel the final render resolves, so the curves are drawn with straight segments
+    #   the way ic_arte is.
+    #   The "e" bowl is open at the upper left on the real artwork, so it has no counter - only
+    #   the "r" bowl and the "o" do, and both are reverse-wound subpaths rather than
+    #   background-coloured cutouts, so they stay holes on any launcher background.
+    #   Furthest point is the "w" top-left corner at r 232.9. Scale 0.26966 lands it at r 62.8,
+    #   matching the other wordmarks in the pack (arte 62.8, sim.de 63.4, Ecosia 62.4) - this is
+    #   a width-bound mark, so it is sized off that shared wordmark reach rather than off ink:
+    #   at 2209 lit px it is light against the pack median of 4136, exactly as ic_arte (2021) is.
+    #   Component came from the Arcticons appfilter, not a device - Wero is too new to be installed
+    #   here and appears in no other pack. Only MainActivity is attested; re-check on a device.
+    "ic_wero": """<g transform="translate(96, 96) scale(0.26966) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <!-- w -->
+        <path d="M 28 205.75 L 63.5 304.75 L 89.5 304.25 L 105.5 252.5 L 122.25 304.75 L 147.75 304.75
+              L 183.25 205.75 L 152.5 205.75 L 135.5 263 L 117.5 205.75 L 94.5 205.25
+              L 76.5 263.75 L 59 205.75 Z"/>
+        <!-- e -->
+        <path d="M 190.75 216.75 L 181.25 230.75 L 191.75 241.75 L 206.5 243 L 215.5 233.5 L 228.5 230
+              L 241.5 233.75 L 250 244.75 L 175.5 245.75 L 174.75 261.75 L 176.75 271.75
+              L 188.5 291.5 L 204.5 303 L 227.5 307.75 L 249.5 304.25 L 265.75 293.75
+              L 272.75 283.75 L 255.25 268.75 L 250.25 267.75 L 237.5 279 L 225.5 280.25
+              L 215.5 277 L 206.25 265.75 L 280.5 265.5 L 282.25 258.75 L 281 243.75
+              L 276 229.75 L 269 219.75 L 254.5 208.5 L 230.5 202.75 L 209.5 205.5 Z"/>
+        <!-- r (outer, then the reverse-wound bowl counter) -->
+        <path d="M 287.5 205.75 L 287.25 304.75 L 316.5 305.25 L 317 280.75 L 321.5 280 L 339.5 305.25
+              L 373.5 305 L 354.5 274.75 L 365 265.75 L 372 248.75 L 371 231.75 L 364 218.75
+              L 354.5 210.5 L 343.5 206.25 Z M 333.5 229.5 L 338.5 232.75 L 342.25
+              242.75 L 337.25 253.75 L 331.5 256.5 L 317.5 256.75 L 317.5 229 Z"/>
+        <!-- o (outer, then the reverse-wound counter) -->
+        <path d="M 391.5 216.5 L 379.25 233.75 L 375 253.75 L 378.5 274.75 L 390 292.75 L 407.5 304.25
+              L 427.5 308.25 L 448.5 305 L 466.5 294.5 L 478.75 276.75 L 483 256.75
+              L 479.75 236.75 L 469.75 219.75 L 454.5 208.25 L 432.5 203 L 410.5 205.5 Z M 423.5
+              230.75 L 432.5 230.25 L 441.5 233.5 L 447.5 239 L 451.75 247.75 L 452.75
+              258.75 L 450 267.75 L 443.5 276 L 435.5 280 L 423.5 280.25 L 410.25
+              271.75 L 406.25 264.75 L 405 251.75 L 407.25 243.75 L 413.5 235.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

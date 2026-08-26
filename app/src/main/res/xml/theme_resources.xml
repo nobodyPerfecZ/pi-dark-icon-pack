@@ -1091,6 +1091,7 @@
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.MainActivity" image="ic_bitpanda" />
     <AppIcon name="com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity" image="ic_bitpanda" />
     <AppIcon name="io.bitpanda.app/io.bitpanda.app.MainActivity" image="ic_bitpanda" />
+    <AppIcon name="eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity" image="ic_wero" />
 
     <!-- Shopping -->
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />

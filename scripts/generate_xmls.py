@@ -1103,6 +1103,7 @@ categories = {
         ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.MainActivity"),
         ("ic_bitpanda", "com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity"),
         ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
+        ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
     ],
     "Shopping": [
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
