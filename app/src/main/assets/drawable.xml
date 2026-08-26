@@ -36,6 +36,7 @@
     <item drawable="ic_mi_fitness" />
     <item drawable="ic_aok" />
     <item drawable="ic_lieferando" />
+    <item drawable="ic_mcdonalds" />
     <item drawable="ic_samsung_health" />
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
@@ -78,6 +79,7 @@
     <item drawable="ic_threema" />
 
     <category title="Media" />
+    <item drawable="ic_kodi" />
     <item drawable="ic_spotify" />
     <item drawable="ic_youtube_music" />
     <item drawable="ic_netflix" />
@@ -159,6 +161,7 @@
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
     <item drawable="ic_notion" />
+    <item drawable="ic_goodnotes" />
     <item drawable="ic_indeed" />
     <item drawable="ic_proton_mail" />
     <item drawable="ic_xing" />
@@ -230,8 +233,10 @@
     <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />
     <item drawable="ic_zalando" />
+    <item drawable="ic_kaufda" />
 
     <category title="Tools" />
+    <item drawable="ic_deepl" />
     <item drawable="ic_google_authenticator" />
     <item drawable="ic_github" />
     <item drawable="ic_ledger" />
