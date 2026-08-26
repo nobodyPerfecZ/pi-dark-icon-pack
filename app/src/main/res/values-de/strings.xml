@@ -70,6 +70,7 @@
     <string name="icon_shape_square">Quadrat</string>
     <string name="icon_shape_teardrop">Tropfen</string>
     <string name="settings_version">Version</string>
+    <string name="settings_about_desc">Das Pack, der Autor und die Links.</string>
 
     <!-- ==== Über ==== -->
     <string name="about_desc">

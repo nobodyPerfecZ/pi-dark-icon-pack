@@ -85,8 +85,8 @@ fun AppRoot(startDestination: Destination = Destination.HOME) {
                         expanded = moreExpanded,
                         onDismissRequest = { moreExpanded = false },
                     ) {
-                        for (destination in
-                            listOf(Destination.SETTINGS, Destination.FAQS, Destination.ABOUT)) {
+                        // ABOUT is reached from inside Settings, not from this menu.
+                        for (destination in listOf(Destination.SETTINGS, Destination.FAQS)) {
                             DropdownMenuItem(
                                 text = { Text(stringResource(destination.titleRes)) },
                                 onClick = {
@@ -142,17 +142,24 @@ fun AppRoot(startDestination: Destination = Destination.HOME) {
                 }
                 RequestScreen(viewModel(factory = requestFactory), padding)
             }
-            composable(Destination.SETTINGS.route) { SettingsScreen(container.settings, padding) }
+            composable(Destination.SETTINGS.route) {
+                SettingsScreen(container.settings, padding) {
+                    navController.navigate(Destination.ABOUT.route)
+                }
+            }
             composable(Destination.FAQS.route) { FaqsScreen(padding) }
             composable(Destination.ABOUT.route) {
-                AboutScreen(padding) { navController.navigateSingleTop(Destination.LICENSES) }
+                AboutScreen(padding) { navController.navigate(Destination.LICENSES.route) }
             }
             composable(Destination.LICENSES.route) { LicensesScreen(padding) }
         }
     }
 }
 
-/** Tapping the same tab twice should be a no-op, not a growing back stack. */
+/**
+ * Tapping the same tab twice should be a no-op, not a growing back stack. Drill-downs (Settings →
+ * About → Licenses) navigate plainly instead, so Back walks back up to the parent screen.
+ */
 private fun androidx.navigation.NavHostController.navigateSingleTop(destination: Destination) {
     navigate(destination.route) {
         launchSingleTop = true

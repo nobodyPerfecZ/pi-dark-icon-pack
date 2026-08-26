@@ -49,7 +49,11 @@ import com.nobodyperfecz.nobodydark.ui.theme.LightColors
 import com.nobodyperfecz.nobodydark.util.IconShape
 
 @Composable
-fun SettingsScreen(settings: SettingsRepository, contentPadding: PaddingValues) {
+fun SettingsScreen(
+    settings: SettingsRepository,
+    contentPadding: PaddingValues,
+    onOpenAbout: () -> Unit,
+) {
     val themeMode by settings.themeMode.collectAsStateWithLifecycle()
     val iconShape by settings.iconShape.collectAsStateWithLifecycle()
 
@@ -89,6 +93,16 @@ fun SettingsScreen(settings: SettingsRepository, contentPadding: PaddingValues) 
                     preview = { IconShapePreview(shape) },
                 )
             }
+        }
+
+        // About lives here rather than in the overflow menu: it is reference material, not a tab.
+        Tile(modifier = Modifier.fillMaxWidth(), onClick = onOpenAbout) {
+            SectionTitle(stringResource(R.string.nav_about))
+            Text(
+                text = stringResource(R.string.settings_about_desc),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
 
         Tile(modifier = Modifier.fillMaxWidth()) {

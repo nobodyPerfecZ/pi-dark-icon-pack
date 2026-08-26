@@ -69,6 +69,7 @@
     <string name="icon_shape_square">Square</string>
     <string name="icon_shape_teardrop">Teardrop</string>
     <string name="settings_version">Version</string>
+    <string name="settings_about_desc">The pack, the author and the links.</string>
 
     <!-- ==== About ==== -->
     <string name="about_title">NobodyPerfecZ</string>
