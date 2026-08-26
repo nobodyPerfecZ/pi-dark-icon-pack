@@ -663,6 +663,7 @@
     <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
+    <AppIcon name="com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity" image="ic_apple_tv" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
