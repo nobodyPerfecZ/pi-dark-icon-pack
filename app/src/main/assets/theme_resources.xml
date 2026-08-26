@@ -177,6 +177,10 @@
     <AppIcon name="com.yum.kfc/com.yum.kfc.MainActivity" image="ic_kfc" />
     <AppIcon name="com.kfc.global/com.kfc.global.MainActivity" image="ic_kfc" />
     <AppIcon name="com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity" image="ic_kfc" />
+    <AppIcon name="com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity" image="ic_subway" />
+    <AppIcon name="com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity" image="ic_subway" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity" image="ic_samsung_health" />
     <AppIcon name="com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity" image="ic_samsung_health" />

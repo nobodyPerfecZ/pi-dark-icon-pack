@@ -180,6 +180,10 @@
     <item component="ComponentInfo{com.yum.kfc/com.yum.kfc.MainActivity}" drawable="ic_kfc" />
     <item component="ComponentInfo{com.kfc.global/com.kfc.global.MainActivity}" drawable="ic_kfc" />
     <item component="ComponentInfo{com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.subway.mobile.emea.germany/com.subway.mobile.emea.germany.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.activity.MainActivity}" drawable="ic_subway" />
+    <item component="ComponentInfo{com.subway.mobile.subwayapp03/com.subway.mobile.subwayapp03.SplashActivity}" drawable="ic_subway" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsung_health" />
     <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsung_health" />
