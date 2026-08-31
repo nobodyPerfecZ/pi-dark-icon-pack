@@ -3287,6 +3287,70 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
+    # 316. Microsoft PowerPoint (com.microsoft.office.powerpoint). Traced off the Play 512 tile:
+    #   the 2023 Fluent mark - a circle split by an S-shaped seam into a lighter upper-right
+    #   segment and a darker body, with the dark red "P" badge hung off the lower left. Three
+    #   tones, and monochrome keeps all three relations: the circle body becomes the glyph, the
+    #   badge stays darker than it (a hole in the background colour), and the P stays lighter than
+    #   the badge (glyph colour again, inside the hole). The badge sits mostly inside the circle,
+    #   so only its left and bottom edges would show; it is stroked in glyph colour so the square
+    #   reads as a square rather than as a bite out of the disc.
+    #   Every part of this artwork is a circular primitive, so it is fitted rather than contoured.
+    #   Least-squares circle fits to the subpixel edges (luminance midpoint between the ground and
+    #   the neighbouring fill, interpolated across the edge):
+    #     circle     centre (255.47, 255.47) r 172.22, rms 0.32, max residual 0.98 over 1000+ edge
+    #                points - the tile centre to within 0.03
+    #     seam       upper arc centre (199.63, 155.44) r 55.68 rms 0.11; inner corner centre
+    #                (286.37, 224.68) r 30.92 rms 0.07; lower arc centre (355.28, 311.48) r 55.97
+    #                rms 0.09. All three are tangent to the straights they meet to within 0.2: the
+    #                seam is x 255.5 from y 155.4 down to y 224.7, then y 255.5 from x 286.4 to
+    #                x 355.3, and the two outer arcs run out to the circle at (171.05, 104.24) and
+    #                (406.44, 340.19).
+    #     badge      corner arc centre (101.33, 358.51) r 30.35 rms 0.10, giving left 70.98 and
+    #                bottom 388.86; the right edge measures 224.6 and the top 235.4, i.e. a square
+    #                of side 153.7, which is what is drawn.
+    #   The P is the one contoured part. The badge carries a gradient, so its coverage field is
+    #   normalised against a LOCAL ground estimate (badge luminance box-blurred over a 61-unit
+    #   window) the way ic_wow and ic_zoom are, then taken at the 0.5 isoline by marching squares
+    #   and reduced by Douglas-Peucker at 0.4 units: 2 contours - the letter and its counter -
+    #   38 points, IoU 0.9895 against the source mask, where the untouched isoline scores 0.9982.
+    #   At scale 0.28834 that tolerance is 0.12 px in the 192 tile, so straight segments do for
+    #   the bowl, as on ic_wow and ic_zoom.
+    #   Seam and badge border are both 24 units, 6.9 px in the 192 tile and 1.7 px at 48, which is
+    #   the thinnest either can be and still hold at launcher size.
+    #   Measured bbox, strokes included, x 58.98..427.69, y 83.25..427.69, centre (243.34, 255.47)
+    #   - 12.1 left of the circle's own centre, because the badge hangs out that side. Furthest
+    #   point is the badge's outer bottom-left corner at r 217.80, further than the circle's own
+    #   r 184.4. Scale 0.28834 lands it at r 62.8, the pack's usual reach. The glyph lights 6321 px
+    #   in the tile: heavy against the pack median of 3826, but this mark is a filled disc, and it
+    #   sits between ic_teams (5953) and ic_google_calendar (8877) rather than outside them.
+    #   Filed under Productivity, next to Teams and Outlook.
+    #   Components came from published appfilters, not a device - PowerPoint is not installed here
+    #   and there is no device attached to this machine.
+    #   com.microsoft.office.apphost.LaunchActivity is attested by Arcticons, snow and frost;
+    #   Arcticons also carries
+    #   com.microsoft.office.powerpoint.PPTActivity, the in-app document activity that older builds
+    #   also exposed to the launcher. Both are taken. A launcher activity added since would be
+    #   missing - confirm on the device the next time the app is installed.
+    "ic_powerpoint": """<g transform="translate(96, 96) scale(0.28834) translate(-243.34, -255.47)">
+        <!-- the circle, with the badge square punched out of it -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 83.25 255.47 A 172.22 172.22 0 1 0 427.69 255.47 A 172.22 172.22 0 1 0 83.25 255.47 Z
+                 M 70.98 265.51 L 70.98 358.51 A 30.35 30.35 0 0 0 101.33 388.86 L 194.33 388.86 A 30.35 30.35 0 0 0 224.68 358.51 L 224.68 265.51 A 30.35 30.35 0 0 0 194.33 235.16 L 101.33 235.16 A 30.35 30.35 0 0 0 70.98 265.51 Z"/>
+        <!-- the seam between the two circle segments -->
+        <path fill="none" stroke="#313133" stroke-width="24" d="M 171.05 104.24 A 55.68 55.68 0 0 1 255.31 155.44 L 255.45 224.68 A 30.92 30.92 0 0 0 286.37 255.60 L 355.28 255.51 A 55.97 55.97 0 0 1 406.44 340.19"/>
+        <!-- the badge border, the only part of the badge that shows outside the circle -->
+        <path fill="none" stroke="#D6DDF7" stroke-width="24" d="M 70.98 265.51 L 70.98 358.51 A 30.35 30.35 0 0 0 101.33 388.86 L 194.33 388.86 A 30.35 30.35 0 0 0 224.68 358.51 L 224.68 265.51 A 30.35 30.35 0 0 0 194.33 235.16 L 101.33 235.16 A 30.35 30.35 0 0 0 70.98 265.51 Z"/>
+        <!-- the P, outline then counter -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+                  M 137 357.7 L 137.5 357 L 137.5 330 L 138 328.4 L 139 327.9 L 156 327.6
+                  L 166 324.5 L 173.4 320 L 177 316.6 L 181 310.9 L 183.2 305 L 184.4 299
+                  L 184.3 292 L 183.2 286 L 181.3 281 L 177.8 276 L 173 271.9 L 168 269
+                  L 161.6 267 L 155 265.8 L 119 265.7 L 117.1 266 L 116.7 267 L 116.7 357
+                  L 118 358.1 Z
+                  M 158 308.2 L 153.5 311 L 149 312.2 L 137.9 312 L 137.5 283 L 138 282
+                  L 146 281.7 L 153 282.4 L 157 284.5 L 159.5 287 L 161.6 291 L 162.4 297
+                  L 161.3 303 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
