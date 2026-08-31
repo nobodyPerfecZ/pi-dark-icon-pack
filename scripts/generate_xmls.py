@@ -1286,6 +1286,8 @@ categories = {
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
     ],
     "Tools": [
+        ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
+        ("ic_1password", "com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity"),

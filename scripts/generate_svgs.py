@@ -2900,6 +2900,52 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <!-- facet dividers, from the arch valleys to the crop -->
         <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
     </g>""",
+    # 310. 1Password (com.onepassword.android). Traced off the Play 512 tile. The tile dresses
+    #   the mark as a 3D coin - a pale bevelled rim, a gradient on the blue, a drop shadow and a
+    #   grey horizon behind it - and all of that is effect, so what is kept is the brand mark
+    #   underneath: three concentric elements, blue disc / white disc / dark "1".
+    #   Measured by least-squares circle fit on the two boundaries. The blue/white edge is crisp:
+    #   centre (255.49, 255.46) r 105.73, max residual 0.76, i.e. a true circle exactly on the
+    #   tile centre. The blue outer edge is soft (a 6-unit glow ramp) and the bevel eats into it
+    #   unevenly - the fit lands at cy 252.6 with a 5.8 residual because the rim is drawn wider
+    #   at the bottom than the top - so it is taken off the horizontal instead, where the bevel
+    #   is symmetric: ramp midpoints at x 108 and 403 on y=250, giving centre 255.5 and r 147.5.
+    #   The top edge on x=256 confirms it at r 148. Ring is therefore 105.7..147.5, thickness
+    #   41.8, mid-radius 126.6.
+    #   The "1" is a rounded bar, x 230.5..280.5 (50) by y 180.5..330.5 (150), corner radius 11
+    #   (straight edges resume at x 242 / y 192), centred on the tile, with a chevron notch bitten
+    #   out of each long side. Measured: left notch y 227.5..250.5 apex x 243.5 at y 239; right
+    #   notch y 261.5..284.5 apex x 268 at y 272.5. Those are point-symmetric about the bar centre
+    #   to within a unit, and the logo is drawn symmetric, so the two are averaged to depth 12.75
+    #   and half-height 11.75 at +/-17 from centre rather than kept as measured noise.
+    #   Monochrome: blue and white are both light against the dark "1", so a faithful polarity
+    #   would merge them into one solid disc - r 62 in the 192 tile is 12000 lit px, against a
+    #   pack median of 3867 and a pack maximum of 9342, and it drops the blue/white edge as well.
+    #   So the inner region is inverted instead: the blue annulus becomes the lit ring, the white
+    #   disc becomes the dark ground inside it, and the "1" becomes lit. Every boundary the source
+    #   draws survives as a boundary here - the ring's inner edge IS the white disc's edge, and
+    #   the 27-unit clearance between that edge and the bar corner is preserved - only the fill
+    #   polarity inside the ring flips, which is the outline/fill separation the style guide calls
+    #   for. Ring thickness is left at the honest 41.8 (17.6 in the 192 tile) against a bar width
+    #   of 21.0: the source proportion already reads at 48 px, so it needs no widening the way
+    #   ic_lufthansa's hairline ring did.
+    #   Furthest point is the ring's outer edge; scale 0.42034 puts it at r 62.0, mid-band, since
+    #   a ring throws no corners past its edge. 6776 lit px, in line with ic_roboform (7670), the
+    #   pack's other password manager.
+    #   Components came from published appfilters, not a device - 1Password is not installed here.
+    #   Arcticons carries both the current com.onepassword.android/...app.StartActivity and the
+    #   legacy com.agilebits.onepassword/...activity.LoginActivity; CandyBar corroborates the
+    #   agilebits one. A launcher activity added since could be missing - confirm on a device.
+    "ic_1password": """<g transform="translate(96, 96) scale(0.42034) translate(-255.5, -255.5)">
+        <!-- the blue annulus -->
+        <circle cx="255.5" cy="255.5" r="126.6" fill="none" stroke="#D6DDF7" stroke-width="41.8"/>
+        <!-- the "1": rounded bar with a chevron notch bitten out of each long side -->
+        <path fill="#D6DDF7" d="M 241.5 180.5 L 269.5 180.5 A 11 11 0 0 1 280.5 191.5
+              L 280.5 260.75 L 267.75 272.5 L 280.5 284.25 L 280.5 319.5
+              A 11 11 0 0 1 269.5 330.5 L 241.5 330.5 A 11 11 0 0 1 230.5 319.5
+              L 230.5 250.25 L 243.25 238.5 L 230.5 226.75 L 230.5 191.5
+              A 11 11 0 0 1 241.5 180.5 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
