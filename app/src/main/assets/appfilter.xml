@@ -742,6 +742,15 @@
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppSolidPurpleDark}" drawable="ic_firefox" />
     <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.AppSolidRed}" drawable="ic_firefox" />
     <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="ic_brave" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main1}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main2}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main3}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main4}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main5}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main6}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.ruby.Main7}" drawable="ic_edge" />
+    <item component="ComponentInfo{com.microsoft.emmx/com.google.android.apps.chrome.Main}" drawable="ic_edge" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager}" drawable="ic_samsung_internet" />
     <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity}" drawable="ic_samsung_internet" />

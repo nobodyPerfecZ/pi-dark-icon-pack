@@ -133,6 +133,7 @@
     <category title="Browsers" />
     <item drawable="ic_firefox" />
     <item drawable="ic_brave" />
+    <item drawable="ic_edge" />
     <item drawable="ic_samsung_internet" />
     <item drawable="ic_opera" />
     <item drawable="ic_duckduckgo" />

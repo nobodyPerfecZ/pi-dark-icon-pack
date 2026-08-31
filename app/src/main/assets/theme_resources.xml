@@ -739,6 +739,15 @@
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidPurpleDark" image="ic_firefox" />
     <AppIcon name="org.mozilla.firefox/org.mozilla.firefox.AppSolidRed" image="ic_firefox" />
     <AppIcon name="com.brave.browser/com.google.android.apps.chrome.Main" image="ic_brave" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main1" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main2" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main3" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main4" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main5" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main6" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.microsoft.ruby.Main7" image="ic_edge" />
+    <AppIcon name="com.microsoft.emmx/com.google.android.apps.chrome.Main" image="ic_edge" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager" image="ic_samsung_internet" />
     <AppIcon name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity" image="ic_samsung_internet" />
