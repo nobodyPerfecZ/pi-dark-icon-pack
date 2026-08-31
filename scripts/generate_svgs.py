@@ -2900,6 +2900,195 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <!-- facet dividers, from the arch valleys to the crop -->
         <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
     </g>""",
+    # 310. 1Password (com.onepassword.android). Traced off the Play 512 tile. The tile dresses
+    #   the mark as a 3D coin - a pale bevelled rim, a gradient on the blue, a drop shadow and a
+    #   grey horizon behind it - and all of that is effect, so what is kept is the brand mark
+    #   underneath: three concentric elements, blue disc / white disc / dark "1".
+    #   Measured by least-squares circle fit on the two boundaries. The blue/white edge is crisp:
+    #   centre (255.49, 255.46) r 105.73, max residual 0.76, i.e. a true circle exactly on the
+    #   tile centre. The blue outer edge is soft (a 6-unit glow ramp) and the bevel eats into it
+    #   unevenly - the fit lands at cy 252.6 with a 5.8 residual because the rim is drawn wider
+    #   at the bottom than the top - so it is taken off the horizontal instead, where the bevel
+    #   is symmetric: ramp midpoints at x 108 and 403 on y=250, giving centre 255.5 and r 147.5.
+    #   The top edge on x=256 confirms it at r 148. Ring is therefore 105.7..147.5, thickness
+    #   41.8, mid-radius 126.6.
+    #   The "1" is a rounded bar, x 230.5..280.5 (50) by y 180.5..330.5 (150), corner radius 11
+    #   (straight edges resume at x 242 / y 192), centred on the tile, with a chevron notch bitten
+    #   out of each long side. Measured: left notch y 227.5..250.5 apex x 243.5 at y 239; right
+    #   notch y 261.5..284.5 apex x 268 at y 272.5. Those are point-symmetric about the bar centre
+    #   to within a unit, and the logo is drawn symmetric, so the two are averaged to depth 12.75
+    #   and half-height 11.75 at +/-17 from centre rather than kept as measured noise.
+    #   Monochrome: blue and white are both light against the dark "1", so a faithful polarity
+    #   would merge them into one solid disc - r 62 in the 192 tile is 12000 lit px, against a
+    #   pack median of 3867 and a pack maximum of 9342, and it drops the blue/white edge as well.
+    #   So the inner region is inverted instead: the blue annulus becomes the lit ring, the white
+    #   disc becomes the dark ground inside it, and the "1" becomes lit. Every boundary the source
+    #   draws survives as a boundary here - the ring's inner edge IS the white disc's edge, and
+    #   the 27-unit clearance between that edge and the bar corner is preserved - only the fill
+    #   polarity inside the ring flips, which is the outline/fill separation the style guide calls
+    #   for. Ring thickness is left at the honest 41.8 (17.6 in the 192 tile) against a bar width
+    #   of 21.0: the source proportion already reads at 48 px, so it needs no widening the way
+    #   ic_lufthansa's hairline ring did.
+    #   Furthest point is the ring's outer edge; scale 0.42034 puts it at r 62.0, mid-band, since
+    #   a ring throws no corners past its edge. 6776 lit px, in line with ic_roboform (7670), the
+    #   pack's other password manager.
+    #   Components came from published appfilters, not a device - 1Password is not installed here.
+    #   Arcticons carries both the current com.onepassword.android/...app.StartActivity and the
+    #   legacy com.agilebits.onepassword/...activity.LoginActivity; CandyBar corroborates the
+    #   agilebits one. A launcher activity added since could be missing - confirm on a device.
+    "ic_1password": """<g transform="translate(96, 96) scale(0.42034) translate(-255.5, -255.5)">
+        <!-- the blue annulus -->
+        <circle cx="255.5" cy="255.5" r="126.6" fill="none" stroke="#D6DDF7" stroke-width="41.8"/>
+        <!-- the "1": rounded bar with a chevron notch bitten out of each long side -->
+        <path fill="#D6DDF7" d="M 241.5 180.5 L 269.5 180.5 A 11 11 0 0 1 280.5 191.5
+              L 280.5 260.75 L 267.75 272.5 L 280.5 284.25 L 280.5 319.5
+              A 11 11 0 0 1 269.5 330.5 L 241.5 330.5 A 11 11 0 0 1 230.5 319.5
+              L 230.5 250.25 L 243.25 238.5 L 230.5 226.75 L 230.5 191.5
+              A 11 11 0 0 1 241.5 180.5 Z"/>
+    </g>""",
+    # 311. Babbel (com.babbel.mobile.android.en). Traced off the Play 512 tile, which is a
+    #   wordmark lockup on a flat orange ground (#FE4D01): the brand "+" followed by "Babbel" in
+    #   a heavy rounded sans, all in one flat white. Monochrome costs nothing here - the source
+    #   is already one colour on one ground, the ground becomes the circle and the wordmark
+    #   becomes the glyph, and every counter in the lettering is a real hole in the artwork
+    #   rather than a colour change, so they stay holes.
+    #   The "+" is not a plus: it is a T - a horizontal bar with rounded ends (x 55.8..116.0)
+    #   crossed by a stroke that descends below it but never rises above - with a separate
+    #   tilted teardrop (x 79.5..95.5, y 224.6..241.5) floating where the upper-left arm would
+    #   be. Those are two disjoint contours and are kept disjoint; closing the gap would turn
+    #   the brand mark into an ordinary dagger.
+    #   Contours were taken at the 0.5 coverage isoline by marching squares on the green channel
+    #   (the ground is g=77, the mark g=255, so coverage is monotonic in g) and reduced by
+    #   Douglas-Peucker at 0.6 units: 14 contours, 239 points, IoU 0.9753 against the source
+    #   mask, where the untouched isoline itself scores 0.9969. At scale 0.3079 that tolerance
+    #   is 0.18 px in the 192 tile, well under the quarter-pixel the final render resolves, so
+    #   the curves are drawn with straight segments the way ic_wero and ic_arte are. The 14 are
+    #   the six letters, the two "+" parts, and the six counters (B x2, a, b x2, e); one
+    #   even-odd path, so the counters read as holes on any launcher background.
+    #   Measured bbox x 55.80..456.67, y 211.66..299.34 (400.9 x 87.7, aspect 4.57), centre
+    #   (256.24, 255.50) - the y falls exactly on the tile centre, so only x is re-centred. The
+    #   ink centroid sits at (263.8, 261.5), right and low of that, but the bbox centre is what
+    #   is used: it is the cap/baseline band that has to look centred on a wordmark, not the ink.
+    #   Furthest point is the top-right corner of the final "l" at r 203.96. Scale 0.3079 lands
+    #   it at r 62.8, matching the pack's other wordmarks (arte 62.8, Wero 62.8, sim.de 63.4,
+    #   Ecosia 62.4) - this is a width-bound mark, so it is sized off that shared wordmark reach
+    #   rather than off ink. At 1247 lit px it is the lightest of those, well under the pack
+    #   median of 3867, which is what seven glyphs spread across a 4.57 aspect costs: the pack
+    #   already runs a whole band of wordmarks down here (ebay 1198, Penny 1186, Uber 918,
+    #   check24 749, MagentaTV 543, Disney+ 516), so it is in company rather than out of band.
+    #   Components came from the Arcticons appfilter, not a device - Babbel is not installed
+    #   here, and no other pack carries it, so this is a single-source entry rather than the
+    #   usual two. Four activities are attested; re-check on a device.
+    "ic_babbel": """<g transform="translate(96, 96) scale(0.3079) translate(-256.24, -255.5)">
+        <!-- one even-odd path, subpaths in order: B, e, b2, a, b1, l, the "+" bar and its
+             descender, then the counters of b1, b2, B (lower), B (upper), e, a, and last
+             the "+" teardrop -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 125.3 298.0 L 129.0 299.3 L 159.0 299.3 L 167.0 298.3 L 175.0 295.4 L 180.0 292.3
+              L 186.3 285.0 L 188.3 280.0 L 189.2 274.0 L 188.1 265.0 L 184.0 258.0 L 175.8 253.0
+              L 180.0 249.0 L 184.2 242.0 L 185.5 237.0 L 185.3 227.0 L 182.0 220.5 L 175.0 214.8
+              L 164.0 211.8 L 137.0 211.7 L 133.0 212.9 L 129.6 216.0 L 127.7 226.0 L 122.0 292.0
+              L 122.7 295.0 Z M 421.0 242.6 L 427.5 249.0 L 430.2 255.0 L 431.0 265.0 L 430.4 268.0
+              L 428.0 271.5 L 423.0 273.5 L 388.7 274.0 L 389.7 278.0 L 392.0 282.0 L 396.0 285.2
+              L 399.0 286.3 L 408.0 286.4 L 420.0 281.9 L 424.0 282.6 L 426.6 287.0 L 425.0 292.0
+              L 418.0 296.3 L 404.0 299.2 L 393.0 298.3 L 384.0 294.5 L 380.0 291.0 L 375.7 285.0
+              L 373.2 276.0 L 373.8 263.0 L 378.6 252.0 L 387.0 243.7 L 396.0 239.6 L 401.0 238.6
+              L 410.0 238.7 L 415.0 239.8 Z M 324.0 211.9 L 320.0 214.0 L 317.6 218.0 L 311.3 292.0
+              L 313.0 296.0 L 318.0 298.3 L 328.0 299.2 L 341.0 298.4 L 353.0 294.1 L 362.5 286.0
+              L 366.4 279.0 L 368.3 272.0 L 368.3 258.0 L 366.3 252.0 L 364.0 248.1 L 360.0 243.9
+              L 355.0 240.7 L 345.0 238.5 L 339.0 238.6 L 331.0 240.3 L 332.4 217.0 L 329.0 212.6 Z
+              M 239.0 297.5 L 241.2 295.0 L 242.3 292.0 L 245.0 260.0 L 244.3 251.0 L 242.0 246.1
+              L 236.0 241.0 L 226.0 238.5 L 213.0 239.7 L 203.0 243.6 L 199.6 247.0 L 199.1 249.0
+              L 199.5 252.0 L 201.0 254.0 L 205.0 254.9 L 218.0 250.9 L 224.0 250.9 L 226.8 252.0
+              L 229.3 255.0 L 229.5 261.0 L 209.0 264.6 L 202.0 267.7 L 198.0 270.8 L 194.6 276.0
+              L 193.5 280.0 L 193.7 287.0 L 196.0 291.9 L 203.0 297.3 L 211.0 299.2 L 221.0 298.4
+              L 228.0 296.4 L 230.0 298.2 L 234.0 299.2 Z M 262.0 211.9 L 258.0 214.0 L 255.6 218.0
+              L 249.4 293.0 L 251.0 296.0 L 256.0 298.3 L 266.0 299.2 L 279.0 298.4 L 286.0 296.5
+              L 292.0 293.5 L 300.4 286.0 L 304.4 279.0 L 306.3 272.0 L 306.3 258.0 L 304.3 252.0
+              L 302.0 248.1 L 298.0 243.9 L 293.0 240.7 L 283.0 238.5 L 277.0 238.6 L 269.0 240.3
+              L 270.4 217.0 L 267.0 212.6 Z M 441.0 299.3 L 446.0 298.3 L 449.4 295.0 L 450.4 292.0
+              L 456.7 219.0 L 456.3 216.0 L 455.0 214.0 L 451.0 211.7 L 446.0 212.7 L 442.6 216.0
+              L 441.6 219.0 L 435.3 292.0 L 435.7 295.0 L 437.0 297.0 Z M 115.5 251.0 L 112.8 248.0
+              L 109.0 246.8 L 64.0 246.8 L 60.0 248.0 L 57.6 250.0 L 55.8 256.0 L 57.0 258.9 L 60.0 261.4
+              L 77.0 262.0 L 76.7 280.0 L 80.0 283.5 L 84.0 284.3 L 88.8 282.0 L 91.4 278.0 L 93.0 262.4
+              L 111.0 261.3 L 115.3 257.0 Z M 265.0 285.7 L 273.0 286.2 L 279.0 285.1 L 283.0 283.3
+              L 288.4 278.0 L 291.2 270.0 L 291.3 264.0 L 289.3 258.0 L 285.0 253.6 L 280.0 251.7
+              L 276.0 251.7 L 267.5 254.0 Z M 327.0 285.6 L 335.0 286.2 L 341.0 285.1 L 345.0 283.3
+              L 350.4 278.0 L 353.3 270.0 L 353.4 265.0 L 351.3 258.0 L 347.0 253.6 L 342.0 251.7
+              L 338.0 251.7 L 329.5 254.0 Z M 138.0 285.0 L 158.0 285.3 L 166.0 283.3 L 169.5 281.0
+              L 171.4 278.0 L 172.5 274.0 L 172.2 269.0 L 170.0 265.6 L 166.0 263.6 L 140.0 263.3 Z
+              M 141.3 247.0 L 142.0 247.8 L 157.0 247.8 L 163.0 246.3 L 166.1 244.0 L 168.4 240.0
+              L 169.2 235.0 L 168.3 231.0 L 165.0 227.6 L 160.0 225.7 L 143.2 226.0 Z M 416.3 262.0
+              L 415.5 258.0 L 413.0 254.0 L 409.0 251.7 L 405.0 251.2 L 399.0 251.7 L 395.0 253.7
+              L 392.6 256.0 L 389.8 262.0 Z M 228.6 273.0 L 219.0 273.6 L 211.0 276.5 L 208.6 279.0
+              L 208.7 284.0 L 210.0 285.4 L 215.0 287.3 L 221.0 287.1 L 227.0 285.0 Z M 80.0 241.5
+              L 80.5 231.0 L 82.8 227.0 L 88.0 224.6 L 90.0 224.7 L 93.9 227.0 L 95.4 230.0 L 95.5 233.0
+              L 93.2 238.0 L 87.0 241.4 Z"/>
+    </g>""",
+    # 312. momox (de.momox). Traced off the Play 512 tile, another wordmark lockup with no symbol
+    #   at all: a flat blue ground (#3A69FF) carrying "momox" in white, a geometric rounded
+    #   lowercase sans. One flat colour on one flat ground, so monochrome costs nothing - the
+    #   ground becomes the circle, the lettering becomes the glyph, and the two "o" counters are
+    #   real holes in the artwork rather than a colour change, so they stay holes.
+    #   Every glyph is x-height - no ascender, no descender - so the mark is a clean band 66.9
+    #   tall, and the only feature that breaks the round rhythm is the "x", whose four straight
+    #   terminals are what the reach ends up being measured on.
+    #   Contours were taken at the 0.5 coverage isoline by marching squares on the red channel
+    #   (ground r=58, mark r=255, the widest of the three separations) and reduced by
+    #   Douglas-Peucker at 0.6 units: 7 contours - m, o, m, o, x and the two o counters - 173
+    #   points, IoU 0.9848 against the source mask, where the untouched isoline scores 1.0000.
+    #   At scale 0.29331 that tolerance is 0.18 px in the 192 tile, well under the quarter-pixel
+    #   the final render resolves, so the curves are drawn with straight segments the way ic_wero
+    #   and ic_babbel are. One even-odd path, so the counters read as holes on any launcher
+    #   background.
+    #   Measured bbox x 43.57..466.73, y 220.33..287.20 (423.2 x 66.9, aspect 6.33 - the widest
+    #   mark in the pack), centre (255.15, 253.77). The ink centroid is (254.79, 252.35), within
+    #   1.5 units of it in both axes, so unlike ic_babbel there is nothing to choose between them
+    #   and the bbox centre is used.
+    #   Furthest point is the bottom-right terminal of the "x" at r 214.11. Scale 0.29331 lands
+    #   it at r 62.8, the same reach as the pack's other wordmarks (arte 62.8, Wero 62.8, Babbel
+    #   62.8, sim.de 63.4, Ecosia 62.4). At an aspect of 6.33 that reach is bought almost
+    #   entirely with width: the band is only 19.6 tall in the 192 tile, and the whole mark is
+    #   1045 lit px against a pack median of 3867 - light, but sitting inside the band the pack's
+    #   other wordmarks already occupy (Uber 918, ebay 1198, Penny 1186, Babbel 1247) rather than
+    #   out of it.
+    #   Components came from the Arcticons appfilter, not a device - momox is not installed here,
+    #   and none of CandyBar, MaterialOS, snow or frost carry it, so this is a single-source
+    #   entry rather than the usual two. Two activities are attested for de.momox; the Austrian
+    #   (at.momox) and French (fr.momox) storefronts are separate apps and are left out.
+    "ic_momox": """<g transform="translate(96, 96) scale(0.29331) translate(-255.15, -253.77)">
+        <!-- one even-odd path, subpaths in order: m, m, x, o, o, then the two o counters -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 44.0 286.9 L 59.0 287.0 L 59.6 286.0 L 59.9 245.0 L 61.7 241.0 L 65.0 237.7 L 72.0 235.7
+              L 78.8 238.0 L 83.3 244.0 L 84.0 286.4 L 99.0 287.0 L 99.8 286.0 L 99.8 248.0 L 100.5 244.0
+              L 104.0 238.8 L 107.0 236.8 L 112.0 235.7 L 117.0 236.7 L 120.0 238.6 L 123.3 243.0
+              L 124.2 246.0 L 124.3 286.0 L 125.0 287.0 L 139.0 287.0 L 140.2 286.0 L 140.2 247.0
+              L 139.3 241.0 L 136.5 234.0 L 129.0 225.7 L 124.0 222.7 L 118.0 220.7 L 110.0 220.3
+              L 103.0 221.5 L 98.0 223.7 L 92.0 228.4 L 84.0 222.8 L 78.0 220.7 L 66.0 220.6 L 58.0 223.6
+              L 53.2 227.0 L 48.6 232.0 L 44.6 240.0 L 43.6 247.0 Z M 321.0 287.0 L 321.5 246.0 L 320.3 239.0
+              L 315.0 230.0 L 307.0 223.5 L 299.0 220.6 L 288.0 220.6 L 280.0 223.5 L 273.0 228.2
+              L 269.0 224.8 L 263.0 221.7 L 256.0 220.3 L 248.0 220.6 L 238.0 224.5 L 233.0 228.7
+              L 228.9 234.0 L 226.6 239.0 L 225.3 246.0 L 225.3 286.0 L 226.0 287.0 L 241.0 286.4
+              L 241.6 244.0 L 246.1 238.0 L 253.0 235.7 L 258.0 236.7 L 261.0 238.5 L 263.3 241.0
+              L 265.1 245.0 L 266.0 287.0 L 281.0 286.9 L 281.8 244.0 L 287.0 237.6 L 294.0 235.7
+              L 298.0 236.6 L 301.8 239.0 L 305.5 245.0 L 306.0 286.7 Z M 466.7 287.0 L 442.8 255.0
+              L 442.1 253.0 L 466.7 221.0 L 466.0 220.3 L 447.0 220.6 L 432.0 240.4 L 416.0 220.4
+              L 397.0 220.5 L 421.5 254.0 L 397.0 286.0 L 397.0 287.2 L 416.0 286.9 L 432.0 267.2
+              L 448.0 287.2 Z M 215.3 263.0 L 216.4 250.0 L 213.3 239.0 L 209.3 233.0 L 204.0 227.7
+              L 193.0 221.7 L 188.0 220.5 L 178.0 220.5 L 172.0 221.7 L 166.0 224.5 L 156.0 233.0
+              L 152.6 238.0 L 149.7 245.0 L 148.8 257.0 L 149.7 262.0 L 153.0 269.9 L 161.0 279.3
+              L 167.0 283.4 L 174.0 286.1 L 181.0 287.0 L 190.0 286.3 L 200.0 282.4 L 210.3 273.0 Z
+              M 397.3 261.0 L 398.0 254.0 L 397.4 247.0 L 395.2 240.0 L 392.3 235.0 L 384.0 226.5
+              L 377.0 222.6 L 371.0 220.7 L 358.0 220.6 L 347.0 224.7 L 336.6 234.0 L 332.6 241.0
+              L 330.7 247.0 L 330.2 254.0 L 330.9 261.0 L 335.7 272.0 L 345.0 281.3 L 356.0 286.3
+              L 362.0 287.0 L 371.0 286.4 L 380.0 283.3 L 387.0 278.2 L 392.5 272.0 Z M 200.4 252.0
+              L 199.1 247.0 L 195.0 241.0 L 188.0 236.8 L 182.0 236.2 L 175.0 237.7 L 170.0 241.4
+              L 166.6 246.0 L 165.0 254.0 L 166.5 261.0 L 170.2 266.0 L 177.0 270.3 L 183.0 271.1
+              L 189.0 270.0 L 196.0 265.0 L 199.2 260.0 Z M 381.3 249.0 L 377.4 242.0 L 372.0 237.8
+              L 365.0 236.2 L 359.0 236.7 L 353.0 239.9 L 348.6 245.0 L 346.7 250.0 L 346.9 258.0
+              L 350.6 265.0 L 356.0 269.2 L 364.0 271.1 L 369.0 270.5 L 375.0 267.5 L 380.2 261.0
+              L 381.7 255.0 Z"/>
+    </g>""",
     # 313. WOW (de.sky.online, Sky Deutschland's streaming service). Traced off the Play 512
     #   tile: the "WOW" wordmark in flat white over a teal ground that is neither flat nor plain
     #   - it carries a corner-to-corner gradient AND a lens flare whose core sits just under the

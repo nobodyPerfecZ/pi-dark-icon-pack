@@ -213,6 +213,10 @@ categories = {
         ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
     ],
     "Education": [
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.en.BabbelAppStartPage"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.SplashScreen"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.DeckPicker"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.StudyOptions"),
@@ -1151,6 +1155,8 @@ categories = {
         ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
     ],
     "Shopping": [
+        ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
+        ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),
@@ -1288,6 +1294,8 @@ categories = {
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
     ],
     "Tools": [
+        ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
+        ("ic_1password", "com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity"),
