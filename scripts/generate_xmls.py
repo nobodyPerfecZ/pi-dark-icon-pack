@@ -1059,6 +1059,8 @@ categories = {
         ("ic_teams", "com.microsoft.teams/com.microsoft.skype.teams.Launcher"),
         ("ic_zoom", "us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"),
         ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
+        ("ic_onedrive", "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"),
+        ("ic_onedrive", "com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity"),
         ("ic_notion", "notion.id/notion.local.id.MainActivity"),
         ("ic_notion", "notion.id/notion.id.MainActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity"),

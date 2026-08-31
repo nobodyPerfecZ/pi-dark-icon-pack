@@ -3287,6 +3287,63 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
+    # 318. Microsoft OneDrive (com.microsoft.skydrive). Traced off the Play 512 tile: the cloud.
+    #   Unlike ic_powerpoint and ic_onenote there is nothing inside it to cut - the tile's swoosh
+    #   is pure shading. Every interior transition is a smooth gradient: the interior gradient
+    #   magnitude runs 0.37 lum/px at the median and 1.2 at the 99th percentile, and a step
+    #   detector set at 6 lum/px, which finds every seam on the other two Office icons, returns
+    #   nothing anywhere inside the silhouette. So the silhouette IS the mark here, and it is
+    #   drawn flat, as the pack's no-gradients rule would require in any case.
+    #   The silhouette is three overlapping circles, two concave fillets where neighbouring lobes
+    #   meet, and a flat bottom. Circles were fitted to the 0.5 isoline of the coverage field, each
+    #   point assigned to its nearest lobe and the fits re-run until the assignment settled:
+    #     top lobe    centre (263.375, 261.454) r 127.301, rms 0.123 over 330 points
+    #     left lobe   centre (172.565, 280.036) r 107.537, rms 0.140 over 419 points
+    #     right lobe  centre (358.332, 300.077) r  87.656, rms 0.056 over 312 points
+    #     bottom      y 387.367, sd 0.134 over 208 points
+    #   The bottom is a shallow CHORD, not a tangent: it cuts 0.21 off the bottom of the left lobe
+    #   and 0.37 off the right one, so the arcs leave it at x 179.22 and x 350.33 rather than at
+    #   the lobe centres. Drawing it as a tangent instead was measurably worse - it cost 0.0003 of
+    #   IoU and put the whole error on one side of the shape - so the chord is kept.
+    #   The fillets measure r 15.95 at (165.45, 157.55) and r 16.95 at (394.28, 202.26), but a
+    #   free fit of a 30-point arc is soft (rms 0.46 and 0.52 against 0.06..0.14 for the lobes), so
+    #   each was replaced by the exactly-tangent fillet nearest the measurement: r 15.31 at
+    #   (165.88, 157.37), 0.47 away, and r 16.46 at (394.46, 202.43), 0.25 away. That makes all
+    #   five arcs meet tangentially, with no kink to catch the eye at 48 px.
+    #   Verification, since the whole glyph is constructed rather than contoured: rasterised
+    #   against the source mask it scores IoU 0.99201, where the untouched isoline polygon itself
+    #   scores 0.99285 - that gap is the rasteriser, not the model. Against the isoline polygon
+    #   directly the constructed path scores 0.99812.
+    #   Measured bbox x 65.03..445.99, y 134.15..387.37, centre (255.51, 260.76), on the tile
+    #   centre to within 5.3. Furthest point is the lower right of the right lobe, (440.2, 331.4),
+    #   at r 197.74 - not the leftmost point of the left lobe (r 191.4), because the right lobe is
+    #   the one hanging below the mark's own centre.
+    #   Scale 0.30343 lands it at r 60.0 rather than the family's 62.8: this mark is squat
+    #   (381 x 253, aspect 1.5) and solid, so at 62.8 it spanned 119 px of the 168 px tile and lit
+    #   7496 px - wider and heavier than every neighbour it sits next to. At r 60.0 it spans 114
+    #   and lights 6826, between ic_powerpoint (6321) and ic_google_wallet (7645), which is where
+    #   a filled blob of this size belongs. Still well above the pack median of 3826, as any solid
+    #   silhouette is.
+    #   Filed under Productivity, next to the other Office icons.
+    #   Components came from published appfilters, not a device - OneDrive is not installed here
+    #   and no device is attached to this machine. com.microsoft.skydrive/...MainActivity and the
+    #   older com.microsoft.office.skydrive/...MainActivity are both attested by Arcticons, snow
+    #   and frost, and both are taken (CandyBar and MaterialOS do not list the app). Arcticons also
+    #   carries com.microsoft.skydrive/...photos.PhotosLauncherActivity, which is OneDrive's
+    #   separate Photos launcher entry; Arcticons maps it to a gallery icon rather than to the
+    #   OneDrive logo, and it is left out here for the same reason - it is a different icon in the
+    #   launcher, not this one. A launcher activity added since would be missing; confirm on the
+    #   device the next time the app is installed.
+    "ic_onedrive": """<g transform="translate(96, 96) scale(0.30343) translate(-255.51, -260.76)">
+        <!-- one path: up and over the left lobe, the concave fillet, the top lobe, the second
+             fillet, down the right lobe, then the flat bottom back to the start -->
+        <path fill="#D6DDF7" d="
+              M 179.22 387.37 A 107.54 107.54 0 1 1 166.71 172.66
+              A 15.31 15.31 0 0 0 176.35 168.54
+              A 127.30 127.30 0 0 1 379.45 209.19
+              A 16.46 16.46 0 0 0 388.75 217.87
+              A 87.66 87.66 0 0 1 350.33 387.37 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
