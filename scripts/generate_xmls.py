@@ -642,6 +642,8 @@ categories = {
         ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity"),
         ("ic_3sat", "com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity"),
         ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity"),
+        ("ic_wow", "de.sky.online/com.nowtv.startup.StartupActivity"),
+        ("ic_wow", "de.sky.online/com.peacocktv.legacy.monolith.main.MainActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity"),

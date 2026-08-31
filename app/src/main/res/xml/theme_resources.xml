@@ -630,6 +630,8 @@
     <AppIcon name="com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity" image="ic_zdf" />
     <AppIcon name="com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity" image="ic_3sat" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity" image="ic_magentatv" />
+    <AppIcon name="de.sky.online/com.nowtv.startup.StartupActivity" image="ic_wow" />
+    <AppIcon name="de.sky.online/com.peacocktv.legacy.monolith.main.MainActivity" image="ic_wow" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity" image="ic_joyn" />
