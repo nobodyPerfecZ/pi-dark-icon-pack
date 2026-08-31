@@ -213,6 +213,10 @@ categories = {
         ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
     ],
     "Education": [
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.en.BabbelAppStartPage"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.SplashScreen"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.DeckPicker"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.StudyOptions"),

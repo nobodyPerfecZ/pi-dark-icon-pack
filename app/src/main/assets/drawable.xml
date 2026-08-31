@@ -48,6 +48,7 @@
     <item drawable="ic_e_rezept" />
 
     <category title="Education" />
+    <item drawable="ic_babbel" />
     <item drawable="ic_ankidroid" />
     <item drawable="ic_brilliant" />
     <item drawable="ic_duolingo" />
