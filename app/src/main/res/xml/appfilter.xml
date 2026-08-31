@@ -1050,6 +1050,8 @@
     <item component="ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher}" drawable="ic_teams" />
     <item component="ComponentInfo{us.zoom.videomeetings/com.zipow.videobox.LauncherActivity}" drawable="ic_zoom" />
     <item component="ComponentInfo{us.zoom.videomeetings/com.google.android.archive.ReactivateActivity}" drawable="ic_zoom" />
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity}" drawable="ic_excel" />
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity}" drawable="ic_excel" />
     <item component="ComponentInfo{notion.id/notion.local.id.MainActivity}" drawable="ic_notion" />
     <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
     <item component="ComponentInfo{com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity}" drawable="ic_goodnotes" />

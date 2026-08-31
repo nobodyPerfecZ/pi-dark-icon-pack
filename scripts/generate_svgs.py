@@ -3287,6 +3287,73 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
+    # 319. Microsoft Excel (com.microsoft.office.excel). Traced off the Play 512 tile: the 2023
+    #   Fluent mark, the third of the same lockup as ic_powerpoint and ic_onenote - a page, a badge
+    #   hung off the left edge, a letter in it - and it is drawn the same way: page becomes the
+    #   glyph, panel boundaries become cutouts in the background colour, the badge is a hole with a
+    #   glyph-colour border so its square reads where it hangs outside the page, and the X is glyph
+    #   colour inside that hole. What is Excel-specific is the division: instead of OneNote's one
+    #   S, the page carries two overlapping rounded panels that read as spreadsheet cells.
+    #   All straights and circular corners, so it is fitted, not contoured. Corners are
+    #   least-squares circle fits to the 0.5 isoline of a coverage field; straights and seams are
+    #   sub-pixel step positions (parabolic peak of the luminance derivative, averaged along the
+    #   run):
+    #     page       left 122.46, right 388.96, top 91.31, bottom 419.68 - 266.50 x 328.37, within
+    #                0.7 of OneNote's page, which is the shared Office page. Corner radii are
+    #                asymmetric the same way: 56.80 top-left and 56.23 bottom-left against 27.47
+    #                top-right and 27.70 bottom-right (rms 0.09, 0.08, 0.06, 0.06).
+    #     badge      left 70.77, right 224.50, top 234.74, bottom 388.85 - 153.73 x 154.11, corners
+    #                31.52 and 30.46 (rms 0.08), drawn at 30.50. Same square as the other two.
+    #     seams      one vertical at x 255.50 and one horizontal at y 203.88, each turned by a
+    #                rounded corner at every end. Upper-right panel: 28.35 off the top edge, 26.38
+    #                into the horizontal at the crossing, 25.04 up to the right edge (rms 0.12,
+    #                0.13, 0.18). Middle-left panel: 56.80 from the left edge into the horizontal,
+    #                29.14 down into the vertical, 28.92 into its bottom edge at y 306.90 (rms
+    #                0.19, 0.15, 0.13). Every radius was pinned to the straights it meets, moving
+    #                each by at most 0.7.
+    #   Two notes on those seams. The 56.80 was measured at 58.41, but a fillet of that radius
+    #   would have to be tangent 1.4 outside the page's own left edge, which is impossible; pinning
+    #   it lands on 56.80, exactly the page's own top-left radius, which is very likely the
+    #   intended construction. And the middle panel's bottom edge is invisible in the artwork left
+    #   of about x 227 - the two tones there happen to match - but it is drawn anyway for a
+    #   consistent panel, and it falls inside the badge hole, so nothing of it shows.
+    #   The X is the one contoured part: 0.5 isoline by marching squares, Douglas-Peucker at 0.3
+    #   units, 1 contour, 34 points, IoU 0.9910 against the source mask where the untouched isoline
+    #   scores 0.9941. The usual 0.4 tolerance gives 23 points but only 0.9849 - an all-diagonal
+    #   letterform is the worst case for a scanline rasteriser, so the 11 extra points are worth
+    #   it. At scale 0.28357, 0.3 units is 0.085 px in the 192 tile.
+    #   Seam and badge border are 24 units, as on the other two: 6.8 px in the 192 tile, 1.7 at 48.
+    #   Measured bbox, badge border included, x 58.77..388.96, y 91.31..419.68, centre
+    #   (223.86, 255.50). Furthest points are the page's right-hand corners at r 221.46 and 221.36,
+    #   ahead of the badge's outer bottom-left at r 202.53, as on ic_onenote. Scale 0.28357 lands
+    #   that at r 62.8, the family reach. At 5491 lit px it is the lightest of the three - the two
+    #   cell seams cut more out of the page than OneNote's single S - and sits just under ic_teams
+    #   (5953), ic_onenote (5914) and ic_powerpoint (6321).
+    #   Filed under Productivity, next to the other Office icons.
+    #   Components came from published appfilters, not a device - Excel is not installed here and
+    #   no device is attached to this machine. com.microsoft.office.apphost.LaunchActivity is
+    #   attested by Arcticons, snow and frost; Arcticons also carries
+    #   com.microsoft.office.excel.excelMainActivity, the in-app document activity older builds
+    #   exposed to the launcher, exactly as on ic_powerpoint. Both are taken (CandyBar and
+    #   MaterialOS do not list the app). A launcher activity added since would be missing; confirm
+    #   on the device the next time the app is installed.
+    "ic_excel": """<g transform="translate(96, 96) scale(0.28357) translate(-223.86, -255.50)">
+        <!-- the page -->
+        <path fill="#D6DDF7" d="M 122.46 148.11 L 122.46 363.45 A 56.23 56.23 0 0 0 178.69 419.68 L 361.26 419.68 A 27.7 27.7 0 0 0 388.96 391.98 L 388.96 118.78 A 27.47 27.47 0 0 0 361.49 91.31 L 179.26 91.31 A 56.8 56.8 0 0 0 122.46 148.11 Z"/>
+        <!-- the two cell seams: the upper-right panel and the middle-left one -->
+        <path fill="none" stroke="#313133" stroke-width="24" d="M 283.85 91.31 A 28.35 28.35 0 0 0 255.50 119.66 L 255.50 177.50 A 26.38 26.38 0 0 0 281.88 203.88 L 363.92 203.88 A 25.04 25.04 0 0 0 388.96 178.84"/>
+        <path fill="none" stroke="#313133" stroke-width="24" d="M 122.46 260.68 A 56.80 56.80 0 0 1 179.26 203.88 L 284.64 203.88 A 29.14 29.14 0 0 0 255.50 233.02 L 255.50 277.98 A 28.92 28.92 0 0 1 226.58 306.90 L 122.46 306.90"/>
+        <!-- the badge: a hole in the page, its border the only part that shows outside -->
+        <path fill="#313133" stroke="#D6DDF7" stroke-width="24" d="M 70.77 265.24 L 70.77 358.35 A 30.5 30.5 0 0 0 101.27 388.85 L 194.00 388.85 A 30.5 30.5 0 0 0 224.50 358.35 L 224.50 265.24 A 30.5 30.5 0 0 0 194.00 234.74 L 101.27 234.74 A 30.5 30.5 0 0 0 70.77 265.24 Z"/>
+        <!-- the X -->
+        <path fill="#D6DDF7" d="
+                  M 189.1 358 L 189.5 357 L 187.4 353 L 170 324 L 162.9 311 L 176 289
+                  L 189 266 L 167 265.8 L 166 266.1 L 154.5 287 L 153.5 288 L 153.4 289
+                  L 149 297.1 L 147.5 296 L 132.4 267 L 131 265.7 L 109 265.7 L 107.8 266
+                  L 108.5 268 L 126.3 299 L 133.2 312 L 106 357.2 L 107 358 L 128 358
+                  L 129 357.4 L 146.1 327 L 146.3 326 L 147 325 L 148 324.8 L 148.8 327
+                  L 160.6 349 L 161.7 352 L 165 357.5 L 167 358 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
