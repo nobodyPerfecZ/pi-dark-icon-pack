@@ -201,6 +201,10 @@
     <AppIcon name="de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
 
     <!-- Education -->
+    <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
+    <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.MainActivity" image="ic_babbel" />
+    <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.en.BabbelAppStartPage" image="ic_babbel" />
+    <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.SplashScreen" image="ic_babbel" />
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.IntentHandler" image="ic_ankidroid" />
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.DeckPicker" image="ic_ankidroid" />
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.StudyOptions" image="ic_ankidroid" />
@@ -1276,6 +1280,8 @@
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
 
     <!-- Tools -->
+    <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
+    <AppIcon name="com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity" image="ic_1password" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" image="ic_deepl" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity" image="ic_deepl" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity" image="ic_deepl" />
