@@ -3089,6 +3089,72 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 350.6 265.0 L 356.0 269.2 L 364.0 271.1 L 369.0 270.5 L 375.0 267.5 L 380.2 261.0
               L 381.7 255.0 Z"/>
     </g>""",
+    # 313. WOW (de.sky.online, Sky Deutschland's streaming service). Traced off the Play 512
+    #   tile: the "WOW" wordmark in flat white over a teal ground that is neither flat nor plain
+    #   - it carries a corner-to-corner gradient AND a lens flare whose core sits just under the
+    #   O and washes the ground up to near-white there. Gradient and flare are both effects, so
+    #   the ground becomes the circle and the wordmark becomes the glyph, exactly as with the
+    #   pack's other wordmarks.
+    #   The flare is the only awkward part of the read. A fixed threshold does not survive it:
+    #   the ground's minimum channel runs from 2 in the dark corner to 111 under the flare, so
+    #   any single cut either eats the flare core or shifts the letter edges where the ground is
+    #   bright. The coverage field is therefore normalised against a LOCAL ground estimate - the
+    #   min-channel box-blurred over a 61-unit window, weighted to pixels that are clearly ground
+    #   - which puts alpha on the same 0..1 footing everywhere. With that, the flare contributes
+    #   no pixels at all; with a fixed 0.5 cut it leaves a 5-pixel spur hanging off the bottom of
+    #   the O.
+    #   The three letters are ONE contour, not three: the O overlaps both W's in the artwork, so
+    #   the silhouette is a single connected shape with exactly one hole, the O's counter. That
+    #   merge is in the source and is not a monochrome loss - the source has no colour separation
+    #   between the letters either, and the strokes still read as W-O-W by shape. Two contours
+    #   in total, drawn as one even-odd path so the counter stays a hole.
+    #   Contours were taken at the 0.5 coverage isoline by marching squares and reduced by
+    #   Douglas-Peucker at 0.6 units: 140 points, IoU 0.9928 against the source mask, where the
+    #   untouched isoline scores 1.0000. At scale 0.30474 that tolerance is 0.18 px in the 192
+    #   tile, well under the quarter-pixel the final render resolves, so the curves are drawn
+    #   with straight segments the way ic_wero, ic_babbel and ic_momox are.
+    #   Measured bbox x 58.26..461.23, y 197.44..315.80 (403.0 x 118.4, aspect 3.40 - much
+    #   chunkier than the pack's other wordmarks), centre (259.75, 256.62). The ink centroid is
+    #   (255.48, 253.77), 4.3 and 2.9 off that because the W terminals throw thin points into the
+    #   bbox corners; the bbox centre is used anyway, as on every other wordmark here, and the
+    #   difference is 1.3 px in the 192 tile.
+    #   Furthest point is the top-right terminal of the final W at r 206.08. Scale 0.30474 lands
+    #   it at r 62.8, the shared wordmark reach (arte 62.8, Wero 62.8, Babbel 62.8, momox 62.8).
+    #   At aspect 3.40 this one is far heavier than those - the band is 36 tall in the 192 tile
+    #   rather than 20 - so at 2697 lit px it sits between the thin wordmarks (momox 1045,
+    #   Babbel 1247, arte 1875, Wero 1953) and the pack median of 3867, rather than down in the
+    #   wordmark band with them.
+    #   Components came from the Arcticons appfilter, not a device - WOW is not installed here,
+    #   and none of CandyBar, MaterialOS, snow or frost carry it, so this is a single-source
+    #   entry rather than the usual two. Two activities are attested, both inherited from the
+    #   NOW/Peacock codebase this app is built on. Re-check on a device.
+    "ic_wow": """<g transform="translate(96, 96) scale(0.30474) translate(-259.75, -256.62)">
+        <!-- one even-odd path: the merged W-O-W silhouette, then the O counter -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 461.2 213.0 L 459.3 208.0 L 457.0 205.0 L 452.0 201.7 L 448.0 200.6 L 442.0 200.6
+              L 434.0 203.8 L 429.7 208.0 L 426.7 213.0 L 409.0 250.9 L 399.3 213.0 L 397.3 208.0
+              L 394.0 203.9 L 390.0 201.5 L 385.0 200.4 L 378.0 201.0 L 373.0 203.5 L 368.0 209.0
+              L 346.0 251.0 L 338.0 211.0 L 334.0 204.6 L 327.0 200.9 L 318.0 200.7 L 313.0 202.7
+              L 310.2 205.0 L 305.9 212.0 L 305.0 223.6 L 300.4 217.0 L 292.0 208.7 L 282.0 202.6
+              L 271.0 198.7 L 263.0 197.5 L 251.0 197.4 L 236.0 200.4 L 224.0 206.3 L 212.0 217.4
+              L 211.2 210.0 L 207.0 203.7 L 201.0 200.8 L 193.0 200.6 L 187.0 202.7 L 180.8 209.0
+              L 163.0 253.5 L 152.3 212.0 L 148.5 205.0 L 146.0 202.7 L 142.0 200.9 L 132.0 200.9
+              L 126.0 203.8 L 122.7 207.0 L 118.6 214.0 L 101.0 253.7 L 92.0 214.0 L 90.1 209.0 L 87.0 204.8
+              L 84.0 202.6 L 79.0 200.7 L 73.0 200.4 L 68.0 201.5 L 64.0 203.7 L 60.9 207.0 L 58.7 212.0
+              L 58.3 216.0 L 58.7 221.0 L 74.7 293.0 L 78.5 303.0 L 81.0 306.4 L 85.0 309.4 L 92.0 311.0
+              L 98.0 310.5 L 103.0 308.5 L 108.1 304.0 L 113.1 296.0 L 132.0 257.9 L 142.8 296.0
+              L 146.5 304.0 L 149.0 307.1 L 155.0 310.4 L 162.0 311.0 L 169.0 309.4 L 175.0 305.2
+              L 179.4 299.0 L 193.7 264.0 L 196.0 260.2 L 198.7 276.0 L 202.8 286.0 L 206.5 292.0
+              L 223.0 312.1 L 228.0 314.7 L 235.0 315.8 L 242.7 314.0 L 255.0 314.2 L 268.0 312.4
+              L 280.0 308.2 L 287.0 304.2 L 294.9 298.0 L 302.3 290.0 L 308.2 280.0 L 313.0 266.6
+              L 318.6 297.0 L 322.0 304.6 L 325.2 308.0 L 330.0 310.4 L 337.0 310.9 L 344.0 309.3
+              L 349.0 306.0 L 353.3 301.0 L 377.0 258.0 L 385.8 295.0 L 389.5 304.0 L 393.1 308.0
+              L 398.0 310.4 L 404.0 311.0 L 411.0 309.5 L 416.3 306.0 L 421.5 299.0 L 459.6 224.0
+              L 461.2 218.0 Z M 234.9 273.0 L 243.3 279.0 L 248.4 281.0 L 254.0 281.6 L 264.0 280.4
+              L 272.0 275.4 L 276.5 270.0 L 278.5 266.0 L 280.5 257.0 L 279.2 247.0 L 276.4 241.0
+              L 273.3 237.0 L 266.0 231.8 L 256.0 229.9 L 251.1 236.0 L 247.0 239.2 L 242.0 241.0
+              L 234.0 241.5 L 230.8 247.0 L 229.7 251.0 L 229.4 258.0 L 230.8 266.0 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
