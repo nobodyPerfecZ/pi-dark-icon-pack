@@ -3287,6 +3287,71 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
+    # 317. Microsoft OneNote (com.microsoft.office.onenote). Traced off the Play 512 tile: the
+    #   2023 Fluent mark, the same lockup as ic_powerpoint - a page split by seams into three
+    #   tones, with the dark purple "N" badge hung off the left edge. Monochrome keeps the three
+    #   relations the same way: the page becomes the glyph, the seams become cutouts in the
+    #   background colour, the badge is a hole with a glyph-colour border so its square still
+    #   reads where it hangs outside the page, and the N is glyph colour inside that hole.
+    #   Like ic_powerpoint this artwork is all straight edges and circular corners, so it is
+    #   fitted rather than contoured. The outline came from the 0.5 isoline of a coverage field
+    #   normalised against a local ink estimate; corners are least-squares circle fits to that
+    #   contour, straights and seams are sub-pixel step positions (parabolic peak of the
+    #   luminance derivative, averaged along the run):
+    #     page       left 122.94, right 388.99, top 91.26, bottom 419.63 - 266.05 x 328.37,
+    #                centred on the tile to within 0.5. Corner radii are NOT uniform: 56.72
+    #                top-left and 55.93 bottom-left against 31.25 top-right and 29.38 bottom-right
+    #                (rms 0.10, 0.10, 0.07, 0.06). The soft left side is the page's own shape and
+    #                is kept.
+    #     badge      left 70.80, right 224.50, top 234.73, bottom 388.87 - 153.70 x 154.14, corner
+    #                radius 30.46..31.22 over the two visible corners, drawn at 30.55. That is the
+    #                same badge square as ic_powerpoint's (153.70, r 30.35), which is what the
+    #                Office lockup uses.
+    #     seams      the low horizontal y 307.10 (sd 0.008 over 75 scanlines), the vertical
+    #                x 307.07 (sd 0.011), the high horizontal y 203.93 (sd 0.059). Four turns join
+    #                them, fitted at r 31.90, 32.58, 30.32 and 28.92 (rms 0.15..0.23); each was
+    #                nudged by at most 0.4 - to 32.30, 32.50, 30.67 and 29.35 - so that every arc
+    #                is exactly tangent to the straights and to the page's right edge it runs out
+    #                to. 0.4 units is 0.11 px in the 192 tile.
+    #   The N is the one contoured part, and the only piece the badge's gradient touches, so its
+    #   coverage field is normalised against a local ground estimate as on ic_wow, ic_zoom and
+    #   ic_powerpoint: 0.5 isoline by marching squares, Douglas-Peucker at 0.4 units, 1 contour
+    #   (an N has no counter), 21 points, IoU 0.9887 against the source mask where the untouched
+    #   isoline scores 0.9932 - a diagonal stem is the worst case for a scanline rasteriser, so
+    #   the ceiling here is lower than ic_powerpoint's 0.9982.
+    #   Seam and badge border are 24 units, as on ic_powerpoint: 6.8 px in the 192 tile, 1.7 px at
+    #   48. Two seams are drawn - the low horizontal with its turn out to the right edge, and the
+    #   S over it - which is what splits the page into the artwork's three panels.
+    #   Measured bbox, badge border included, x 58.80..388.99, y 91.26..419.63, centre
+    #   (223.90, 255.44) - 32 left of the page's own centre, because the badge hangs out that
+    #   side. That offset throws the page's right-hand corners furthest out: bottom-right r 220.67
+    #   and top-right r 219.89, against r 202.56 for the badge's outer bottom-left corner, so the
+    #   page sets the reach here where the badge set it on ic_powerpoint. Scale 0.28459 lands it
+    #   at r 62.8, the same reach
+    #   as ic_powerpoint. At 5914 lit px it is heavy against the pack median of 3826 but sits with
+    #   its neighbours: ic_teams 5953, ic_powerpoint 6321.
+    #   Filed under Productivity, next to Teams, Outlook and PowerPoint.
+    #   Components came from published appfilters, not a device - OneNote is not installed here
+    #   and no device is attached to this machine.
+    #   com.microsoft.office.onenote.ui.ONMSplashActivity is attested by Arcticons, snow and
+    #   frost; Arcticons also carries ...ui.ONMLauncherActivity, the older alias (CandyBar and
+    #   MaterialOS do not list the app at all). Both are taken. A launcher activity added since
+    #   would be missing; confirm on the device the next time the app is installed.
+    "ic_onenote": """<g transform="translate(96, 96) scale(0.28459) translate(-223.90, -255.44)">
+        <!-- the page -->
+        <path fill="#D6DDF7" d="M 122.94 147.98 L 122.94 363.70 A 55.93 55.93 0 0 0 178.87 419.63 L 359.61 419.63 A 29.38 29.38 0 0 0 388.99 390.25 L 388.99 122.51 A 31.25 31.25 0 0 0 357.74 91.26 L 179.66 91.26 A 56.72 56.72 0 0 0 122.94 147.98 Z"/>
+        <!-- the two seams: the straight one under both upper panels, and the S -->
+        <path fill="none" stroke="#313133" stroke-width="24" d="M 122.94 307.10 L 359.64 307.10 A 29.35 29.35 0 0 0 388.99 277.75"/>
+        <path fill="none" stroke="#313133" stroke-width="24" d="M 274.77 307.10 A 32.3 32.3 0 0 0 307.07 274.80 L 307.07 236.43 A 32.5 32.5 0 0 1 339.57 203.93 L 358.32 203.93 A 30.67 30.67 0 0 0 388.99 173.26"/>
+        <!-- the badge: a hole in the page, its border the only part that shows outside -->
+        <path fill="#313133" stroke="#D6DDF7" stroke-width="24" d="M 70.80 265.28 L 70.80 358.32 A 30.55 30.55 0 0 0 101.35 388.87 L 193.95 388.87 A 30.55 30.55 0 0 0 224.50 358.32 L 224.50 265.28 A 30.55 30.55 0 0 0 193.95 234.73 L 101.35 234.73 A 30.55 30.55 0 0 0 70.80 265.28 Z"/>
+        <!-- the N -->
+        <path fill="#D6DDF7" d="
+                  M 189 357.9 L 189.4 356 L 189.1 266 L 171 265.8 L 169.8 267 L 169.9 327
+                  L 169 327.8 L 146.1 292 L 128.3 266 L 107 265.8 L 106 267 L 106 270
+                  L 106 357.1 L 107 358 L 125 358.1 L 125.5 357 L 125.5 295 L 126 293.9
+                  L 128.7 299 L 168 357.5 L 170 358 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

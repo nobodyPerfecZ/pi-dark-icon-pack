@@ -1047,6 +1047,8 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="us.zoom.videomeetings/com.zipow.videobox.LauncherActivity" image="ic_zoom" />
     <AppIcon name="us.zoom.videomeetings/com.google.android.archive.ReactivateActivity" image="ic_zoom" />
+    <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity" image="ic_onenote" />
+    <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity" image="ic_onenote" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />
