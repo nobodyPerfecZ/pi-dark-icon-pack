@@ -633,6 +633,9 @@
     <item component="ComponentInfo{com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity}" drawable="ic_zdf" />
     <item component="ComponentInfo{com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity}" drawable="ic_3sat" />
     <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity}" drawable="ic_magentatv" />
+    <item component="ComponentInfo{de.rtli.tvnow/de.rtli.everest.activity.SplashActivity}" drawable="ic_rtl_plus" />
+    <item component="ComponentInfo{de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity}" drawable="ic_rtl_plus" />
+    <item component="ComponentInfo{de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity}" drawable="ic_rtl_plus" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity}" drawable="ic_joyn" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity}" drawable="ic_joyn" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity}" drawable="ic_joyn" />
