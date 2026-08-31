@@ -1277,6 +1277,8 @@
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity}" drawable="ic_kaufda" />
 
     <!-- Tools -->
+    <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />
+    <item component="ComponentInfo{com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity}" drawable="ic_1password" />
     <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity}" drawable="ic_deepl" />
     <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity}" drawable="ic_deepl" />
     <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity}" drawable="ic_deepl" />

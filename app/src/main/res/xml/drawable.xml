@@ -247,6 +247,7 @@
     <item drawable="ic_kaufda" />
 
     <category title="Tools" />
+    <item drawable="ic_1password" />
     <item drawable="ic_deepl" />
     <item drawable="ic_google_authenticator" />
     <item drawable="ic_github" />

@@ -1274,6 +1274,8 @@
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
 
     <!-- Tools -->
+    <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
+    <AppIcon name="com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity" image="ic_1password" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity" image="ic_deepl" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity" image="ic_deepl" />
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity" image="ic_deepl" />
