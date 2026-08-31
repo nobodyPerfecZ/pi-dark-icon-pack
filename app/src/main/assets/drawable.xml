@@ -168,6 +168,7 @@
     <category title="Productivity" />
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
+    <item drawable="ic_zoom" />
     <item drawable="ic_notion" />
     <item drawable="ic_goodnotes" />
     <item drawable="ic_indeed" />

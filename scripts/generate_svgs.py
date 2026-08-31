@@ -2900,6 +2900,77 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <!-- facet dividers, from the arch valleys to the crop -->
         <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
     </g>""",
+    # 315. Zoom (us.zoom.videomeetings). Traced off the Play 512 tile: the "zoom" wordmark in
+    #   flat white on a blue ground. One flat colour on one ground, so monochrome costs nothing -
+    #   the ground becomes the circle, the lettering becomes the glyph, and the two "o" counters
+    #   are real holes in the artwork rather than a colour change, so they stay holes.
+    #   The ground is a gradient, not a flat fill - its minimum channel runs from 0 in the
+    #   bottom-left to 55 in the top-right - so as with ic_wow the coverage field is normalised
+    #   against a LOCAL ground estimate (the min-channel box-blurred over a 61-unit window,
+    #   weighted to pixels that are clearly ground) rather than against a single constant. The
+    #   spread here is milder than ic_wow's flare and a fixed cut would very nearly do, but the
+    #   local estimate costs nothing and keeps the letter edges on the same alpha across the
+    #   whole mark.
+    #   Contours were taken at the 0.5 coverage isoline by marching squares and reduced by
+    #   Douglas-Peucker at 0.6 units: 6 contours - m, z, the two o's and their two counters -
+    #   180 points, IoU 0.9854 against the source mask, where the untouched isoline scores
+    #   1.0000. At scale 0.34288 that tolerance is 0.21 px in the 192 tile, under the
+    #   quarter-pixel the final render resolves, so the curves are drawn with straight segments
+    #   the way ic_wero, ic_babbel and ic_momox are. One even-odd path, so the counters read as
+    #   holes on any launcher background.
+    #   Measured bbox x 76.76..434.45, y 214.68..296.31 (357.7 x 81.6, aspect 4.38), centre
+    #   (255.60, 255.50) - already on the tile centre to within half a unit, so the re-centring
+    #   is very nearly a no-op. The ink centroid is (250.78, 254.00), 4.8 to the left, because
+    #   the "m" carries much more ink than the "z"; the bbox centre is used anyway, as on every
+    #   other wordmark here.
+    #   Furthest point is the bottom-right corner of the "m" at r 183.15. Scale 0.34288 lands it
+    #   at r 62.8, the shared wordmark reach (arte 62.8, Wero 62.8, Babbel 62.8, momox 62.8,
+    #   WOW 62.8, RTL+ 62.8). At 1405 lit px it sits mid-pack among them - heavier than momox
+    #   (1045) and Babbel (1247), lighter than arte (1875) - and well under the pack median of
+    #   3867, which is simply what a four-glyph wordmark at this reach weighs.
+    #   Components came from the Arcticons appfilter, not a device - Zoom is not installed here,
+    #   and none of CandyBar, MaterialOS, snow or frost carry it (all four appfilters were
+    #   fetched and grepped; they are simply older and smaller), so this is a single-source entry
+    #   rather than the usual two. Two activities are attested: the real launcher, and
+    #   com.google.android.archive.ReactivateActivity, which is the stub Play shows in the
+    #   launcher while the app is archived - worth keeping, since that is exactly when the icon
+    #   is still on the home screen. The Intune-wrapped us.zoom.videomeetings4intune build is a
+    #   separate package and is left out.
+    "ic_zoom": """<g transform="translate(96, 96) scale(0.34288) translate(-255.6, -255.5)">
+        <!-- one even-odd path, subpaths in order: m, z, the second o, the first o,
+             then the second o's counter and the first o's counter -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 434.4 295.0 L 434.3 242.0 L 432.3 235.0 L 429.1 229.0 L 425.0 224.0 L 420.0 219.8
+              L 411.0 215.7 L 401.0 214.7 L 390.0 217.7 L 380.0 224.6 L 376.0 220.9 L 369.0 216.9
+              L 361.0 214.9 L 355.0 214.7 L 349.0 215.9 L 341.0 219.7 L 335.8 224.0 L 331.7 229.0
+              L 328.7 235.0 L 326.7 242.0 L 327.0 294.9 L 332.0 294.3 L 336.0 292.1 L 341.2 286.0
+              L 342.7 280.0 L 342.7 246.0 L 343.5 241.0 L 345.6 237.0 L 349.0 233.5 L 353.0 231.5
+              L 358.0 230.9 L 362.0 231.4 L 366.0 233.4 L 371.4 240.0 L 372.6 245.0 L 372.7 282.0
+              L 375.0 287.7 L 379.0 292.1 L 386.0 295.2 L 388.0 295.3 L 388.7 294.0 L 388.7 246.0
+              L 389.5 241.0 L 392.4 236.0 L 397.0 232.5 L 400.0 231.4 L 406.0 231.3 L 410.0 232.4
+              L 413.6 235.0 L 415.6 237.0 L 418.2 243.0 L 418.6 281.0 L 419.8 286.0 L 426.0 293.1
+              L 431.0 295.2 Z M 151.3 295.0 L 151.3 290.0 L 149.3 286.0 L 145.0 281.6 L 142.0 280.0
+              L 136.0 278.7 L 102.0 278.7 L 100.6 278.0 L 145.4 233.0 L 147.1 227.0 L 146.3 223.0
+              L 144.4 220.0 L 140.0 216.7 L 136.0 215.8 L 77.0 216.2 L 76.8 218.0 L 78.8 224.0 L 82.1 228.0
+              L 87.0 231.1 L 93.0 232.3 L 122.0 232.3 L 123.4 233.0 L 78.6 278.0 L 76.9 284.0 L 77.7 288.0
+              L 79.6 291.0 L 84.0 294.3 L 88.0 295.2 Z M 237.7 259.0 L 238.7 265.0 L 242.7 275.0
+              L 246.7 281.0 L 253.0 287.3 L 259.0 291.3 L 266.0 294.3 L 275.0 296.2 L 281.0 296.3
+              L 288.0 295.2 L 298.0 291.3 L 304.0 287.2 L 310.2 281.0 L 314.3 275.0 L 317.3 268.0
+              L 319.2 259.0 L 319.3 253.0 L 318.2 246.0 L 314.3 236.0 L 310.2 230.0 L 304.0 223.8
+              L 298.0 219.7 L 291.0 216.7 L 282.0 214.8 L 276.0 214.7 L 269.0 215.7 L 259.0 219.7
+              L 253.0 223.7 L 246.7 230.0 L 241.7 238.0 L 238.7 246.0 Z M 188.0 214.7 L 181.0 215.9
+              L 173.0 218.9 L 168.0 221.8 L 160.9 228.0 L 155.7 235.0 L 151.8 244.0 L 150.7 249.0
+              L 150.4 259.0 L 151.8 267.0 L 154.7 274.0 L 157.7 279.0 L 164.0 286.0 L 171.0 291.0
+              L 178.0 294.2 L 187.0 296.2 L 194.0 296.3 L 201.0 295.1 L 209.0 292.1 L 214.0 289.1
+              L 221.0 283.0 L 226.2 276.0 L 229.1 270.0 L 231.3 262.0 L 231.6 253.0 L 230.2 244.0
+              L 227.3 237.0 L 224.3 232.0 L 217.9 225.0 L 211.0 220.0 L 204.0 216.8 L 194.0 214.7 Z
+              M 258.4 241.0 L 254.4 250.0 L 254.4 261.0 L 258.4 270.0 L 264.0 275.5 L 273.0 279.6
+              L 284.0 279.5 L 293.0 275.4 L 298.4 270.0 L 302.5 261.0 L 302.5 250.0 L 298.4 241.0
+              L 293.0 235.6 L 284.0 231.5 L 273.0 231.4 L 264.0 235.5 Z M 178.0 276.5 L 186.0 279.6
+              L 197.0 279.4 L 204.0 276.5 L 211.6 269.0 L 215.2 260.0 L 215.2 251.0 L 211.6 242.0
+              L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
+              L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
