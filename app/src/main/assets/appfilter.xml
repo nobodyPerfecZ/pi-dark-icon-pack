@@ -1144,6 +1144,8 @@
     <item component="ComponentInfo{eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity}" drawable="ic_wero" />
 
     <!-- Shopping -->
+    <item component="ComponentInfo{de.momox/de.momox.inbound.ui.MainActivity}" drawable="ic_momox" />
+    <item component="ComponentInfo{de.momox/de.momox.ui.component.splash.SplashActivity}" drawable="ic_momox" />
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity}" drawable="ic_paypal" />

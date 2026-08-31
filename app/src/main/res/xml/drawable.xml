@@ -201,6 +201,7 @@
     <item drawable="ic_wero" />
 
     <category title="Shopping" />
+    <item drawable="ic_momox" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
     <item drawable="ic_klarna" />

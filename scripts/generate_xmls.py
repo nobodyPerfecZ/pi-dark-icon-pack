@@ -1153,6 +1153,8 @@ categories = {
         ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
     ],
     "Shopping": [
+        ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
+        ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),

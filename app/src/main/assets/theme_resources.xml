@@ -1141,6 +1141,8 @@
     <AppIcon name="eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity" image="ic_wero" />
 
     <!-- Shopping -->
+    <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />
+    <AppIcon name="de.momox/de.momox.ui.component.splash.SplashActivity" image="ic_momox" />
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity" image="ic_paypal" />
