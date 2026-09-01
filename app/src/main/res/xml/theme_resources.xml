@@ -1066,6 +1066,8 @@
     <AppIcon name="com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity" image="ic_onedrive" />
     <AppIcon name="com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity" image="ic_excel" />
     <AppIcon name="com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity" image="ic_excel" />
+    <AppIcon name="com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity" image="ic_word" />
+    <AppIcon name="com.microsoft.office.word/com.microsoft.office.word.WordActivity" image="ic_word" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />

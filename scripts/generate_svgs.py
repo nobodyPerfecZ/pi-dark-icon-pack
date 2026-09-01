@@ -3661,6 +3661,75 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
                   L 363 395.2 L 376 384.2 Z"/>
         <!-- the seam that holds the wave off the sphere it lies on -->
     </g>""",
+    # 326. Microsoft Word (com.microsoft.office.word). Traced off the Play 512 tile: the 2023
+    #   Fluent mark, the fourth of the same lockup as ic_powerpoint, ic_onenote and ic_excel - a
+    #   page, a badge hung off the lower left, a letter in it - and simplified the same way, for
+    #   the same reason. Word's division is two horizontal seams cutting the page into three tonal
+    #   bands, and like Excel's cell panels and OneNote's S they are colour boundaries INSIDE one
+    #   page, so monochrome can only draw them as strokes, and a stroke floating across the glyph
+    #   reads as damage rather than as a division. The seams are dropped. What survives is the page
+    #   plus the badge: badge filled in glyph colour, letter knocked out, held off the page by a
+    #   gap.
+    #   Geometry measured off the tile. The ground is opaque white and the mark is strongly
+    #   chromatic, so the coverage field is built on CHROMA (max channel minus min) rather than on
+    #   luminance, the way ic_edge's was - the tile's grey drop shadow is neutral and drops out.
+    #   Edges are taken at the half-value between the LOCAL fill and the ground, since the page is
+    #   a gradient running cyan to deep blue.
+    #     page     left 122.05, top 91.18, right 389.20, bottom 419.76 (267.15 x 328.58), centred
+    #              on the tile to within 0.7. Corner radii are least-squares circle fits to the
+    #              subpixel edge and are NOT uniform: 56.70 top-left (rms 0.10) and 56.46
+    #              bottom-left (rms 0.09) against 28.25 top-right (rms 0.11) and 28.12
+    #              bottom-right (rms 0.07). As on ic_onenote and ic_excel the bottom-left arc is
+    #              mostly hidden behind the badge and is fitted from the strip below it
+    #              (y 392..418), 65 points at rms 0.09. The page is ic_excel's to within 0.4 in
+    #              every edge and 0.2 in the right-hand radii - the two share the sheet - while
+    #              ic_onenote's right corners are 32.04/29.72, so those stay distinct.
+    #     badge    left 70.82 and bottom 388.91 off the silhouette where only the badge exists,
+    #              right 224.40 and top 235.09 off the blue/dark-blue colour step, which is only
+    #              legible where the page's own band is the light one (top edge over x 110..190,
+    #              right edge over y 268..300; lower down the page band is as dark as the badge
+    #              and the step vanishes). That is 153.58 x 153.82, with corner arc fit r 30.44,
+    #              rms 0.08 - within 0.2 of ic_powerpoint's, ic_onenote's and ic_excel's badges in
+    #              every dimension, the one part Microsoft does reuse across the Fluent Office
+    #              marks, so all four carry the same plate at the same 22 gap.
+    #   The W is the one contoured part: 1 contour, no counter. Traced from the 0.5 isoline of the
+    #   badge's locally-normalised coverage (chroma against a 29 px 92nd-percentile ink estimate,
+    #   so the white letter reads as 1 and the badge as 0), then reduced to the 13 corners the
+    #   letter actually has - it is a slab W with pointed valleys, no chamfers worth carrying - by
+    #   total-least-squares line fits to each edge, intersected. It scores IoU 0.9713 against the
+    #   isoline mask, where the untouched isoline polygon itself scores 0.9776; a plain
+    #   Douglas-Peucker reduction needed 54 points to reach 0.9692, so the fitted 13-gon is both
+    #   smaller and closer. It is drawn as a cutout in the background colour, since the badge
+    #   beneath it is glyph colour.
+    #   Gap 22 units, 6.4 px in the 192 tile and 1.6 px at 48, the same as the other three, and it
+    #   behaves the same: below 22 the gap closes up at launcher size, above it reads as a drawn
+    #   outline rather than as separation.
+    #   Merged bbox x 70.82..389.20, y 91.18..419.76, centre (230.01, 255.47) - 25.6 left of the
+    #   page's own centre, because the badge hangs out that side. Furthest points are the page's
+    #   two right-hand corners, level at r 217.1 since their radii match, ahead of the badge's
+    #   outer bottom-left at r 195.3. Scale 0.28924 lands that at r 62.8, the family reach.
+    #   Filed under Productivity, next to the other Office icons.
+    #   Components came from published appfilters, not a device - Word is not installed here and
+    #   no device is attached to this machine. com.microsoft.office.apphost.LaunchActivity is
+    #   attested by Arcticons, CandyBar, snow and frost; Arcticons and CandyBar also carry
+    #   com.microsoft.office.word.WordActivity, the in-app document activity that older builds also
+    #   exposed to the launcher, exactly as on ic_powerpoint and ic_excel. Both are taken
+    #   (MaterialOS does not list the app). A launcher activity added since would be missing -
+    #   confirm on the device the next time the app is installed.
+    "ic_word": """<g transform="translate(96, 96) scale(0.28924) translate(-230.01, -255.47)">
+        <!-- the page: soft corners on the left, tight ones on the right -->
+        <path fill="#D6DDF7" d="M 122.05 147.88 A 56.70 56.70 0 0 1 178.75 91.18 L 360.95 91.18 A 28.25 28.25 0 0 1 389.20 119.43 L 389.20 391.64 A 28.12 28.12 0 0 1 361.08 419.76 L 178.51 419.76 A 56.46 56.46 0 0 1 122.05 363.30 Z"/>
+        <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.82 265.53 A 52.44 52.44 0 0 1 101.26 213.09 L 193.96 213.09 A 52.44 52.44 0 0 1 246.40 265.53 L 246.40 358.47 A 52.44 52.44 0 0 1 193.96 410.91 L 101.26 410.91 A 52.44 52.44 0 0 1 48.82 358.47 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.82 265.53 A 30.44 30.44 0 0 1 101.26 235.09 L 193.96 235.09 A 30.44 30.44 0 0 1 224.40 265.53 L 224.40 358.47 A 30.44 30.44 0 0 1 193.96 388.91 L 101.26 388.91 A 30.44 30.44 0 0 1 70.82 358.47 Z"/>
+        <!-- the W, knocked out of the badge: one contour, no counter -->
+        <path fill="#313133" d="
+                  M 92.14 265.73 L 111.96 265.72 L 123.66 326.55 L 135.35 265.72
+                  L 159.36 265.72 L 171.72 327.02 L 183.36 265.71 L 203.01 265.72
+                  L 183.35 358.05 L 159.41 358.09 L 147.80 302.73 L 135.40 358.06
+                  L 111.37 358.08 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
