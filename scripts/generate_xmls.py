@@ -595,6 +595,8 @@ categories = {
         ("ic_spotify", "com.spotify.music/com.spotify.music.ToastActivity"),
         ("ic_spotify", "com.spotify.music/com.spotify.music.main.MainScreenActivity"),
         ("ic_youtube_music", "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"),
+        ("ic_apple_music", "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity"),
+        ("ic_apple_music", "com.apple.android.music/com.google.android.archive.ReactivateActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewTabletActivity"),
