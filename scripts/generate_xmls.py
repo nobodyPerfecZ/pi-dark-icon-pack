@@ -1067,6 +1067,8 @@ categories = {
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity"),
         ("ic_onedrive", "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"),
         ("ic_onedrive", "com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity"),
+        ("ic_excel", "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity"),
+        ("ic_excel", "com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity"),
         ("ic_notion", "notion.id/notion.local.id.MainActivity"),
         ("ic_notion", "notion.id/notion.id.MainActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity"),
