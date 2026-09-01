@@ -1053,6 +1053,8 @@
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity" image="ic_onenote" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity" image="ic_onenote" />
+    <AppIcon name="com.microsoft.skydrive/com.microsoft.skydrive.MainActivity" image="ic_onedrive" />
+    <AppIcon name="com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity" image="ic_onedrive" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />

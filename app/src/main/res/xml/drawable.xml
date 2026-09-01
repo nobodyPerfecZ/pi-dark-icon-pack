@@ -175,6 +175,7 @@
     <item drawable="ic_zoom" />
     <item drawable="ic_powerpoint" />
     <item drawable="ic_onenote" />
+    <item drawable="ic_onedrive" />
     <item drawable="ic_notion" />
     <item drawable="ic_goodnotes" />
     <item drawable="ic_indeed" />
