@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.30343) translate(-255.51, -260.76)">
+        <!-- one path: up and over the left lobe, the concave fillet, the top lobe, the second
+             fillet, down the right lobe, then the flat bottom back to the start -->
+        <path fill="#D6DDF7" d="
+              M 179.22 387.37 A 107.54 107.54 0 1 1 166.71 172.66
+              A 15.31 15.31 0 0 0 176.35 168.54
+              A 127.30 127.30 0 0 1 379.45 209.19
+              A 16.46 16.46 0 0 0 388.75 217.87
+              A 87.66 87.66 0 0 1 350.33 387.37 Z"/>
+    </g>
+</svg>

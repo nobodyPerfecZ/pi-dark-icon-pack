@@ -3287,7 +3287,303 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
-    # 321. Microsoft Edge (com.microsoft.emmx). Traced off the Play 512 tile: the swirl - a sphere
+    # 320. Apple Music (com.apple.android.music). Traced off the Play 512 tile: the beamed pair of
+    #   eighth notes in flat white on a red ground. One flat colour on one ground, so monochrome
+    #   costs nothing - the ground becomes the tile, the note becomes the glyph, and there is
+    #   nothing to hold apart. The tile has no rounded-square inset to trace either; the artwork
+    #   runs edge to edge, so the mark IS the note.
+    #   The ground is a gradient - its minimum channel runs 91 at the top to 36 at the bottom - so
+    #   as with ic_wow and ic_zoom the coverage field is normalised against a LOCAL ground estimate
+    #   (the min channel box-blurred over a 61-unit window, weighted to pixels that are clearly
+    #   ground) rather than against one constant. Over a 350-unit-tall glyph a fixed cut would walk
+    #   the edge alpha from top to bottom; the local estimate keeps it level.
+    #   Contour taken at the 0.5 isoline by marching squares and reduced by Douglas-Peucker at 0.4
+    #   units: 1 contour - the beam ties the two stems together and the space under it is open at
+    #   the bottom, so there is no counter anywhere - 84 points, IoU 0.9977 against the source
+    #   mask, where the untouched isoline scores 0.9990. At scale 0.28887 that tolerance is 0.12 px
+    #   in the 192 tile, so the note heads and the beam's fillets are drawn with straight segments
+    #   the way ic_zoom and ic_wow are.
+    #   Measured bbox x 100.50..374.50, y 77.60..426.50 (274.00 x 348.90, aspect 0.79), centre
+    #   (237.50, 252.05). The artwork is NOT centred on its tile - the note sits 18.0 left of
+    #   centre and 3.5 high, which is Apple's optical centring for a shape whose weight is all in
+    #   the lower right. The bbox centre is used anyway, as on every other icon here.
+    #   Furthest point is the beam's top-right corner, (370.0, 79.7), at r 217.40. Scale 0.28887
+    #   lands it at r 62.8. That reads bigger than the round music marks nearby - ic_spotify sits
+    #   at r 49.6, ic_youtube_music at 51.6 - but those are discs, where the reach IS the radius,
+    #   while this note throws its corner much further than its edge: at this scale it stands 101
+    #   px tall in the tile against Spotify's 99 px disc, so the two match by eye. At 2814 lit px
+    #   it is well under the pack median of 3826, which is simply what an outline-thin note weighs;
+    #   ic_soundcloud (2748) is the closest neighbour.
+    #   Filed under Media, next to Spotify and YouTube Music.
+    #   Components came from published appfilters, not a device - Apple Music is not installed here
+    #   and no device is attached to this machine.
+    #   com.apple.android.music.onboarding.activities.SplashActivity is attested by Arcticons, snow
+    #   and frost; Arcticons also carries com.google.android.archive.ReactivateActivity, the stub
+    #   Play leaves in the launcher while the app is archived, which is exactly when the icon is
+    #   still on the home screen - taken here for the same reason as on ic_zoom. Arcticons also
+    #   lists the same SplashActivity in relative form (".onboarding.activities.SplashActivity");
+    #   that is the same activity written short and nothing in this pack uses that form, so it is
+    #   left out. Its entries for com.piyush.music and youtube.music activities under this package
+    #   name are repackaged apps, not Apple Music, and are left out too. A launcher activity added
+    #   since would be missing; confirm on the device the next time the app is installed.
+    "ic_apple_music": """<g transform="translate(96, 96) scale(0.28887) translate(-237.50, -252.05)">
+        <!-- the beamed pair: one closed contour, no counters -->
+        <path fill="#D6DDF7" d="
+                  M 360 376.1 L 365.3 370 L 370.3 361 L 373.3 351 L 374.3 343 L 374.5 168
+                  L 374.4 88 L 373.2 84 L 370 79.7 L 365 77.6 L 360 77.7 L 195 110.7
+                  L 188 113.6 L 184 117.3 L 181.6 122 L 180.6 129 L 180.2 327 L 179.3 330
+                  L 177.5 333 L 175 335.5 L 172 337.4 L 165 339.3 L 139 344.7 L 129 347.7
+                  L 119 352.6 L 114.5 356 L 108.6 362 L 104.9 368 L 102.7 373 L 100.7 382
+                  L 100.5 387 L 100.9 392 L 102.7 400 L 106.6 408 L 110 412.6 L 114.4 417
+                  L 119 420.4 L 127 424.4 L 131 425.4 L 137 426.4 L 144 426.5 L 159 424.4
+                  L 172 420.4 L 181 415.2 L 190.3 406 L 194.1 400 L 196.4 395 L 199.3 384
+                  L 200.4 373 L 200.4 203 L 200.9 197 L 203 193.1 L 205 191.5 L 210 189.7
+                  L 344 162.7 L 349 162.7 L 351.8 164 L 353.5 166 L 354.6 170 L 354.7 285
+                  L 354.4 292 L 353.5 295 L 350.8 299 L 346 302.3 L 309 310.7 L 298 314.9
+                  L 290 319.8 L 282.9 327 L 277.7 336 L 274.8 347 L 274.7 355 L 275.8 361
+                  L 277.8 367 L 281.7 374 L 284.8 378 L 288 381.2 L 295 386.2 L 306 390.4
+                  L 312 391.2 L 319 391.1 L 337 388.3 L 344 386.1 L 350 383.4 L 355 380.3 Z"/>
+    </g>""",
+    # 321. Microsoft PowerPoint (com.microsoft.office.powerpoint). Traced off the Play 512 tile:
+    #   the 2023 Fluent mark - a circle split by an S-shaped seam into a lighter upper-right
+    #   segment and a darker body, with the dark red "P" badge hung off the lower left.
+    #   A first pass drew all three tones (disc, seam, badge) and did not read: the seam is a
+    #   colour boundary INSIDE one disc, so in monochrome it can only be a stroke, and a stroke
+    #   floating across the glyph looks like damage rather than a division - at 48 px it read as a
+    #   scratch. The seam is dropped here. What survives is what carries the brand: a disc with a
+    #   rounded-square letter badge on its lower left, which is also how the sibling ic_outlook is
+    #   built (badge filled in glyph colour, letter knocked out, held off its background by a gap).
+    #   Geometry measured off the tile. Because the artwork is a gradient on white, edges are taken
+    #   at the half-value between the LOCAL fill and the ground rather than at a fixed threshold -
+    #   the disc's upper right is pale enough that a fixed cut bites ~1.2 units inside the true
+    #   edge:
+    #     disc   least-squares fit to 584 subpixel edge points, centre (255.47, 255.32) r 171.87,
+    #            rms 0.13, max residual 0.44 - the tile centre to within 0.2
+    #     badge  left 70.92 and bottom 388.83 off the silhouette where only the badge exists;
+    #            right 224.50 and top 234.70 off the crimson/pink colour step. That is 153.58 x
+    #            154.13, i.e. a square of side 153.9. Corner radius 30.35.
+    #   The P is the one contoured part, carried over unchanged from the first pass and re-verified
+    #   against this tile: 2 contours (letter and counter), 38 points, IoU 0.9460 against the 0.5
+    #   isoline of the badge's locally-normalised coverage, bbox agreeing to within 1.3 units. It is
+    #   drawn as a cutout in the background colour now rather than filled, since the badge beneath
+    #   it is glyph colour.
+    #   The gap between badge and disc is 22 units, 6.6 px in the 192 tile and 1.6 px at 48. Widths
+    #   14/18/22/26 were rendered at both sizes: below 22 the gap starts to close up at launcher
+    #   size, above it the ring reads as a drawn outline rather than as separation.
+    #   Merged bbox x 70.92..427.34, y 83.45..427.19, centre (249.13, 255.32) - 6.3 left of the
+    #   disc's own centre, because the badge hangs out that side. Furthest point is the badge's
+    #   bottom-left corner at r 210.64, further than the disc's own r 178.21. Scale 0.29814 lands it
+    #   at r 62.8, the pack's usual reach. The glyph lights 7321 px, heavy against the pack median
+    #   of 3826 but this mark is a filled disc; it sits just above ic_teams (5953) and below
+    #   ic_google_calendar (8877), the two nearest filled marks.
+    #   Filed under Productivity, next to Teams and Outlook.
+    #   Components came from published appfilters, not a device - PowerPoint is not installed here
+    #   and there is no device attached to this machine.
+    #   com.microsoft.office.apphost.LaunchActivity is attested by Arcticons, snow and frost;
+    #   Arcticons also carries
+    #   com.microsoft.office.powerpoint.PPTActivity, the in-app document activity that older builds
+    #   also exposed to the launcher. Both are taken. A launcher activity added since would be
+    #   missing - confirm on the device the next time the app is installed.
+    "ic_powerpoint": """<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -255.32)">
+        <!-- the disc -->
+        <path fill="#D6DDF7" d="M 83.60 255.32 A 171.87 171.87 0 1 0 427.34 255.32 A 171.87 171.87 0 1 0 83.60 255.32 Z"/>
+        <!-- the gap that holds the badge off the disc: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.92 265.05 A 52.35 52.35 0 0 1 101.27 212.70 L 194.15 212.70 A 52.35 52.35 0 0 1 246.50 265.05 L 246.50 358.48 A 52.35 52.35 0 0 1 194.15 410.83 L 101.27 410.83 A 52.35 52.35 0 0 1 48.92 358.48 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.92 265.05 A 30.35 30.35 0 0 1 101.27 234.70 L 194.15 234.70 A 30.35 30.35 0 0 1 224.50 265.05 L 224.50 358.48 A 30.35 30.35 0 0 1 194.15 388.83 L 101.27 388.83 A 30.35 30.35 0 0 1 70.92 358.48 Z"/>
+        <!-- the P, knocked out of the badge: outline then counter -->
+        <path fill-rule="evenodd" fill="#313133" d="
+                  M 137 357.7 L 137.5 357 L 137.5 330 L 138 328.4 L 139 327.9 L 156 327.6
+                  L 166 324.5 L 173.4 320 L 177 316.6 L 181 310.9 L 183.2 305 L 184.4 299
+                  L 184.3 292 L 183.2 286 L 181.3 281 L 177.8 276 L 173 271.9 L 168 269
+                  L 161.6 267 L 155 265.8 L 119 265.7 L 117.1 266 L 116.7 267 L 116.7 357
+                  L 118 358.1 Z
+                  M 158 308.2 L 153.5 311 L 149 312.2 L 137.9 312 L 137.5 283 L 138 282
+                  L 146 281.7 L 153 282.4 L 157 284.5 L 159.5 287 L 161.6 291 L 162.4 297
+                  L 161.3 303 Z"/>
+    </g>""",
+    # 322. Microsoft OneNote (com.microsoft.office.onenote). Traced off the Play 512 tile: the
+    #   2023 Fluent mark - a page split by seams into three tones, with the dark purple "N" badge
+    #   hung off the lower left. Same lockup as ic_powerpoint and simplified the same way, for the
+    #   same reason: the seams are colour boundaries INSIDE one shape, so monochrome can only draw
+    #   them as strokes, and a stroke floating across the glyph reads as damage rather than as a
+    #   division - here the S-curve left a bracket-shaped notch on the right edge at 48 px. The
+    #   seams are dropped. What survives is the page plus the badge, which is what carries the
+    #   brand, and it matches ic_powerpoint and ic_outlook: badge filled in glyph colour, letter
+    #   knocked out, held off its background by a gap.
+    #   Geometry measured off the tile, edges taken at the half-value between the LOCAL fill and
+    #   the ground rather than at a fixed threshold - the page's upper right is pale peach and a
+    #   fixed cut bites inside the true edge there.
+    #     page     left 122.00, top 91.09, right 388.95, bottom 419.76 (266.95 x 328.67), centred
+    #              on the tile to within 0.6. Corner radii are NOT uniform and are least-squares
+    #              circle fits to the subpixel edge: 56.51 top-left (rms 0.11) and 56.56
+    #              bottom-left (rms 0.16) against 32.04 top-right (rms 0.08) and 29.72
+    #              bottom-right (rms 0.08). The soft left side is the page's own shape, kept.
+    #              The bottom-left arc is mostly hidden behind the badge; it is fitted from the
+    #              strip below the badge (y 392..418), where 67 points still pin it to rms 0.16.
+    #     badge    left 70.92 and bottom 388.83 off the silhouette where only the badge exists,
+    #              right 224.54 and top 234.81 off the purple/lilac colour step; corner arc fit
+    #              r 30.27, rms 0.09. That is 153.62 x 154.02. Within 0.2 of ic_powerpoint's badge
+    #              in every dimension - Microsoft reuses one badge across the Fluent Office marks -
+    #              so the two icons carry the same plate at the same size, which is why the gap is
+    #              the same 22 there and here.
+    #   The N is the one contoured part, carried over from the first pass and re-verified against
+    #   this tile: 1 contour, no counter, 21 points, IoU 0.9672 against the 0.5 isoline of the
+    #   badge's locally-normalised coverage, bbox agreeing to within 0.4 units. It is drawn as a
+    #   cutout in the background colour now rather than filled, since the badge beneath it is
+    #   glyph colour.
+    #   Gap 22 units, 6.4 px in the 192 tile and 1.6 px at 48. Widths 14/18/22/26 were rendered at
+    #   both sizes: below 22 the gap closes up at launcher size, above it reads as a drawn outline
+    #   rather than as separation.
+    #   Merged bbox x 70.92..388.95, y 91.09..419.76, centre (229.94, 255.43) - 25.5 left of the
+    #   page's own centre, because the badge hangs out that side. Furthest point is the page's
+    #   bottom-right corner at r 216.37. Scale 0.29024 lands it at r 62.8, the pack's usual reach.
+    #   The glyph lights 6522 px, between ic_teams (5953) and ic_powerpoint (7321), which is where
+    #   a filled page belongs.
+    #   Filed under Productivity, next to PowerPoint, Teams and Outlook.
+    #   Components came from published appfilters, not a device - OneNote is not installed here and
+    #   there is no device attached to this machine. ONMSplashActivity and ONMLauncherActivity are
+    #   both attested by Arcticons and corroborated by snow. A launcher activity added since would
+    #   be missing - confirm on the device the next time the app is installed.
+    "ic_onenote": """<g transform="translate(96, 96) scale(0.29024) translate(-229.94, -255.43)">
+        <!-- the page: soft corners on the left, tight ones on the right -->
+        <path fill="#D6DDF7" d="M 122.00 147.60 A 56.51 56.51 0 0 1 178.51 91.09 L 356.91 91.09 A 32.04 32.04 0 0 1 388.95 123.13 L 388.95 390.04 A 29.72 29.72 0 0 1 359.23 419.76 L 178.56 419.76 A 56.56 56.56 0 0 1 122.00 363.20 Z"/>
+        <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.92 265.08 A 52.27 52.27 0 0 1 101.19 212.81 L 194.27 212.81 A 52.27 52.27 0 0 1 246.54 265.08 L 246.54 358.56 A 52.27 52.27 0 0 1 194.27 410.83 L 101.19 410.83 A 52.27 52.27 0 0 1 48.92 358.56 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.92 265.08 A 30.27 30.27 0 0 1 101.19 234.81 L 194.27 234.81 A 30.27 30.27 0 0 1 224.54 265.08 L 224.54 358.56 A 30.27 30.27 0 0 1 194.27 388.83 L 101.19 388.83 A 30.27 30.27 0 0 1 70.92 358.56 Z"/>
+        <!-- the N, knocked out of the badge: one contour, no counter -->
+        <path fill="#313133" d="
+                  M 189 357.9 L 189.4 356 L 189.1 266 L 171 265.8 L 169.8 267 L 169.9 327
+                  L 169 327.8 L 146.1 292 L 128.3 266 L 107 265.8 L 106 267 L 106 270
+                  L 106 357.1 L 107 358 L 125 358.1 L 125.5 357 L 125.5 295 L 126 293.9
+                  L 128.7 299 L 168 357.5 L 170 358 Z"/>
+    </g>""",
+    # 323. Microsoft OneDrive (com.microsoft.skydrive). Traced off the Play 512 tile: the cloud.
+    #   There is nothing inside it to cut - the tile's swoosh is pure shading. Every interior
+    #   transition is a smooth gradient: the interior gradient magnitude runs 0.37 lum/px at the
+    #   median and 1.2 at the 99th percentile, and a step detector set at 6 lum/px, which finds
+    #   every seam in the PowerPoint and OneNote ARTWORK, returns nothing anywhere inside this
+    #   silhouette. So the silhouette IS the mark here, and it is drawn flat, as the pack's
+    #   no-gradients rule would require in any case. Note this icon needed no simplification pass:
+    #   ic_powerpoint and ic_onenote each had their artwork's seams dropped after they read as
+    #   damage at 48 px, but there was never a seam here to draw.
+    #   The silhouette is three overlapping circles, two concave fillets where neighbouring lobes
+    #   meet, and a flat bottom. Circles were fitted to the 0.5 isoline of the coverage field, each
+    #   point assigned to its nearest lobe and the fits re-run until the assignment settled:
+    #     top lobe    centre (263.375, 261.454) r 127.301, rms 0.123 over 330 points
+    #     left lobe   centre (172.565, 280.036) r 107.537, rms 0.140 over 419 points
+    #     right lobe  centre (358.332, 300.077) r  87.656, rms 0.056 over 312 points
+    #     bottom      y 387.367, sd 0.134 over 208 points
+    #   The bottom is a shallow CHORD, not a tangent: it cuts 0.21 off the bottom of the left lobe
+    #   and 0.37 off the right one, so the arcs leave it at x 179.22 and x 350.33 rather than at
+    #   the lobe centres. Drawing it as a tangent instead was measurably worse - it cost 0.0003 of
+    #   IoU and put the whole error on one side of the shape - so the chord is kept.
+    #   The fillets measure r 15.95 at (165.45, 157.55) and r 16.95 at (394.28, 202.26), but a
+    #   free fit of a 30-point arc is soft (rms 0.46 and 0.52 against 0.06..0.14 for the lobes), so
+    #   each was replaced by the exactly-tangent fillet nearest the measurement: r 15.31 at
+    #   (165.88, 157.37), 0.47 away, and r 16.46 at (394.46, 202.43), 0.25 away. That makes all
+    #   five arcs meet tangentially, with no kink to catch the eye at 48 px.
+    #   Verification, since the whole glyph is constructed rather than contoured: rasterised
+    #   against the source mask it scores IoU 0.99201, where the untouched isoline polygon itself
+    #   scores 0.99285 - that gap is the rasteriser, not the model. Against the isoline polygon
+    #   directly the constructed path scores 0.99812.
+    #   Measured bbox x 65.03..445.99, y 134.15..387.37, centre (255.51, 260.76), on the tile
+    #   centre to within 5.3. Furthest point is the lower right of the right lobe, (440.2, 331.4),
+    #   at r 197.74 - not the leftmost point of the left lobe (r 191.4), because the right lobe is
+    #   the one hanging below the mark's own centre.
+    #   Scale 0.30343 lands it at r 60.0 rather than the family's 62.8: this mark is squat
+    #   (381 x 253, aspect 1.5) and solid, so at 62.8 it spanned 119 px of the 168 px tile and lit
+    #   7496 px - wider and heavier than every neighbour it sits next to. At r 60.0 it spans 114
+    #   and lights 6826, between ic_onenote (6522) and ic_powerpoint (7321), which is where a
+    #   filled blob of this size belongs. Still well above the pack median of 3826, as any solid
+    #   silhouette is.
+    #   Filed under Productivity, next to the other Office icons.
+    #   Components came from published appfilters, not a device - OneDrive is not installed here
+    #   and no device is attached to this machine. com.microsoft.skydrive/...MainActivity and the
+    #   older com.microsoft.office.skydrive/...MainActivity are both attested by Arcticons, snow
+    #   and frost, and both are taken (CandyBar and MaterialOS do not list the app). Arcticons also
+    #   carries com.microsoft.skydrive/...photos.PhotosLauncherActivity, which is OneDrive's
+    #   separate Photos launcher entry; Arcticons maps it to a gallery icon rather than to the
+    #   OneDrive logo, and it is left out here for the same reason - it is a different icon in the
+    #   launcher, not this one. A launcher activity added since would be missing; confirm on the
+    #   device the next time the app is installed.
+    "ic_onedrive": """<g transform="translate(96, 96) scale(0.30343) translate(-255.51, -260.76)">
+        <!-- one path: up and over the left lobe, the concave fillet, the top lobe, the second
+             fillet, down the right lobe, then the flat bottom back to the start -->
+        <path fill="#D6DDF7" d="
+              M 179.22 387.37 A 107.54 107.54 0 1 1 166.71 172.66
+              A 15.31 15.31 0 0 0 176.35 168.54
+              A 127.30 127.30 0 0 1 379.45 209.19
+              A 16.46 16.46 0 0 0 388.75 217.87
+              A 87.66 87.66 0 0 1 350.33 387.37 Z"/>
+    </g>""",
+    # 324. Microsoft Excel (com.microsoft.office.excel). Traced off the Play 512 tile: the 2023
+    #   Fluent mark, the third of the same lockup as ic_powerpoint and ic_onenote - a page, a badge
+    #   hung off the lower left, a letter in it - and simplified the same way, for the same reason.
+    #   Excel's division is two overlapping rounded panels reading as spreadsheet cells rather than
+    #   OneNote's single S, but they are still colour boundaries INSIDE one page, so monochrome can
+    #   only draw them as strokes, and strokes floating across the glyph read as damage. This was
+    #   the worst of the three: two seams instead of one cut the page into notchy fragments, and at
+    #   48 px it lit only 5491 px, the lightest of the family and the only one under ic_teams. The
+    #   seams are dropped. What survives is the page plus the badge: badge filled in glyph colour,
+    #   letter knocked out, held off the page by a gap.
+    #   Geometry measured off the tile, edges taken at the half-value between the LOCAL fill and
+    #   the ground rather than at a fixed threshold, since the page is a gradient on white.
+    #     page     left 121.90, top 91.25, right 388.82, bottom 419.75 (266.92 x 328.50), centred
+    #              on the tile to within 0.5. Corner radii are least-squares circle fits to the
+    #              subpixel edge and are NOT uniform: 56.55 top-left (rms 0.10) and 56.58
+    #              bottom-left (rms 0.15) against 27.68 top-right (rms 0.08) and 27.67 bottom-right
+    #              (rms 0.08). As on ic_onenote the bottom-left arc is mostly hidden behind the
+    #              badge and is fitted from the strip below it (y 392..418), 67 points at rms 0.15.
+    #              NOTE the right-hand pair is 27.7 here against ic_onenote's 32.04/29.72, measured
+    #              the same way at comparable rms. The page is otherwise the same shape to within
+    #              0.3 in every edge, but Microsoft does not reuse the right corner radius between
+    #              the two marks, so these are kept distinct rather than shared.
+    #     badge    left 70.76 and bottom 388.81 off the silhouette where only the badge exists,
+    #              right 224.50 and top 234.88 off the green/dark-green colour step; corner arc fit
+    #              r 30.38, rms 0.09. That is 153.74 x 153.93 - within 0.2 of ic_powerpoint's and
+    #              ic_onenote's badges in every dimension, the one part Microsoft does reuse across
+    #              the Fluent Office marks, so all three carry the same plate at the same 22 gap.
+    #   The X is the one contoured part, carried over from the first pass and re-verified against
+    #   this tile: 1 contour, no counter, 34 points, IoU 0.9571 against the 0.5 isoline of the
+    #   badge's locally-normalised coverage, bbox agreeing to within 0.5 units. It is drawn as a
+    #   cutout in the background colour now rather than filled, since the badge beneath it is
+    #   glyph colour.
+    #   Gap 22 units, 6.4 px in the 192 tile and 1.6 px at 48, the same as the other two. Widths
+    #   18/22/26 were rendered at both sizes and behave as they did there: below 22 the gap closes
+    #   up at launcher size, above it reads as a drawn outline rather than as separation.
+    #   Merged bbox x 70.76..388.82, y 91.25..419.75, centre (229.79, 255.50) - 25.6 left of the
+    #   page's own centre, because the badge hangs out that side. Furthest points are the page's
+    #   two right-hand corners, level at r 217.15 since their radii match, ahead of the badge's
+    #   outer bottom-left at r 195.14. Scale 0.28918 lands that at r 62.8, the family reach.
+    #   Now lights 6630 px against 5491 before - dropping the seams gives back what they cut out -
+    #   and sits between ic_onenote (6522) and ic_onedrive (6826), where a filled page belongs.
+    #   Filed under Productivity, next to the other Office icons.
+    #   Components came from published appfilters, not a device - Excel is not installed here and
+    #   no device is attached to this machine. com.microsoft.office.apphost.LaunchActivity is
+    #   attested by Arcticons, snow and frost; Arcticons also carries
+    #   com.microsoft.office.excel.excelMainActivity, the in-app document activity that older
+    #   builds also exposed to the launcher, exactly as on ic_powerpoint. Both are taken (CandyBar
+    #   and MaterialOS corroborate the apphost one). A launcher activity added since would be
+    #   missing - confirm on the device the next time the app is installed.
+    "ic_excel": """<g transform="translate(96, 96) scale(0.28918) translate(-229.79, -255.50)">
+        <!-- the page: soft corners on the left, tight ones on the right -->
+        <path fill="#D6DDF7" d="M 121.90 147.80 A 56.55 56.55 0 0 1 178.45 91.25 L 361.14 91.25 A 27.68 27.68 0 0 1 388.82 118.93 L 388.82 392.08 A 27.67 27.67 0 0 1 361.15 419.75 L 178.48 419.75 A 56.58 56.58 0 0 1 121.90 363.17 Z"/>
+        <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.76 265.26 A 52.38 52.38 0 0 1 101.14 212.88 L 194.12 212.88 A 52.38 52.38 0 0 1 246.50 265.26 L 246.50 358.43 A 52.38 52.38 0 0 1 194.12 410.81 L 101.14 410.81 A 52.38 52.38 0 0 1 48.76 358.43 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.76 265.26 A 30.38 30.38 0 0 1 101.14 234.88 L 194.12 234.88 A 30.38 30.38 0 0 1 224.50 265.26 L 224.50 358.43 A 30.38 30.38 0 0 1 194.12 388.81 L 101.14 388.81 A 30.38 30.38 0 0 1 70.76 358.43 Z"/>
+        <!-- the X, knocked out of the badge: one contour, no counter -->
+        <path fill="#313133" d="
+                  M 189.1 358 L 189.5 357 L 187.4 353 L 170 324 L 162.9 311 L 176 289
+                  L 189 266 L 167 265.8 L 166 266.1 L 154.5 287 L 153.5 288 L 153.4 289
+                  L 149 297.1 L 147.5 296 L 132.4 267 L 131 265.7 L 109 265.7 L 107.8 266
+                  L 108.5 268 L 126.3 299 L 133.2 312 L 106 357.2 L 107 358 L 128 358
+                  L 129 357.4 L 146.1 327 L 146.3 326 L 147 325 L 148 324.8 L 148.8 327
+                  L 160.6 349 L 161.7 352 L 165 357.5 L 167 358 Z"/>
+    </g>""",
+    # 325. Microsoft Edge (com.microsoft.emmx). Traced off the Play 512 tile: the swirl - a sphere
     #   with a wave curling over it, the notch between them open to the right.
     #   The tile carries a soft grey drop shadow under the mark, which a luminance cut swallows: it
     #   dragged the silhouette's bottom edge 2.3 units past the artwork, to y 433.8. The mark is
@@ -3310,7 +3606,13 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   The crest is not a circle: trimming its ends walks the best-fit radius from 120.4 to 126.2
     #   and the residuals wander systematically, so it is drawn as its measured ridge, reduced by
     #   Douglas-Peucker at 0.3 units to 24 points, stroked 24 wide with round caps - 6.6 px in the
-    #   192 tile, matching the Office icons' seams. The caps run into the silhouette edge at one
+    #   192 tile. That width came from the Office icons' seams, which have since been dropped:
+    #   ic_powerpoint, ic_onenote and ic_excel all read as damaged at 48 px with a stroke crossing
+    #   the glyph, and were rebuilt without one. The stroke is kept HERE because it is doing a
+    #   different job - it runs to the silhouette edge at one end and into the notch at the other,
+    #   so it divides the mark's outline rather than floating across an unbroken field, and it is
+    #   the only seam drawn, the same call the paragraph above makes against cutting the inner
+    #   edge too. Those three icons now carry a 22-unit gap instead; the 24 here is independent. The caps run into the silhouette edge at one
     #   end and into the notch at the other, so no light bridge is left at either end.
     #   Furthest point is (407.3, 154.0) at r 182.62, on the spiral's outer bulge, past the
     #   sphere's own radius of about 176. Scale 0.27653 lands that at r 50.5 - NOT the 62.8 the
