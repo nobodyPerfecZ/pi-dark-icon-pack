@@ -3583,6 +3583,84 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
                   L 129 357.4 L 146.1 327 L 146.3 326 L 147 325 L 148 324.8 L 148.8 327
                   L 160.6 349 L 161.7 352 L 165 357.5 L 167 358 Z"/>
     </g>""",
+    # 325. Microsoft Edge (com.microsoft.emmx). Traced off the Play 512 tile: the swirl - a sphere
+    #   with a wave curling over it, the notch between them open to the right.
+    #   The tile carries a soft grey drop shadow under the mark, which a luminance cut swallows: it
+    #   dragged the silhouette's bottom edge 2.3 units past the artwork, to y 433.8. The mark is
+    #   strongly chromatic (chroma 91..212) while both shadow and ground are neutral (chroma 0 in
+    #   the shadow), so the coverage field is built on CHROMA - max channel minus min channel,
+    #   normalised against a local ink estimate - rather than on luminance. With that the
+    #   silhouette comes out symmetric, x 79.60..431.50 by y 79.70..431.50, centred on the tile to
+    #   within 0.15.
+    #   Silhouette taken at the 0.5 isoline by marching squares and reduced by Douglas-Peucker at
+    #   0.4 units: 1 contour - the notch opens to the right rather than closing, so there is no
+    #   hole - 128 points, IoU 0.9982 against the source mask, where the untouched isoline scores
+    #   0.9993. At scale 0.27653 that tolerance is 0.11 px in the 192 tile.
+    #   Inside, unlike ic_onedrive, the boundaries are real edges rather than shading: the wave's
+    #   crest steps about 50 lum across (52,193,236 above to 16,114,172 below at x 180) and the
+    #   wave's inner edge about 60. NEITHER is drawn. Both were traced first - the inner edge fits
+    #   a circle cleanly, centre (284.43, 316.83) r 111.55 rms 0.096, and the crest is not a circle
+    #   at all, since trimming its ends walks the best-fit radius from 120.4 to 126.2 with the
+    #   residuals wandering systematically, so it was drawn as its measured ridge, Douglas-Peucker
+    #   at 0.3 units to 24 points, stroked 24 wide with round caps. Those measurements are kept
+    #   here as the record of the attempt; the paths are gone.
+    #   Drawing both seams was rejected immediately: three thin crescents that mush at 48 px. The
+    #   crest alone was kept for a while on the argument that it runs to the silhouette edge at one
+    #   end and into the notch at the other, so it divides the outline rather than floating across
+    #   an unbroken field. Rendering it at 48 px settles that against itself - the crescent between
+    #   the stroke and the top edge closes into a grey smear, exactly the failure that took the
+    #   seams off ic_powerpoint, ic_onenote and ic_excel. So the crest goes too, and the silhouette
+    #   IS the mark, as on ic_onedrive.
+    #   That loses nothing this pack can carry: the crest is the boundary between the sphere and
+    #   the wave, and a one-colour glyph has no way to say sphere-vs-wave anyway. What identifies
+    #   Edge is the spiral outline with the notch cut into its right side, and that is entirely in
+    #   the silhouette.
+    #   Furthest point is (407.3, 154.0) at r 182.62, on the spiral's outer bulge, past the
+    #   sphere's own radius of about 176. Scale 0.27653 lands that at r 50.5 - NOT the 62.8 the
+    #   boxy Office marks use. This is a round mark, where the reach is just the radius, and the
+    #   round browser marks it sits next to all cluster there: ic_chrome 49.6, ic_samsung_internet
+    #   49.9, ic_firefox 50.6, ic_opera 51.6. At 6237 lit px - 5714 while the crest was stroked,
+    #   the 523 px it was cutting out now given back - it lands between ic_firefox (5041) and
+    #   ic_chrome (6503), which is what a near-solid disc of this size weighs. Scale and reach are
+    #   unchanged by dropping the crest: the stroke was interior, with its caps running into the
+    #   silhouette, so it never touched the bounding box.
+    #   Filed under Browsers.
+    #   Components came from the Arcticons appfilter, not a device - Edge is not installed here and
+    #   no device is attached to this machine. None of CandyBar, MaterialOS, snow or frost carry
+    #   the package (all four were fetched and grepped), so this is a single-source entry. Nine
+    #   activities are attested: com.microsoft.ruby.Main and Main1..Main7, the numbered launcher
+    #   aliases a Chromium browser exposes for multi-instance, plus the
+    #   com.google.android.apps.chrome.Main alias its Chromium base keeps. All nine are taken, the
+    #   way ic_opera takes Launcher1..11. The .beta, .dev and .canary packages are separate apps
+    #   with their own artwork and are left out. A launcher activity added since would be missing;
+    #   confirm on the device the next time the app is installed.
+    "ic_edge": """<g transform="translate(96, 96) scale(0.27653) translate(-255.55, -255.60)">
+        <!-- the swirl: one closed contour, the notch open to the right -->
+        <path fill="#D6DDF7" d="
+                  M 381 379.2 L 394.4 364 L 404.3 350 L 405.4 348 L 405.5 345 L 403 341.5
+                  L 401 340.7 L 398 340.9 L 384 347.4 L 365 353.2 L 354 355.3 L 338 356.7
+                  L 321 356.3 L 307 354.3 L 291 350.3 L 278 345.4 L 264 338.3 L 252 330.3
+                  L 246 325.4 L 236.4 316 L 229.8 308 L 222.7 297 L 217.6 286 L 213.7 273
+                  L 211.6 259 L 211.5 252 L 213.7 241 L 217.3 233 L 224.1 224 L 235 216.9
+                  L 243 213.6 L 252 211.7 L 258 211.7 L 264 212.6 L 274 215.9 L 283 221.5
+                  L 288 226.3 L 292.5 232 L 297.3 242 L 299.5 253 L 299.5 259 L 298.4 265
+                  L 294 276 L 290.4 282 L 286 287 L 284.7 289 L 284.3 291 L 284.5 294
+                  L 285.7 297 L 290 301.5 L 294 304.1 L 306 309.2 L 321 312.5 L 337 314
+                  L 351 314 L 359 313.3 L 372 310.4 L 382 306.5 L 393 300.5 L 405 291.2
+                  L 413.4 282 L 418.4 275 L 424.3 264 L 428.3 253 L 430.2 245 L 431.5 235
+                  L 431.4 218 L 429.3 204 L 426.4 193 L 422.4 182 L 414.4 166 L 407.3 154
+                  L 399.1 143 L 392.2 135 L 384 126.8 L 370 115.4 L 359 107.7 L 349 102
+                  L 336 95.7 L 324 90.9 L 314 87.6 L 298 83.6 L 280 80.7 L 270 79.7
+                  L 243 79.7 L 226 81.7 L 216 83.7 L 193 90.6 L 173 99.7 L 161 106.7
+                  L 152 112.8 L 135 126.8 L 126.8 135 L 115.8 148 L 106.6 161 L 99.6 173
+                  L 90.6 193 L 86.6 205 L 83.7 216 L 81.7 226 L 79.6 242 L 79.7 267
+                  L 81.7 284 L 83.6 294 L 89.6 315 L 97.7 334 L 106.7 350 L 113.6 360
+                  L 121.6 370 L 131 380.2 L 141 389.4 L 151 397.4 L 161 404.3 L 171 410.1
+                  L 181 415.2 L 193 420.3 L 216 427.4 L 226 429.4 L 243 431.5 L 271 431.3
+                  L 280 430.3 L 295 427.5 L 310 423.4 L 328 416.2 L 340 410.2 L 353 402.3
+                  L 363 395.2 L 376 384.2 Z"/>
+        <!-- the seam that holds the wave off the sphere it lies on -->
+    </g>""",
 }
 
 # Write SVGs out to directory.
