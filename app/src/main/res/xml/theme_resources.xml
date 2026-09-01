@@ -583,6 +583,8 @@
     <AppIcon name="com.spotify.music/com.spotify.music.ToastActivity" image="ic_spotify" />
     <AppIcon name="com.spotify.music/com.spotify.music.main.MainScreenActivity" image="ic_spotify" />
     <AppIcon name="com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity" image="ic_youtube_music" />
+    <AppIcon name="com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity" image="ic_apple_music" />
+    <AppIcon name="com.apple.android.music/com.google.android.archive.ReactivateActivity" image="ic_apple_music" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity" image="ic_netflix" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity" image="ic_netflix" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewTabletActivity" image="ic_netflix" />
@@ -1047,6 +1049,8 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="us.zoom.videomeetings/com.zipow.videobox.LauncherActivity" image="ic_zoom" />
     <AppIcon name="us.zoom.videomeetings/com.google.android.archive.ReactivateActivity" image="ic_zoom" />
+    <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity" image="ic_powerpoint" />
+    <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity" image="ic_onenote" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity" image="ic_onenote" />
     <AppIcon name="notion.id/notion.local.id.MainActivity" image="ic_notion" />

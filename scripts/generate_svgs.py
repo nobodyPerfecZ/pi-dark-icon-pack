@@ -3287,13 +3287,134 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 204.0 234.5 L 196.0 231.4 L 185.0 231.6 L 178.0 234.5 L 173.6 238.0 L 169.7 243.0
               L 167.4 248.0 L 166.4 253.0 L 167.4 263.0 L 171.9 271.0 Z"/>
     </g>""",
-    # 317. Microsoft OneNote (com.microsoft.office.onenote). Traced off the Play 512 tile: the
-    #   2023 Fluent mark, the same lockup as ic_powerpoint - a page split by seams into three
-    #   tones, with the dark purple "N" badge hung off the left edge. Monochrome keeps the three
-    #   relations the same way: the page becomes the glyph, the seams become cutouts in the
-    #   background colour, the badge is a hole with a glyph-colour border so its square still
-    #   reads where it hangs outside the page, and the N is glyph colour inside that hole.
-    #   Like ic_powerpoint this artwork is all straight edges and circular corners, so it is
+    # 320. Apple Music (com.apple.android.music). Traced off the Play 512 tile: the beamed pair of
+    #   eighth notes in flat white on a red ground. One flat colour on one ground, so monochrome
+    #   costs nothing - the ground becomes the tile, the note becomes the glyph, and there is
+    #   nothing to hold apart. The tile has no rounded-square inset to trace either; the artwork
+    #   runs edge to edge, so the mark IS the note.
+    #   The ground is a gradient - its minimum channel runs 91 at the top to 36 at the bottom - so
+    #   as with ic_wow and ic_zoom the coverage field is normalised against a LOCAL ground estimate
+    #   (the min channel box-blurred over a 61-unit window, weighted to pixels that are clearly
+    #   ground) rather than against one constant. Over a 350-unit-tall glyph a fixed cut would walk
+    #   the edge alpha from top to bottom; the local estimate keeps it level.
+    #   Contour taken at the 0.5 isoline by marching squares and reduced by Douglas-Peucker at 0.4
+    #   units: 1 contour - the beam ties the two stems together and the space under it is open at
+    #   the bottom, so there is no counter anywhere - 84 points, IoU 0.9977 against the source
+    #   mask, where the untouched isoline scores 0.9990. At scale 0.28887 that tolerance is 0.12 px
+    #   in the 192 tile, so the note heads and the beam's fillets are drawn with straight segments
+    #   the way ic_zoom and ic_wow are.
+    #   Measured bbox x 100.50..374.50, y 77.60..426.50 (274.00 x 348.90, aspect 0.79), centre
+    #   (237.50, 252.05). The artwork is NOT centred on its tile - the note sits 18.0 left of
+    #   centre and 3.5 high, which is Apple's optical centring for a shape whose weight is all in
+    #   the lower right. The bbox centre is used anyway, as on every other icon here.
+    #   Furthest point is the beam's top-right corner, (370.0, 79.7), at r 217.40. Scale 0.28887
+    #   lands it at r 62.8. That reads bigger than the round music marks nearby - ic_spotify sits
+    #   at r 49.6, ic_youtube_music at 51.6 - but those are discs, where the reach IS the radius,
+    #   while this note throws its corner much further than its edge: at this scale it stands 101
+    #   px tall in the tile against Spotify's 99 px disc, so the two match by eye. At 2814 lit px
+    #   it is well under the pack median of 3826, which is simply what an outline-thin note weighs;
+    #   ic_soundcloud (2748) is the closest neighbour.
+    #   Filed under Media, next to Spotify and YouTube Music.
+    #   Components came from published appfilters, not a device - Apple Music is not installed here
+    #   and no device is attached to this machine.
+    #   com.apple.android.music.onboarding.activities.SplashActivity is attested by Arcticons, snow
+    #   and frost; Arcticons also carries com.google.android.archive.ReactivateActivity, the stub
+    #   Play leaves in the launcher while the app is archived, which is exactly when the icon is
+    #   still on the home screen - taken here for the same reason as on ic_zoom. Arcticons also
+    #   lists the same SplashActivity in relative form (".onboarding.activities.SplashActivity");
+    #   that is the same activity written short and nothing in this pack uses that form, so it is
+    #   left out. Its entries for com.piyush.music and youtube.music activities under this package
+    #   name are repackaged apps, not Apple Music, and are left out too. A launcher activity added
+    #   since would be missing; confirm on the device the next time the app is installed.
+    "ic_apple_music": """<g transform="translate(96, 96) scale(0.28887) translate(-237.50, -252.05)">
+        <!-- the beamed pair: one closed contour, no counters -->
+        <path fill="#D6DDF7" d="
+                  M 360 376.1 L 365.3 370 L 370.3 361 L 373.3 351 L 374.3 343 L 374.5 168
+                  L 374.4 88 L 373.2 84 L 370 79.7 L 365 77.6 L 360 77.7 L 195 110.7
+                  L 188 113.6 L 184 117.3 L 181.6 122 L 180.6 129 L 180.2 327 L 179.3 330
+                  L 177.5 333 L 175 335.5 L 172 337.4 L 165 339.3 L 139 344.7 L 129 347.7
+                  L 119 352.6 L 114.5 356 L 108.6 362 L 104.9 368 L 102.7 373 L 100.7 382
+                  L 100.5 387 L 100.9 392 L 102.7 400 L 106.6 408 L 110 412.6 L 114.4 417
+                  L 119 420.4 L 127 424.4 L 131 425.4 L 137 426.4 L 144 426.5 L 159 424.4
+                  L 172 420.4 L 181 415.2 L 190.3 406 L 194.1 400 L 196.4 395 L 199.3 384
+                  L 200.4 373 L 200.4 203 L 200.9 197 L 203 193.1 L 205 191.5 L 210 189.7
+                  L 344 162.7 L 349 162.7 L 351.8 164 L 353.5 166 L 354.6 170 L 354.7 285
+                  L 354.4 292 L 353.5 295 L 350.8 299 L 346 302.3 L 309 310.7 L 298 314.9
+                  L 290 319.8 L 282.9 327 L 277.7 336 L 274.8 347 L 274.7 355 L 275.8 361
+                  L 277.8 367 L 281.7 374 L 284.8 378 L 288 381.2 L 295 386.2 L 306 390.4
+                  L 312 391.2 L 319 391.1 L 337 388.3 L 344 386.1 L 350 383.4 L 355 380.3 Z"/>
+    </g>""",
+    # 321. Microsoft PowerPoint (com.microsoft.office.powerpoint). Traced off the Play 512 tile:
+    #   the 2023 Fluent mark - a circle split by an S-shaped seam into a lighter upper-right
+    #   segment and a darker body, with the dark red "P" badge hung off the lower left.
+    #   A first pass drew all three tones (disc, seam, badge) and did not read: the seam is a
+    #   colour boundary INSIDE one disc, so in monochrome it can only be a stroke, and a stroke
+    #   floating across the glyph looks like damage rather than a division - at 48 px it read as a
+    #   scratch. The seam is dropped here. What survives is what carries the brand: a disc with a
+    #   rounded-square letter badge on its lower left, which is also how the sibling ic_outlook is
+    #   built (badge filled in glyph colour, letter knocked out, held off its background by a gap).
+    #   Geometry measured off the tile. Because the artwork is a gradient on white, edges are taken
+    #   at the half-value between the LOCAL fill and the ground rather than at a fixed threshold -
+    #   the disc's upper right is pale enough that a fixed cut bites ~1.2 units inside the true
+    #   edge:
+    #     disc   least-squares fit to 584 subpixel edge points, centre (255.47, 255.32) r 171.87,
+    #            rms 0.13, max residual 0.44 - the tile centre to within 0.2
+    #     badge  left 70.92 and bottom 388.83 off the silhouette where only the badge exists;
+    #            right 224.50 and top 234.70 off the crimson/pink colour step. That is 153.58 x
+    #            154.13, i.e. a square of side 153.9. Corner radius 30.35.
+    #   The P is the one contoured part, carried over unchanged from the first pass and re-verified
+    #   against this tile: 2 contours (letter and counter), 38 points, IoU 0.9460 against the 0.5
+    #   isoline of the badge's locally-normalised coverage, bbox agreeing to within 1.3 units. It is
+    #   drawn as a cutout in the background colour now rather than filled, since the badge beneath
+    #   it is glyph colour.
+    #   The gap between badge and disc is 22 units, 6.6 px in the 192 tile and 1.6 px at 48. Widths
+    #   14/18/22/26 were rendered at both sizes: below 22 the gap starts to close up at launcher
+    #   size, above it the ring reads as a drawn outline rather than as separation.
+    #   Merged bbox x 70.92..427.34, y 83.45..427.19, centre (249.13, 255.32) - 6.3 left of the
+    #   disc's own centre, because the badge hangs out that side. Furthest point is the badge's
+    #   bottom-left corner at r 210.64, further than the disc's own r 178.21. Scale 0.29814 lands it
+    #   at r 62.8, the pack's usual reach. The glyph lights 7321 px, heavy against the pack median
+    #   of 3826 but this mark is a filled disc; it sits just above ic_teams (5953) and below
+    #   ic_google_calendar (8877), the two nearest filled marks.
+    #   Filed under Productivity, next to Teams and Outlook.
+    #   Components came from published appfilters, not a device - PowerPoint is not installed here
+    #   and there is no device attached to this machine.
+    #   com.microsoft.office.apphost.LaunchActivity is attested by Arcticons, snow and frost;
+    #   Arcticons also carries
+    #   com.microsoft.office.powerpoint.PPTActivity, the in-app document activity that older builds
+    #   also exposed to the launcher. Both are taken. A launcher activity added since would be
+    #   missing - confirm on the device the next time the app is installed.
+    "ic_powerpoint": """<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -255.32)">
+        <!-- the disc -->
+        <path fill="#D6DDF7" d="M 83.60 255.32 A 171.87 171.87 0 1 0 427.34 255.32 A 171.87 171.87 0 1 0 83.60 255.32 Z"/>
+        <!-- the gap that holds the badge off the disc: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.92 265.05 A 52.35 52.35 0 0 1 101.27 212.70 L 194.15 212.70 A 52.35 52.35 0 0 1 246.50 265.05 L 246.50 358.48 A 52.35 52.35 0 0 1 194.15 410.83 L 101.27 410.83 A 52.35 52.35 0 0 1 48.92 358.48 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.92 265.05 A 30.35 30.35 0 0 1 101.27 234.70 L 194.15 234.70 A 30.35 30.35 0 0 1 224.50 265.05 L 224.50 358.48 A 30.35 30.35 0 0 1 194.15 388.83 L 101.27 388.83 A 30.35 30.35 0 0 1 70.92 358.48 Z"/>
+        <!-- the P, knocked out of the badge: outline then counter -->
+        <path fill-rule="evenodd" fill="#313133" d="
+                  M 137 357.7 L 137.5 357 L 137.5 330 L 138 328.4 L 139 327.9 L 156 327.6
+                  L 166 324.5 L 173.4 320 L 177 316.6 L 181 310.9 L 183.2 305 L 184.4 299
+                  L 184.3 292 L 183.2 286 L 181.3 281 L 177.8 276 L 173 271.9 L 168 269
+                  L 161.6 267 L 155 265.8 L 119 265.7 L 117.1 266 L 116.7 267 L 116.7 357
+                  L 118 358.1 Z
+                  M 158 308.2 L 153.5 311 L 149 312.2 L 137.9 312 L 137.5 283 L 138 282
+                  L 146 281.7 L 153 282.4 L 157 284.5 L 159.5 287 L 161.6 291 L 162.4 297
+                  L 161.3 303 Z"/>
+    </g>""",
+    # 322. Microsoft OneNote (com.microsoft.office.onenote). Traced off the Play 512 tile: the
+    #   2023 Fluent mark - a page split by seams into three tones, with the dark purple "N" badge
+    #   hung off the left edge. Monochrome keeps the three relations: the page becomes the glyph,
+    #   the seams become cutouts in the background colour, the badge is a hole with a glyph-colour
+    #   border so its square still reads where it hangs outside the page, and the N is glyph
+    #   colour inside that hole.
+    #   NOTE: this is the treatment ic_powerpoint was FIRST drawn with and has since been moved
+    #   off - there the seam-as-stroke read as damage at 48 px and was dropped, and the badge was
+    #   rebuilt as a filled plate with the letter knocked out. The two no longer match. Whether
+    #   OneNote wants the same rework is an open question, not settled here: its seams are
+    #   straight edge-to-edge cuts rather than PowerPoint's S-curve, so they may well survive
+    #   where that one did not.
+    #   This artwork is all straight edges and circular corners, so it is
     #   fitted rather than contoured. The outline came from the 0.5 isoline of a coverage field
     #   normalised against a local ink estimate; corners are least-squares circle fits to that
     #   contour, straights and seams are sub-pixel step positions (parabolic peak of the
