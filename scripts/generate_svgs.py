@@ -3402,6 +3402,63 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
                   L 146 281.7 L 153 282.4 L 157 284.5 L 159.5 287 L 161.6 291 L 162.4 297
                   L 161.3 303 Z"/>
     </g>""",
+    # 322. Microsoft OneNote (com.microsoft.office.onenote). Traced off the Play 512 tile: the
+    #   2023 Fluent mark - a page split by seams into three tones, with the dark purple "N" badge
+    #   hung off the lower left. Same lockup as ic_powerpoint and simplified the same way, for the
+    #   same reason: the seams are colour boundaries INSIDE one shape, so monochrome can only draw
+    #   them as strokes, and a stroke floating across the glyph reads as damage rather than as a
+    #   division - here the S-curve left a bracket-shaped notch on the right edge at 48 px. The
+    #   seams are dropped. What survives is the page plus the badge, which is what carries the
+    #   brand, and it matches ic_powerpoint and ic_outlook: badge filled in glyph colour, letter
+    #   knocked out, held off its background by a gap.
+    #   Geometry measured off the tile, edges taken at the half-value between the LOCAL fill and
+    #   the ground rather than at a fixed threshold - the page's upper right is pale peach and a
+    #   fixed cut bites inside the true edge there.
+    #     page     left 122.00, top 91.09, right 388.95, bottom 419.76 (266.95 x 328.67), centred
+    #              on the tile to within 0.6. Corner radii are NOT uniform and are least-squares
+    #              circle fits to the subpixel edge: 56.51 top-left (rms 0.11) and 56.56
+    #              bottom-left (rms 0.16) against 32.04 top-right (rms 0.08) and 29.72
+    #              bottom-right (rms 0.08). The soft left side is the page's own shape, kept.
+    #              The bottom-left arc is mostly hidden behind the badge; it is fitted from the
+    #              strip below the badge (y 392..418), where 67 points still pin it to rms 0.16.
+    #     badge    left 70.92 and bottom 388.83 off the silhouette where only the badge exists,
+    #              right 224.54 and top 234.81 off the purple/lilac colour step; corner arc fit
+    #              r 30.27, rms 0.09. That is 153.62 x 154.02. Within 0.2 of ic_powerpoint's badge
+    #              in every dimension - Microsoft reuses one badge across the Fluent Office marks -
+    #              so the two icons carry the same plate at the same size, which is why the gap is
+    #              the same 22 there and here.
+    #   The N is the one contoured part, carried over from the first pass and re-verified against
+    #   this tile: 1 contour, no counter, 21 points, IoU 0.9672 against the 0.5 isoline of the
+    #   badge's locally-normalised coverage, bbox agreeing to within 0.4 units. It is drawn as a
+    #   cutout in the background colour now rather than filled, since the badge beneath it is
+    #   glyph colour.
+    #   Gap 22 units, 6.4 px in the 192 tile and 1.6 px at 48. Widths 14/18/22/26 were rendered at
+    #   both sizes: below 22 the gap closes up at launcher size, above it reads as a drawn outline
+    #   rather than as separation.
+    #   Merged bbox x 70.92..388.95, y 91.09..419.76, centre (229.94, 255.43) - 25.5 left of the
+    #   page's own centre, because the badge hangs out that side. Furthest point is the page's
+    #   bottom-right corner at r 216.37. Scale 0.29024 lands it at r 62.8, the pack's usual reach.
+    #   The glyph lights 6522 px, between ic_teams (5953) and ic_powerpoint (7321), which is where
+    #   a filled page belongs.
+    #   Filed under Productivity, next to PowerPoint, Teams and Outlook.
+    #   Components came from published appfilters, not a device - OneNote is not installed here and
+    #   there is no device attached to this machine. ONMSplashActivity and ONMLauncherActivity are
+    #   both attested by Arcticons and corroborated by snow. A launcher activity added since would
+    #   be missing - confirm on the device the next time the app is installed.
+    "ic_onenote": """<g transform="translate(96, 96) scale(0.29024) translate(-229.94, -255.43)">
+        <!-- the page: soft corners on the left, tight ones on the right -->
+        <path fill="#D6DDF7" d="M 122.00 147.60 A 56.51 56.51 0 0 1 178.51 91.09 L 356.91 91.09 A 32.04 32.04 0 0 1 388.95 123.13 L 388.95 390.04 A 29.72 29.72 0 0 1 359.23 419.76 L 178.56 419.76 A 56.56 56.56 0 0 1 122.00 363.20 Z"/>
+        <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.92 265.08 A 52.27 52.27 0 0 1 101.19 212.81 L 194.27 212.81 A 52.27 52.27 0 0 1 246.54 265.08 L 246.54 358.56 A 52.27 52.27 0 0 1 194.27 410.83 L 101.19 410.83 A 52.27 52.27 0 0 1 48.92 358.56 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.92 265.08 A 30.27 30.27 0 0 1 101.19 234.81 L 194.27 234.81 A 30.27 30.27 0 0 1 224.54 265.08 L 224.54 358.56 A 30.27 30.27 0 0 1 194.27 388.83 L 101.19 388.83 A 30.27 30.27 0 0 1 70.92 358.56 Z"/>
+        <!-- the N, knocked out of the badge: one contour, no counter -->
+        <path fill="#313133" d="
+                  M 189 357.9 L 189.4 356 L 189.1 266 L 171 265.8 L 169.8 267 L 169.9 327
+                  L 169 327.8 L 146.1 292 L 128.3 266 L 107 265.8 L 106 267 L 106 270
+                  L 106 357.1 L 107 358 L 125 358.1 L 125.5 357 L 125.5 295 L 126 293.9
+                  L 128.7 299 L 168 357.5 L 170 358 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

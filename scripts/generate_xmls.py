@@ -1063,6 +1063,8 @@ categories = {
         ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
+        ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
+        ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity"),
         ("ic_notion", "notion.id/notion.local.id.MainActivity"),
         ("ic_notion", "notion.id/notion.id.MainActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity"),
