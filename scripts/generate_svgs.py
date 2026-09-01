@@ -3598,28 +3598,32 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   0.9993. At scale 0.27653 that tolerance is 0.11 px in the 192 tile.
     #   Inside, unlike ic_onedrive, the boundaries are real edges rather than shading: the wave's
     #   crest steps about 50 lum across (52,193,236 above to 16,114,172 below at x 180) and the
-    #   wave's inner edge about 60. Both were traced as sub-pixel gradient ridges. Only the crest
-    #   is cut. The inner edge fits a circle cleanly - centre (284.43, 316.83) r 111.55, rms 0.096 -
-    #   but it divides two tones WITHIN the wave, and drawing both seams leaves three thin
-    #   crescents that mush at 48 px, which the style guide will not have. The crest is the
-    #   boundary that gives the mark its shape, so it is the one kept.
-    #   The crest is not a circle: trimming its ends walks the best-fit radius from 120.4 to 126.2
-    #   and the residuals wander systematically, so it is drawn as its measured ridge, reduced by
-    #   Douglas-Peucker at 0.3 units to 24 points, stroked 24 wide with round caps - 6.6 px in the
-    #   192 tile. That width came from the Office icons' seams, which have since been dropped:
-    #   ic_powerpoint, ic_onenote and ic_excel all read as damaged at 48 px with a stroke crossing
-    #   the glyph, and were rebuilt without one. The stroke is kept HERE because it is doing a
-    #   different job - it runs to the silhouette edge at one end and into the notch at the other,
-    #   so it divides the mark's outline rather than floating across an unbroken field, and it is
-    #   the only seam drawn, the same call the paragraph above makes against cutting the inner
-    #   edge too. Those three icons now carry a 22-unit gap instead; the 24 here is independent. The caps run into the silhouette edge at one
-    #   end and into the notch at the other, so no light bridge is left at either end.
+    #   wave's inner edge about 60. NEITHER is drawn. Both were traced first - the inner edge fits
+    #   a circle cleanly, centre (284.43, 316.83) r 111.55 rms 0.096, and the crest is not a circle
+    #   at all, since trimming its ends walks the best-fit radius from 120.4 to 126.2 with the
+    #   residuals wandering systematically, so it was drawn as its measured ridge, Douglas-Peucker
+    #   at 0.3 units to 24 points, stroked 24 wide with round caps. Those measurements are kept
+    #   here as the record of the attempt; the paths are gone.
+    #   Drawing both seams was rejected immediately: three thin crescents that mush at 48 px. The
+    #   crest alone was kept for a while on the argument that it runs to the silhouette edge at one
+    #   end and into the notch at the other, so it divides the outline rather than floating across
+    #   an unbroken field. Rendering it at 48 px settles that against itself - the crescent between
+    #   the stroke and the top edge closes into a grey smear, exactly the failure that took the
+    #   seams off ic_powerpoint, ic_onenote and ic_excel. So the crest goes too, and the silhouette
+    #   IS the mark, as on ic_onedrive.
+    #   That loses nothing this pack can carry: the crest is the boundary between the sphere and
+    #   the wave, and a one-colour glyph has no way to say sphere-vs-wave anyway. What identifies
+    #   Edge is the spiral outline with the notch cut into its right side, and that is entirely in
+    #   the silhouette.
     #   Furthest point is (407.3, 154.0) at r 182.62, on the spiral's outer bulge, past the
     #   sphere's own radius of about 176. Scale 0.27653 lands that at r 50.5 - NOT the 62.8 the
     #   boxy Office marks use. This is a round mark, where the reach is just the radius, and the
     #   round browser marks it sits next to all cluster there: ic_chrome 49.6, ic_samsung_internet
-    #   49.9, ic_firefox 50.6, ic_opera 51.6. At 5714 lit px it lands between ic_firefox (5041) and
-    #   ic_chrome (6503), which is what a near-solid disc of this size weighs.
+    #   49.9, ic_firefox 50.6, ic_opera 51.6. At 6237 lit px - 5714 while the crest was stroked,
+    #   the 523 px it was cutting out now given back - it lands between ic_firefox (5041) and
+    #   ic_chrome (6503), which is what a near-solid disc of this size weighs. Scale and reach are
+    #   unchanged by dropping the crest: the stroke was interior, with its caps running into the
+    #   silhouette, so it never touched the bounding box.
     #   Filed under Browsers.
     #   Components came from the Arcticons appfilter, not a device - Edge is not installed here and
     #   no device is attached to this machine. None of CandyBar, MaterialOS, snow or frost carry
@@ -3656,11 +3660,6 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
                   L 280 430.3 L 295 427.5 L 310 423.4 L 328 416.2 L 340 410.2 L 353 402.3
                   L 363 395.2 L 376 384.2 Z"/>
         <!-- the seam that holds the wave off the sphere it lies on -->
-        <path fill="none" stroke="#313133" stroke-width="24" stroke-linecap="round" d="
-                  M 87 221.3 L 93 210.5 L 98 203.7 L 103 197.9 L 109 192 L 116 186.2
-                  L 123 181.3 L 132 176.1 L 146 170 L 161 165.5 L 172 163.5 L 183 162.4
-                  L 195 162.4 L 212 164.5 L 228 168.4 L 243 174.2 L 254 180.1 L 259 183.4
-                  L 267 189.4 L 273 194.8 L 283 206.4 L 291 219.2 L 294 226.2 L 296 233"/>
     </g>""",
 }
 
