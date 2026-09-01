@@ -3346,41 +3346,36 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     </g>""",
     # 321. Microsoft PowerPoint (com.microsoft.office.powerpoint). Traced off the Play 512 tile:
     #   the 2023 Fluent mark - a circle split by an S-shaped seam into a lighter upper-right
-    #   segment and a darker body, with the dark red "P" badge hung off the lower left. Three
-    #   tones, and monochrome keeps all three relations: the circle body becomes the glyph, the
-    #   badge stays darker than it (a hole in the background colour), and the P stays lighter than
-    #   the badge (glyph colour again, inside the hole). The badge sits mostly inside the circle,
-    #   so only its left and bottom edges would show; it is stroked in glyph colour so the square
-    #   reads as a square rather than as a bite out of the disc.
-    #   Every part of this artwork is a circular primitive, so it is fitted rather than contoured.
-    #   Least-squares circle fits to the subpixel edges (luminance midpoint between the ground and
-    #   the neighbouring fill, interpolated across the edge):
-    #     circle     centre (255.47, 255.47) r 172.22, rms 0.32, max residual 0.98 over 1000+ edge
-    #                points - the tile centre to within 0.03
-    #     seam       upper arc centre (199.63, 155.44) r 55.68 rms 0.11; inner corner centre
-    #                (286.37, 224.68) r 30.92 rms 0.07; lower arc centre (355.28, 311.48) r 55.97
-    #                rms 0.09. All three are tangent to the straights they meet to within 0.2: the
-    #                seam is x 255.5 from y 155.4 down to y 224.7, then y 255.5 from x 286.4 to
-    #                x 355.3, and the two outer arcs run out to the circle at (171.05, 104.24) and
-    #                (406.44, 340.19).
-    #     badge      corner arc centre (101.33, 358.51) r 30.35 rms 0.10, giving left 70.98 and
-    #                bottom 388.86; the right edge measures 224.6 and the top 235.4, i.e. a square
-    #                of side 153.7, which is what is drawn.
-    #   The P is the one contoured part. The badge carries a gradient, so its coverage field is
-    #   normalised against a LOCAL ground estimate (badge luminance box-blurred over a 61-unit
-    #   window) the way ic_wow and ic_zoom are, then taken at the 0.5 isoline by marching squares
-    #   and reduced by Douglas-Peucker at 0.4 units: 2 contours - the letter and its counter -
-    #   38 points, IoU 0.9895 against the source mask, where the untouched isoline scores 0.9982.
-    #   At scale 0.28834 that tolerance is 0.12 px in the 192 tile, so straight segments do for
-    #   the bowl, as on ic_wow and ic_zoom.
-    #   Seam and badge border are both 24 units, 6.9 px in the 192 tile and 1.7 px at 48, which is
-    #   the thinnest either can be and still hold at launcher size.
-    #   Measured bbox, strokes included, x 58.98..427.69, y 83.25..427.69, centre (243.34, 255.47)
-    #   - 12.1 left of the circle's own centre, because the badge hangs out that side. Furthest
-    #   point is the badge's outer bottom-left corner at r 217.80, further than the circle's own
-    #   r 184.4. Scale 0.28834 lands it at r 62.8, the pack's usual reach. The glyph lights 6321 px
-    #   in the tile: heavy against the pack median of 3826, but this mark is a filled disc, and it
-    #   sits between ic_teams (5953) and ic_google_calendar (8877) rather than outside them.
+    #   segment and a darker body, with the dark red "P" badge hung off the lower left.
+    #   A first pass drew all three tones (disc, seam, badge) and did not read: the seam is a
+    #   colour boundary INSIDE one disc, so in monochrome it can only be a stroke, and a stroke
+    #   floating across the glyph looks like damage rather than a division - at 48 px it read as a
+    #   scratch. The seam is dropped here. What survives is what carries the brand: a disc with a
+    #   rounded-square letter badge on its lower left, which is also how the sibling ic_outlook is
+    #   built (badge filled in glyph colour, letter knocked out, held off its background by a gap).
+    #   Geometry measured off the tile. Because the artwork is a gradient on white, edges are taken
+    #   at the half-value between the LOCAL fill and the ground rather than at a fixed threshold -
+    #   the disc's upper right is pale enough that a fixed cut bites ~1.2 units inside the true
+    #   edge:
+    #     disc   least-squares fit to 584 subpixel edge points, centre (255.47, 255.32) r 171.87,
+    #            rms 0.13, max residual 0.44 - the tile centre to within 0.2
+    #     badge  left 70.92 and bottom 388.83 off the silhouette where only the badge exists;
+    #            right 224.50 and top 234.70 off the crimson/pink colour step. That is 153.58 x
+    #            154.13, i.e. a square of side 153.9. Corner radius 30.35.
+    #   The P is the one contoured part, carried over unchanged from the first pass and re-verified
+    #   against this tile: 2 contours (letter and counter), 38 points, IoU 0.9460 against the 0.5
+    #   isoline of the badge's locally-normalised coverage, bbox agreeing to within 1.3 units. It is
+    #   drawn as a cutout in the background colour now rather than filled, since the badge beneath
+    #   it is glyph colour.
+    #   The gap between badge and disc is 22 units, 6.6 px in the 192 tile and 1.6 px at 48. Widths
+    #   14/18/22/26 were rendered at both sizes: below 22 the gap starts to close up at launcher
+    #   size, above it the ring reads as a drawn outline rather than as separation.
+    #   Merged bbox x 70.92..427.34, y 83.45..427.19, centre (249.13, 255.32) - 6.3 left of the
+    #   disc's own centre, because the badge hangs out that side. Furthest point is the badge's
+    #   bottom-left corner at r 210.64, further than the disc's own r 178.21. Scale 0.29814 lands it
+    #   at r 62.8, the pack's usual reach. The glyph lights 7321 px, heavy against the pack median
+    #   of 3826 but this mark is a filled disc; it sits just above ic_teams (5953) and below
+    #   ic_google_calendar (8877), the two nearest filled marks.
     #   Filed under Productivity, next to Teams and Outlook.
     #   Components came from published appfilters, not a device - PowerPoint is not installed here
     #   and there is no device attached to this machine.
@@ -3389,16 +3384,15 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   com.microsoft.office.powerpoint.PPTActivity, the in-app document activity that older builds
     #   also exposed to the launcher. Both are taken. A launcher activity added since would be
     #   missing - confirm on the device the next time the app is installed.
-    "ic_powerpoint": """<g transform="translate(96, 96) scale(0.28834) translate(-243.34, -255.47)">
-        <!-- the circle, with the badge square punched out of it -->
-        <path fill-rule="evenodd" fill="#D6DDF7" d="M 83.25 255.47 A 172.22 172.22 0 1 0 427.69 255.47 A 172.22 172.22 0 1 0 83.25 255.47 Z
-                 M 70.98 265.51 L 70.98 358.51 A 30.35 30.35 0 0 0 101.33 388.86 L 194.33 388.86 A 30.35 30.35 0 0 0 224.68 358.51 L 224.68 265.51 A 30.35 30.35 0 0 0 194.33 235.16 L 101.33 235.16 A 30.35 30.35 0 0 0 70.98 265.51 Z"/>
-        <!-- the seam between the two circle segments -->
-        <path fill="none" stroke="#313133" stroke-width="24" d="M 171.05 104.24 A 55.68 55.68 0 0 1 255.31 155.44 L 255.45 224.68 A 30.92 30.92 0 0 0 286.37 255.60 L 355.28 255.51 A 55.97 55.97 0 0 1 406.44 340.19"/>
-        <!-- the badge border, the only part of the badge that shows outside the circle -->
-        <path fill="none" stroke="#D6DDF7" stroke-width="24" d="M 70.98 265.51 L 70.98 358.51 A 30.35 30.35 0 0 0 101.33 388.86 L 194.33 388.86 A 30.35 30.35 0 0 0 224.68 358.51 L 224.68 265.51 A 30.35 30.35 0 0 0 194.33 235.16 L 101.33 235.16 A 30.35 30.35 0 0 0 70.98 265.51 Z"/>
-        <!-- the P, outline then counter -->
-        <path fill-rule="evenodd" fill="#D6DDF7" d="
+    "ic_powerpoint": """<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -255.32)">
+        <!-- the disc -->
+        <path fill="#D6DDF7" d="M 83.60 255.32 A 171.87 171.87 0 1 0 427.34 255.32 A 171.87 171.87 0 1 0 83.60 255.32 Z"/>
+        <!-- the gap that holds the badge off the disc: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.92 265.05 A 52.35 52.35 0 0 1 101.27 212.70 L 194.15 212.70 A 52.35 52.35 0 0 1 246.50 265.05 L 246.50 358.48 A 52.35 52.35 0 0 1 194.15 410.83 L 101.27 410.83 A 52.35 52.35 0 0 1 48.92 358.48 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.92 265.05 A 30.35 30.35 0 0 1 101.27 234.70 L 194.15 234.70 A 30.35 30.35 0 0 1 224.50 265.05 L 224.50 358.48 A 30.35 30.35 0 0 1 194.15 388.83 L 101.27 388.83 A 30.35 30.35 0 0 1 70.92 358.48 Z"/>
+        <!-- the P, knocked out of the badge: outline then counter -->
+        <path fill-rule="evenodd" fill="#313133" d="
                   M 137 357.7 L 137.5 357 L 137.5 330 L 138 328.4 L 139 327.9 L 156 327.6
                   L 166 324.5 L 173.4 320 L 177 316.6 L 181 310.9 L 183.2 305 L 184.4 299
                   L 184.3 292 L 183.2 286 L 181.3 281 L 177.8 276 L 173 271.9 L 168 269
