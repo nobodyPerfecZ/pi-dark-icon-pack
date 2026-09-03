@@ -1477,6 +1477,7 @@ drawable_only = {
     # verified with `adb ... query-activities`.
     "Shopping": [
         "ic_momox_fashion",
+        "ic_momox_shop",
     ],
     "Ordner": [
         "ic_folder_bildung",
