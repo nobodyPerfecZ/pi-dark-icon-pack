@@ -1471,6 +1471,14 @@ categories = {
 
 # Drawable-only icons (shown in the icon list, no app component mapping)
 drawable_only = {
+    # com.momoxfashion appears in no published appfilter (Arcticons, CandyBar, MaterialOS, snow,
+    # frost) and is not installed here, so its launcher activity has never been observed and none
+    # is guessed. Picker-only until then; move it into "Shopping" once the component has been
+    # verified with `adb ... query-activities`.
+    "Shopping": [
+        "ic_momox_fashion",
+        "ic_momox_shop",
+    ],
     "Ordner": [
         "ic_folder_bildung",
         "ic_folder_chatbots",

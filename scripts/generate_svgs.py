@@ -3816,6 +3816,221 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 407.5 230.0 L 406.0 234.9 L 403.0 238.4 L 399.0 240.4 L 395.0 240.7 L 390.0 239.4
               L 387.0 236.9 L 384.6 233.0 L 383.9 229.0 L 385.0 224.0 L 388.0 220.0 L 392.0 217.6 Z"/>
     </g>""",
+    # 328. momox fashion (com.momoxfashion). Traced off the Play 512 tile: a two-line lockup, no
+    #   symbol - "momox" in the heavy geometric rounded lowercase the parent brand uses, with
+    #   "FASHION" beneath it in a lighter tracked-out uppercase of roughly the same width.
+    #   Both lines are traced. Unlike ic_medimops, where the small "by momox" tagline was dropped,
+    #   the second line here IS the distinguishing half of the name: drop it and the glyph is
+    #   ic_momox, indistinguishable in the picker and on the launcher.
+    #   The uploaded tile is a white rounded square (corner radius about 77) on a BLACK ground, so
+    #   the four corners are ink under any naive threshold. They are not part of the mark - the
+    #   trace is restricted to rows 150..380, which holds both lines and nothing else.
+    #   Ground is white, so as with ic_medimops it cannot become the circle: the lettering becomes
+    #   the glyph and the circle stays the pack's flat #313133. The counters in the two o, the A
+    #   and the O are real holes in the artwork, so they stay holes.
+    #   Contours were taken at the 0.5 coverage isoline by marching squares on luminance (ground
+    #   255, mark 0) and reduced by Douglas-Peucker at 0.4 units - tighter than the 0.5 ic_medimops
+    #   uses, because the FASHION strokes are thin enough that 0.5 costs real shape (IoU 0.9795 vs
+    #   0.9877). 16 contours - m, o, m, o, x, then F, A, S, H, I, O, N, plus the four counters -
+    #   407 points, IoU 0.9877 against the source mask, where the untouched isoline scores 1.0000.
+    #   At scale 0.29857 that tolerance is 0.12 px in the 192 tile, well under the quarter-pixel
+    #   the final render resolves, so the curves are drawn with straight segments the way ic_wero,
+    #   ic_babbel, ic_momox and ic_medimops are. One even-odd path, so the counters read as holes
+    #   on any launcher background.
+    #   Measured bbox x 55.52..455.50, y 188.18..323.51 (400.0 x 135.3, aspect 2.96 - much
+    #   chunkier than the pack's one-line wordmarks), centre (255.51, 255.84), which is the tile
+    #   centre to within a third of a unit, so the re-centring is very nearly a no-op. The ink
+    #   centroid is (254.92, 245.31), 10.5 units high of that because "momox" carries far more ink
+    #   than "FASHION"; the bbox centre is used anyway, on the same rule as ic_babbel and ic_wow -
+    #   it is the cap/baseline band that has to look centred on a wordmark, not the ink.
+    #   Furthest point is the bottom-left corner of the "F" at r 210.34. Scale 0.29857 lands it at
+    #   r 62.8, the shared wordmark reach (momox 62.8, arte 62.8, Wero 62.8, Babbel 62.8, WOW
+    #   62.8). Two lines spend that reach on height rather than width: the block is 120 x 40 in the
+    #   192 tile and the mark is 1826 lit px, so it sits mid-pack among the wordmarks - heavier
+    #   than momox (1045), Babbel (1247) and ebay (1198), just under arte (1875) - and still well
+    #   under the pack median of 3867. Checked at 48 px: "momox" holds, and "FASHION" still reads
+    #   as a word band, which is all it has to do to separate this from ic_momox.
+    #   Components are NOT mapped yet. com.momoxfashion appears in no published appfilter
+    #   (Arcticons, CandyBar, MaterialOS, snow, frost all miss it), the taptrap manifest dump that
+    #   supplied ic_medimops has no entry for it, and it is not installed here - so there is no
+    #   observed component and none is guessed. The glyph ships picker-only until the activity is
+    #   read off a device with the adb query in AGENTS.md.
+    "ic_momox_fashion": """<g transform="translate(96, 96) scale(0.29857) translate(-255.51, -255.84)">
+        <!-- one even-odd path, subpaths in order: m, o, m, o, x, then F, A, S, H, I, O, N,
+             then the four counters: the two o, then A and O -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 82.0 188.2 L 76.0 188.7 L 70.0 190.8 L 67.0 192.6 L 61.0 198.4 L 57.6 204.0 L 55.6 212.0
+              L 55.7 252.0 L 70.2 252.0 L 70.7 212.0 L 72.5 208.0 L 76.0 204.6 L 78.0 203.7 L 82.0 203.2
+              L 86.0 203.8 L 88.0 204.8 L 91.4 208.0 L 93.2 212.0 L 93.4 251.0 L 94.0 252.2 L 108.3 252.0
+              L 108.8 212.0 L 110.6 208.0 L 114.0 204.7 L 116.0 203.7 L 120.0 203.2 L 124.0 203.7
+              L 126.0 204.7 L 129.5 208.0 L 131.4 212.0 L 131.9 252.0 L 146.3 252.0 L 146.2 210.0
+              L 143.4 202.0 L 138.8 196.0 L 132.0 190.8 L 125.0 188.5 L 117.0 188.4 L 111.0 189.6
+              L 105.0 192.7 L 101.0 196.0 L 97.0 192.7 L 91.0 189.6 L 87.0 188.5 Z M 187.0 188.2 L 180.0 188.7
+              L 174.0 190.6 L 170.0 192.8 L 164.0 197.7 L 159.6 203.0 L 156.6 209.0 L 155.7 212.0
+              L 154.7 220.0 L 155.6 228.0 L 156.9 232.0 L 159.5 237.0 L 164.0 242.5 L 167.0 245.3
+              L 173.0 249.2 L 179.0 251.3 L 187.0 252.2 L 194.0 251.4 L 198.0 250.2 L 204.0 247.2
+              L 209.1 243.0 L 213.4 238.0 L 216.2 233.0 L 218.3 226.0 L 218.6 220.0 L 218.2 214.0
+              L 216.4 208.0 L 213.1 202.0 L 209.0 197.3 L 205.0 193.8 L 199.0 190.5 L 193.0 188.6 Z
+              M 253.0 188.2 L 248.0 188.6 L 244.0 189.7 L 238.0 193.0 L 232.6 198.0 L 228.6 205.0
+              L 227.6 208.0 L 226.8 215.0 L 226.8 251.0 L 227.3 252.0 L 241.4 252.0 L 242.0 213.0
+              L 242.7 210.0 L 246.0 205.7 L 249.0 203.8 L 253.0 203.2 L 257.0 203.6 L 259.0 204.6
+              L 262.0 207.2 L 264.3 211.0 L 265.0 251.9 L 279.4 252.0 L 279.8 251.0 L 279.8 215.0
+              L 280.5 211.0 L 284.0 205.8 L 287.0 203.9 L 291.0 203.2 L 295.0 203.6 L 297.7 205.0
+              L 300.1 207.0 L 302.4 211.0 L 303.0 215.0 L 303.0 251.0 L 303.5 252.0 L 317.4 252.0
+              L 317.9 251.0 L 317.9 215.0 L 317.4 209.0 L 314.3 201.0 L 310.0 195.7 L 303.0 190.6
+              L 297.0 188.6 L 291.0 188.2 L 285.0 188.8 L 278.0 191.6 L 272.0 195.8 L 267.0 191.9
+              L 263.0 189.8 L 259.0 188.6 Z M 358.0 188.2 L 352.0 188.6 L 345.0 190.8 L 340.0 193.7
+              L 335.2 198.0 L 331.7 202.0 L 328.7 207.0 L 326.7 213.0 L 326.1 220.0 L 326.7 227.0
+              L 328.6 233.0 L 330.8 237.0 L 335.7 243.0 L 341.0 247.3 L 347.0 250.3 L 351.0 251.4
+              L 358.0 252.2 L 365.0 251.5 L 369.0 250.4 L 375.0 247.4 L 380.4 243.0 L 385.4 237.0
+              L 388.3 231.0 L 389.4 227.0 L 390.2 220.0 L 389.4 213.0 L 387.4 207.0 L 385.2 203.0
+              L 381.0 197.8 L 376.0 193.6 L 371.0 190.7 L 365.0 188.8 Z M 390.0 188.2 L 388.9 189.0
+              L 412.3 220.0 L 388.8 252.0 L 407.0 252.1 L 422.0 233.0 L 437.0 252.2 L 455.0 252.0
+              L 431.5 220.0 L 454.1 190.0 L 454.7 189.0 L 454.0 188.2 L 437.0 188.2 L 435.8 189.0
+              L 422.0 207.3 L 407.0 188.3 Z M 57.0 275.2 L 56.0 275.2 L 55.5 276.0 L 55.5 321.0 L 56.0 322.1
+              L 63.0 322.2 L 63.5 321.0 L 63.8 302.0 L 82.0 301.8 L 82.8 301.0 L 82.8 295.0 L 82.0 293.8
+              L 64.0 293.8 L 63.5 293.0 L 63.5 284.0 L 64.0 283.1 L 96.0 283.0 L 96.4 276.0 L 96.0 275.3
+              L 95.0 275.2 Z M 126.0 275.2 L 124.7 276.0 L 100.5 321.0 L 100.7 322.0 L 109.0 321.8
+              L 115.0 311.3 L 143.0 311.2 L 150.0 322.2 L 158.0 322.2 L 158.3 321.0 L 134.0 276.4
+              L 133.0 275.2 Z M 194.0 273.7 L 185.0 274.7 L 180.0 276.6 L 176.6 279.0 L 174.8 281.0
+              L 172.7 286.0 L 172.7 290.0 L 173.7 294.0 L 175.6 297.0 L 178.0 299.2 L 183.0 301.0
+              L 202.0 301.7 L 208.0 302.7 L 210.0 303.8 L 211.3 306.0 L 211.4 310.0 L 210.4 312.0
+              L 207.0 314.4 L 204.0 315.3 L 190.0 315.4 L 182.0 313.4 L 173.0 309.2 L 169.6 315.0
+              L 169.7 316.0 L 175.0 319.3 L 180.0 321.3 L 189.0 323.3 L 202.0 323.5 L 209.0 322.3
+              L 215.0 319.0 L 218.3 315.0 L 219.4 312.0 L 219.9 307.0 L 219.4 303.0 L 218.0 300.1
+              L 214.0 296.6 L 209.0 294.7 L 201.0 293.8 L 187.0 293.4 L 184.0 292.6 L 182.9 292.0
+              L 181.5 290.0 L 181.6 286.0 L 185.0 282.9 L 189.0 281.8 L 194.0 281.5 L 204.0 282.7
+              L 213.0 286.6 L 214.0 286.4 L 217.3 280.0 L 213.0 277.7 L 207.0 275.5 Z M 239.0 275.2
+              L 238.3 276.0 L 238.3 321.0 L 238.8 322.0 L 246.0 321.8 L 246.3 303.0 L 247.0 301.9
+              L 274.2 302.0 L 275.1 303.0 L 275.1 321.0 L 276.0 322.2 L 282.4 322.0 L 283.1 321.0
+              L 283.0 275.8 L 282.0 275.2 L 276.0 275.2 L 275.1 276.0 L 275.1 293.0 L 274.0 294.0
+              L 247.0 294.0 L 246.3 293.0 L 246.3 276.0 L 245.0 275.2 Z M 308.0 275.2 L 306.6 276.0
+              L 306.6 321.0 L 307.0 322.0 L 308.0 322.2 L 314.0 322.2 L 314.6 321.0 L 314.6 276.0
+              L 314.0 275.2 Z M 363.0 273.7 L 351.0 275.6 L 343.0 279.6 L 336.9 286.0 L 334.9 290.0
+              L 333.7 295.0 L 333.7 301.0 L 334.6 306.0 L 336.8 311.0 L 339.0 313.9 L 342.2 317.0
+              L 347.0 320.3 L 352.0 322.3 L 357.0 323.4 L 367.0 323.4 L 372.0 322.3 L 377.0 320.4
+              L 382.0 317.3 L 386.4 313.0 L 388.4 310.0 L 390.4 305.0 L 391.1 301.0 L 391.2 296.0
+              L 389.4 289.0 L 386.4 284.0 L 383.0 280.6 L 379.0 277.8 L 374.0 275.6 Z M 411.0 275.2
+              L 410.2 276.0 L 410.2 321.0 L 410.7 322.0 L 417.0 322.2 L 418.3 321.0 L 418.3 289.0
+              L 419.0 288.2 L 447.0 321.5 L 448.0 322.2 L 455.0 322.2 L 455.5 321.0 L 455.5 276.0
+              L 455.0 275.2 L 448.0 275.2 L 447.5 276.0 L 447.5 308.0 L 447.0 309.3 L 419.0 276.0
+              L 418.0 275.2 Z M 187.0 203.4 L 193.0 204.5 L 198.3 208.0 L 202.4 214.0 L 203.5 220.0
+              L 202.4 226.0 L 198.5 232.0 L 194.0 235.3 L 191.0 236.4 L 187.0 236.8 L 183.0 236.5
+              L 180.0 235.5 L 174.8 232.0 L 172.5 229.0 L 170.7 225.0 L 170.1 220.0 L 171.6 213.0
+              L 175.0 208.2 L 180.0 204.7 L 183.0 203.7 Z M 358.0 203.4 L 362.0 203.8 L 365.0 204.8
+              L 370.0 208.4 L 373.3 213.0 L 374.3 216.0 L 374.7 220.0 L 374.4 224.0 L 373.4 227.0
+              L 370.0 231.8 L 365.0 235.4 L 362.0 236.5 L 358.0 236.8 L 354.0 236.4 L 351.0 235.4
+              L 346.3 232.0 L 342.7 227.0 L 341.7 224.0 L 341.4 220.0 L 341.6 217.0 L 342.9 213.0
+              L 346.0 208.5 L 351.0 204.8 L 355.0 203.6 Z M 129.0 284.6 L 130.3 286.0 L 139.0 303.1
+              L 119.5 303.0 L 119.6 302.0 Z M 363.0 281.9 L 369.0 282.6 L 373.0 283.9 L 379.0 287.9
+              L 382.2 293.0 L 383.1 297.0 L 383.1 300.0 L 381.4 306.0 L 379.0 309.1 L 375.0 312.2
+              L 370.0 314.4 L 366.0 315.3 L 358.0 315.3 L 351.0 313.2 L 345.4 309.0 L 342.6 304.0
+              L 341.7 297.0 L 343.7 291.0 L 349.0 285.6 L 355.0 282.9 Z"/>
+    </g>""",
+    # 329. momox shop (de.momox.momoxshop). Traced off the Play 512 tile: the third two-line momox
+    #   lockup, and the first that is two-COLOUR - "momox" in blue (#002DC8) over "SHOP" in red
+    #   (#FF4342), the SHOP line right-aligned under the tail of the wordmark rather than centred.
+    #   Monochrome costs nothing even so: the two lines are held apart by a 24-row gap (268 to 293),
+    #   not by colour alone, so flattening both to the glyph colour merges nothing. As with
+    #   ic_momox_fashion the second line is kept - without it this is ic_momox.
+    #   The two inks do force a per-line coverage field. Blue bottoms out at min-channel 0 and red
+    #   at 66, so one global threshold would put the red 0.5 isoline at t 0.63 and quietly shrink
+    #   SHOP; each line is normalised against its own ink instead (split at y 281).
+    #   Ground is white, so as with ic_medimops and ic_momox_fashion it cannot become the circle:
+    #   the lettering becomes the glyph and the circle stays the pack's flat #313133. The counters
+    #   in the two o, the O and the P are real holes, so they stay holes.
+    #   Contours at the 0.5 coverage isoline by marching squares, reduced by Douglas-Peucker at 0.4
+    #   units to match ic_momox_fashion: 13 contours - m, o, m, o, x, then S, H, O, P, plus the four
+    #   counters - 359 points, IoU 0.9870 against the source mask, where the untouched isoline
+    #   scores 1.0000. At scale 0.25946 that tolerance is 0.10 px in the 192 tile, well under the
+    #   quarter-pixel the final render resolves, so the curves are drawn with straight segments the
+    #   way ic_wero, ic_babbel, ic_momox, ic_medimops and ic_momox_fashion are. One even-odd path.
+    #   Measured bbox x 21.50..487.30, y 193.50..326.51 (465.8 x 133.0, aspect 3.50), centre
+    #   (254.40, 260.00). The ink centroid is (267.02, 236.76) - 12.6 right and 23.2 high, the
+    #   largest split in the pack, because SHOP is right-aligned and low while the heavy momox line
+    #   sits high. The bbox centre is used anyway, on the ic_babbel/ic_wow rule: it is the
+    #   cap/baseline band that has to look centred on a wordmark, not the ink.
+    #   Furthest point is the top-right terminal of the "x" at r 242.04. Scale 0.25946 lands it at
+    #   r 62.8, the shared wordmark reach (momox 62.8, arte 62.8, Wero 62.8, Babbel 62.8, WOW
+    #   62.8). That is the smallest scale in the momox family (fashion 0.29857, medimops 0.30608)
+    #   purely because this wordmark spans 465.8 of the 512 tile where fashion spans 400 - the
+    #   letters land at the same size: the momox line is 19.3 tall in the 192 tile against
+    #   ic_momox_fashion's 19.1, so the four read as one family on a launcher.
+    #   1345 lit px, block 120 x 34 in the 192 tile - between momox (1045) and ic_momox_fashion
+    #   (1826), well under the pack median of 3867.
+    #   Checked at 48 px, and this is the weakest of the four: SHOP degrades to a smudge rather
+    #   than a readable band the way FASHION still does, because it is a short right-aligned line
+    #   of lighter strokes. It still separates from ic_momox - the tail is visibly there and the
+    #   momox line is narrower - but the separation is carried by silhouette, not by the word.
+    #   Components are NOT mapped yet. de.momox.momoxshop appears in no published appfilter
+    #   (Arcticons, CandyBar, MaterialOS, snow, frost all miss it), the taptrap manifest dump that
+    #   supplied ic_medimops has no entry for it, GitHub code search returns nothing at all, and it
+    #   is not installed here - so there is no observed component and none is guessed. The glyph
+    #   ships picker-only until the activity is read off a device with the adb query in AGENTS.md.
+    "ic_momox_shop": """<g transform="translate(96, 96) scale(0.25946) translate(-254.40, -260.00)">
+        <!-- one even-odd path, subpaths in order: m, o, m, o, x, then S, H, O, P,
+             then the four counters: the two o, then O and P -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 52.0 193.5 L 43.0 194.8 L 35.0 198.7 L 31.0 202.1 L 26.7 207.0 L 23.5 213.0 L 21.5 222.0
+              L 21.5 267.0 L 22.0 268.0 L 38.0 268.0 L 39.0 267.4 L 39.2 224.0 L 39.7 220.0 L 42.8 215.0
+              L 46.0 212.6 L 48.0 211.6 L 53.0 211.0 L 57.0 211.6 L 61.0 213.9 L 63.0 216.0 L 65.3 220.0
+              L 65.9 224.0 L 65.9 267.0 L 67.0 268.0 L 83.0 268.0 L 83.6 267.0 L 83.9 222.0 L 85.9 217.0
+              L 89.0 213.7 L 93.0 211.5 L 97.0 211.0 L 101.0 211.5 L 104.0 212.7 L 108.5 217.0 L 110.3 221.0
+              L 110.6 267.0 L 111.0 267.9 L 127.0 268.0 L 128.0 267.5 L 128.0 221.0 L 127.2 216.0
+              L 125.3 211.0 L 122.2 206.0 L 118.6 202.0 L 111.0 196.6 L 106.0 194.6 L 101.0 193.6 L 94.0 193.6
+              L 88.0 194.7 L 81.0 197.9 L 75.0 202.6 L 70.0 198.7 L 64.0 195.5 L 57.0 193.7 Z M 174.0 193.5
+              L 165.0 194.5 L 159.0 196.6 L 152.0 200.9 L 147.5 205.0 L 142.6 211.0 L 139.9 216.0
+              L 137.7 223.0 L 137.0 231.0 L 137.6 238.0 L 139.7 245.0 L 143.6 252.0 L 148.0 257.0
+              L 153.0 261.4 L 160.0 265.3 L 167.0 267.4 L 174.0 267.9 L 182.0 267.3 L 186.0 266.3
+              L 193.0 263.1 L 199.6 258.0 L 204.3 253.0 L 209.3 244.0 L 211.3 236.0 L 211.5 231.0
+              L 210.4 221.0 L 208.3 215.0 L 205.4 210.0 L 200.2 204.0 L 195.0 199.7 L 187.0 195.6
+              L 180.0 193.8 Z M 297.0 193.5 L 291.0 193.8 L 284.0 195.7 L 280.0 197.7 L 274.0 202.5
+              L 267.0 197.6 L 261.0 194.9 L 255.0 193.6 L 247.0 193.7 L 242.0 194.7 L 237.0 196.8
+              L 229.0 202.8 L 223.7 210.0 L 220.7 219.0 L 220.4 267.0 L 221.0 268.0 L 237.0 268.0
+              L 237.9 267.0 L 237.9 224.0 L 238.6 220.0 L 240.8 216.0 L 243.0 213.8 L 247.0 211.6
+              L 251.0 211.0 L 256.0 211.7 L 258.0 212.6 L 262.0 216.2 L 264.4 221.0 L 265.0 267.7
+              L 282.0 268.0 L 282.5 267.0 L 282.7 222.0 L 284.7 217.0 L 288.0 213.6 L 291.0 211.8
+              L 296.0 211.0 L 301.0 211.8 L 304.0 213.6 L 307.3 217.0 L 309.4 222.0 L 309.5 267.0
+              L 310.0 268.0 L 326.0 268.0 L 327.0 267.1 L 327.0 224.0 L 326.5 218.0 L 325.4 214.0
+              L 320.3 205.0 L 315.0 199.9 L 308.0 195.7 L 301.0 193.8 Z M 373.0 193.5 L 368.0 193.7
+              L 360.0 195.7 L 351.0 200.7 L 346.3 205.0 L 342.7 209.0 L 338.6 216.0 L 336.6 222.0
+              L 335.7 231.0 L 336.8 240.0 L 338.9 246.0 L 341.7 251.0 L 347.0 257.3 L 353.0 262.3
+              L 359.0 265.4 L 365.0 267.2 L 373.0 267.9 L 381.0 267.3 L 387.0 265.4 L 393.0 262.3
+              L 399.0 257.4 L 404.4 251.0 L 407.2 246.0 L 409.3 240.0 L 410.4 231.0 L 409.4 222.0
+              L 407.4 216.0 L 403.4 209.0 L 399.0 204.2 L 394.0 199.9 L 386.0 195.6 L 378.0 193.7 Z
+              M 412.0 193.5 L 410.6 194.0 L 435.3 227.0 L 437.6 231.0 L 410.9 267.0 L 411.0 268.0
+              L 432.0 267.7 L 449.0 245.7 L 466.0 267.9 L 486.0 268.0 L 486.8 267.0 L 486.2 266.0
+              L 460.1 231.0 L 461.7 228.0 L 487.3 194.0 L 486.0 193.5 L 466.0 193.5 L 449.0 215.6
+              L 432.0 193.6 Z M 349.0 292.5 L 343.0 293.5 L 339.2 296.0 L 336.7 300.0 L 336.7 304.0
+              L 338.0 306.5 L 341.0 309.0 L 344.0 310.4 L 353.0 312.7 L 354.9 314.0 L 356.2 316.0
+              L 356.3 318.0 L 355.0 320.0 L 353.0 321.3 L 350.0 321.7 L 346.0 321.4 L 341.0 318.2
+              L 337.0 318.2 L 336.1 319.0 L 337.8 322.0 L 342.0 325.1 L 346.0 326.3 L 352.0 326.4
+              L 358.0 324.3 L 361.2 321.0 L 362.3 317.0 L 361.4 313.0 L 359.0 310.4 L 356.0 308.6
+              L 344.4 305.0 L 342.6 303.0 L 342.8 300.0 L 345.0 297.9 L 349.0 297.2 L 352.0 297.6
+              L 356.0 300.5 L 361.0 300.5 L 361.5 300.0 L 359.1 296.0 L 356.0 293.8 L 353.0 292.7 Z
+              M 378.0 292.4 L 377.0 293.0 L 377.0 326.0 L 380.0 326.5 L 383.2 326.0 L 383.2 312.0
+              L 384.0 311.4 L 398.0 311.4 L 399.1 312.0 L 399.1 326.0 L 400.0 326.5 L 405.0 326.3
+              L 405.3 293.0 L 403.0 292.4 L 400.0 292.4 L 399.1 293.0 L 399.1 305.0 L 398.4 306.0
+              L 384.0 306.2 L 383.2 305.0 L 383.2 293.0 L 382.0 292.4 Z M 433.0 292.4 L 426.0 293.6
+              L 422.0 295.8 L 419.6 298.0 L 416.7 303.0 L 415.7 311.0 L 417.8 318.0 L 422.2 323.0
+              L 426.0 325.3 L 429.0 326.2 L 435.0 326.5 L 442.0 324.5 L 447.4 320.0 L 450.3 314.0
+              L 450.6 308.0 L 449.4 302.0 L 445.7 297.0 L 441.0 293.8 L 437.0 292.6 Z M 474.0 292.4
+              L 464.0 292.4 L 463.4 293.0 L 463.4 326.0 L 464.0 326.5 L 469.0 326.5 L 469.5 326.0
+              L 469.5 313.0 L 470.0 312.5 L 477.0 312.3 L 481.0 311.5 L 485.0 308.8 L 487.2 305.0
+              L 487.3 300.0 L 485.0 295.6 L 480.0 292.9 Z M 174.0 211.4 L 178.0 211.6 L 182.0 212.8
+              L 188.1 217.0 L 192.3 223.0 L 193.3 226.0 L 193.7 231.0 L 193.4 235.0 L 192.4 238.0
+              L 190.2 242.0 L 188.0 244.5 L 183.0 248.2 L 180.0 249.4 L 174.0 250.2 L 166.0 248.4
+              L 160.2 244.0 L 156.6 239.0 L 155.6 236.0 L 154.9 231.0 L 155.7 225.0 L 156.9 222.0
+              L 160.5 217.0 L 167.0 212.6 L 170.0 211.7 Z M 373.0 211.4 L 377.0 211.6 L 381.0 212.9
+              L 384.0 214.6 L 387.0 217.3 L 389.3 220.0 L 391.4 224.0 L 392.5 231.0 L 391.2 238.0
+              L 387.0 244.3 L 383.0 247.5 L 379.0 249.3 L 373.0 250.2 L 365.0 248.5 L 359.0 244.2
+              L 355.9 240.0 L 354.6 237.0 L 353.6 231.0 L 354.7 224.0 L 356.7 220.0 L 359.3 217.0
+              L 362.0 214.6 L 366.0 212.5 L 369.0 211.6 Z M 433.0 297.5 L 438.0 298.5 L 441.0 300.6
+              L 443.4 304.0 L 444.4 309.0 L 443.3 315.0 L 441.2 318.0 L 438.0 320.3 L 433.0 321.4
+              L 429.0 320.5 L 425.4 318.0 L 422.8 314.0 L 422.2 310.0 L 422.7 305.0 L 425.0 301.2
+              L 428.0 298.7 Z M 472.0 297.5 L 477.0 297.7 L 480.0 299.3 L 481.3 302.0 L 480.0 305.5
+              L 476.0 307.1 L 470.0 307.3 L 469.5 306.0 L 469.5 298.0 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
