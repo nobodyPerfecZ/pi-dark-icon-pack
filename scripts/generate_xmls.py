@@ -1183,6 +1183,7 @@ categories = {
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
         ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
+        ("ic_medimops", "de.momox.medimops/de.medimops.ui.main.MainActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),
