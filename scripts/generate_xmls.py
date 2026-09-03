@@ -1183,6 +1183,7 @@ categories = {
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
         ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
+        ("ic_medimops", "de.momox.medimops/de.medimops.ui.main.MainActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),
@@ -1470,6 +1471,14 @@ categories = {
 
 # Drawable-only icons (shown in the icon list, no app component mapping)
 drawable_only = {
+    # com.momoxfashion appears in no published appfilter (Arcticons, CandyBar, MaterialOS, snow,
+    # frost) and is not installed here, so its launcher activity has never been observed and none
+    # is guessed. Picker-only until then; move it into "Shopping" once the component has been
+    # verified with `adb ... query-activities`.
+    "Shopping": [
+        "ic_momox_fashion",
+        "ic_momox_shop",
+    ],
     "Ordner": [
         "ic_folder_bildung",
         "ic_folder_chatbots",
