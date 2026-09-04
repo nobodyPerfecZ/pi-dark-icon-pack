@@ -1451,6 +1451,7 @@
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
     <AppIcon name="com.waze/com.waze.FreeMapAppActivity" image="ic_waze" />
     <AppIcon name="de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp" image="ic_bvg_fahrinfo" />
+    <AppIcon name="de.mvg.more/de.swm.mvgo.main.MainActivity" image="ic_mvgo" />
     <AppIcon name="com.canva.editor/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
     <AppIcon name="com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
     <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />

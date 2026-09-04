@@ -1548,6 +1548,15 @@ categories = {
         # com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG Tickets), separate BVG
         # apps with their own icons. Confirm on a device the next time it is installed.
         ("ic_bvg_fahrinfo", "de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp"),
+        # MVGO: not installed here and no device was reachable, so the component comes from
+        # published appfilters, corroborated by Arcticons and Lawnicons; it is the only one.
+        # The package still says "more" (the app was MVG more before the MVGO rebrand) and
+        # the activity sits under de.swm (Stadtwerke Muenchen) - neither half matches the
+        # app's current name and neither is a typo. Not mapped: de.swm.mvgfahrinfo.muenchen
+        # (MVG Fahrinfo) and de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG
+        # apps with their own icons, and com.cubic.rmvgo (RMVgo), a different operator.
+        # Confirm on a device the next time MVGO is installed.
+        ("ic_mvgo", "de.mvg.more/de.swm.mvgo.main.MainActivity"),
         # Canva: not installed here and no device was reachable. Arcticons is the ONLY
         # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
         # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
