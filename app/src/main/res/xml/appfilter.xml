@@ -202,6 +202,14 @@
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivity}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityBlackIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityCyclingIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityGravelIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityLocalLegendIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityRoadIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityRunningIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityTealIcon}" drawable="ic_strava" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity}" drawable="ic_babbel" />
@@ -681,6 +689,23 @@
     <item component="ComponentInfo{com.dazn/com.dazn.app.MainActivity}" drawable="ic_dazn" />
     <item component="ComponentInfo{com.dazn/com.dazn.home.view.HomeActivity}" drawable="ic_dazn" />
     <item component="ComponentInfo{com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity}" drawable="ic_apple_tv" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.Splash}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.Home}" drawable="ic_shazam" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivity}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/deezer.android.app.DZMidlet}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/dz.ApplicationScreens}" drawable="ic_deezer" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
@@ -1061,6 +1086,7 @@
     <item component="ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher}" drawable="ic_teams" />
     <item component="ComponentInfo{us.zoom.videomeetings/com.zipow.videobox.LauncherActivity}" drawable="ic_zoom" />
     <item component="ComponentInfo{us.zoom.videomeetings/com.google.android.archive.ReactivateActivity}" drawable="ic_zoom" />
+    <item component="ComponentInfo{com.adobe.reader/com.adobe.reader.AdobeReader}" drawable="ic_adobe_acrobat" />
     <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity}" drawable="ic_powerpoint" />
     <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity}" drawable="ic_powerpoint" />
     <item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity}" drawable="ic_onenote" />
@@ -1170,6 +1196,7 @@
     <item component="ComponentInfo{io.bitpanda.app/io.bitpanda.app.MainActivity}" drawable="ic_bitpanda" />
     <item component="ComponentInfo{de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity}" drawable="ic_finanztip" />
     <item component="ComponentInfo{eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity}" drawable="ic_wero" />
+    <item component="ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}" drawable="ic_revolut" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{de.momox/de.momox.inbound.ui.MainActivity}" drawable="ic_momox" />
@@ -1421,6 +1448,12 @@
     <item component="ComponentInfo{com.driveby.app/com.driveby.app.SplashActivity}" drawable="ic_miles" />
     <item component="ComponentInfo{com.driveby.app/com.driveby.app.presentation.MainActivity}" drawable="ic_miles" />
     <item component="ComponentInfo{com.adsk.sketchbook/com.adsk.sketchbook.SketchBook}" drawable="ic_sketchbook" />
+    <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="ic_waze" />
+    <item component="ComponentInfo{com.canva.editor/com.canva.app.editor.splash.SplashActivity}" drawable="ic_canva" />
+    <item component="ComponentInfo{com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity}" drawable="ic_canva" />
+    <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="ic_bitwarden" />
+    <item component="ComponentInfo{com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity}" drawable="ic_bitwarden" />
+    <item component="ComponentInfo{com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity}" drawable="ic_bitwarden" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

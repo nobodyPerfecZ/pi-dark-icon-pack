@@ -211,6 +211,23 @@ categories = {
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity"),
         ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
+        # Strava: not installed here and no device was reachable, so the components come
+        # from published appfilters. SplashActivity is corroborated by Arcticons, snow and
+        # frost. The seven below it are alternate-icon aliases -- Strava ships an in-app
+        # icon picker and each choice is its own activity-alias carrying MAIN/LAUNCHER, so
+        # the launcher resolves whichever one the user has enabled. All seven are mapped;
+        # without them the pack fails silently for anyone who changed their Strava icon.
+        # Same shape as the ic_blitzer_de_pro SplashActivityAlias entries in Tools. Only
+        # Arcticons lists the aliases, so they are single-source. The Play archived-app
+        # stub is left out. Confirm on a device the next time Strava is installed.
+        ("ic_strava", "com.strava/com.strava.SplashActivity"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityBlackIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityCyclingIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityGravelIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityLocalLegendIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
@@ -690,6 +707,43 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
         ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
+        # Shazam: not installed here and no device was reachable, so the components come
+        # from published appfilters rather than `adb ... query-activities`. SplashActivity
+        # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;
+        # the three legacy aliases below are in Arcticons and CandyBar. Left out:
+        # com.shazam.android.activities.MainActivity (Arcticons only, uncorroborated),
+        # vn.adflex.sdk.AdFlexSDKActivity (Arcticons only, a third-party ad SDK activity
+        # and plainly a bad submission), and com.google.android.archive.ReactivateActivity,
+        # the Play archived-app stub, on the ic_sketchbook precedent in Tools. The separate
+        # packages com.shazam.encore.android, com.shazam.android.lite and com.shazam.motoid
+        # are discontinued apps and are deliberately not mapped here. Confirm on a device
+        # the next time Shazam is installed.
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Home"),
+        # Deezer: not installed here and no device was reachable, so the components come
+        # from published appfilters. LauncherActivity is corroborated by Arcticons, snow
+        # and frost. The ten themed aliases are Arcticons-only and mapped anyway, on the
+        # ic_strava / ic_blitzer_de_pro precedent -- they are an in-app icon picker, and
+        # whichever one the user enabled is what the launcher resolves. DZMidlet and
+        # dz.ApplicationScreens are legacy names, distinctive enough not to be invented.
+        # Left out: com.jojoy.delegate.JojoyInstallerActivity (Jojoy is a modded-APK store,
+        # so that entry came off a repackaged build), the obfuscated RIzkE listed beside
+        # it, and the Play archived-app stub. Confirm on a device when Deezer is installed.
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite"),
+        ("ic_deezer", "deezer.android.app/deezer.android.app.DZMidlet"),
+        ("ic_deezer", "deezer.android.app/dz.ApplicationScreens"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
@@ -1070,6 +1124,12 @@ categories = {
         ("ic_teams", "com.microsoft.teams/com.microsoft.skype.teams.Launcher"),
         ("ic_zoom", "us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"),
         ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
+        # Adobe Acrobat Reader: not installed here and no device was reachable, so the
+        # component comes from published appfilters -- but it is the best-attested one in
+        # this batch, carried identically by Arcticons, MaterialOS, snow and frost. It is
+        # also the only one: no alternate-icon aliases and no legacy names. The Play
+        # archived-app stub is left out. Confirm on a device when Acrobat is installed.
+        ("ic_adobe_acrobat", "com.adobe.reader/com.adobe.reader.AdobeReader"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
@@ -1179,6 +1239,14 @@ categories = {
         ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
         ("ic_finanztip", "de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity"),
         ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
+        # Revolut: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, snow and frost all carry exactly this one
+        # and nothing else -- no alternate-icon aliases, no legacy names. Not mapped:
+        # com.revolut.business and com.revolut.junior, separate apps with their own icons.
+        # The Play archived-app stub is left out (Arcticons maps a com.revolut.junior stub
+        # to its parent drawable, which looks like an error there; different package
+        # either way). Confirm on a device the next time Revolut is installed.
+        ("ic_revolut", "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
@@ -1447,6 +1515,36 @@ categories = {
         # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
         # which is left out because the pack maps no other app's archive stub.
         ("ic_sketchbook", "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook"),
+        # Waze: not installed here and no device was reachable, so the component comes
+        # from published appfilters rather than `adb ... query-activities`. Arcticons,
+        # snow and frost each carry exactly com.waze.FreeMapAppActivity and nothing else,
+        # so it is corroborated three ways. Arcticons additionally lists
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub, left
+        # out on the ic_sketchbook precedent above. A launcher activity added since could
+        # be missing; confirm on the device the next time Waze is installed.
+        ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
+        # Canva: not installed here and no device was reachable. Arcticons is the ONLY
+        # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
+        # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
+        # precedent of a single-source Arcticons entry. com.canva.editor.samsung is the
+        # Samsung-preload package of the same app, mapped here too on the ic_phone /
+        # ic_contacts_system / ic_recorder precedent for OEM variants. Left out:
+        # cn.canva.editor (the Chinese edition, a separate app) and
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub.
+        # Confirm on a device the next time Canva is installed.
+        ("ic_canva", "com.canva.editor/com.canva.app.editor.splash.SplashActivity"),
+        ("ic_canva", "com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity"),
+        # Bitwarden: not installed here and no device was reachable, so the components
+        # come from published appfilters. MainActivity and the md5b95ad... SplashActivity
+        # are each corroborated by Arcticons, snow and frost; the md5fb78b... one is
+        # Arcticons-only. The md5-prefixed names are Xamarin/Mono generated activity names
+        # from before the app's Kotlin rewrite, and installs old enough still expose them,
+        # so all three are mapped. Not mapped: com.x8bit.bitwarden.beta and
+        # com.bitwarden.authenticator, which are separate apps with their own icons.
+        # Confirm on a device the next time Bitwarden is installed.
+        ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

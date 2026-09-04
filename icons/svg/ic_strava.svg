@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.30097) translate(-257.13, -257.23)">
+        <!-- one even-odd path, two subpaths: the solid chevron, then the one the source
+             draws at 50 percent opacity. They meet corner to corner, so no separator
+             is needed - and none is invented -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 231.0 59.0 L 115.8 286.5 L 184.0 286.5 L 231.0 193.8 L 278.1 286.5 L 346.2 286.5 L 231.0 59.0 Z
+              M 227.5 286.5 L 313.0 455.5 L 398.5 286.5 L 347.3 286.5 L 313.0 354.7 L 278.7 286.5
+              L 227.5 286.5 Z"/>
+    </g>
+</svg>

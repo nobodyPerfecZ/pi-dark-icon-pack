@@ -4031,6 +4031,680 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 428.0 298.7 Z M 472.0 297.5 L 477.0 297.7 L 480.0 299.3 L 481.3 302.0 L 480.0 305.5
               L 476.0 307.1 L 470.0 307.3 L 469.5 306.0 L 469.5 298.0 Z"/>
     </g>""",
+    # 330. Waze (com.waze). Traced off the Play 512 tile: the 2020 "Wazer" mark - a white
+    #   speech-bubble face with a heavy black outline, black eyes and a black smile, riding on
+    #   two black wheels, all on a cyan (#33CCFF) ground.
+    #   Three inks, so the monochrome call is the whole job here. The ground is cyan rather
+    #   than white, so unlike ic_medimops or ic_momox_shop it COULD have become the circle -
+    #   but the pack's circle is a flat #313133 that never takes a brand colour, so the ground
+    #   is dropped and the mark alone becomes the glyph.
+    #   That leaves white body against black outline-and-wheels. Three treatments were built
+    #   and rendered side by side at 192 and 48 px:
+    #     (a) the whole silhouette - body, its outline and both wheels as one shape - with the
+    #         eyes and smile cut in the background colour;
+    #     (b) the white body only, with the wheels re-added as disks trimmed back by a
+    #         background gap of the outline's own 17.8-unit width;
+    #     (c) the white body with FULL wheel disks, held off it by a background ring.
+    #   (a) ships. Both (b) and (c) have to INVENT the separation - the source has none, its
+    #   wheels are drawn in the same black as the outline they touch - and at 48 px the freed
+    #   wheels read as two loose bubbles drifting below the face. (a) keeps the source's own
+    #   silhouette exactly, and the wheels survive as the two feet with the notch between
+    #   them, which is what the mark resolves to at a glance anyway.
+    #   Two coverage fields, each normalised against its own ink the way ic_momox_shop's are:
+    #   white over min-channel 51..255 (cyan to white), black over max-channel 255..0. The
+    #   silhouette is their per-pixel max. Contours at the 0.5 isoline by marching squares,
+    #   reduced by Douglas-Peucker at 0.4 units to match ic_momox_shop: silhouette 101 points
+    #   at IoU 0.9991, smile 44 points at IoU 0.9887, against the isolines they came from. At
+    #   scale 0.26815 that tolerance is 0.107 px in the 192 tile, well under the quarter-pixel
+    #   the render resolves, so both are drawn with straight segments. The eyes are NOT traced:
+    #   a Kasa fit gives r 18.00 at (239.33, 201.67) and r 17.98 at (346.90, 201.67) at rms
+    #   0.08 px, so they are drawn as exact circles with arc commands. One even-odd path, four
+    #   subpaths: silhouette, left eye, right eye, smile.
+    #   The mark is drawn on one stroke weight - the outline measures 17.8 units at the crown
+    #   (silhouette top 76.13 against body top 93.94) and the smile 18 at its lowest point - so
+    #   nothing is thinner than the outline and nothing had to be thickened for the small size.
+    #   Measured silhouette bbox x 78.48..436.30, y 76.13..435.37 (357.8 x 359.2 - square in
+    #   its tile), centre (257.39, 255.75), which is 1.9 right and 0.3 above the tile centre.
+    #   The ink centroid is (265.70, 255.23), 8.3 right of the bbox centre because the tail
+    #   hangs off the left while the head mass sits right; the bbox centre is used anyway, as
+    #   everywhere else in the pack.
+    #   Furthest point is the crown of the head at r 193.92. Sizing deliberately does NOT use
+    #   the pack's usual r 58-66 reach: this is a near-solid disc - 75 percent of its bounding
+    #   circle is ink - and the pack's other dense round marks are all scaled by weight rather
+    #   than reach, which puts ic_spotify and ic_chrome at r 49.7 and ic_edge at r 50.1
+    #   against a pack median of 60.3. Scale 0.26815 lands the crown at r 51.7 for 6276 lit px,
+    #   between ic_edge (6286) and ic_chrome (6599). Taken out to the median reach it would
+    #   carry about 8500 lit px and rank among the four heaviest icons in the pack.
+    #   That leaves the eyes 9.7 px across and the smile 4.8 thick in the 192 tile. Checked at
+    #   48 px: both still read, and the face is the whole point of this mark - it is the first
+    #   thing that would have gone had the glyph been pushed out to the usual reach.
+    #   Component com.waze/com.waze.FreeMapAppActivity is from published appfilters rather than
+    #   `adb ... query-activities` - no device was reachable. Arcticons, snow and frost each
+    #   carry exactly that one, so it is corroborated three ways. Arcticons also lists
+    #   com.google.android.archive.ReactivateActivity, the Play archived-app stub, left out
+    #   here on the ic_sketchbook precedent. A launcher activity added since could be missing;
+    #   confirm on the device the next time Waze is installed.
+    "ic_waze": """<g transform="translate(96, 96) scale(0.26815) translate(-257.39, -255.75)">
+        <!-- one even-odd path: the silhouette (body + its outline + the two wheels, which
+             the source draws as one connected black-and-white mass), then the holes -
+             the two eyes as true circles, then the smile -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 257.0 76.8 L 240.0 79.7 L 222.0 84.8 L 210.0 89.6 L 196.0 96.7 L 182.0 105.6 L 168.0 117.0
+              L 156.9 128.0 L 146.8 140.0 L 137.8 153.0 L 130.6 166.0 L 123.8 182.0 L 118.8 198.0
+              L 116.6 208.0 L 114.7 222.0 L 113.9 238.0 L 113.9 265.0 L 113.4 270.0 L 112.3 274.0
+              L 107.4 282.0 L 101.0 287.4 L 95.0 290.2 L 83.3 292.0 L 80.1 294.0 L 78.5 297.0 L 78.7 306.0
+              L 82.6 317.0 L 88.7 328.0 L 95.8 338.0 L 108.0 352.0 L 118.0 361.4 L 128.0 369.3 L 140.0 377.2
+              L 150.4 383.0 L 149.9 391.0 L 150.6 399.0 L 152.6 406.0 L 154.8 411.0 L 157.7 416.0
+              L 163.0 422.3 L 169.0 427.4 L 174.0 430.4 L 181.0 433.4 L 190.0 435.3 L 199.0 435.4
+              L 209.0 433.2 L 214.0 431.3 L 221.0 427.1 L 229.0 419.6 L 235.3 410.0 L 239.0 399.6
+              L 275.0 399.5 L 276.4 400.0 L 278.8 408.0 L 283.8 417.0 L 290.2 424.0 L 297.0 429.2
+              L 306.0 433.3 L 315.0 435.3 L 325.0 435.3 L 331.0 434.3 L 340.0 431.2 L 348.0 426.3
+              L 354.5 420.0 L 358.2 415.0 L 362.4 406.0 L 364.4 398.0 L 365.0 390.0 L 364.4 383.0
+              L 362.2 374.0 L 373.0 366.2 L 382.8 358.0 L 389.2 352.0 L 399.2 341.0 L 412.2 323.0
+              L 422.3 304.0 L 427.2 292.0 L 430.3 282.0 L 433.3 270.0 L 435.3 257.0 L 436.3 245.0
+              L 436.3 230.0 L 435.3 218.0 L 433.2 205.0 L 429.4 190.0 L 424.4 176.0 L 417.3 161.0
+              L 410.1 149.0 L 402.2 138.0 L 394.6 129.0 L 381.0 115.6 L 370.0 106.7 L 358.0 98.7 L 343.0 90.7
+              L 331.0 85.7 L 315.0 80.7 L 300.0 77.7 L 291.0 76.6 L 275.0 76.1 L 258.0 76.7 L 257.0 76.8 Z
+              M 221.3 201.7 A 18.00 18.00 0 1 0 257.3 201.7 A 18.00 18.00 0 1 0 221.3 201.7 Z
+              M 328.9 201.7 A 17.98 17.98 0 1 0 364.9 201.7 A 17.98 17.98 0 1 0 328.9 201.7 Z
+              M 234.0 255.7 L 232.0 256.6 L 228.7 260.0 L 227.6 263.0 L 227.6 266.0 L 229.8 271.0
+              L 234.6 279.0 L 243.3 289.0 L 252.0 296.4 L 264.0 303.3 L 276.0 307.5 L 288.0 309.5
+              L 299.0 309.4 L 311.0 307.4 L 323.0 303.2 L 332.0 298.3 L 341.0 291.4 L 347.4 285.0
+              L 351.4 280.0 L 358.5 268.0 L 359.2 264.0 L 357.4 259.0 L 355.0 256.8 L 352.0 255.5
+              L 347.0 255.9 L 342.8 259.0 L 338.3 267.0 L 334.0 272.5 L 328.6 278.0 L 323.0 282.4
+              L 316.0 286.4 L 308.0 289.4 L 298.0 291.2 L 290.0 291.4 L 278.0 289.2 L 273.0 287.4
+              L 265.0 283.3 L 258.1 278.0 L 253.0 272.9 L 248.5 267.0 L 242.9 258.0 L 239.0 255.6
+              L 235.0 255.5 L 234.0 255.7 Z"/>
+    </g>""",
+    # 331. Shazam (com.shazam.android). Traced off the Play 512 tile: the 2022 mark, a white
+    #   double-hook swirl on a blue (#0088FF) disc, the disc inscribed in the tile at r 256
+    #   with the four corners transparent.
+    #   Easiest monochrome call in the pack: the source ships its own circular badge and the
+    #   pack's circle IS that badge, so the disc maps to the flat #313133 and the swirl alone
+    #   becomes the glyph. One ink, no cutouts, nothing to hold apart.
+    #   The swirl is two disjoint arms, and they are 180 degrees rotationally symmetric about
+    #   the tile centre: rotating the traced upper-left arm onto the lower-right one scores
+    #   IoU 0.9997, and the two arms share no pixel at all (IoU 0.0000 against each other).
+    #   So only ONE arm is traced; the other is emitted as its exact rotation about
+    #   (255.5, 255.5). Tracing both independently would have let Douglas-Peucker chew the two
+    #   halves differently and put a visible wobble in a mark whose whole read is its symmetry.
+    #   Coverage field is min-channel/255 weighted by alpha - blue and the transparent corners
+    #   both bottom out at min-channel 0 and white tops at 255, so one field separates the
+    #   glyph from both grounds. Contours at the 0.5 isoline by marching squares, reduced by
+    #   Douglas-Peucker at 0.4 units as ic_waze and ic_momox_shop are: 87 points per arm at
+    #   IoU 0.9970 against the isoline, and the rotated copy still scores 0.9968 against the
+    #   arm actually traced on the other side. At scale 0.32807 that tolerance is 0.131 px in
+    #   the 192 tile, under the quarter-pixel the render resolves, so the curves are drawn
+    #   with straight segments. One even-odd path, two subpaths.
+    #   Measured bbox x 91.66..419.34, y 79.00..432.00 (327.7 x 353.0), centre (255.50,
+    #   255.50) - the tile centre exactly. The ink centroid is (255.50, 255.50) as well: point
+    #   symmetry puts the two in the same place, so unlike the wordmarks there is no bbox-vs-
+    #   centroid call to make here.
+    #   Furthest point is the tip of the upper arm at r 182.89, which is 71.44 percent of the
+    #   source disc's own r 256. That ratio is a designed value - it is how far the brand puts
+    #   its glyph inside its own badge - so the scale simply reproduces it against the pack's
+    #   r 84 circle: 84 x 0.7144 = 60.0, hence scale 0.32807. It lands on the pack median reach
+    #   (60.3) by coincidence rather than by construction, and at density 0.51 it also lands
+    #   mid-band for weight: of the 69 icons in the pack at density 0.44-0.58 the median reach
+    #   is 59.0 and the median ink 5449 lit px, against this glyph's measured 59.6 and 5589.
+    #   The arms are 61.3 units across at the widest inscribed circle, 20.1 px in the 192 tile,
+    #   so nothing here is thin. Checked at 48 px: both hooks and the gap between them stay
+    #   open, which is the whole mark.
+    #   Components are from published appfilters rather than `adb ... query-activities` - no
+    #   device was reachable. com.shazam.android.activities.SplashActivity is the current one
+    #   and is carried by Arcticons, CandyBar, snow and frost alike; the three legacy aliases
+    #   below are in Arcticons and CandyBar. Left out: com.shazam.android.activities
+    #   .MainActivity (Arcticons only, uncorroborated), vn.adflex.sdk.AdFlexSDKActivity
+    #   (Arcticons only, a third-party ad SDK activity and plainly a bad submission), and
+    #   com.google.android.archive.ReactivateActivity, the Play archived-app stub, on the
+    #   ic_sketchbook precedent. The separate packages com.shazam.encore.android (paid Encore),
+    #   com.shazam.android.lite and com.shazam.motoid are all discontinued and are not what was
+    #   asked for, so they are not mapped. Confirm on a device the next time Shazam is
+    #   installed.
+    "ic_shazam": """<g transform="translate(96, 96) scale(0.32807) translate(-255.50, -255.50)">
+        <!-- one even-odd path, two disjoint subpaths: the upper-left arm as traced, then
+             the lower-right arm as its exact 180 degree rotation about the tile centre -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 209.0 79.0 L 202.0 80.6 L 198.0 82.5 L 193.0 85.9 L 189.0 89.6 L 132.6 146.0 L 119.8 160.0
+              L 112.9 169.0 L 107.7 177.0 L 102.5 187.0 L 96.7 202.0 L 92.7 220.0 L 91.7 230.0 L 91.7 242.0
+              L 92.8 253.0 L 94.9 264.0 L 97.7 274.0 L 101.6 284.0 L 107.7 296.0 L 112.7 304.0 L 122.8 317.0
+              L 130.0 324.4 L 138.0 331.4 L 146.0 337.3 L 155.0 342.5 L 168.0 348.4 L 180.0 352.2
+              L 190.0 354.3 L 197.0 355.3 L 213.0 356.0 L 231.0 354.3 L 247.0 350.4 L 262.0 344.5
+              L 278.0 335.3 L 287.0 328.2 L 295.8 320.0 L 321.4 294.0 L 324.4 290.0 L 327.4 284.0
+              L 328.4 281.0 L 329.3 273.0 L 328.5 267.0 L 327.2 263.0 L 325.3 259.0 L 321.6 254.0
+              L 317.0 249.8 L 312.0 246.9 L 305.0 244.7 L 301.0 244.3 L 294.0 244.7 L 290.0 245.8
+              L 284.0 248.7 L 280.0 251.8 L 254.0 278.4 L 245.0 286.3 L 240.0 289.5 L 232.0 293.3
+              L 220.0 296.3 L 202.0 296.3 L 192.0 294.1 L 185.0 291.4 L 179.0 288.3 L 171.2 282.0
+              L 164.6 275.0 L 159.7 268.0 L 153.6 255.0 L 151.7 248.0 L 150.7 240.0 L 150.7 232.0
+              L 151.7 225.0 L 154.6 215.0 L 158.0 208.0 L 165.8 197.0 L 180.8 181.0 L 210.6 151.0
+              L 233.4 129.0 L 237.3 124.0 L 240.4 117.0 L 241.5 112.0 L 241.3 104.0 L 238.4 95.0 L 234.4 89.0
+              L 230.0 84.9 L 225.0 81.8 L 219.0 79.6 L 210.0 79.0 L 209.0 79.0 Z
+              M 302.0 432.0 L 309.0 430.4 L 313.0 428.5 L 318.0 425.1 L 322.0 421.4 L 378.4 365.0
+              L 391.2 351.0 L 398.1 342.0 L 403.3 334.0 L 408.5 324.0 L 414.3 309.0 L 418.3 291.0
+              L 419.3 281.0 L 419.3 269.0 L 418.2 258.0 L 416.1 247.0 L 413.3 237.0 L 409.4 227.0
+              L 403.3 215.0 L 398.3 207.0 L 388.2 194.0 L 381.0 186.6 L 373.0 179.6 L 365.0 173.7
+              L 356.0 168.5 L 343.0 162.6 L 331.0 158.8 L 321.0 156.7 L 314.0 155.7 L 298.0 155.0
+              L 280.0 156.7 L 264.0 160.6 L 249.0 166.5 L 233.0 175.7 L 224.0 182.8 L 215.2 191.0
+              L 189.6 217.0 L 186.6 221.0 L 183.6 227.0 L 182.6 230.0 L 181.7 238.0 L 182.5 244.0
+              L 183.8 248.0 L 185.7 252.0 L 189.4 257.0 L 194.0 261.2 L 199.0 264.1 L 206.0 266.3
+              L 210.0 266.7 L 217.0 266.3 L 221.0 265.2 L 227.0 262.3 L 231.0 259.2 L 257.0 232.6
+              L 266.0 224.7 L 271.0 221.5 L 279.0 217.7 L 291.0 214.7 L 309.0 214.7 L 319.0 216.9
+              L 326.0 219.6 L 332.0 222.7 L 339.8 229.0 L 346.4 236.0 L 351.3 243.0 L 357.4 256.0
+              L 359.3 263.0 L 360.3 271.0 L 360.3 279.0 L 359.3 286.0 L 356.4 296.0 L 353.0 303.0
+              L 345.2 314.0 L 330.2 330.0 L 300.4 360.0 L 277.6 382.0 L 273.7 387.0 L 270.6 394.0
+              L 269.5 399.0 L 269.7 407.0 L 272.6 416.0 L 276.6 422.0 L 281.0 426.1 L 286.0 429.2
+              L 292.0 431.4 L 301.0 432.0 L 302.0 432.0 Z"/>
+    </g>""",
+    # 332. Canva (com.canva.editor). Traced off the Play 512 tile: the white script wordmark
+    #   on a full-bleed teal-to-purple gradient square, no badge and no lockup mark.
+    #   A wordmark, so the ic_medimops / ic_momox / ic_momox_fashion / ic_momox_shop rule
+    #   applies - the ground cannot become the circle, because the pack's circle is a flat
+    #   #313133 and this ground is a gradient - and the lettering becomes the glyph.
+    #   What is new here is un-mixing it. Every wordmark before this one sat on a FLAT ground,
+    #   so one global threshold separated ink from paper. This ground varies across the mark:
+    #   min-channel runs 0 at the teal corner to 90 under the tail of the final a. An
+    #   antialiased edge pixel is white blended over the LOCAL gradient, so its coverage is
+    #   alpha = (min_channel - bg_min) / (255 - bg_min) and bg_min has to be known per pixel.
+    #   No global model supplies it: fitting each channel separately by least squares over a
+    #   quadratic leaves rms 6.9 / 11.0 / 3.6 for R / G / B, so the gradient is neither linear
+    #   nor quadratic in RGB. It is estimated locally instead - mask the wordmark plus a 14 px
+    #   halo, average what is left onto a 64 x 64 coarse grid, fill the holes by Laplace
+    #   relaxation, resample bilinearly - which lands at residual rms 0.40, max 2.7 against
+    #   the ground it was fitted on. It did not need to be that good: at the 0.5 isoline a
+    #   bg error of d shifts the threshold by d/2 against an edge gradient of about 200 per
+    #   pixel, so even d = 10 would move a contour 0.025 px.
+    #   The script joins C-a-n-v-a into ONE connected outline - there are no separate letters
+    #   to hold apart - with three counters: the two a bowls and the small loop in the v. One
+    #   even-odd path, four subpaths, 384 points.
+    #   Douglas-Peucker at 0.3 units, NOT the 0.4 that ic_momox_shop, ic_waze and ic_shazam
+    #   use. This is the most delicate glyph in the pack - the ridge median is 15.3 units and
+    #   the thinnest stroke 7.3, against a 24.7-unit thickest - so a fixed absolute tolerance
+    #   eats a much larger share of the stroke than it does on a blocky wordmark: at 0.4 the
+    #   IoU falls to 0.9858 where every other trace in the pack holds above 0.99. At 0.3 it is
+    #   0.9901, which is 0.092 px in the 192 tile, still well under the quarter-pixel the
+    #   render resolves. Straight segments throughout, as elsewhere.
+    #   Measured bbox x 58.63..462.62, y 180.94..310.96 (404.0 x 130.0, aspect 3.11), centre
+    #   (260.62, 245.95). The ink centroid is (250.94, 257.89) - 9.7 left and 11.9 low,
+    #   because the C throws its big upper bowl up and left over empty ground while the body
+    #   of the word sits on the baseline. The bbox centre is used anyway, on the
+    #   ic_babbel/ic_wow rule: on a wordmark it is the cap/baseline band that has to look
+    #   centred, not the ink.
+    #   Furthest point is the exit stroke of the final a at (462.2, 279.0), r 204.31. Scale
+    #   0.30737 lands it at r 62.8, the shared wordmark reach (momox 62.8, momox shop 62.8,
+    #   arte 62.8, Wero 62.8, Babbel 62.8, WOW 62.8) - measured 62.4 in the render. 1401 lit
+    #   px, inside the wordmark family's 867 (ic_medimops) to 2753 (ic_wow) and far under the
+    #   pack median of 3867.
+    #   Strokes land at 2.25 px thinnest, 4.71 median and 7.58 thickest in the 192 tile.
+    #   Checked at 48 px, and it behaves like ic_medimops: the word survives as a shape and
+    #   the C is unmistakable, but the hairlines are 0.56 px there and wash out, so what
+    #   carries the icon at that size is the script silhouette rather than the letters. That
+    #   is the cost of a script face and it is not fixable by scaling - going out to the
+    #   pack's r 66 ceiling would buy 0.03 px of hairline and break the wordmark family.
+    #   Components come from Arcticons alone: CandyBar, MaterialOS, snow and frost carry no
+    #   Canva at all, so the AGENTS.md two-pack cross-check cannot be met and this follows the
+    #   ic_sketchbook precedent of a single-source Arcticons entry. Nothing was read off a
+    #   device - none was reachable. com.canva.editor.samsung is the Samsung-preload package
+    #   of the same app and is mapped to this drawable too, on the ic_phone /
+    #   ic_contacts_system / ic_recorder precedent for OEM variants. Left out: cn.canva.editor
+    #   (the Chinese edition, a separate app) and com.google.android.archive.ReactivateActivity,
+    #   the Play archived-app stub. Confirm on a device the next time Canva is installed.
+    "ic_canva": """<g transform="translate(96, 96) scale(0.30737) translate(-260.62, -245.95)">
+        <!-- one even-odd path: the wordmark as a single connected outline - the script
+             joins C-a-n-v-a into one stroke - then its three counters, the two a bowls
+             and the small loop in the v -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 124.0 181.0 L 116.0 181.7 L 105.0 184.9 L 95.0 189.9 L 88.0 194.8 L 81.0 201.2 L 72.8 211.0
+              L 66.9 221.0 L 63.8 228.0 L 61.8 234.0 L 59.9 242.0 L 58.8 249.0 L 58.6 261.0 L 59.8 272.0
+              L 62.8 283.0 L 65.0 288.0 L 67.9 293.0 L 74.0 300.2 L 81.0 305.3 L 90.0 309.1 L 95.0 310.3
+              L 105.0 311.0 L 112.0 310.2 L 116.0 309.2 L 123.0 306.3 L 131.0 301.2 L 138.0 295.0
+              L 143.2 289.0 L 150.0 278.9 L 151.7 287.0 L 153.8 292.0 L 158.1 297.0 L 162.0 299.3
+              L 165.0 300.1 L 171.0 300.2 L 175.0 299.3 L 177.9 298.0 L 183.0 294.4 L 187.2 290.0
+              L 190.0 286.2 L 191.9 291.0 L 195.0 295.6 L 198.0 298.3 L 203.0 300.1 L 208.8 300.0
+              L 212.0 299.2 L 216.0 297.3 L 222.4 292.0 L 227.0 286.2 L 227.8 287.0 L 229.0 293.9
+              L 229.9 296.0 L 231.5 298.0 L 233.0 299.3 L 236.0 300.1 L 242.0 299.2 L 244.3 297.0
+              L 246.4 289.0 L 249.6 280.0 L 252.5 273.0 L 257.5 263.0 L 261.7 256.0 L 267.5 248.0
+              L 271.0 244.4 L 274.0 242.4 L 276.0 242.9 L 276.6 244.0 L 276.6 249.0 L 271.7 273.0
+              L 271.0 281.0 L 271.7 288.0 L 273.6 293.0 L 276.0 296.3 L 280.1 299.0 L 284.0 300.0
+              L 288.0 300.0 L 293.0 298.4 L 298.0 295.2 L 301.3 292.0 L 308.3 283.0 L 312.1 276.0
+              L 316.0 267.7 L 317.8 278.0 L 319.7 285.0 L 321.9 291.0 L 324.7 296.0 L 328.0 299.1
+              L 330.2 300.0 L 332.0 300.2 L 336.0 299.1 L 342.0 295.2 L 351.2 286.0 L 360.2 274.0
+              L 369.4 258.0 L 370.0 257.5 L 373.0 257.8 L 378.0 257.3 L 384.0 254.8 L 385.2 255.0
+              L 382.9 262.0 L 381.7 269.0 L 381.7 280.0 L 382.6 285.0 L 384.8 291.0 L 386.7 294.0
+              L 390.0 297.3 L 394.0 299.4 L 398.0 300.3 L 402.0 300.3 L 409.0 298.3 L 416.0 293.1
+              L 421.0 286.5 L 422.0 286.7 L 423.9 292.0 L 425.9 295.0 L 430.0 298.4 L 432.0 299.4
+              L 436.0 300.2 L 443.0 299.4 L 448.0 297.3 L 451.0 295.3 L 455.0 291.7 L 459.4 286.0
+              L 462.2 279.0 L 462.6 275.0 L 462.3 272.0 L 460.7 270.0 L 460.0 269.6 L 459.0 269.8
+              L 458.0 271.2 L 454.2 280.0 L 452.5 283.0 L 449.0 287.3 L 446.0 289.5 L 444.0 289.8
+              L 442.0 289.3 L 440.6 287.0 L 440.4 279.0 L 441.6 270.0 L 445.4 253.0 L 451.2 233.0
+              L 451.2 230.0 L 450.0 228.0 L 448.0 226.8 L 446.0 226.6 L 442.0 226.8 L 439.0 227.8
+              L 435.0 230.7 L 431.0 235.8 L 430.0 236.2 L 428.3 232.0 L 424.0 227.9 L 421.0 226.7
+              L 417.0 226.1 L 410.0 227.0 L 406.0 228.6 L 401.0 231.8 L 394.6 238.0 L 389.0 244.6
+              L 384.0 248.4 L 379.0 250.4 L 374.0 250.6 L 372.8 250.0 L 375.2 244.0 L 377.2 237.0
+              L 378.3 230.0 L 378.2 223.0 L 377.1 219.0 L 374.0 214.7 L 371.0 212.7 L 366.0 212.0
+              L 362.0 212.7 L 358.0 214.6 L 352.8 220.0 L 350.8 224.0 L 349.7 228.0 L 349.3 233.0
+              L 349.7 239.0 L 350.7 243.0 L 352.7 247.0 L 354.8 250.0 L 357.0 252.2 L 361.0 255.0
+              L 361.3 256.0 L 357.3 264.0 L 351.4 274.0 L 345.4 282.0 L 341.0 285.6 L 340.0 285.6
+              L 339.1 285.0 L 337.7 283.0 L 335.5 274.0 L 334.5 264.0 L 334.2 249.0 L 334.4 235.0
+              L 335.2 229.0 L 334.0 227.0 L 333.0 226.6 L 329.0 226.1 L 324.0 226.8 L 321.0 228.6
+              L 317.9 232.0 L 315.7 237.0 L 314.8 241.0 L 314.4 248.0 L 312.6 258.0 L 308.4 269.0
+              L 304.6 276.0 L 301.0 280.6 L 297.0 284.3 L 295.0 285.4 L 293.0 285.7 L 291.0 285.0
+              L 289.8 283.0 L 289.5 277.0 L 290.5 270.0 L 295.2 250.0 L 296.0 241.0 L 295.0 234.0
+              L 294.2 232.0 L 292.0 229.0 L 289.0 226.9 L 284.0 226.1 L 280.0 226.7 L 274.0 229.9
+              L 269.2 234.0 L 262.7 241.0 L 254.0 254.0 L 253.6 253.0 L 255.3 245.0 L 255.6 239.0
+              L 255.3 234.0 L 254.4 231.0 L 252.0 228.0 L 249.0 226.7 L 245.0 226.7 L 241.1 228.0
+              L 239.0 229.6 L 238.3 231.0 L 237.6 242.0 L 236.4 248.0 L 233.3 259.0 L 229.6 269.0
+              L 225.6 277.0 L 221.6 283.0 L 217.0 287.5 L 215.0 288.6 L 212.0 289.1 L 210.0 287.9
+              L 208.9 285.0 L 208.7 282.0 L 209.4 274.0 L 213.4 255.0 L 219.3 235.0 L 219.8 231.0
+              L 219.3 229.0 L 218.0 227.6 L 216.0 226.7 L 210.0 226.9 L 207.1 228.0 L 204.2 230.0
+              L 202.0 232.2 L 199.0 236.4 L 196.0 231.0 L 194.0 228.9 L 190.0 226.7 L 184.0 226.0
+              L 179.0 226.8 L 176.0 227.9 L 171.0 230.8 L 166.0 235.0 L 160.8 241.0 L 155.9 249.0
+              L 149.3 265.0 L 144.4 274.0 L 138.6 282.0 L 131.0 289.6 L 124.0 294.2 L 119.0 296.4
+              L 115.0 297.5 L 107.0 298.0 L 102.0 297.4 L 99.0 296.6 L 92.0 292.6 L 87.5 288.0 L 85.6 285.0
+              L 83.6 281.0 L 81.5 275.0 L 80.4 270.0 L 79.5 262.0 L 79.5 252.0 L 81.6 239.0 L 85.5 227.0
+              L 92.5 214.0 L 100.5 204.0 L 108.0 197.5 L 117.0 192.5 L 120.0 191.5 L 125.0 190.7
+              L 131.0 191.4 L 134.0 192.7 L 137.5 196.0 L 139.5 201.0 L 139.5 211.0 L 138.5 215.0
+              L 133.8 225.0 L 133.6 227.0 L 135.0 228.9 L 136.0 229.4 L 140.0 229.2 L 146.0 226.2
+              L 151.1 221.0 L 154.3 215.0 L 155.3 212.0 L 156.1 205.0 L 155.3 199.0 L 153.2 194.0
+              L 150.1 190.0 L 145.0 185.9 L 141.0 183.9 L 134.0 181.8 L 125.0 180.9 L 124.0 181.0 Z
+              M 189.0 236.9 L 186.0 237.4 L 184.0 238.6 L 179.6 243.0 L 174.4 252.0 L 171.4 260.0
+              L 169.4 269.0 L 169.0 275.0 L 169.4 281.0 L 170.6 285.0 L 174.0 288.4 L 177.0 288.7
+              L 179.0 288.3 L 182.0 286.0 L 184.0 283.7 L 188.6 276.0 L 192.3 266.0 L 194.4 257.0
+              L 195.1 251.0 L 195.0 246.0 L 194.5 242.0 L 193.6 240.0 L 192.0 237.9 L 189.8 237.0
+              L 189.0 236.9 Z
+              M 420.0 236.8 L 416.0 238.4 L 410.5 244.0 L 405.6 253.0 L 402.4 262.0 L 400.5 272.0
+              L 400.6 279.0 L 401.4 283.0 L 402.9 286.0 L 404.0 287.3 L 406.0 288.6 L 410.0 288.5
+              L 412.0 287.5 L 415.5 284.0 L 420.2 276.0 L 424.5 264.0 L 426.4 254.0 L 426.6 245.0
+              L 425.3 240.0 L 424.6 239.0 L 423.0 237.4 L 421.0 236.8 L 420.0 236.8 Z
+              M 365.0 221.4 L 363.0 223.2 L 361.7 226.0 L 361.0 233.0 L 361.5 238.0 L 362.4 241.0
+              L 365.0 245.5 L 366.4 242.0 L 368.5 231.0 L 368.5 224.0 L 367.3 222.0 L 366.0 221.4
+              L 365.0 221.4 Z"/>
+    </g>""",
+    # 333. Strava (com.strava). Traced off the Play 512 tile: the chevron mark on a full-bleed
+    #   orange gradient square - one SOLID white chevron, and below and right of it a second
+    #   chevron the source draws at 50 percent white over the same ground.
+    #   Three tones, so the un-mixing is the ic_canva problem with one more layer. Writing
+    #   t = (min_channel - bg) / (255 - bg) for the white content, the three tones sit at
+    #   t = 0, 0.5 and 1, and because t = cL + cV/2 by construction each chevron's own
+    #   coverage comes out in closed form:
+    #       cV = min(2t, 2 - 2t)        cL = t - cV/2
+    #   Both are exact everywhere - on the ground-facing edges and at the two points where the
+    #   chevrons touch - so neither needed the 0.25 px threshold fudge a single global cut
+    #   would have forced. bg is the gradient's own min-channel, inpainted as ic_canva's is;
+    #   residual rms 0.34, max 2.1, on a ground that only spans 0..38 here against Canva's
+    #   0..90. One artefact is worth recording: the cV formula peaks at 1 halfway down ANY
+    #   solid-chevron-to-ground ramp, so it leaves sub-pixel slivers on the solid chevron's
+    #   edges - two of them cleared the 0.5 isoline, at areas 0.3 and 159.5 against the real
+    #   contour's 12106, and are dropped by area.
+    #   Monochrome: the source holds the two chevrons apart by OPACITY, which one ink cannot
+    #   reproduce. It does not have to. They meet corner to corner, not along a shared face -
+    #   both baselines sit on y 286.50 and the legs abut only near x 278 and x 346 - so the
+    #   union still reads as two chevrons. Two treatments cutting a background gap along those
+    #   contacts (8 and 14 units) were built and rendered: both pull the lower chevron's left
+    #   leg back and read as damage rather than as separation. The union ships and no separator
+    #   is invented, the same call as ic_waze.
+    #   Geometry: both chevrons are straight-edged hexagons, so a traced polyline is the wrong
+    #   final form for them. Each is refined into exact lines - segment the 0.5 isoline at its
+    #   Douglas-Peucker corners, drop 10 percent of each run at the corners, fit every edge by
+    #   total least squares, intersect consecutive edges. Edge residuals come out 0.00 to 0.12
+    #   px and the IoU against the isoline rises from 0.9968 to 0.9980 on the solid chevron and
+    #   from 0.9904 to 0.9986 on the 50 percent one. The fit recovers the artwork's own grid:
+    #   all six bottom edges land on y 286.50, and the two apexes on x 231.00 and x 230.99.
+    #   Six vertices each, so the whole glyph is 12 points - by far the shortest path of any
+    #   traced icon in the pack, because the mark really is that simple.
+    #   Measured bbox x 115.76..398.49, y 58.96..455.50 (282.7 x 396.5, aspect 0.71 - taller
+    #   than wide, unusual here), centre (257.13, 257.23), which is the tile centre to within
+    #   1.7. Ink centroid (260.23, 254.26), 3.1 right and 3.0 high; bbox centre used as always.
+    #   Furthest point is the bottom point of the lower chevron at (313.0, 455.5), r 206.00.
+    #   Scale 0.30097 puts it at a nominal r 62.0, measured 60.8 with 2994 lit px. That is the
+    #   middle of its own weight class: of the 70 icons in the pack at density 0.20-0.31 the
+    #   median reach is 62.3 and the median ink 3104. The style guide's rule that angular marks
+    #   need a smaller scale than round ones is already priced into that band - a spiky mark
+    #   scores a low density, and the band's median is where the pack has put such marks.
+    #   Checked at 48 px: both chevrons stay separate and the corner contacts still read as
+    #   contacts rather than as a join.
+    #   Components come from published appfilters, not `adb ... query-activities` - no device
+    #   was reachable. com.strava.SplashActivity is corroborated by Arcticons, snow and frost.
+    #   The seven others are alternate-icon aliases: Strava ships an in-app icon picker and
+    #   each choice is its own activity-alias carrying MAIN/LAUNCHER, so the launcher resolves
+    #   whichever one the user has enabled. All seven are mapped - without them the pack fails
+    #   silently for anyone who has changed their Strava icon - on the ic_blitzer_de_pro
+    #   precedent, which maps SplashActivityAlias2/5/11 for the same reason. Only Arcticons
+    #   lists them, so they are single-source. The Play archived-app stub is left out as usual.
+    "ic_strava": """<g transform="translate(96, 96) scale(0.30097) translate(-257.13, -257.23)">
+        <!-- one even-odd path, two subpaths: the solid chevron, then the one the source
+             draws at 50 percent opacity. They meet corner to corner, so no separator
+             is needed - and none is invented -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 231.0 59.0 L 115.8 286.5 L 184.0 286.5 L 231.0 193.8 L 278.1 286.5 L 346.2 286.5 L 231.0 59.0 Z
+              M 227.5 286.5 L 313.0 455.5 L 398.5 286.5 L 347.3 286.5 L 313.0 354.7 L 278.7 286.5
+              L 227.5 286.5 Z"/>
+    </g>""",
+    # 334. Bitwarden (com.x8bit.bitwarden). Traced off the Play 512 tile: the white shield on
+    #   a flat blue (23, 93, 220) ground, with a blue wedge cut out of the shield's right half
+    #   and a Material long-shadow running off to the bottom-right.
+    #   The plainest translation of this batch, because both parts map onto idioms the pack
+    #   already has: the shield becomes the glyph and the wedge becomes a hole in the
+    #   background colour, which is exactly the cutout the style guide describes. The
+    #   long-shadow is dropped - the guide allows no effects, and it is tile decoration rather
+    #   than part of the mark.
+    #   No inpainting needed either, unlike ic_canva and ic_strava: this ground is flat, so bg
+    #   is the constant 23. The long-shadow is the only variation and it only pulls the
+    #   min-channel down to 19, which at the 0.5 isoline is worth 2 units against an edge
+    #   gradient of 232 per pixel - 0.008 px, far below anything that matters.
+    #   Contours at the 0.5 isoline by marching squares, reduced by Douglas-Peucker at 0.4
+    #   units - the pack standard, not the 0.3 ic_canva needed, because nothing here is thin:
+    #   shield 38 points at IoU 0.9994, wedge 18 at 0.9955, 0.9974 for the pair. At scale
+    #   0.28123 that tolerance is 0.112 px in the 192 tile. One even-odd path, two subpaths.
+    #   Worth recording from the measurement: the wedge's left edge lands on x 255.50, the
+    #   tile centreline to two decimals. The mark is a shield split exactly down its middle,
+    #   which is why the cutout reads as the shield standing half open rather than as a notch
+    #   cut into it - and why the cutout must keep its full height when it is redrawn in the
+    #   background colour.
+    #   Measured bbox x 119.69..391.48, y 107.79..433.41 (271.8 x 325.6, aspect 0.83), centre
+    #   (255.58, 270.60): dead on the tile centreline horizontally, 15 low vertically.
+    #   The ink centroid is (237.11, 249.28) - 18.5 left and 21.3 high, the widest bbox-versus-
+    #   centroid split of any icon added in this batch, because the cutout takes its ink out of
+    #   the right side and the lower half. Both centrings were rendered before choosing: the
+    #   centroid one visibly pushes the shield right and down in the circle, because the eye
+    #   centres the shield's silhouette and reads the wedge as interior negative space, not as
+    #   missing mass. The bbox centre ships, as everywhere else in the pack.
+    #   Furthest point is the shield's top-left corner at (123.8, 112.0), r 206.23. Scale
+    #   0.28123 lands it at a nominal r 58.0, measured 57.6 with 4259 lit px - which is the
+    #   middle of its weight class twice over: of the 45 icons in the pack at density
+    #   0.36-0.46 the median reach is 57.6 and the median ink 4345.
+    #   Checked at 48 px: the wedge stays open and the shield keeps its shoulders, so the mark
+    #   still reads as Bitwarden's half-shield rather than as a plain shield.
+    #   Components come from published appfilters, not `adb ... query-activities` - no device
+    #   was reachable. com.x8bit.bitwarden.MainActivity and
+    #   md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity are each corroborated by Arcticons,
+    #   snow and frost; md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity is Arcticons-only.
+    #   The md5-prefixed names are Xamarin/Mono generated activity names from before the app's
+    #   Kotlin rewrite - installs old enough still expose them, so all three are mapped. Not
+    #   mapped: com.x8bit.bitwarden.beta and com.bitwarden.authenticator, which are separate
+    #   apps carrying their own icons. Arcticons lists no archive stub for this package.
+    "ic_bitwarden": """<g transform="translate(96, 96) scale(0.28123) translate(-255.58, -270.60)">
+        <!-- one even-odd path: the shield outline, then the wedge the source cuts out of
+             its right half, which becomes a hole in the background colour -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 132.0 107.9 L 128.0 109.0 L 123.8 112.0 L 120.5 117.0 L 119.7 122.0 L 119.7 285.0
+              L 121.6 303.0 L 126.6 320.0 L 135.0 337.9 L 140.0 346.0 L 147.5 356.0 L 162.0 372.1
+              L 180.0 388.3 L 190.0 396.5 L 208.0 409.1 L 230.0 422.3 L 239.0 427.1 L 253.0 433.4
+              L 258.0 433.4 L 261.0 432.4 L 283.0 421.3 L 303.0 409.2 L 320.0 397.4 L 342.0 379.0
+              L 355.0 366.0 L 367.6 351.0 L 376.0 338.0 L 384.3 321.0 L 389.3 304.0 L 391.5 285.0
+              L 391.5 122.0 L 390.5 117.0 L 388.0 113.0 L 385.0 110.1 L 381.0 108.3 L 377.0 107.8
+              L 133.0 107.8 L 132.0 107.9 Z
+              M 256.0 142.6 L 255.5 144.0 L 255.5 394.0 L 256.0 395.4 L 282.0 380.1 L 300.0 367.1
+              L 316.0 354.1 L 328.4 342.0 L 336.2 333.0 L 342.1 325.0 L 349.0 313.0 L 351.3 308.0
+              L 354.3 298.0 L 355.6 286.0 L 355.3 143.0 L 355.0 142.6 L 257.0 142.6 L 256.0 142.6 Z"/>
+    </g>""",
+    # 335. Deezer (deezer.android.app). Traced off the Play 512 tile: black ground, the purple
+    #   (162, 56, 255) blob-heart, and the white DEEZER wordmark stacked under it.
+    #   Three tones again, but this time they separate in closed form with no thresholding
+    #   guesswork at all, because the two inks differ per channel rather than only in level:
+    #       heart     cH = (B - G) / 199     255cH - 56cH over black, and 0 under the white
+    #       wordmark  cW = G / 255           the solid heart only reaches 56/255 = 0.22
+    #   No inpainting either - the ground is flat black, so there is no bg to estimate.
+    #   The composition is the real decision. The tile is a LOCKUP, mark over wordmark, and
+    #   only the heart ships. Three reasons, in order of weight:
+    #     1. The heart is the brand mark and the wordmark is store furniture. The evidence is
+    #        sitting in the appfilter: Deezer ships TEN themed launcher activity-aliases -
+    #        White, Black, Blue, Teal, Magenta, Lava, Dark, Pride, Halloween, Valentines - and
+    #        those are colourways of the heart. A wordmark lockup does not get ten colourways.
+    #     2. Both compositions were built and rendered at 192 and 48 px. Keeping the wordmark
+    #        pushes rmax from 172.01 to 251.91, so the scale drops from 0.343 to 0.249 and the
+    #        heart loses a third of its reach - to buy a line that is a smudge at 48 px anyway,
+    #        exactly the way ic_medimops and ic_momox_shop degrade. The heart alone stays crisp.
+    #     3. The pack's other streaming icons - ic_spotify, ic_youtube_music, ic_soundcloud,
+    #        and now ic_shazam - are all marks, so the row reads as one family.
+    #   The wordmark was traced before it was dropped, in case a later retrace wants it: 8
+    #   contours (six letters plus the D and R counters), bbox x 91.50..418.67,
+    #   y 391.33..447.50, so 327.2 x 56.2.
+    #   Three disjoint subpaths, no holes: the heart at 160 points and the two detached
+    #   ellipses the mark sets either side of it at 21 and 22. Douglas-Peucker at the standard
+    #   0.4 - every lobe here is round and nothing is thin - for IoU 0.9960 against the
+    #   isoline, 0.137 px in the 192 tile. One even-odd path.
+    #   Measured bbox x 106.50..404.00, y 63.50..361.20 (297.5 x 297.7 - square to 0.2 units),
+    #   centre (255.25, 212.35): on the tile centreline horizontally, 43 above the tile centre
+    #   vertically, because the wordmark takes the lower third of the tile.
+    #   Ink centroid (255.24, 194.08). Its x agrees with the bbox centre to 0.01, which is just
+    #   the mark's own mirror symmetry turning up in the measurement; its y sits 18.3 high
+    #   because a heart tapers to a point at the bottom. Both centrings were rendered, as for
+    #   ic_bitwarden, and the centroid one visibly drops the heart low in the circle. The bbox
+    #   centre ships.
+    #   Furthest point is the upper-left lobe at (139.6, 85.0), r 172.01. The two flanking
+    #   ellipses reach 170.3 and 170.2 - within 1.8 of the lobes - so the mark is drawn to a
+    #   common circle and the reach is set by real mass rather than by an outlying detail,
+    #   which is the trap the style guide warns about.
+    #   Scale 0.34299 puts that at a nominal r 59.0, measured 58.1 with 5672 lit px. Of the 45
+    #   icons in the pack at density 0.48-0.58 the median reach is 59.0 and the median ink
+    #   5606, so it lands on both.
+    #   Components come from published appfilters - no device was reachable.
+    #   com.deezer.android.ui.activity.LauncherActivity is corroborated by Arcticons, snow and
+    #   frost. The ten themed aliases are Arcticons-only and are mapped anyway, on the
+    #   ic_strava and ic_blitzer_de_pro precedent: they are an in-app icon picker, and whichever
+    #   the user has enabled is what the launcher resolves. The two legacy names,
+    #   deezer.android.app.DZMidlet and dz.ApplicationScreens, are mapped too - distinctive
+    #   enough that nobody invented them. Left out: com.jojoy.delegate.JojoyInstallerActivity,
+    #   since Jojoy is a modded-APK store and that entry came off a repackaged build, the
+    #   obfuscated com.deezer.android.ui.activity.RIzkE listed beside it, and the Play
+    #   archived-app stub.
+    #   Note the test being applied, because it differs from the one ic_shazam records: it is
+    #   not how many packs list a name but whether the name is a real launcher activity of the
+    #   genuine app. Ten systematically-named icon-picker aliases and two distinctive legacy
+    #   names pass that; a lone plausible-looking MainActivity and a modded build's installer
+    #   do not.
+    "ic_deezer": """<g transform="translate(96, 96) scale(0.34299) translate(-255.25, -212.35)">
+        <!-- one even-odd path, three disjoint subpaths: the heart, then the two detached
+             ellipses the mark sets either side of it -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 173.0 63.6 L 171.0 64.5 L 168.0 67.2 L 162.8 76.0 L 157.7 92.0 L 155.0 105.8 L 154.0 106.3
+              L 152.2 98.0 L 149.5 90.0 L 147.5 86.0 L 144.0 83.0 L 142.0 83.2 L 139.6 85.0 L 136.8 90.0
+              L 133.9 99.0 L 130.7 116.0 L 128.8 135.0 L 128.2 170.0 L 129.8 198.0 L 131.7 212.0
+              L 134.6 225.0 L 138.7 235.0 L 140.3 237.0 L 143.0 238.5 L 146.0 237.2 L 148.3 234.0
+              L 152.0 224.0 L 155.9 247.0 L 158.7 259.0 L 161.5 268.0 L 165.7 277.0 L 168.6 281.0
+              L 172.0 283.4 L 175.0 283.8 L 177.0 283.3 L 180.0 281.0 L 182.4 278.0 L 187.2 268.0
+              L 193.0 247.2 L 195.6 273.0 L 198.7 292.0 L 201.9 305.0 L 206.7 317.0 L 210.0 321.0
+              L 212.0 322.0 L 215.0 321.5 L 217.0 319.9 L 221.2 313.0 L 224.2 304.0 L 226.7 293.0
+              L 227.0 292.0 L 228.0 292.5 L 230.6 311.0 L 233.6 325.0 L 236.7 336.0 L 240.5 346.0
+              L 244.9 354.0 L 250.0 359.4 L 255.0 361.2 L 259.0 360.3 L 264.0 356.0 L 267.0 351.8
+              L 273.2 338.0 L 279.3 314.0 L 283.0 290.5 L 287.5 308.0 L 289.9 314.0 L 292.7 319.0
+              L 295.0 321.2 L 298.0 322.1 L 301.0 320.5 L 304.4 316.0 L 308.3 306.0 L 311.3 294.0
+              L 315.3 270.0 L 317.0 251.0 L 318.0 248.2 L 321.7 263.0 L 323.7 269.0 L 327.5 277.0
+              L 332.0 282.4 L 335.0 283.7 L 338.0 283.5 L 340.0 282.5 L 343.5 279.0 L 346.4 274.0
+              L 349.3 267.0 L 353.3 253.0 L 358.0 224.3 L 362.7 235.0 L 366.0 238.2 L 368.0 238.5
+              L 370.0 237.3 L 373.4 232.0 L 376.2 224.0 L 379.3 209.0 L 381.3 191.0 L 382.3 174.0
+              L 382.4 152.0 L 381.4 131.0 L 379.2 112.0 L 376.3 98.0 L 373.3 89.0 L 371.0 85.3 L 368.0 82.9
+              L 365.0 83.7 L 360.9 90.0 L 356.0 107.4 L 351.4 87.0 L 346.2 73.0 L 341.0 65.5 L 338.0 63.7
+              L 334.0 63.9 L 329.0 68.2 L 323.8 78.0 L 320.9 87.0 L 317.8 100.0 L 314.0 123.8 L 310.3 105.0
+              L 306.3 92.0 L 304.5 88.0 L 301.0 83.4 L 298.0 81.7 L 295.0 82.6 L 292.6 85.0 L 287.8 95.0
+              L 283.8 110.0 L 280.7 128.0 L 278.3 153.0 L 277.0 159.7 L 271.3 141.0 L 267.4 133.0
+              L 262.0 126.0 L 259.0 123.8 L 255.0 123.0 L 252.0 123.7 L 249.0 125.5 L 246.5 128.0
+              L 243.0 133.2 L 238.8 142.0 L 233.0 160.2 L 230.2 131.0 L 227.3 113.0 L 224.3 100.0
+              L 219.3 87.0 L 216.0 83.0 L 213.0 81.7 L 210.0 82.9 L 206.6 87.0 L 201.8 99.0 L 198.7 112.0
+              L 197.0 122.0 L 196.0 121.5 L 192.3 98.0 L 189.3 86.0 L 186.3 77.0 L 181.0 67.5 L 178.0 64.6
+              L 174.0 63.5 L 173.0 63.6 Z
+              M 114.0 118.5 L 111.6 121.0 L 109.8 125.0 L 107.7 134.0 L 106.7 144.0 L 106.5 158.0
+              L 107.6 171.0 L 109.5 180.0 L 111.6 185.0 L 113.2 187.0 L 115.0 187.7 L 116.9 187.0
+              L 118.4 185.0 L 121.3 177.0 L 123.2 165.0 L 123.6 156.0 L 123.2 141.0 L 121.3 129.0
+              L 118.4 121.0 L 116.7 119.0 L 115.0 118.3 L 114.0 118.5 Z
+              M 394.0 118.7 L 390.7 124.0 L 388.7 131.0 L 387.0 146.0 L 386.8 157.0 L 387.6 168.0
+              L 389.7 179.0 L 392.7 186.0 L 394.0 187.4 L 396.0 187.7 L 397.4 187.0 L 399.4 184.0
+              L 402.2 175.0 L 404.0 158.0 L 404.0 148.0 L 402.4 132.0 L 400.3 124.0 L 398.2 120.0
+              L 397.0 118.9 L 395.0 118.4 L 394.0 118.7 Z"/>
+    </g>""",
+    # 336. Adobe Acrobat Reader (com.adobe.reader). Traced off the Play 512 tile: dark red
+    #   (179, 11, 0) ground, the white Acrobat A swirl, and PDF tucked in under its right arm.
+    #   The simplest separation of the batch - one ink over one flat ground, so the field is
+    #   just min_channel/255 with no inpainting and no closed-form un-mixing. One measured
+    #   curiosity: the tile carries TWO whites. The swirl is pure (255, 255, 255) and PDF is
+    #   (245, 245, 245), a deliberate 4 percent step that a one-ink glyph flattens away. It
+    #   costs nothing at the isoline - PDF's interior tops out at 0.961 rather than 1.0, so its
+    #   0.5 crossing sits at coverage 0.520 instead of 0.500, which is 0.02 px.
+    #   The composition goes the OTHER way from ic_deezer, which dropped its wordmark, so the
+    #   reasons are worth setting down:
+    #     1. Deezer's wordmark sits in a band of its own, 30.1 units clear below the heart.
+    #        Acrobat's PDF interlocks with the mark - it starts at y 340.69, which is 43.8
+    #        units ABOVE the swirl's bottom at 384.50, and nests under the swirl's right arm.
+    #        It is part of the mark's composition, not a caption under it.
+    #     2. Size. PDF's cap height is 80.3 units, 24 percent of the lockup, and lands at
+    #        24.2 px in the 192 tile - 6.0 px at 48, where it still reads. DEEZER was 56.2
+    #        units and would have landed at 3.5 px, a smudge. Both compositions were built and
+    #        rendered at both sizes here too, the same as for ic_deezer.
+    #     3. PDF is what separates Acrobat Reader from Adobe's other Acrobat products, which
+    #        all carry the same A swirl.
+    #   One test was tried and DISCARDED, worth recording so it is not re-tried: "is the full
+    #   lockup centred in its tile" does not discriminate. It is, here - bbox centre (255.77,
+    #   255.98) against a tile centre of 255.5 - but Deezer's full lockup is tile-centred too,
+    #   at (255.08, 255.50). Any competent tile centres its whole composition, so that fact
+    #   says nothing about which part is the launcher icon.
+    #   One even-odd path, ten subpaths: the swirl's outline with its four counters - the top
+    #   loop, the two lower loops and the centre triangle - then P, D and F with the P and D
+    #   counters. Douglas-Peucker at the standard 0.4, which holds IoU at 0.9920, above the
+    #   0.99 floor ic_canva's entry set, so no tightening was needed; 0.120 px in the 192 tile.
+    #   Measured bbox x 97.57..413.96, y 91.00..420.96 (316.4 x 330.0, aspect 0.96), centre
+    #   (255.77, 255.98).
+    #   Ink centroid (257.05, 285.81), 29.8 BELOW the bbox centre - the opposite direction from
+    #   ic_bitwarden and ic_deezer, because the swirl carries its mass in the two lower loops
+    #   and PDF piles more weight at the bottom. Both centrings were rendered again and the
+    #   centroid one lifts the whole lockup high in the circle. The bbox centre ships, the
+    #   third time in this batch that check has come out the same way.
+    #   Furthest point is the foot of the F at (384.0, 418.5), not anything on the swirl: once
+    #   the wordmark is kept, the reach is set by the lockup's lower-right corner.
+    #   Scale 0.30096 puts it at a nominal r 62.3, measured 61.9 with 2052 lit px. That number
+    #   is anchored twice over: 62.3 is the median reach of the 44 icons in the pack at density
+    #   0.14-0.22 (median ink 2264), and it is also exactly where this icon's Productivity
+    #   neighbours sit - ic_word, ic_excel, ic_powerpoint, ic_onenote and ic_goodnotes all
+    #   measure rmax 62.3, which is plainly a deliberate family size.
+    #   Strokes land at 3.61 px thinnest, 4.61 median and 11.84 thickest in the 192 tile.
+    #   Checked at 48 px: the swirl's three loops stay open and PDF stays readable.
+    #   Component com.adobe.reader/com.adobe.reader.AdobeReader comes from published appfilters
+    #   rather than `adb ... query-activities` - no device was reachable - but it is the
+    #   best-attested component in this batch, carried identically by Arcticons, MaterialOS,
+    #   snow and frost. It is also the only one: no alternate-icon aliases and no legacy names.
+    #   The Play archived-app stub is left out as usual.
+    "ic_adobe_acrobat": """<g transform="translate(96, 96) scale(0.30096) translate(-255.77, -255.98)">
+        <!-- one even-odd path: the Acrobat A swirl and its four counters, then the P, D and
+             F of the PDF lockup with the P and D counters -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 231.0 91.0 L 227.0 91.7 L 222.0 93.7 L 215.2 99.0 L 210.7 106.0 L 207.7 116.0 L 206.7 125.0
+              L 206.7 135.0 L 208.7 151.0 L 211.8 165.0 L 214.8 175.0 L 222.5 195.0 L 216.3 213.0
+              L 206.3 239.0 L 192.3 271.0 L 181.0 293.0 L 180.0 294.0 L 162.0 301.7 L 148.0 308.6
+              L 132.0 317.7 L 123.0 323.7 L 113.0 331.8 L 106.6 338.0 L 102.7 343.0 L 99.6 349.0 L 97.6 355.0
+              L 97.7 365.0 L 99.6 370.0 L 103.0 374.8 L 108.0 379.3 L 114.0 382.4 L 121.0 384.3 L 131.0 384.2
+              L 142.0 381.4 L 153.0 375.3 L 165.8 365.0 L 176.4 354.0 L 182.3 347.0 L 193.4 332.0
+              L 212.0 302.4 L 239.0 293.8 L 262.0 287.7 L 287.0 282.5 L 304.0 295.4 L 312.0 300.4
+              L 323.0 306.2 L 339.0 312.3 L 352.0 315.3 L 361.0 316.3 L 371.0 316.3 L 378.0 315.3
+              L 384.0 313.4 L 391.4 309.0 L 394.3 306.0 L 397.3 301.0 L 399.0 294.0 L 399.0 289.0
+              L 397.4 282.0 L 392.4 274.0 L 387.0 269.6 L 382.0 266.7 L 375.0 263.8 L 367.0 261.6
+              L 355.0 259.7 L 346.0 259.0 L 318.0 259.7 L 293.0 262.4 L 284.8 254.0 L 274.6 242.0
+              L 261.5 224.0 L 252.1 208.0 L 260.3 179.0 L 263.3 165.0 L 265.3 151.0 L 266.0 143.0
+              L 266.0 131.0 L 263.4 116.0 L 261.2 110.0 L 257.3 103.0 L 251.0 96.6 L 246.0 93.6 L 241.0 91.7
+              L 232.0 91.0 L 231.0 91.0 Z
+              M 322.0 274.9 L 312.0 275.7 L 305.1 277.0 L 312.0 282.4 L 320.0 287.4 L 327.0 291.2
+              L 339.0 296.2 L 350.0 299.3 L 360.0 299.3 L 363.0 298.3 L 366.8 296.0 L 370.3 291.0
+              L 370.6 286.0 L 369.4 282.0 L 366.0 278.6 L 362.0 276.7 L 347.0 274.5 L 323.0 274.7
+              L 322.0 274.9 Z
+              M 171.0 314.9 L 159.0 320.6 L 144.0 328.7 L 136.0 333.7 L 124.0 342.8 L 116.9 350.0
+              L 113.8 355.0 L 112.5 360.0 L 113.8 364.0 L 116.0 366.1 L 119.0 367.3 L 122.0 367.3
+              L 126.0 366.2 L 131.0 363.4 L 139.0 357.2 L 145.1 351.0 L 155.3 339.0 L 167.5 322.0
+              L 171.3 316.0 L 171.3 315.0 L 171.0 314.9 Z
+              M 230.0 106.8 L 226.8 109.0 L 223.8 115.0 L 222.7 120.0 L 222.0 133.0 L 223.7 148.0
+              L 225.8 158.0 L 230.6 174.0 L 232.0 175.8 L 236.3 160.0 L 239.3 146.0 L 241.3 132.0
+              L 241.7 121.0 L 240.4 113.0 L 238.2 109.0 L 235.0 106.7 L 231.0 106.5 L 230.0 106.8 Z
+              M 244.0 231.9 L 233.3 259.0 L 224.5 278.0 L 225.0 278.5 L 246.0 272.7 L 269.0 267.3
+              L 270.0 267.0 L 270.4 266.0 L 257.8 251.0 L 244.1 232.0 L 244.0 231.9 Z
+              M 305.0 340.9 L 301.0 341.0 L 299.8 342.0 L 299.7 343.0 L 299.7 417.0 L 301.0 418.5
+              L 320.0 418.6 L 325.0 418.2 L 332.0 416.3 L 338.0 413.3 L 345.0 407.4 L 348.3 403.0
+              L 351.2 397.0 L 353.3 390.0 L 354.3 382.0 L 354.3 374.0 L 352.2 363.0 L 350.2 358.0
+              L 346.4 352.0 L 342.0 347.7 L 337.0 344.5 L 330.0 341.9 L 323.0 340.7 L 306.0 340.7
+              L 305.0 340.9 Z
+              M 238.0 341.7 L 237.0 343.0 L 237.1 420.0 L 239.0 421.0 L 249.0 420.9 L 250.0 419.0
+              L 250.0 393.0 L 251.0 392.5 L 260.0 392.4 L 266.0 391.4 L 272.0 389.2 L 277.0 385.8
+              L 281.2 381.0 L 283.2 377.0 L 284.6 370.0 L 284.4 361.0 L 283.0 356.0 L 279.4 350.0
+              L 276.0 346.9 L 270.0 343.6 L 260.0 341.6 L 239.0 341.7 L 238.0 341.7 Z
+              M 373.0 341.3 L 372.5 342.0 L 372.5 417.0 L 372.8 418.0 L 374.0 418.5 L 384.0 418.5
+              L 385.3 417.0 L 385.3 387.0 L 386.0 386.0 L 410.0 386.0 L 411.0 385.0 L 411.0 376.0
+              L 410.0 374.5 L 386.0 374.5 L 385.3 374.0 L 385.5 353.0 L 413.0 352.6 L 414.0 351.0
+              L 413.3 344.0 L 412.9 342.0 L 411.0 341.0 L 374.0 341.0 L 373.0 341.3 Z
+              M 317.0 352.0 L 312.6 353.0 L 312.6 406.0 L 314.0 407.4 L 321.0 407.4 L 326.0 406.2
+              L 330.0 404.4 L 336.4 398.0 L 338.4 394.0 L 340.2 388.0 L 341.0 382.0 L 341.0 375.0
+              L 339.3 366.0 L 337.5 362.0 L 335.0 358.6 L 332.0 355.8 L 328.0 353.6 L 325.0 352.6
+              L 318.0 352.0 L 317.0 352.0 Z
+              M 255.0 353.0 L 251.0 353.3 L 250.0 354.0 L 250.0 380.0 L 251.0 380.7 L 254.0 381.0
+              L 262.0 380.2 L 266.7 378.0 L 270.2 374.0 L 271.5 370.0 L 271.4 363.0 L 269.2 358.0
+              L 267.0 355.9 L 262.0 353.6 L 256.0 353.0 L 255.0 353.0 Z"/>
+    </g>""",
+    # 337. Revolut (com.revolut.revolut). Traced off the Play 512 tile: flat white ground, the
+    #   black R monogram, nothing else - no gradient, no shadow, no wordmark.
+    #   First icon in this batch where the INK is the dark tone and the ground the light one,
+    #   so the field is inverted: coverage = (255 - max_channel) / 255 rather than the
+    #   min_channel form the others use. The ground is flat, so no inpainting.
+    #   The monochrome call follows ic_medimops and the momox family: a white ground cannot
+    #   become the circle, because the pack's circle is a flat #313133 that never takes the
+    #   source's ground, so the R becomes the glyph and the circle stays flat.
+    #   Structurally this is the easiest mark the pack has taken: TWO contours and no holes at
+    #   all. The bar, bowl and leg are one shape, the vertical stem is a second detached one,
+    #   and the bowl's inside is NOT a counter - it opens leftward into the same gap that
+    #   separates the stem. That gap is the whole idea of the mark and it survives monochrome
+    #   untouched, so unlike ic_waze or ic_strava there was no separation problem to solve.
+    #   Douglas-Peucker at the standard 0.4: 56 points for the main shape at IoU 0.9968, 9 for
+    #   the stem at 0.9990, 0.9975 for the pair, and 0.109 px in the 192 tile. The mark is
+    #   mostly straight-edged - the stem is a true rectangle, 133.33..198.33 by 167.33..429.67,
+    #   so 65.0 x 262.3, and its left edge sits on x 133.33 flush with the bar's, the two built
+    #   on a shared left margin - so the ic_strava line-refit was considered and dropped: the
+    #   bowl is a genuine curve, so there is no fixed vertex count to refit the outline to.
+    #   What DP leaves behind is corner chamfers of about 0.7 units where the isoline cuts an
+    #   antialiased corner at 45 degrees, which is 0.2 px in the 192 tile.
+    #   Measured bbox x 133.33..410.89, y 81.33..429.67 (277.6 x 348.3, aspect 0.80), centre
+    #   (272.11, 255.50).
+    #   Centring produced the most interesting result of the batch, so it is worth setting out.
+    #   Revolut's own tile is centred on the INK, not the bbox: the ink centroid (257.64,
+    #   246.59) misses the tile centre by only (+2.1, -8.9) where the bbox centre misses it by
+    #   (+16.6, +0.0). The designers pushed the mark right to compensate for the leg tapering
+    #   away at the lower right. The pack still bbox-centres - but the first comparison
+    #   rendered here was NOT a fair test, because moving the centre also changes rmax and
+    #   therefore silently rescales the glyph. Re-rendered at a COMMON scale the answer is
+    #   clear and it is not a matter of taste: centred on the centroid the reach goes from 60.8
+    #   to 65.2 at the same size, and the leg tip crowds the circle. That is the general reason
+    #   the bbox rule is right for THIS pack - the frame is a CIRCLE, and the bbox centre is
+    #   what minimises the maximum radius, which is the exact quantity the sizing rule is
+    #   calibrated on. A square frame would favour the centroid, which is presumably why the
+    #   source tile uses it.
+    #   Furthest point is the bar's top-left corner at (134.0, 81.3), r 222.28 - a square
+    #   corner, so the reach here is thrown by a corner rather than by mass, the case the style
+    #   guide flags.
+    #   Scale 0.27353 puts that at a nominal r 60.8, measured 59.7 with 3967 lit px. Of the 54
+    #   icons in the pack at density 0.31-0.41 the median reach is 60.8 and the median ink
+    #   4047, so it lands on both.
+    #   Strokes come out 15.32 px thinnest, 16.59 median and 22.43 thickest in the 192 tile -
+    #   the heaviest-stroked glyph of this batch by some way, so nothing is near the edge at
+    #   48 px. Checked there anyway: the gap between the stem and the bar stays open, which is
+    #   what makes this a Revolut R rather than a plain one.
+    #   Component com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity comes from
+    #   published appfilters rather than `adb ... query-activities` - no device was reachable -
+    #   and is corroborated by Arcticons, snow and frost. It is the only one: no alternate-icon
+    #   aliases and no legacy names. Not mapped: com.revolut.business and com.revolut.junior,
+    #   which are separate apps carrying their own icons. The Play archived-app stub is left
+    #   out as usual - note in passing that Arcticons maps a com.revolut.junior archive stub to
+    #   its parent "revolut" drawable, which looks like an error in that pack; either way it is
+    #   a different package.
+    "ic_revolut": """<g transform="translate(96, 96) scale(0.27353) translate(-272.11, -255.50)">
+        <!-- one even-odd path, two disjoint subpaths: the R's bar, bowl and leg as one
+             shape, then the detached vertical stem. The bowl's inside opens left into the
+             gap between the two, so there is no counter to cut -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 134.0 81.3 L 133.3 82.0 L 133.3 136.0 L 134.0 137.3 L 298.0 137.5 L 308.0 139.7 L 315.0 142.8
+              L 321.0 146.5 L 329.0 154.1 L 333.3 160.0 L 336.3 166.0 L 338.4 173.0 L 339.4 181.0
+              L 339.2 187.0 L 337.3 196.0 L 333.4 205.0 L 330.0 209.9 L 325.0 215.4 L 319.0 220.1
+              L 311.0 224.3 L 304.0 226.4 L 297.0 227.4 L 232.0 227.4 L 230.1 228.0 L 228.4 230.0
+              L 228.2 232.0 L 228.6 283.0 L 334.0 429.4 L 410.0 429.7 L 410.9 429.0 L 306.5 284.0
+              L 307.0 283.2 L 325.0 280.4 L 335.0 277.3 L 348.0 271.5 L 358.0 265.4 L 367.0 258.4
+              L 376.5 249.0 L 386.2 236.0 L 393.2 223.0 L 398.3 209.0 L 400.3 200.0 L 401.8 183.0
+              L 401.2 170.0 L 397.3 152.0 L 393.5 142.0 L 387.3 130.0 L 380.4 120.0 L 370.0 108.6
+              L 356.0 97.6 L 346.0 91.8 L 337.0 87.8 L 319.0 82.8 L 304.0 81.3 L 135.0 81.3 L 134.0 81.3 Z
+              M 134.0 167.3 L 133.3 168.0 L 133.3 429.0 L 134.0 429.7 L 198.0 429.4 L 198.3 168.0
+              L 197.0 167.3 L 135.0 167.3 L 134.0 167.3 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

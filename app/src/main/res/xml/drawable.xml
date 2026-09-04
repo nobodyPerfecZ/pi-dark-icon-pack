@@ -46,6 +46,7 @@
     <item drawable="ic_tk" />
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
+    <item drawable="ic_strava" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />
@@ -115,6 +116,8 @@
     <item drawable="ic_kicker" />
     <item drawable="ic_dazn" />
     <item drawable="ic_apple_tv" />
+    <item drawable="ic_shazam" />
+    <item drawable="ic_deezer" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -174,6 +177,7 @@
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
     <item drawable="ic_zoom" />
+    <item drawable="ic_adobe_acrobat" />
     <item drawable="ic_powerpoint" />
     <item drawable="ic_onenote" />
     <item drawable="ic_onedrive" />
@@ -209,6 +213,7 @@
     <item drawable="ic_bitpanda" />
     <item drawable="ic_finanztip" />
     <item drawable="ic_wero" />
+    <item drawable="ic_revolut" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
@@ -299,6 +304,9 @@
     <item drawable="ic_sixt" />
     <item drawable="ic_miles" />
     <item drawable="ic_sketchbook" />
+    <item drawable="ic_waze" />
+    <item drawable="ic_canva" />
+    <item drawable="ic_bitwarden" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

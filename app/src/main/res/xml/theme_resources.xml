@@ -199,6 +199,14 @@
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity" image="ic_hellofresh" />
     <AppIcon name="de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
+    <AppIcon name="com.strava/com.strava.SplashActivity" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityBlackIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityCyclingIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityGravelIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityLocalLegendIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
@@ -678,6 +686,23 @@
     <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
     <AppIcon name="com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity" image="ic_apple_tv" />
+    <AppIcon name="com.shazam.android/com.shazam.android.activities.SplashActivity" image="ic_shazam" />
+    <AppIcon name="com.shazam.android/com.shazam.android.activities.Splash" image="ic_shazam" />
+    <AppIcon name="com.shazam.android/com.shazam.android.Splash" image="ic_shazam" />
+    <AppIcon name="com.shazam.android/com.shazam.android.Home" image="ic_shazam" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivity" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/deezer.android.app.DZMidlet" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="ic_deezer" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -1058,6 +1083,7 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="us.zoom.videomeetings/com.zipow.videobox.LauncherActivity" image="ic_zoom" />
     <AppIcon name="us.zoom.videomeetings/com.google.android.archive.ReactivateActivity" image="ic_zoom" />
+    <AppIcon name="com.adobe.reader/com.adobe.reader.AdobeReader" image="ic_adobe_acrobat" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity" image="ic_onenote" />
@@ -1167,6 +1193,7 @@
     <AppIcon name="io.bitpanda.app/io.bitpanda.app.MainActivity" image="ic_bitpanda" />
     <AppIcon name="de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity" image="ic_finanztip" />
     <AppIcon name="eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity" image="ic_wero" />
+    <AppIcon name="com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity" image="ic_revolut" />
 
     <!-- Shopping -->
     <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />
@@ -1418,6 +1445,12 @@
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
+    <AppIcon name="com.waze/com.waze.FreeMapAppActivity" image="ic_waze" />
+    <AppIcon name="com.canva.editor/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
+    <AppIcon name="com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
+    <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />
+    <AppIcon name="com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity" image="ic_bitwarden" />
+    <AppIcon name="com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity" image="ic_bitwarden" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
