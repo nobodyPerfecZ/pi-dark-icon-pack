@@ -307,6 +307,7 @@
     <item drawable="ic_miles" />
     <item drawable="ic_sketchbook" />
     <item drawable="ic_waze" />
+    <item drawable="ic_bvg_fahrinfo" />
     <item drawable="ic_canva" />
     <item drawable="ic_bitwarden" />
     <item drawable="ic_wetter_com" />

@@ -1540,6 +1540,14 @@ categories = {
         # out on the ic_sketchbook precedent above. A launcher activity added since could
         # be missing; confirm on the device the next time Waze is installed.
         ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
+        # BVG Fahrinfo: not installed here and no device was reachable, so the component
+        # comes from published appfilters, corroborated by Arcticons and Delta-Icons; it is
+        # the only one. HafasApp is the HAFAS journey-planner SDK's activity and 14 other
+        # packages expose the same class name (DB Navigator, VBB, CFL ...), so the package
+        # qualifier is what makes this mapping specific - do not shorten it. Not mapped:
+        # com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG Tickets), separate BVG
+        # apps with their own icons. Confirm on a device the next time it is installed.
+        ("ic_bvg_fahrinfo", "de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp"),
         # Canva: not installed here and no device was reachable. Arcticons is the ONLY
         # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
         # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
