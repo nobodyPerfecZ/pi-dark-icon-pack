@@ -1124,6 +1124,12 @@ categories = {
         ("ic_teams", "com.microsoft.teams/com.microsoft.skype.teams.Launcher"),
         ("ic_zoom", "us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"),
         ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
+        # Adobe Acrobat Reader: not installed here and no device was reachable, so the
+        # component comes from published appfilters -- but it is the best-attested one in
+        # this batch, carried identically by Arcticons, MaterialOS, snow and frost. It is
+        # also the only one: no alternate-icon aliases and no legacy names. The Play
+        # archived-app stub is left out. Confirm on a device when Acrobat is installed.
+        ("ic_adobe_acrobat", "com.adobe.reader/com.adobe.reader.AdobeReader"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),

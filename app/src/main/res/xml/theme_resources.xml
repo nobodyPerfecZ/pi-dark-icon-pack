@@ -1083,6 +1083,7 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="us.zoom.videomeetings/com.zipow.videobox.LauncherActivity" image="ic_zoom" />
     <AppIcon name="us.zoom.videomeetings/com.google.android.archive.ReactivateActivity" image="ic_zoom" />
+    <AppIcon name="com.adobe.reader/com.adobe.reader.AdobeReader" image="ic_adobe_acrobat" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity" image="ic_onenote" />

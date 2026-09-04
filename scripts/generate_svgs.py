@@ -4532,6 +4532,108 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 402.2 175.0 L 404.0 158.0 L 404.0 148.0 L 402.4 132.0 L 400.3 124.0 L 398.2 120.0
               L 397.0 118.9 L 395.0 118.4 L 394.0 118.7 Z"/>
     </g>""",
+    # 336. Adobe Acrobat Reader (com.adobe.reader). Traced off the Play 512 tile: dark red
+    #   (179, 11, 0) ground, the white Acrobat A swirl, and PDF tucked in under its right arm.
+    #   The simplest separation of the batch - one ink over one flat ground, so the field is
+    #   just min_channel/255 with no inpainting and no closed-form un-mixing. One measured
+    #   curiosity: the tile carries TWO whites. The swirl is pure (255, 255, 255) and PDF is
+    #   (245, 245, 245), a deliberate 4 percent step that a one-ink glyph flattens away. It
+    #   costs nothing at the isoline - PDF's interior tops out at 0.961 rather than 1.0, so its
+    #   0.5 crossing sits at coverage 0.520 instead of 0.500, which is 0.02 px.
+    #   The composition goes the OTHER way from ic_deezer, which dropped its wordmark, so the
+    #   reasons are worth setting down:
+    #     1. Deezer's wordmark sits in a band of its own, 30.1 units clear below the heart.
+    #        Acrobat's PDF interlocks with the mark - it starts at y 340.69, which is 43.8
+    #        units ABOVE the swirl's bottom at 384.50, and nests under the swirl's right arm.
+    #        It is part of the mark's composition, not a caption under it.
+    #     2. Size. PDF's cap height is 80.3 units, 24 percent of the lockup, and lands at
+    #        24.2 px in the 192 tile - 6.0 px at 48, where it still reads. DEEZER was 56.2
+    #        units and would have landed at 3.5 px, a smudge. Both compositions were built and
+    #        rendered at both sizes here too, the same as for ic_deezer.
+    #     3. PDF is what separates Acrobat Reader from Adobe's other Acrobat products, which
+    #        all carry the same A swirl.
+    #   One test was tried and DISCARDED, worth recording so it is not re-tried: "is the full
+    #   lockup centred in its tile" does not discriminate. It is, here - bbox centre (255.77,
+    #   255.98) against a tile centre of 255.5 - but Deezer's full lockup is tile-centred too,
+    #   at (255.08, 255.50). Any competent tile centres its whole composition, so that fact
+    #   says nothing about which part is the launcher icon.
+    #   One even-odd path, ten subpaths: the swirl's outline with its four counters - the top
+    #   loop, the two lower loops and the centre triangle - then P, D and F with the P and D
+    #   counters. Douglas-Peucker at the standard 0.4, which holds IoU at 0.9920, above the
+    #   0.99 floor ic_canva's entry set, so no tightening was needed; 0.120 px in the 192 tile.
+    #   Measured bbox x 97.57..413.96, y 91.00..420.96 (316.4 x 330.0, aspect 0.96), centre
+    #   (255.77, 255.98).
+    #   Ink centroid (257.05, 285.81), 29.8 BELOW the bbox centre - the opposite direction from
+    #   ic_bitwarden and ic_deezer, because the swirl carries its mass in the two lower loops
+    #   and PDF piles more weight at the bottom. Both centrings were rendered again and the
+    #   centroid one lifts the whole lockup high in the circle. The bbox centre ships, the
+    #   third time in this batch that check has come out the same way.
+    #   Furthest point is the foot of the F at (384.0, 418.5), not anything on the swirl: once
+    #   the wordmark is kept, the reach is set by the lockup's lower-right corner.
+    #   Scale 0.30096 puts it at a nominal r 62.3, measured 61.9 with 2052 lit px. That number
+    #   is anchored twice over: 62.3 is the median reach of the 44 icons in the pack at density
+    #   0.14-0.22 (median ink 2264), and it is also exactly where this icon's Productivity
+    #   neighbours sit - ic_word, ic_excel, ic_powerpoint, ic_onenote and ic_goodnotes all
+    #   measure rmax 62.3, which is plainly a deliberate family size.
+    #   Strokes land at 3.61 px thinnest, 4.61 median and 11.84 thickest in the 192 tile.
+    #   Checked at 48 px: the swirl's three loops stay open and PDF stays readable.
+    #   Component com.adobe.reader/com.adobe.reader.AdobeReader comes from published appfilters
+    #   rather than `adb ... query-activities` - no device was reachable - but it is the
+    #   best-attested component in this batch, carried identically by Arcticons, MaterialOS,
+    #   snow and frost. It is also the only one: no alternate-icon aliases and no legacy names.
+    #   The Play archived-app stub is left out as usual.
+    "ic_adobe_acrobat": """<g transform="translate(96, 96) scale(0.30096) translate(-255.77, -255.98)">
+        <!-- one even-odd path: the Acrobat A swirl and its four counters, then the P, D and
+             F of the PDF lockup with the P and D counters -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 231.0 91.0 L 227.0 91.7 L 222.0 93.7 L 215.2 99.0 L 210.7 106.0 L 207.7 116.0 L 206.7 125.0
+              L 206.7 135.0 L 208.7 151.0 L 211.8 165.0 L 214.8 175.0 L 222.5 195.0 L 216.3 213.0
+              L 206.3 239.0 L 192.3 271.0 L 181.0 293.0 L 180.0 294.0 L 162.0 301.7 L 148.0 308.6
+              L 132.0 317.7 L 123.0 323.7 L 113.0 331.8 L 106.6 338.0 L 102.7 343.0 L 99.6 349.0 L 97.6 355.0
+              L 97.7 365.0 L 99.6 370.0 L 103.0 374.8 L 108.0 379.3 L 114.0 382.4 L 121.0 384.3 L 131.0 384.2
+              L 142.0 381.4 L 153.0 375.3 L 165.8 365.0 L 176.4 354.0 L 182.3 347.0 L 193.4 332.0
+              L 212.0 302.4 L 239.0 293.8 L 262.0 287.7 L 287.0 282.5 L 304.0 295.4 L 312.0 300.4
+              L 323.0 306.2 L 339.0 312.3 L 352.0 315.3 L 361.0 316.3 L 371.0 316.3 L 378.0 315.3
+              L 384.0 313.4 L 391.4 309.0 L 394.3 306.0 L 397.3 301.0 L 399.0 294.0 L 399.0 289.0
+              L 397.4 282.0 L 392.4 274.0 L 387.0 269.6 L 382.0 266.7 L 375.0 263.8 L 367.0 261.6
+              L 355.0 259.7 L 346.0 259.0 L 318.0 259.7 L 293.0 262.4 L 284.8 254.0 L 274.6 242.0
+              L 261.5 224.0 L 252.1 208.0 L 260.3 179.0 L 263.3 165.0 L 265.3 151.0 L 266.0 143.0
+              L 266.0 131.0 L 263.4 116.0 L 261.2 110.0 L 257.3 103.0 L 251.0 96.6 L 246.0 93.6 L 241.0 91.7
+              L 232.0 91.0 L 231.0 91.0 Z
+              M 322.0 274.9 L 312.0 275.7 L 305.1 277.0 L 312.0 282.4 L 320.0 287.4 L 327.0 291.2
+              L 339.0 296.2 L 350.0 299.3 L 360.0 299.3 L 363.0 298.3 L 366.8 296.0 L 370.3 291.0
+              L 370.6 286.0 L 369.4 282.0 L 366.0 278.6 L 362.0 276.7 L 347.0 274.5 L 323.0 274.7
+              L 322.0 274.9 Z
+              M 171.0 314.9 L 159.0 320.6 L 144.0 328.7 L 136.0 333.7 L 124.0 342.8 L 116.9 350.0
+              L 113.8 355.0 L 112.5 360.0 L 113.8 364.0 L 116.0 366.1 L 119.0 367.3 L 122.0 367.3
+              L 126.0 366.2 L 131.0 363.4 L 139.0 357.2 L 145.1 351.0 L 155.3 339.0 L 167.5 322.0
+              L 171.3 316.0 L 171.3 315.0 L 171.0 314.9 Z
+              M 230.0 106.8 L 226.8 109.0 L 223.8 115.0 L 222.7 120.0 L 222.0 133.0 L 223.7 148.0
+              L 225.8 158.0 L 230.6 174.0 L 232.0 175.8 L 236.3 160.0 L 239.3 146.0 L 241.3 132.0
+              L 241.7 121.0 L 240.4 113.0 L 238.2 109.0 L 235.0 106.7 L 231.0 106.5 L 230.0 106.8 Z
+              M 244.0 231.9 L 233.3 259.0 L 224.5 278.0 L 225.0 278.5 L 246.0 272.7 L 269.0 267.3
+              L 270.0 267.0 L 270.4 266.0 L 257.8 251.0 L 244.1 232.0 L 244.0 231.9 Z
+              M 305.0 340.9 L 301.0 341.0 L 299.8 342.0 L 299.7 343.0 L 299.7 417.0 L 301.0 418.5
+              L 320.0 418.6 L 325.0 418.2 L 332.0 416.3 L 338.0 413.3 L 345.0 407.4 L 348.3 403.0
+              L 351.2 397.0 L 353.3 390.0 L 354.3 382.0 L 354.3 374.0 L 352.2 363.0 L 350.2 358.0
+              L 346.4 352.0 L 342.0 347.7 L 337.0 344.5 L 330.0 341.9 L 323.0 340.7 L 306.0 340.7
+              L 305.0 340.9 Z
+              M 238.0 341.7 L 237.0 343.0 L 237.1 420.0 L 239.0 421.0 L 249.0 420.9 L 250.0 419.0
+              L 250.0 393.0 L 251.0 392.5 L 260.0 392.4 L 266.0 391.4 L 272.0 389.2 L 277.0 385.8
+              L 281.2 381.0 L 283.2 377.0 L 284.6 370.0 L 284.4 361.0 L 283.0 356.0 L 279.4 350.0
+              L 276.0 346.9 L 270.0 343.6 L 260.0 341.6 L 239.0 341.7 L 238.0 341.7 Z
+              M 373.0 341.3 L 372.5 342.0 L 372.5 417.0 L 372.8 418.0 L 374.0 418.5 L 384.0 418.5
+              L 385.3 417.0 L 385.3 387.0 L 386.0 386.0 L 410.0 386.0 L 411.0 385.0 L 411.0 376.0
+              L 410.0 374.5 L 386.0 374.5 L 385.3 374.0 L 385.5 353.0 L 413.0 352.6 L 414.0 351.0
+              L 413.3 344.0 L 412.9 342.0 L 411.0 341.0 L 374.0 341.0 L 373.0 341.3 Z
+              M 317.0 352.0 L 312.6 353.0 L 312.6 406.0 L 314.0 407.4 L 321.0 407.4 L 326.0 406.2
+              L 330.0 404.4 L 336.4 398.0 L 338.4 394.0 L 340.2 388.0 L 341.0 382.0 L 341.0 375.0
+              L 339.3 366.0 L 337.5 362.0 L 335.0 358.6 L 332.0 355.8 L 328.0 353.6 L 325.0 352.6
+              L 318.0 352.0 L 317.0 352.0 Z
+              M 255.0 353.0 L 251.0 353.3 L 250.0 354.0 L 250.0 380.0 L 251.0 380.7 L 254.0 381.0
+              L 262.0 380.2 L 266.7 378.0 L 270.2 374.0 L 271.5 370.0 L 271.4 363.0 L 269.2 358.0
+              L 267.0 355.9 L 262.0 353.6 L 256.0 353.0 L 255.0 353.0 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
