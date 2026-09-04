@@ -1455,6 +1455,8 @@
     <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="ic_bitwarden" />
     <item component="ComponentInfo{com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity}" drawable="ic_bitwarden" />
     <item component="ComponentInfo{com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity}" drawable="ic_bitwarden" />
+    <item component="ComponentInfo{com.wetter.androidclient/com.wetter.androidclient.EntryActivity}" drawable="ic_wetter_com" />
+    <item component="ComponentInfo{com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity}" drawable="ic_wetter_com" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

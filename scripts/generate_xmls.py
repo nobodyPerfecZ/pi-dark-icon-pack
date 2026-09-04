@@ -1551,6 +1551,15 @@ categories = {
         ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
         ("ic_bitwarden", "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity"),
         ("ic_bitwarden", "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity"),
+        # wetter.com: not installed here and no device was reachable, so the components
+        # come from published appfilters. Arcticons and Delta-Icons carry the same two and
+        # no others - Delta under the drawable name "wetter_com", which also confirms the
+        # app identity. The bare EntryActivity is the legacy name and .entry.EntryActivity
+        # the package-refactored one; both are still exposed, so both are mapped. CandyBar,
+        # snow, frost, MaterialOS and Whicons have no entry. Confirm on a device the next
+        # time wetter.com is installed.
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.EntryActivity"),
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

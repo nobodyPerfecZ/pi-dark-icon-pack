@@ -308,6 +308,7 @@
     <item drawable="ic_waze" />
     <item drawable="ic_canva" />
     <item drawable="ic_bitwarden" />
+    <item drawable="ic_wetter_com" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

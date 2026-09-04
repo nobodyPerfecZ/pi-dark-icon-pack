@@ -1452,6 +1452,8 @@
     <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />
     <AppIcon name="com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity" image="ic_bitwarden" />
     <AppIcon name="com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity" image="ic_bitwarden" />
+    <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.EntryActivity" image="ic_wetter_com" />
+    <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity" image="ic_wetter_com" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
