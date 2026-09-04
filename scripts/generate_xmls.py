@@ -690,6 +690,21 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
         ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
+        # Shazam: not installed here and no device was reachable, so the components come
+        # from published appfilters rather than `adb ... query-activities`. SplashActivity
+        # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;
+        # the three legacy aliases below are in Arcticons and CandyBar. Left out:
+        # com.shazam.android.activities.MainActivity (Arcticons only, uncorroborated),
+        # vn.adflex.sdk.AdFlexSDKActivity (Arcticons only, a third-party ad SDK activity
+        # and plainly a bad submission), and com.google.android.archive.ReactivateActivity,
+        # the Play archived-app stub, on the ic_sketchbook precedent in Tools. The separate
+        # packages com.shazam.encore.android, com.shazam.android.lite and com.shazam.motoid
+        # are discontinued apps and are deliberately not mapped here. Confirm on a device
+        # the next time Shazam is installed.
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Home"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),

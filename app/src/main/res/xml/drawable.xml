@@ -115,6 +115,7 @@
     <item drawable="ic_kicker" />
     <item drawable="ic_dazn" />
     <item drawable="ic_apple_tv" />
+    <item drawable="ic_shazam" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />

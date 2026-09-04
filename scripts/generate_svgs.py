@@ -4116,6 +4116,85 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 265.0 283.3 L 258.1 278.0 L 253.0 272.9 L 248.5 267.0 L 242.9 258.0 L 239.0 255.6
               L 235.0 255.5 L 234.0 255.7 Z"/>
     </g>""",
+    # 331. Shazam (com.shazam.android). Traced off the Play 512 tile: the 2022 mark, a white
+    #   double-hook swirl on a blue (#0088FF) disc, the disc inscribed in the tile at r 256
+    #   with the four corners transparent.
+    #   Easiest monochrome call in the pack: the source ships its own circular badge and the
+    #   pack's circle IS that badge, so the disc maps to the flat #313133 and the swirl alone
+    #   becomes the glyph. One ink, no cutouts, nothing to hold apart.
+    #   The swirl is two disjoint arms, and they are 180 degrees rotationally symmetric about
+    #   the tile centre: rotating the traced upper-left arm onto the lower-right one scores
+    #   IoU 0.9997, and the two arms share no pixel at all (IoU 0.0000 against each other).
+    #   So only ONE arm is traced; the other is emitted as its exact rotation about
+    #   (255.5, 255.5). Tracing both independently would have let Douglas-Peucker chew the two
+    #   halves differently and put a visible wobble in a mark whose whole read is its symmetry.
+    #   Coverage field is min-channel/255 weighted by alpha - blue and the transparent corners
+    #   both bottom out at min-channel 0 and white tops at 255, so one field separates the
+    #   glyph from both grounds. Contours at the 0.5 isoline by marching squares, reduced by
+    #   Douglas-Peucker at 0.4 units as ic_waze and ic_momox_shop are: 87 points per arm at
+    #   IoU 0.9970 against the isoline, and the rotated copy still scores 0.9968 against the
+    #   arm actually traced on the other side. At scale 0.32807 that tolerance is 0.131 px in
+    #   the 192 tile, under the quarter-pixel the render resolves, so the curves are drawn
+    #   with straight segments. One even-odd path, two subpaths.
+    #   Measured bbox x 91.66..419.34, y 79.00..432.00 (327.7 x 353.0), centre (255.50,
+    #   255.50) - the tile centre exactly. The ink centroid is (255.50, 255.50) as well: point
+    #   symmetry puts the two in the same place, so unlike the wordmarks there is no bbox-vs-
+    #   centroid call to make here.
+    #   Furthest point is the tip of the upper arm at r 182.89, which is 71.44 percent of the
+    #   source disc's own r 256. That ratio is a designed value - it is how far the brand puts
+    #   its glyph inside its own badge - so the scale simply reproduces it against the pack's
+    #   r 84 circle: 84 x 0.7144 = 60.0, hence scale 0.32807. It lands on the pack median reach
+    #   (60.3) by coincidence rather than by construction, and at density 0.51 it also lands
+    #   mid-band for weight: of the 69 icons in the pack at density 0.44-0.58 the median reach
+    #   is 59.0 and the median ink 5449 lit px, against this glyph's measured 59.6 and 5589.
+    #   The arms are 61.3 units across at the widest inscribed circle, 20.1 px in the 192 tile,
+    #   so nothing here is thin. Checked at 48 px: both hooks and the gap between them stay
+    #   open, which is the whole mark.
+    #   Components are from published appfilters rather than `adb ... query-activities` - no
+    #   device was reachable. com.shazam.android.activities.SplashActivity is the current one
+    #   and is carried by Arcticons, CandyBar, snow and frost alike; the three legacy aliases
+    #   below are in Arcticons and CandyBar. Left out: com.shazam.android.activities
+    #   .MainActivity (Arcticons only, uncorroborated), vn.adflex.sdk.AdFlexSDKActivity
+    #   (Arcticons only, a third-party ad SDK activity and plainly a bad submission), and
+    #   com.google.android.archive.ReactivateActivity, the Play archived-app stub, on the
+    #   ic_sketchbook precedent. The separate packages com.shazam.encore.android (paid Encore),
+    #   com.shazam.android.lite and com.shazam.motoid are all discontinued and are not what was
+    #   asked for, so they are not mapped. Confirm on a device the next time Shazam is
+    #   installed.
+    "ic_shazam": """<g transform="translate(96, 96) scale(0.32807) translate(-255.50, -255.50)">
+        <!-- one even-odd path, two disjoint subpaths: the upper-left arm as traced, then
+             the lower-right arm as its exact 180 degree rotation about the tile centre -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 209.0 79.0 L 202.0 80.6 L 198.0 82.5 L 193.0 85.9 L 189.0 89.6 L 132.6 146.0 L 119.8 160.0
+              L 112.9 169.0 L 107.7 177.0 L 102.5 187.0 L 96.7 202.0 L 92.7 220.0 L 91.7 230.0 L 91.7 242.0
+              L 92.8 253.0 L 94.9 264.0 L 97.7 274.0 L 101.6 284.0 L 107.7 296.0 L 112.7 304.0 L 122.8 317.0
+              L 130.0 324.4 L 138.0 331.4 L 146.0 337.3 L 155.0 342.5 L 168.0 348.4 L 180.0 352.2
+              L 190.0 354.3 L 197.0 355.3 L 213.0 356.0 L 231.0 354.3 L 247.0 350.4 L 262.0 344.5
+              L 278.0 335.3 L 287.0 328.2 L 295.8 320.0 L 321.4 294.0 L 324.4 290.0 L 327.4 284.0
+              L 328.4 281.0 L 329.3 273.0 L 328.5 267.0 L 327.2 263.0 L 325.3 259.0 L 321.6 254.0
+              L 317.0 249.8 L 312.0 246.9 L 305.0 244.7 L 301.0 244.3 L 294.0 244.7 L 290.0 245.8
+              L 284.0 248.7 L 280.0 251.8 L 254.0 278.4 L 245.0 286.3 L 240.0 289.5 L 232.0 293.3
+              L 220.0 296.3 L 202.0 296.3 L 192.0 294.1 L 185.0 291.4 L 179.0 288.3 L 171.2 282.0
+              L 164.6 275.0 L 159.7 268.0 L 153.6 255.0 L 151.7 248.0 L 150.7 240.0 L 150.7 232.0
+              L 151.7 225.0 L 154.6 215.0 L 158.0 208.0 L 165.8 197.0 L 180.8 181.0 L 210.6 151.0
+              L 233.4 129.0 L 237.3 124.0 L 240.4 117.0 L 241.5 112.0 L 241.3 104.0 L 238.4 95.0 L 234.4 89.0
+              L 230.0 84.9 L 225.0 81.8 L 219.0 79.6 L 210.0 79.0 L 209.0 79.0 Z
+              M 302.0 432.0 L 309.0 430.4 L 313.0 428.5 L 318.0 425.1 L 322.0 421.4 L 378.4 365.0
+              L 391.2 351.0 L 398.1 342.0 L 403.3 334.0 L 408.5 324.0 L 414.3 309.0 L 418.3 291.0
+              L 419.3 281.0 L 419.3 269.0 L 418.2 258.0 L 416.1 247.0 L 413.3 237.0 L 409.4 227.0
+              L 403.3 215.0 L 398.3 207.0 L 388.2 194.0 L 381.0 186.6 L 373.0 179.6 L 365.0 173.7
+              L 356.0 168.5 L 343.0 162.6 L 331.0 158.8 L 321.0 156.7 L 314.0 155.7 L 298.0 155.0
+              L 280.0 156.7 L 264.0 160.6 L 249.0 166.5 L 233.0 175.7 L 224.0 182.8 L 215.2 191.0
+              L 189.6 217.0 L 186.6 221.0 L 183.6 227.0 L 182.6 230.0 L 181.7 238.0 L 182.5 244.0
+              L 183.8 248.0 L 185.7 252.0 L 189.4 257.0 L 194.0 261.2 L 199.0 264.1 L 206.0 266.3
+              L 210.0 266.7 L 217.0 266.3 L 221.0 265.2 L 227.0 262.3 L 231.0 259.2 L 257.0 232.6
+              L 266.0 224.7 L 271.0 221.5 L 279.0 217.7 L 291.0 214.7 L 309.0 214.7 L 319.0 216.9
+              L 326.0 219.6 L 332.0 222.7 L 339.8 229.0 L 346.4 236.0 L 351.3 243.0 L 357.4 256.0
+              L 359.3 263.0 L 360.3 271.0 L 360.3 279.0 L 359.3 286.0 L 356.4 296.0 L 353.0 303.0
+              L 345.2 314.0 L 330.2 330.0 L 300.4 360.0 L 277.6 382.0 L 273.7 387.0 L 270.6 394.0
+              L 269.5 399.0 L 269.7 407.0 L 272.6 416.0 L 276.6 422.0 L 281.0 426.1 L 286.0 429.2
+              L 292.0 431.4 L 301.0 432.0 L 302.0 432.0 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
