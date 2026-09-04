@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.28988) translate(-253.18, -219.07)">
+        <!-- sun: a circular segment, not a disc - the source does not draw it below the
+             cloud bank, so it is cut at y 326.5, the left cloud's baseline -->
+        <path fill="#D6DDF7" d="M 157.94 326.5 A 119.62 119.62 0 1 1 354.40 326.5 Z"/>
+        <!-- 9 evenly spaced tapered rays over 188-344 degrees, bases on the sun's edge -->
+        <path fill="#D6DDF7" d="
+              M 136.6 254.5 L 52.2 229.6 L 140.2 228.9 Z M 144.7 214.8 L 73.4 163.1 L 156.7 191.9 Z
+              M 165.6 180.1 L 115.7 107.6 L 184.5 162.5 Z M 196.9 154.3 L 174.0 69.3 L 220.6 144.0 Z
+              M 235.0 140.5 L 241.8 52.7 L 260.8 138.7 Z M 275.5 140.2 L 311.2 59.7 L 300.4 147.1 Z
+              M 313.8 153.4 L 374.3 89.5 L 335.0 168.2 Z M 345.5 178.7 L 423.9 138.6 L 360.5 199.7 Z
+              M 366.9 213.0 L 454.2 201.5 L 374.0 237.9 Z"/>
+        <!-- the three clouds, back to front. Each is drawn twice: once grown by the 15-unit
+             gap in the background colour, then again at true size in the glyph colour -->
+        <circle cx="125.2" cy="300.8" r="39.6" fill="#313133"/>
+        <circle cx="162.9" cy="287.9" r="54.2" fill="#313133"/>
+        <circle cx="189.2" cy="297.0" r="45.1" fill="#313133"/>
+        <rect x="85.6" y="272.9" width="148.7" height="68.6" rx="40.0" fill="#313133"/>
+        <circle cx="125.2" cy="300.8" r="24.6" fill="#D6DDF7"/>
+        <circle cx="162.9" cy="287.9" r="39.2" fill="#D6DDF7"/>
+        <circle cx="189.2" cy="297.0" r="30.1" fill="#D6DDF7"/>
+        <rect x="100.6" y="287.9" width="118.7" height="38.6" rx="25.0" fill="#D6DDF7"/>
+        <circle cx="243.8" cy="311.0" r="54.8" fill="#313133"/>
+        <circle cx="305.9" cy="286.2" r="75.6" fill="#313133"/>
+        <circle cx="373.8" cy="306.1" r="61.2" fill="#313133"/>
+        <rect x="189.0" y="271.2" width="246.0" height="97.3" rx="44.0" fill="#313133"/>
+        <circle cx="243.8" cy="311.0" r="39.8" fill="#D6DDF7"/>
+        <circle cx="305.9" cy="286.2" r="60.6" fill="#D6DDF7"/>
+        <circle cx="373.8" cy="306.1" r="46.2" fill="#D6DDF7"/>
+        <rect x="204.0" y="286.2" width="216.0" height="67.3" rx="29.0" fill="#D6DDF7"/>
+        <circle cx="246.0" cy="354.8" r="45.6" fill="#313133"/>
+        <rect x="186.9" y="339.8" width="124.8" height="58.7" rx="33.0" fill="#313133"/>
+        <circle cx="246.0" cy="354.8" r="30.6" fill="#D6DDF7"/>
+        <rect x="201.9" y="354.8" width="94.8" height="28.7" rx="18.0" fill="#D6DDF7"/>
+    </g>
+</svg>

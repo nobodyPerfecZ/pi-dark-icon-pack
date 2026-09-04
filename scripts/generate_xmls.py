@@ -1387,6 +1387,23 @@ categories = {
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.MainActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
+        # DeutschlandCard: not installed here and no device was reachable, so the component
+        # comes from published appfilters. Single-sourced from Arcticons - the app is
+        # German-only and CandyBar, snow, frost and MaterialOS carry no entry for it, so the
+        # usual two-pack cross-check was not possible. No aliases or legacy names found.
+        # Confirm on a device the next time DeutschlandCard is installed.
+        ("ic_deutschlandcard", "de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity"),
+        # Shop Apotheke: not installed here and no device was reachable, so the components
+        # come from published appfilters. These are per-locale splash aliases: the DE and IT
+        # ones are corroborated by Arcticons and Lawnicons, the unsuffixed one is
+        # Arcticons-only. All three are mapped because the country aliases are switched by
+        # the install's locale and a launcher can report any of them. CandyBar, snow, frost,
+        # MaterialOS, Whicons and Kaisericons have no entry. Note the operator now trades as
+        # Redcare Pharmacy, which is why Arcticons files it under "shop_apotheke_redcare".
+        # Confirm on a device the next time Shop Apotheke is installed.
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
@@ -1523,6 +1540,31 @@ categories = {
         # out on the ic_sketchbook precedent above. A launcher activity added since could
         # be missing; confirm on the device the next time Waze is installed.
         ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
+        # BVG Fahrinfo: not installed here and no device was reachable, so the component
+        # comes from published appfilters, corroborated by Arcticons and Delta-Icons; it is
+        # the only one. HafasApp is the HAFAS journey-planner SDK's activity and 14 other
+        # packages expose the same class name (DB Navigator, VBB, CFL ...), so the package
+        # qualifier is what makes this mapping specific - do not shorten it. Not mapped:
+        # com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG Tickets), separate BVG
+        # apps with their own icons. Confirm on a device the next time it is installed.
+        ("ic_bvg_fahrinfo", "de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp"),
+        # MVGO: not installed here and no device was reachable, so the component comes from
+        # published appfilters, corroborated by Arcticons and Lawnicons; it is the only one.
+        # The package still says "more" (the app was MVG more before the MVGO rebrand) and
+        # the activity sits under de.swm (Stadtwerke Muenchen) - neither half matches the
+        # app's current name and neither is a typo. Not mapped: de.swm.mvgfahrinfo.muenchen
+        # (MVG Fahrinfo) and de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG
+        # apps with their own icons, and com.cubic.rmvgo (RMVgo), a different operator.
+        # Confirm on a device the next time MVGO is installed.
+        ("ic_mvgo", "de.mvg.more/de.swm.mvgo.main.MainActivity"),
+        # hvv switch: not installed here and no device was reachable, so the components
+        # come from published appfilters, corroborated by Arcticons and Lawnicons, which
+        # carry the same two and no others. Not mapped:
+        # de.eos.uptrade.android.fahrinfo.hamburg, the separate HVV timetable app - the
+        # Hamburg sibling of the de.eos.uptrade...berlin entry above, same vendor, so it
+        # will want its own icon. Confirm on a device the next time it is installed.
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity"),
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity"),
         # Canva: not installed here and no device was reachable. Arcticons is the ONLY
         # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
         # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
@@ -1545,6 +1587,15 @@ categories = {
         ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
         ("ic_bitwarden", "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity"),
         ("ic_bitwarden", "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity"),
+        # wetter.com: not installed here and no device was reachable, so the components
+        # come from published appfilters. Arcticons and Delta-Icons carry the same two and
+        # no others - Delta under the drawable name "wetter_com", which also confirms the
+        # app identity. The bare EntryActivity is the legacy name and .entry.EntryActivity
+        # the package-refactored one; both are still exposed, so both are mapped. CandyBar,
+        # snow, frost, MaterialOS and Whicons have no entry. Confirm on a device the next
+        # time wetter.com is installed.
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.EntryActivity"),
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

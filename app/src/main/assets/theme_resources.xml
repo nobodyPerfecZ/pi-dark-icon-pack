@@ -1334,6 +1334,10 @@
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity" image="ic_kaufda" />
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.MainActivity" image="ic_kaufda" />
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
+    <AppIcon name="de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity" image="ic_deutschlandcard" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE" image="ic_shop_apotheke" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT" image="ic_shop_apotheke" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity" image="ic_shop_apotheke" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
@@ -1446,11 +1450,17 @@
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
     <AppIcon name="com.waze/com.waze.FreeMapAppActivity" image="ic_waze" />
+    <AppIcon name="de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp" image="ic_bvg_fahrinfo" />
+    <AppIcon name="de.mvg.more/de.swm.mvgo.main.MainActivity" image="ic_mvgo" />
+    <AppIcon name="de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity" image="ic_hvv_switch" />
+    <AppIcon name="de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity" image="ic_hvv_switch" />
     <AppIcon name="com.canva.editor/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
     <AppIcon name="com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
     <AppIcon name="com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity" image="ic_bitwarden" />
     <AppIcon name="com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity" image="ic_bitwarden" />
     <AppIcon name="com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity" image="ic_bitwarden" />
+    <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.EntryActivity" image="ic_wetter_com" />
+    <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity" image="ic_wetter_com" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

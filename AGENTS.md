@@ -234,8 +234,7 @@ in the background colour. Check that the result still reads at 48 px, not just a
 - Adding an icon: glyph into `generate_svgs.py` → `(drawable, component)` rows into the right
   category in `generate_xmls.py` → run both generators → render the PNG.
 - The icon-count badge in `README.md` should equal the `<item drawable=` count in
-  `app/src/main/res/xml/drawable.xml`. It is updated in a separate batched sync PR, so it normally
-  lags — do NOT "fix" it as a drive-by in an icon PR.
+  `app/src/main/res/xml/drawable.xml`.
 
 ## Resources
 

@@ -263,6 +263,8 @@
     <item drawable="ic_douglas" />
     <item drawable="ic_zalando" />
     <item drawable="ic_kaufda" />
+    <item drawable="ic_deutschlandcard" />
+    <item drawable="ic_shop_apotheke" />
     <item drawable="ic_momox_fashion" />
     <item drawable="ic_momox_shop" />
 
@@ -305,8 +307,12 @@
     <item drawable="ic_miles" />
     <item drawable="ic_sketchbook" />
     <item drawable="ic_waze" />
+    <item drawable="ic_bvg_fahrinfo" />
+    <item drawable="ic_mvgo" />
+    <item drawable="ic_hvv_switch" />
     <item drawable="ic_canva" />
     <item drawable="ic_bitwarden" />
+    <item drawable="ic_wetter_com" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

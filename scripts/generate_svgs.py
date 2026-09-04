@@ -4705,6 +4705,488 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               M 134.0 167.3 L 133.3 168.0 L 133.3 429.0 L 134.0 429.7 L 198.0 429.4 L 198.3 168.0
               L 197.0 167.3 L 135.0 167.3 L 134.0 167.3 Z"/>
     </g>""",
+    # 338. DeutschlandCard (de.deutschlandcard.app). Traced off the Play 512 tile: a flat
+    #   purple ground (#56246F) carrying three flat yellow (#F2B700) discs stepping down the
+    #   tile left-to-right-to-left, nothing else - no gradient, no shadow, no wordmark, no
+    #   card shape. The three dots are the whole mark.
+    #   Field is the two-tone form: coverage projected onto the purple->yellow axis rather
+    #   than a channel min/max, because neither tone is near black or white. The ground is
+    #   flat, so no inpainting.
+    #   The monochrome call is the easy direction here - the yellow dots become the glyph and
+    #   the purple ground is dropped, since the pack's circle is a flat #313133 that never
+    #   takes the source's ground (same call as ic_medimops and ic_revolut). Nothing merges:
+    #   the three discs are disjoint in the source and stay disjoint, so there is no
+    #   separation problem and no cutout.
+    #   No Douglas-Peucker step and no path literal: the mark is three exact circles, so it is
+    #   emitted as three <circle> elements measured rather than traced. Centres are the
+    #   coverage-weighted centroids (exact for a disc) and radii come from sqrt(area/pi)
+    #   (likewise exact), giving in source coords (245.47, 102.53) r 36.517,
+    #   (311.04, 220.82) r 56.184 and (218.19, 371.04) r 74.904. Checked against the source
+    #   mask: IoU 0.9985 over the three, and the largest radial deviation of the source edge
+    #   from the fitted circle is 0.12 units - 0.04 px in the 192 tile, i.e. antialiasing.
+    #   The radii step 1 : 1.538 : 2.051, close to but NOT 1 : 1.5 : 2, so the measured values
+    #   are kept rather than rounded to the tidy ratio.
+    #   Measured bbox x 143.29..367.22, y 66.01..445.94 (223.9 x 379.9, aspect 0.59 - the
+    #   tallest mark in the pack's recent batches), centre (255.26, 255.98). The source tile
+    #   is itself bbox-centred to within 0.3 units, so unlike ic_revolut there was no
+    #   centroid-vs-bbox question to settle.
+    #   Furthest point is the bottom of the largest disc at r 195.79 from that centre - thrown
+    #   by mass on a round edge, not by a corner, which is the case the style guide says can
+    #   carry the larger end of the reach range.
+    #   Sizing needed the density band rather than the global median, because three separated
+    #   discs are a SPARSE mark: fill ratio ink/(pi*rmax^2) is 0.264, so matching the global
+    #   median ink of 4128 would push the reach to ~70 and crowd the circle. Of the 55 icons
+    #   in the pack at density 0.22-0.31 the median reach is 62.5 and the median ink 3223.
+    #   Scale 0.31922 puts this at reach 62.50 and ink 3235 - on both.
+    #   At 48 px the smallest disc is 2.9 px across and the two gaps are 3.4 and 3.6 px, so
+    #   the three-dot rhythm still reads; below that it degrades to a single smear, which is
+    #   inherent to the mark and not something sizing can fix.
+    #   Component de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity comes from
+    #   published appfilters rather than `adb ... query-activities` - no device was reachable.
+    #   Corroboration is thin: the app is German-only, and of the packs the guide lists only
+    #   Arcticons carries it at all (CandyBar, snow, frost, MaterialOS all have no entry), so
+    #   this is a single-source component. No alternate-icon aliases and no legacy names were
+    #   found. A launcher activity added since could be missing - confirm on a device the next
+    #   time DeutschlandCard is installed.
+    "ic_deutschlandcard": """<g transform="translate(96, 96) scale(0.31922) translate(-255.26, -255.98)" fill="#D6DDF7">
+        <!-- three disjoint discs, small to large, stepping down the tile; measured, not traced -->
+        <circle cx="245.47" cy="102.53" r="36.517"/>
+        <circle cx="311.04" cy="220.82" r="56.184"/>
+        <circle cx="218.19" cy="371.04" r="74.904"/>
+    </g>""",
+    # 339. wetter.com (com.wetter.androidclient). Traced off the Play 512 tile, which is the
+    #   hardest source the pack has taken so far: a photoreal sun behind a bank of three
+    #   clouds, drawn ENTIRELY in yellow-on-yellow with radial gradients, soft glows and no
+    #   outlines at all. Ground #56246F-free - it is flat #FBBB21 - with the sun a slightly
+    #   lighter yellow and the clouds a pale cream that fades back to exactly the ground
+    #   colour at their lower edges.
+    #   Field extraction needed THREE separate channels, not one coverage projection:
+    #     - clouds and ray glow ride on BLUE (ground 33, cloud 120-150, ray glow up to 149);
+    #     - the sun disc is invisible in blue (34, i.e. the ground's own value) and shows only
+    #       in GREEN (202 against the ground's 187);
+    #     - the silhouette edges show only in the GRADIENT of blue, because the cloud fills
+    #       fade to the ground colour and a plain threshold eats their bottoms.
+    #   The first two threshold attempts (blue > 110, blue > 150) cut the clouds off at the
+    #   waist and were wrong; the fade reaches the ground value AT the rim, so blue > 36 is
+    #   the correct isoline and recovers the full silhouettes.
+    #   Monochrome is a reconstruction here, not a trace, and it is worth being explicit that
+    #   this is the most interpreted glyph in the pack. Flat one-colour fill cannot carry a
+    #   glow, so the sunburst is REGULARISED: the source's ray fan is a diffuse light bloom
+    #   whose angular FWHM never drops to half between neighbours (measured: the 30 degree
+    #   search cap is hit at every direction at r 140 and r 160), so it has no crisp ray width
+    #   to measure. 13 ray directions are detectable in the smoothed annulus profile at
+    #   166.2-339.0 degrees with irregular 8-28 degree gaps - photoreal bloom artefacts, not a
+    #   designed rhythm - so they are replaced by 9 evenly spaced tapered triangles over
+    #   188-344 degrees. Ray length comes from the measurement: the source glow's median
+    #   half-maximum tip sits at r 197 (1.65 R), and 206 is used so the drawn tip lands there
+    #   after the point is antialiased away.
+    #   The fan is trimmed at 188 rather than the measured 166 on purpose. A ray at 180
+    #   degrees leaves the disc at y 258, and the left cloud's top edge at that x is 259.4, so
+    #   the cloud's cutout ring severs it and leaves a floating splinter. 188 is the first
+    #   whole degree that clears the cloud bank cleanly.
+    #   Separation follows the style guide's cutout rule, and the pack already had the
+    #   technique: each cloud is drawn TWICE, once grown by a 15-unit ring in the background
+    #   colour and then again at true size in the glyph colour, back to front. Because a
+    #   Minkowski dilation of a union is the union of the dilations, and every cloud here is
+    #   circles plus one rounded rect, the ring is just the same primitives with 15 added to
+    #   every radius - no path offsetting anywhere. 15 units is 4.3 in the 192 tile, which is
+    #   the smallest ring that still reads as a gap at 48 px (about 1.1 px).
+    #   The sun is a circular SEGMENT, not a disc. Measured as a circle it is near perfect -
+    #   least squares over 171 upper-edge points gives centre (256.17, 258.24) r 119.62 with
+    #   0.24 residual rms - but a full disc pokes out below the cloud bank in the wedge
+    #   between the left cloud and the bottom one, where the source plainly shows background.
+    #   The source's sun simply is not drawn below its cloud bank, so the disc is cut at
+    #   y 326.5, the left cloud's baseline. Cutting it with a background rect was the first
+    #   attempt and was wrong - the rect paints over the tile's own circle outside it, which
+    #   turned the tile into a dome on a block - hence the explicit A-arc segment.
+    #   Clouds are three cartoon clouds, each lobe circles plus a rounded base, RANSAC-fitted
+    #   to the rim ridges and then checked by rendering: left (125.2,300.8,24.6),
+    #   (162.9,287.9,39.2), (189.2,297.0,30.1) on baseline 326.5; middle (243.8,311.0,39.8),
+    #   (305.9,286.2,60.6), (373.8,306.1,46.2) on 353.5; front (246.0,354.8,30.6) on 383.5.
+    #   The front cloud's top lobe is not directly visible - it is recovered from the notch it
+    #   cuts in the middle cloud's outline, which fits a circle at (246.0, 354.8) r 30.6, and
+    #   that predicts a crown at y 324.2 against 326 measured off the rim scan.
+    #   Union silhouette IoU against the extracted mask is 0.9565. That is below the pack's
+    #   usual 0.99, and the reason is worth recording rather than hiding: the residual is a
+    #   hairline, 872 model-only and 489 mask-only pixels spread over a ~900 px perimeter,
+    #   i.e. a systematic ~1.5 unit rim offset between the fitted primitives and the blue>36
+    #   isoline. At the final scale that is 0.4 px in the 192 tile. There is no lobe or corner
+    #   in the wrong place - the diff image is an outline, not a blob.
+    #   Measured bbox x 59.6..445.5, y 61.5..385.4 (385.9 x 323.9, aspect 1.19), centre
+    #   (253.18, 219.07). Furthest point is the 188 degree ray tip at r 201.8 from that
+    #   centre - a sharp point, and the style guide's warning about corners applies with full
+    #   force to a spike, which is the main reason this glyph is sized at the low end.
+    #   Sizing used the dense band, the mirror image of ic_deutschlandcard's problem: fill
+    #   ratio is 0.42, and of the 29 icons in the pack at density 0.38-0.45 the median reach
+    #   is 57.6 and the median ink 4417. Scale 0.28988 gives reach 58.50 and ink 4551, which
+    #   sits on the band and inside the style guide's 58-66 window rather than below it.
+    #   Checked at 48 px, where the ray tips are the thing at risk: the rays stay separate,
+    #   the cutout ring stays open, and the three cloud crowns stay countable. The rendered
+    #   192 tile is exactly four connected components - sun-with-rays, and the three clouds -
+    #   which is the check that catches severed splinters; an earlier fan reaching 166 degrees
+    #   failed it with an 18 px orphan.
+    #   Components com.wetter.androidclient/com.wetter.androidclient.EntryActivity and
+    #   .../com.wetter.androidclient.entry.EntryActivity both come from published appfilters
+    #   rather than `adb ... query-activities` - no device was reachable. Arcticons and
+    #   Delta-Icons carry the same two and no others, Delta under the drawable name
+    #   "wetter_com", which also confirms the app identity. The bare EntryActivity is the
+    #   legacy name and the .entry.EntryActivity the package-refactored one; both are still
+    #   exposed, so both are mapped. CandyBar, snow, frost, MaterialOS and Whicons have no
+    #   entry. Confirm on a device the next time wetter.com is installed.
+    "ic_wetter_com": """<g transform="translate(96, 96) scale(0.28988) translate(-253.18, -219.07)">
+        <!-- sun: a circular segment, not a disc - the source does not draw it below the
+             cloud bank, so it is cut at y 326.5, the left cloud's baseline -->
+        <path fill="#D6DDF7" d="M 157.94 326.5 A 119.62 119.62 0 1 1 354.40 326.5 Z"/>
+        <!-- 9 evenly spaced tapered rays over 188-344 degrees, bases on the sun's edge -->
+        <path fill="#D6DDF7" d="
+              M 136.6 254.5 L 52.2 229.6 L 140.2 228.9 Z M 144.7 214.8 L 73.4 163.1 L 156.7 191.9 Z
+              M 165.6 180.1 L 115.7 107.6 L 184.5 162.5 Z M 196.9 154.3 L 174.0 69.3 L 220.6 144.0 Z
+              M 235.0 140.5 L 241.8 52.7 L 260.8 138.7 Z M 275.5 140.2 L 311.2 59.7 L 300.4 147.1 Z
+              M 313.8 153.4 L 374.3 89.5 L 335.0 168.2 Z M 345.5 178.7 L 423.9 138.6 L 360.5 199.7 Z
+              M 366.9 213.0 L 454.2 201.5 L 374.0 237.9 Z"/>
+        <!-- the three clouds, back to front. Each is drawn twice: once grown by the 15-unit
+             gap in the background colour, then again at true size in the glyph colour -->
+        <circle cx="125.2" cy="300.8" r="39.6" fill="#313133"/>
+        <circle cx="162.9" cy="287.9" r="54.2" fill="#313133"/>
+        <circle cx="189.2" cy="297.0" r="45.1" fill="#313133"/>
+        <rect x="85.6" y="272.9" width="148.7" height="68.6" rx="40.0" fill="#313133"/>
+        <circle cx="125.2" cy="300.8" r="24.6" fill="#D6DDF7"/>
+        <circle cx="162.9" cy="287.9" r="39.2" fill="#D6DDF7"/>
+        <circle cx="189.2" cy="297.0" r="30.1" fill="#D6DDF7"/>
+        <rect x="100.6" y="287.9" width="118.7" height="38.6" rx="25.0" fill="#D6DDF7"/>
+        <circle cx="243.8" cy="311.0" r="54.8" fill="#313133"/>
+        <circle cx="305.9" cy="286.2" r="75.6" fill="#313133"/>
+        <circle cx="373.8" cy="306.1" r="61.2" fill="#313133"/>
+        <rect x="189.0" y="271.2" width="246.0" height="97.3" rx="44.0" fill="#313133"/>
+        <circle cx="243.8" cy="311.0" r="39.8" fill="#D6DDF7"/>
+        <circle cx="305.9" cy="286.2" r="60.6" fill="#D6DDF7"/>
+        <circle cx="373.8" cy="306.1" r="46.2" fill="#D6DDF7"/>
+        <rect x="204.0" y="286.2" width="216.0" height="67.3" rx="29.0" fill="#D6DDF7"/>
+        <circle cx="246.0" cy="354.8" r="45.6" fill="#313133"/>
+        <rect x="186.9" y="339.8" width="124.8" height="58.7" rx="33.0" fill="#313133"/>
+        <circle cx="246.0" cy="354.8" r="30.6" fill="#D6DDF7"/>
+        <rect x="201.9" y="354.8" width="94.8" height="28.7" rx="18.0" fill="#D6DDF7"/>
+    </g>""",
+    # 340. Shop Apotheke (shop.shop_apotheke.com.shopapotheke). Traced off the Play 512 tile:
+    #   two flat colours and nothing else - a cream ground #FFEEE8 and a red mark #ED0334, no
+    #   gradient, no shadow, no wordmark. 254,791 of the tile's 262,144 pixels are exactly one
+    #   of those two values; the rest is edge antialiasing. After ic_wetter_com this was a
+    #   rest: the field is a single projection onto the ground->mark axis and needs no channel
+    #   tricks at all.
+    #   The mark is a rounded arrow or cursor with a detached dot at its lower left. The
+    #   monochrome call is the usual one for a light ground - the red becomes the glyph and
+    #   the cream is dropped, because the pack's circle is a flat #313133 that never takes the
+    #   source's ground (as ic_medimops, ic_revolut and ic_deutschlandcard). Nothing merges:
+    #   the two parts are disjoint in the source by 73.0 units and stay disjoint, so there is
+    #   no separation problem and no cutout anywhere in this glyph.
+    #   The dot is a true circle. Centroid (141.19, 370.19), radius 62.99 from sqrt(area/pi),
+    #   and its edge pixels sit at radii 61.71 to 63.33 with 0.37 std - i.e. round to within
+    #   antialiasing - so it is emitted as a <circle> rather than traced.
+    #   The arrow is NOT emitted as a point list. Marching squares at the 0.5 isoline gives a
+    #   1322-point contour, and Douglas-Peucker at 0.6 collapses it to 41 points, which is the
+    #   tell: a shape that survives that much decimation is straight edges plus arcs, not a
+    #   freeform curve. It resolves into exactly four straight edges joined by four circular
+    #   corners, so that is what is emitted - four L commands and four A commands.
+    #   Fitting it took two passes, and the second is the one worth recording. Pass one fitted
+    #   each line and each arc independently: good residuals (arc maxdev 0.47 to 0.89) but the
+    #   arcs were not quite tangent to their lines - the worst was 1.8 units of mismatch at
+    #   the top-right corner - and the resulting path kinks at the joins, giving IoU 0.9900.
+    #   Pass two ENFORCES tangency instead of hoping for it: each line is refitted by total
+    #   least squares over its middle 70% (the ends are contaminated by the arc transitions),
+    #   then each corner's centre is DEFINED as the intersection of its two lines offset
+    #   inward by r, leaving r as the only free parameter per corner and making the path
+    #   smooth by construction. That lifts IoU to 0.9959, with 83 model-only and 227
+    #   source-only pixels over a ~1100 unit perimeter - a sub-pixel rim, no misplaced corner.
+    #   Corners, in path order: left cap r 52.32 at (156.48, 179.67), rms 0.350; the concave
+    #   notch r 30.60 at (230.10, 283.38), rms 0.225 - the one reflex corner, where the
+    #   arrow's tail tucks in; bottom cap r 51.63 at (331.72, 359.09), rms 0.323; top-right
+    #   cap r 52.96 at (380.56, 130.67), rms 0.467. The left and bottom "corners" join edges
+    #   that are nearly antiparallel, so they are near-semicircular caps rather than corners,
+    #   which is why their notional vertices fall 229 and 236 units outside the shape - the
+    #   vertices are meaningless here and the path is built from tangent points instead.
+    #   Forcing one common radius on the three convex corners was tried and rejected: the best
+    #   single value is 51.97 but its rms is 0.866, about 2.4x worse than fitting them
+    #   separately, so the three really are slightly different and the measured values stand.
+    #   Measured bbox x 78..433, y 78..433 - exactly 355 x 355, aspect 1.00, centre exactly
+    #   (255.50, 255.50). The source tile is bbox-centred to the half pixel, so unlike
+    #   ic_revolut there was no centroid-versus-bbox question to settle and the translate is
+    #   just the tile centre.
+    #   Furthest point is (412.5, 88.5) on the top-right cap at r 229.21 - mass on a curve,
+    #   not a corner or a spike, so the style guide's corner warning does not bite here.
+    #   Sizing used the dense band, as ic_wetter_com did: fill ratio is 0.456, and of the 45
+    #   icons in the pack at density 0.42-0.50 the median reach is 58.50 and the median ink
+    #   5051. Scale 0.25740 gives reach 58.76 and ink 4981, landing on both.
+    #   At 48 px the dot is 8.1 px across and its gap to the arrow is 4.7 px, so the two-part
+    #   composition is never at risk; the render is exactly two connected components.
+    #   Note on the brand: the operator renamed itself Redcare Pharmacy, and Arcticons files
+    #   this under the drawable "shop_apotheke_redcare". The German app is still Shop Apotheke
+    #   and the tile traced here was fetched 2026-09-05, so this is current artwork and not
+    #   one of the retired logos the style guide warns about - but a rebrand of the app icon
+    #   itself is plausible, so re-check the tile before assuming a later retrace is wrong.
+    #   Components are three per-locale splash aliases, all from published appfilters rather
+    #   than `adb ... query-activities` - no device was reachable. AliasSplashActivityDE and
+    #   AliasSplashActivityIT are corroborated by Arcticons and Lawnicons (the latter naming
+    #   it "Shop Apotheke"); the unsuffixed AliasSplashActivity is Arcticons-only. All three
+    #   are mapped: the DE alias is what a German device exposes, but the country aliases are
+    #   switched by the install's locale and a launcher can report any of them. CandyBar,
+    #   snow, frost, MaterialOS, Whicons and Kaisericons have no entry. Confirm on a device
+    #   the next time Shop Apotheke is installed.
+    "ic_shop_apotheke": """<g transform="translate(96, 96) scale(0.25740) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <!-- the arrow: four straight edges joined by four arcs, the third of which
+             (r 30.60) is the concave notch where the tail tucks in -->
+        <path d="M 145.16 128.59 A 52.32 52.32 0 0 0 143.87 230.44
+                 L 237.47 253.68 A 30.60 30.60 0 0 1 259.93 276.57
+                 L 281.39 370.58 A 51.63 51.63 0 0 0 382.15 370.17
+                 L 432.28 142.03 A 52.96 52.96 0 0 0 369.10 78.96 Z"/>
+        <!-- the detached dot, a true circle in the source -->
+        <circle cx="141.19" cy="370.19" r="62.99"/>
+    </g>""",
+    # 341. BVG Fahrinfo (de.eos.uptrade.android.fahrinfo.berlin). Traced off the Play 512
+    #   tile: two flat colours, the BVG yellow ground #F0D522 and the near-black mark #252525,
+    #   no gradient and no shadow. The tile carries THREE things, not one - the network
+    #   diagram (x 76..435, y 52..243), a divider rule, and the "BVG" wordmark below it - and
+    #   they come out as five ink components: the diagram (26981 px), the rule (12288 px,
+    #   x 0..511) and the letters B, V and G (x 146..208, 217..287, 296..365, y 360..471).
+    #   Only the diagram is drawn here, and that is the one real judgement call in this icon,
+    #   so the arithmetic behind it is worth recording. The rule bleeds off BOTH tile edges,
+    #   so it has no self-contained geometry to trace and is meaningless once the wordmark it
+    #   underlines is gone. Keeping everything would make the bbox 512 x 420, half-diagonal
+    #   331, so at this density band's median reach the scale falls to 0.188 - which turns the
+    #   24-unit line stroke into 1.13 px at 48 and the capsule ring into 0.56 px, and renders
+    #   the 111-unit letters at 5.2 px, i.e. illegible. The pack also treats its ~19 <text>
+    #   glyphs as a legacy shortcut rather than the standard. The network diagram is BVG's
+    #   actual mark and carries the recognition on its own, so it is the glyph.
+    #   Structurally this is a STROKED drawing, not a filled outline, and it is emitted that
+    #   way - three polylines plus two rounded rects, no path literal anywhere. Centrelines
+    #   came from an exact Euclidean distance transform (Felzenszwalb's 1D method, since scipy
+    #   is not installed here) with the ridge taken at d > 11.5; the maximum distance anywhere
+    #   in the diagram is 12.81, at a join, and the half-width is 12.
+    #   Stroke width is a uniform 24 for the lines: every column run through a horizontal bar
+    #   measures exactly 24, and the diagonals agree - their horizontal cut is 32.83 wide at
+    #   dx/dy -0.9315, which is 24.0 measured perpendicular. The capsule ring is 12, exactly
+    #   half the line width, which is the one proportion in the mark that has to be right.
+    #   The two capsules are identical: their interior holes are both exactly 52 x 116 with
+    #   areas 5451 and 5455 against 5452 for a perfect stadium (52*64 + pi*26^2), so the caps
+    #   are true semicircles of r 26. That also settles a question the diagonals raise - the
+    #   caps being circular rather than elliptical proves the artwork is isotropic and has not
+    #   been squashed. Ring centrelines are therefore 64 x 128 stadiums, rx 32, centred
+    #   (160, 126) and (352, 170). They are drawn with a BACKGROUND fill, not `none`, so the
+    #   lines running underneath are masked exactly as the source composites them - the source
+    #   capsules are yellow inside, so the lines stop at the outer wall.
+    #   Bar centrelines sit at y 64, 104, 148, 192 and 232 - spacing 40, 44, 44, 40.
+    #   The diagonals are the one place where the obvious guess is wrong. They are NOT 45
+    #   degrees. Fitting the EDT ridge gives dx/dy -1.074, but that is contaminated by the
+    #   medial axis bulging at the round joins; measuring the 0.5 isoline sub-pixel on both
+    #   edges over 16 clean rows each gives dx/dy -0.9333 and -0.9298 with rms 0.039 and
+    #   0.042. The two agree to 0.4%, so roughly 47 degrees from horizontal is the design and
+    #   not noise, and the measured values are used. Corners land at (274.65, 104) ->
+    #   (311.98, 64) and (200.06, 232) -> (237.25, 192).
+    #   Reconstruction IoU against the diagram component is 0.9980, with 16 model-only and 39
+    #   source-only pixels out of 26981 - the best fit in this batch, which is what a stroked
+    #   model should give when the source is itself a stroked drawing.
+    #   Measured bbox x 76..436, y 52..244 (360 x 192, aspect 1.88 - much the widest glyph in
+    #   the pack), centre (256.00, 148.00). The x-centre is the tile centre exactly; the
+    #   y-centre is not, because the diagram occupies only the tile's upper half with the
+    #   wordmark below, and the glyph is centred on the diagram's own bbox as usual.
+    #   Furthest point is a round line cap at r 199.68 - mass on a curve, not a corner.
+    #   Sizing used the sparse band, as ic_deutschlandcard did: a line drawing has a low fill
+    #   ratio, 0.215 here, and of the 54 icons in the pack at density 0.17-0.26 the median
+    #   reach is 62.22 and the median ink 2723. Scale 0.31160 gives reach 61.94 and ink 2613,
+    #   landing on both.
+    #   At 48 px this is the busiest glyph in the pack and it was checked carefully: the line
+    #   stroke is 1.87 px, the capsule ring 0.93 px, each capsule interior 4.0 x 9.0 px and the
+    #   bar spacing 3.4 px. The capsules still read as outlined shapes because their interiors
+    #   stay open, which is the feature that has to survive. Thickening the ring to 15 or 18
+    #   was tried and rejected - it closes the interiors up and departs from a measured
+    #   proportion for no gain.
+    #   Component de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp comes from
+    #   published appfilters rather than `adb ... query-activities` - no device was reachable -
+    #   and Arcticons and Delta-Icons carry it and nothing else for this package. HafasApp is
+    #   the HAFAS journey-planner SDK's own activity, and 14 different packages in Arcticons
+    #   expose that same class name (DB Navigator, VBB, CFL, Bayern-Navi ...), each a separate
+    #   app with its own icon - the package qualifier is doing all the work in this mapping, so
+    #   do not shorten it. Not mapped: com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG
+    #   Tickets), separate BVG apps with their own icons. Confirm on a device the next time
+    #   BVG Fahrinfo is installed.
+    "ic_bvg_fahrinfo": """<g transform="translate(96, 96) scale(0.31160) translate(-256.00, -148.00)">
+        <!-- the three routes. Uniform 24 stroke, round caps and joins; the diagonals are
+             measured at dx/dy -0.93, not the 45 degrees they look like -->
+        <g fill="none" stroke="#D6DDF7" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 88 104 L 274.65 104 L 311.98 64 L 424 64"/>
+            <path d="M 88 148 L 424 148"/>
+            <path d="M 88 232 L 200.06 232 L 237.25 192 L 424 192"/>
+        </g>
+        <!-- the two stations. Background fill, so the routes stop at the outer wall exactly
+             as the source composites them; ring stroke 12, half the route width -->
+        <rect x="128" y="62" width="64" height="128" rx="32" fill="#313133" stroke="#D6DDF7" stroke-width="12"/>
+        <rect x="320" y="106" width="64" height="128" rx="32" fill="#313133" stroke="#D6DDF7" stroke-width="12"/>
+    </g>""",
+    # 342. MVGO (de.mvg.more). Traced off the Play 512 tile: three flat tones and no gradient
+    #   anywhere - the blue ground #27569A, a white "G" and a mint #00EBAA "O", two rings of
+    #   identical size that overlap, plus the G's crossbar. 256,500 of the tile's 262,144
+    #   pixels are exactly one of four values, the fourth being the 859-pixel #A0FFC8 lens
+    #   where the two rings cross and blend.
+    #   Measuring this needed one correction that is worth recording, because the first pass
+    #   was quietly wrong. Taking "ink" as distance-from-background and thresholding it treats
+    #   the two tones differently: white is 486 away from the ground in channel-sum terms and
+    #   mint only 204, so a common threshold puts the white ring's isoline further out than
+    #   the mint one's. That pass gave the G a 36.44 stroke, the O 36.11, and the crossbar
+    #   37.26 - a spurious 0.98 spread that made it look as though the bar were drawn heavier
+    #   than the rings. Projecting each tone onto its OWN ground->tone axis removes the bias
+    #   and the numbers collapse: G stroke 35.373, O 35.352, crossbar 35.589, agreeing to
+    #   0.24. It is one weight, as the design obviously intends, and 35.44 is used throughout.
+    #   Both rings measure the same to 0.05: G outer 113.621 inner 78.248 centred
+    #   (157.005, 256.00); O outer 113.661 inner 78.302 centred (354.952, 256.01). They are
+    #   emitted as STROKED circles - centreline radius 95.92, stroke 35.44 - rather than as
+    #   filled annuli, which is what the source is and keeps the glyph to five elements.
+    #   The crossbar is a stroked line at y 256 from x 171.93 to 235.20, the right end landing
+    #   on the ring's inner edge so its round cap is buried in the wall. Its left cap is
+    #   verified round rather than assumed: the edge moves 1.0 unit out over dy 6, and a
+    #   circular cap of radius 17.72 predicts 0.99.
+    #   Fidelity is reported as radial error, NOT as IoU, and the reason matters. Sampling the
+    #   model's and the source's isolines along 135 rays per boundary gives mean errors of
+    #   -0.20 (G outer), +0.01 (G inner), -0.14 (O outer) and +0.05 (O inner) - at most 0.2
+    #   units, which is 0.06 px in the 192 tile. IoU over the same pair is only 0.9613,
+    #   because thin rings have an enormous perimeter (~2560 units) for their ink (43,215 px),
+    #   so a third-of-a-pixel rim plus the phase difference between the source's pixel grid
+    #   and Inkscape's is enough to cost 4 points. On a shape like this IoU measures the
+    #   rasteriser, not the trace; on a solid shape like ic_shop_apotheke it measures the
+    #   trace. Quoting 0.9613 next to that icon's 0.9959 without this note would be misleading.
+    #   The monochrome call is the whole problem with this icon and the source gives no help:
+    #   it separates the two letters BY COLOUR and blends them where they cross, so it has no
+    #   z-order to copy. Flat one-tone fill forces one, and three were rendered before
+    #   choosing:
+    #     - no separation at all: the two rings fuse into a single continuous outline that
+    #       reads as an infinity sign or a pair of spectacles. "GO" is simply gone. Rejected.
+    #     - G in front: the G's ring AND its crossbar both need haloes, and together they cut
+    #       a wide swath out of the O's left side; what is left stops reading as an O.
+    #       Rejected.
+    #     - O in front, with the crossbar in front of the O - what is used. The O stays a
+    #       whole ring, the O's halo takes only two narrow bites out of the G's ring, and the
+    #       bar's rounded tip stays on top with its own gap. That last part is not a liberty:
+    #       it is what the source itself shows in the LOWER crossing, where the white bar and
+    #       ring sit solidly over the mint. The blend only happens in the upper lens, so this
+    #       is the source's own resolution applied consistently to both crossings.
+    #   Gap is 16 source units, 4.7 in the 192 tile, 1.17 px at 48 - the smallest ring that
+    #   still reads at that size, as ic_wetter_com's 15 was.
+    #   Measured bbox x 43.37..468.59, y 142.36..369.64 (425.2 x 227.3, aspect 1.87), centre
+    #   (255.98, 256.00) - the tile centre to within half a unit, so no centring question.
+    #   Furthest point is the outer edge of each ring on the horizontal axis, r 212.61 - mass
+    #   on a curve, not a corner.
+    #   Density is 0.291, so the mid band: of the 48 icons at 0.26-0.33 the median reach is
+    #   62.09 and the median ink 3485. Scale 0.29367 gives reach 61.96 and ink 3508, landing
+    #   on both to under 1%.
+    #   At 48 px the ring stroke is 2.6 px, the gap 1.17 px and each ring's inner opening
+    #   11.5 px, so the counters stay open and the "GO" survives - checked, since a two-letter
+    #   glyph either reads or it does not.
+    #   Component de.mvg.more/de.swm.mvgo.main.MainActivity comes from published appfilters
+    #   rather than `adb ... query-activities` - no device was reachable - and Arcticons and
+    #   Lawnicons carry it and nothing else, the latter naming it "MVGO". Two details worth
+    #   keeping: the PACKAGE still says "more", from the app's old name MVG more before the
+    #   MVGO rebrand, and the ACTIVITY sits under de.swm, Stadtwerke Muenchen, the operator's
+    #   parent - so neither half matches the app's current name and neither is a typo. Not
+    #   mapped: de.swm.mvgfahrinfo.muenchen (MVG Fahrinfo Muenchen) and
+    #   de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG apps with their own
+    #   icons, and com.cubic.rmvgo (RMVgo), a different operator in the Rhein-Main region with
+    #   a confusingly similar name. Confirm on a device the next time MVGO is installed.
+    "ic_mvgo": """<g transform="translate(96, 96) scale(0.29367) translate(-255.98, -256.00)">
+        <!-- the G's ring, furthest back -->
+        <circle cx="157.005" cy="256" r="95.92" fill="none" stroke="#D6DDF7" stroke-width="35.44"/>
+        <!-- the O in front of it, its background halo biting the G's ring twice -->
+        <circle cx="354.952" cy="256" r="95.92" fill="none" stroke="#313133" stroke-width="67.44"/>
+        <circle cx="354.952" cy="256" r="95.92" fill="none" stroke="#D6DDF7" stroke-width="35.44"/>
+        <!-- the crossbar in front of both, as the source's lower crossing has it; its right
+             round cap is buried inside the G's ring wall -->
+        <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#313133" stroke-width="67.44" stroke-linecap="round"/>
+        <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#D6DDF7" stroke-width="35.44" stroke-linecap="round"/>
+    </g>""",
+    # 343. hvv switch (de.hochbahn.hvvswitch). Traced off the Play 512 tile: three flat
+    #   colours - the red ground #FA1E41, a cyan #00D2FA outline and three white bars -
+    #   classified by nearest tone, 243,964 / 14,530 / 3,650 px. Two ink tones again, as in
+    #   ic_mvgo, but here monochrome costs nothing: the outline and the bars are 21.84 units
+    #   apart at their closest, so nothing merges and this glyph needs no cutout anywhere.
+    #   The cyan mark is a closed STROKED outline with a hollow middle (34,707 px of enclosed
+    #   background), so it is emitted as a stroked path, as ic_bvg_fahrinfo was.
+    #   The finding that makes this icon tractable: its 19 long straight edges fall into
+    #   exactly two families, 17.90 and 107.90 degrees, perpendicular to within 0.0. It is a
+    #   plain rectilinear STAIRCASE, rotated. The angle, as a length-weighted 4-fold circular
+    #   mean, is 17.9211 degrees; every run sits within 0.49 of a family and the two
+    #   165-point runs within 0.065. Rotating the contour by -theta about the tile centre
+    #   makes every edge axis-aligned with 0.04-0.10 scatter, so all the geometry below is
+    #   measured in that frame and the glyph is emitted inside a rotate(). Segmenting the
+    #   rotated contour gives 20 edges alternating V,H,V,H the whole way round - a closed
+    #   20-vertex staircase whose vertices are the intersections of the edge lines offset
+    #   inward by half the stroke.
+    #   Stroke width was the trap, and it is worth recording because the wrong number looked
+    #   entirely convincing. Axis-aligned cuts in the ORIGINAL frame give 12.945 at every one
+    #   of eight places sampled - but a horizontal cut is not perpendicular to a stroke tilted
+    #   17.9211 degrees, so that figure is inflated by 1/cos(theta). The true width is
+    #   12.945 * cos(17.9211) = 12.3213. Built at 12.945 the model came out 847 px FAT against
+    #   only 16 px thin - a one-sided residual, which is the signature of a systematic width
+    #   error rather than a rim mismatch - and IoU stalled at 0.9439. A control render settled
+    #   where the fault lay: a nominal 12.95 stroke rasterises at 12.917, so the renderer was
+    #   faithful and the geometry was not. At 12.3213 the residual turns symmetric and IoU
+    #   jumps to 0.9946 for the outline alone.
+    #   Corners are rounded on the PATH, not by a round linejoin, and the contours prove it:
+    #   the outer contour's convex corners fit arcs of r 14.61-14.74 and the inner contour's
+    #   concave corners r 14.57-14.88 - the same radius on both sides. A sharp path with round
+    #   joins would instead give 6.16 outside and a hard corner inside. Those arc fits imply a
+    #   path radius near 8.5, but they are short arcs and noisy; sweeping the radius against
+    #   the whole source puts the optimum at 9.10, where the residual is symmetric (42 model
+    #   only against 37 source only), so 9.10 is used.
+    #   The three bars are congruent rectangles in the SAME rotated frame, 19.124 x 64.535, at
+    #   x0 155.471 / 251.243 / 346.926 - steps of 95.77 and 95.68 - and y0 361.344 / 334.088 /
+    #   361.595, so the middle bar rides 27.4 higher than its neighbours. Their corners are
+    #   sharp: adding rx 1.0 to 2.0 moves IoU by 0.0001, so they stay square.
+    #   Whole-mark IoU is 0.9926, 101 model-only and 35 source-only pixels out of 18,180.
+    #   Measured bbox x 109..404, y 73..451 (295 x 378, aspect 0.78), centre (256.50, 262.00).
+    #   The x-centre is the tile centre; the y-centre sits 6 below it because the bars hang
+    #   past the bottom of the outline, and the glyph is centred on the mark's own bbox as
+    #   usual.
+    #   Furthest point is (308.5, 450.5), the bottom corner of the third bar, at r 195.54 - a
+    #   SHARP corner, precisely the case the style guide says needs a smaller S.
+    #   Density is 0.153, the sparsest mark the pack has taken: of the 34 icons at 0.12-0.20
+    #   the median reach is 62.04 and the median ink 1971. Scale 0.31953 gives reach 61.75 and
+    #   ink 1855 - just under the reach median and 6% under on ink. Both gaps are left alone on
+    #   purpose; closing them would mean growing a glyph whose reach is already set by a sharp
+    #   corner. Note the measured reach QUANTISES here for that same reason - it steps between
+    #   61.75 and 62.71 with nothing in between, because the furthest point is a single corner
+    #   pixel that either crosses the 0.5 coverage threshold or does not, so 62.04 is not
+    #   reachable and 61.75 is the nearer of the two.
+    #   At 48 px this is a delicate glyph and the numbers belong on the record: the outline
+    #   stroke lands at 0.99 px and the bars at 1.52 px. The silhouette and the three-bar
+    #   rhythm still read, but the individual steps of the staircase blur into the outline.
+    #   Thickening the stroke would fix that at the cost of the proportion measured most
+    #   precisely here, so it is left faithful.
+    #   Components de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity and
+    #   .../de.hochbahn.hvvswitch.ui.splash.SplashActivity both come from published appfilters
+    #   rather than `adb ... query-activities` - no device was reachable - and Arcticons and
+    #   Lawnicons carry the same two and no others, Lawnicons naming it "hvv switch" in lower
+    #   case, which matches the brand. Not mapped: de.eos.uptrade.android.fahrinfo.hamburg,
+    #   the separate HVV timetable app - note it is the Hamburg sibling of ic_bvg_fahrinfo's
+    #   de.eos.uptrade.android.fahrinfo.berlin, same vendor and the same shell, so it will
+    #   want its own icon later. Confirm on a device the next time hvv switch is installed.
+    "ic_hvv_switch": """<g transform="translate(96, 96) scale(0.31953) translate(-256.50, -262.00)">
+        <!-- the mark is a rectilinear staircase rotated 17.9211 degrees; all the
+             geometry below is measured in that rotated frame -->
+        <g transform="rotate(17.9211 256 256)">
+            <path fill="none" stroke="#D6DDF7" stroke-width="12.3213" d="
+                  M 229.83 120.86 A 9.10 9.10 0 0 1 220.73 129.96 L 189.11 129.96 A 9.10 9.10 0 0 0 180.01 139.06
+                  L 180.01 177.35 A 9.10 9.10 0 0 1 170.91 186.45 L 145.79 186.45 A 9.10 9.10 0 0 0 136.69 195.55
+                  L 136.69 324.54 A 9.10 9.10 0 0 0 145.79 333.64 L 185.22 333.64 A 9.10 9.10 0 0 0 194.32 324.54
+                  L 194.32 267.08 A 9.10 9.10 0 0 1 203.42 257.98 L 221.73 257.98 A 9.10 9.10 0 0 1 230.83 267.08
+                  L 230.83 296.61 A 9.10 9.10 0 0 0 239.93 305.71 L 281.86 305.71 A 9.10 9.10 0 0 0 290.96 296.61
+                  L 290.96 267.18 A 9.10 9.10 0 0 1 300.06 258.08 L 318.39 258.08 A 9.10 9.10 0 0 1 327.49 267.18
+                  L 327.49 324.81 A 9.10 9.10 0 0 0 336.59 333.91 L 376.07 333.91 A 9.10 9.10 0 0 0 385.17 324.81
+                  L 385.17 195.87 A 9.10 9.10 0 0 0 376.07 186.77 L 351.27 186.77 A 9.10 9.10 0 0 1 342.17 177.67
+                  L 342.17 139.24 A 9.10 9.10 0 0 0 333.07 130.14 L 301.57 130.14 A 9.10 9.10 0 0 1 292.47 121.04
+                  L 292.47 84.98 A 9.10 9.10 0 0 0 283.37 75.88 L 238.93 75.88 A 9.10 9.10 0 0 0 229.83 84.98 Z"/>
+            <!-- the three motion bars, congruent rectangles in the same frame -->
+            <rect x="155.47" y="361.34" width="19.124" height="64.535" fill="#D6DDF7"/>
+            <rect x="251.24" y="334.09" width="19.124" height="64.535" fill="#D6DDF7"/>
+            <rect x="346.93" y="361.60" width="19.124" height="64.535" fill="#D6DDF7"/>
+        </g>
+    </g>""",
 }
 
 # Write SVGs out to directory.
