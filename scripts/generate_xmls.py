@@ -211,6 +211,23 @@ categories = {
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity"),
         ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
+        # Strava: not installed here and no device was reachable, so the components come
+        # from published appfilters. SplashActivity is corroborated by Arcticons, snow and
+        # frost. The seven below it are alternate-icon aliases -- Strava ships an in-app
+        # icon picker and each choice is its own activity-alias carrying MAIN/LAUNCHER, so
+        # the launcher resolves whichever one the user has enabled. All seven are mapped;
+        # without them the pack fails silently for anyone who changed their Strava icon.
+        # Same shape as the ic_blitzer_de_pro SplashActivityAlias entries in Tools. Only
+        # Arcticons lists the aliases, so they are single-source. The Play archived-app
+        # stub is left out. Confirm on a device the next time Strava is installed.
+        ("ic_strava", "com.strava/com.strava.SplashActivity"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityBlackIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityCyclingIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityGravelIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityLocalLegendIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),

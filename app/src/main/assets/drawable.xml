@@ -46,6 +46,7 @@
     <item drawable="ic_tk" />
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
+    <item drawable="ic_strava" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />

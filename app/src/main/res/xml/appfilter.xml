@@ -202,6 +202,14 @@
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity}" drawable="ic_e_rezept" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivity}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityBlackIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityCyclingIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityGravelIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityLocalLegendIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityRoadIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityRunningIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivityTealIcon}" drawable="ic_strava" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity}" drawable="ic_babbel" />

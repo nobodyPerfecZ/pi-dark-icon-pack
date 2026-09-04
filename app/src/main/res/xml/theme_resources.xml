@@ -199,6 +199,14 @@
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity" image="ic_hellofresh" />
     <AppIcon name="de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity" image="ic_e_rezept" />
+    <AppIcon name="com.strava/com.strava.SplashActivity" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityBlackIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityCyclingIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityGravelIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityLocalLegendIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
+    <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
