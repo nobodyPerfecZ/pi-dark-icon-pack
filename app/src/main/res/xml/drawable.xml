@@ -213,6 +213,7 @@
     <item drawable="ic_bitpanda" />
     <item drawable="ic_finanztip" />
     <item drawable="ic_wero" />
+    <item drawable="ic_revolut" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />

@@ -1239,6 +1239,14 @@ categories = {
         ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
         ("ic_finanztip", "de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity"),
         ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
+        # Revolut: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, snow and frost all carry exactly this one
+        # and nothing else -- no alternate-icon aliases, no legacy names. Not mapped:
+        # com.revolut.business and com.revolut.junior, separate apps with their own icons.
+        # The Play archived-app stub is left out (Arcticons maps a com.revolut.junior stub
+        # to its parent drawable, which looks like an error there; different package
+        # either way). Confirm on a device the next time Revolut is installed.
+        ("ic_revolut", "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
