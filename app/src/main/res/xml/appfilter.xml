@@ -693,6 +693,19 @@
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.Splash}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.Home}" drawable="ic_shazam" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivity}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/deezer.android.app.DZMidlet}" drawable="ic_deezer" />
+    <item component="ComponentInfo{deezer.android.app/dz.ApplicationScreens}" drawable="ic_deezer" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />

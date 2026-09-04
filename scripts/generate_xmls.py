@@ -722,6 +722,28 @@ categories = {
         ("ic_shazam", "com.shazam.android/com.shazam.android.activities.Splash"),
         ("ic_shazam", "com.shazam.android/com.shazam.android.Splash"),
         ("ic_shazam", "com.shazam.android/com.shazam.android.Home"),
+        # Deezer: not installed here and no device was reachable, so the components come
+        # from published appfilters. LauncherActivity is corroborated by Arcticons, snow
+        # and frost. The ten themed aliases are Arcticons-only and mapped anyway, on the
+        # ic_strava / ic_blitzer_de_pro precedent -- they are an in-app icon picker, and
+        # whichever one the user enabled is what the launcher resolves. DZMidlet and
+        # dz.ApplicationScreens are legacy names, distinctive enough not to be invented.
+        # Left out: com.jojoy.delegate.JojoyInstallerActivity (Jojoy is a modded-APK store,
+        # so that entry came off a repackaged build), the obfuscated RIzkE listed beside
+        # it, and the Play archived-app stub. Confirm on a device when Deezer is installed.
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite"),
+        ("ic_deezer", "deezer.android.app/deezer.android.app.DZMidlet"),
+        ("ic_deezer", "deezer.android.app/dz.ApplicationScreens"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),

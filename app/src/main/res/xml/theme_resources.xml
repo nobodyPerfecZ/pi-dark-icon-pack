@@ -690,6 +690,19 @@
     <AppIcon name="com.shazam.android/com.shazam.android.activities.Splash" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.Splash" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.Home" image="ic_shazam" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivity" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/deezer.android.app.DZMidlet" image="ic_deezer" />
+    <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="ic_deezer" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
