@@ -1557,6 +1557,14 @@ categories = {
         # apps with their own icons, and com.cubic.rmvgo (RMVgo), a different operator.
         # Confirm on a device the next time MVGO is installed.
         ("ic_mvgo", "de.mvg.more/de.swm.mvgo.main.MainActivity"),
+        # hvv switch: not installed here and no device was reachable, so the components
+        # come from published appfilters, corroborated by Arcticons and Lawnicons, which
+        # carry the same two and no others. Not mapped:
+        # de.eos.uptrade.android.fahrinfo.hamburg, the separate HVV timetable app - the
+        # Hamburg sibling of the de.eos.uptrade...berlin entry above, same vendor, so it
+        # will want its own icon. Confirm on a device the next time it is installed.
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity"),
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity"),
         # Canva: not installed here and no device was reachable. Arcticons is the ONLY
         # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
         # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook

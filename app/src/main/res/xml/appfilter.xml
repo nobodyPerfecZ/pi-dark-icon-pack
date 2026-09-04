@@ -1455,6 +1455,8 @@
     <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="ic_waze" />
     <item component="ComponentInfo{de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp}" drawable="ic_bvg_fahrinfo" />
     <item component="ComponentInfo{de.mvg.more/de.swm.mvgo.main.MainActivity}" drawable="ic_mvgo" />
+    <item component="ComponentInfo{de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity}" drawable="ic_hvv_switch" />
+    <item component="ComponentInfo{de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity}" drawable="ic_hvv_switch" />
     <item component="ComponentInfo{com.canva.editor/com.canva.app.editor.splash.SplashActivity}" drawable="ic_canva" />
     <item component="ComponentInfo{com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity}" drawable="ic_canva" />
     <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="ic_bitwarden" />
