@@ -4867,6 +4867,80 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <circle cx="246.0" cy="354.8" r="30.6" fill="#D6DDF7"/>
         <rect x="201.9" y="354.8" width="94.8" height="28.7" rx="18.0" fill="#D6DDF7"/>
     </g>""",
+    # 340. Shop Apotheke (shop.shop_apotheke.com.shopapotheke). Traced off the Play 512 tile:
+    #   two flat colours and nothing else - a cream ground #FFEEE8 and a red mark #ED0334, no
+    #   gradient, no shadow, no wordmark. 254,791 of the tile's 262,144 pixels are exactly one
+    #   of those two values; the rest is edge antialiasing. After ic_wetter_com this was a
+    #   rest: the field is a single projection onto the ground->mark axis and needs no channel
+    #   tricks at all.
+    #   The mark is a rounded arrow or cursor with a detached dot at its lower left. The
+    #   monochrome call is the usual one for a light ground - the red becomes the glyph and
+    #   the cream is dropped, because the pack's circle is a flat #313133 that never takes the
+    #   source's ground (as ic_medimops, ic_revolut and ic_deutschlandcard). Nothing merges:
+    #   the two parts are disjoint in the source by 73.0 units and stay disjoint, so there is
+    #   no separation problem and no cutout anywhere in this glyph.
+    #   The dot is a true circle. Centroid (141.19, 370.19), radius 62.99 from sqrt(area/pi),
+    #   and its edge pixels sit at radii 61.71 to 63.33 with 0.37 std - i.e. round to within
+    #   antialiasing - so it is emitted as a <circle> rather than traced.
+    #   The arrow is NOT emitted as a point list. Marching squares at the 0.5 isoline gives a
+    #   1322-point contour, and Douglas-Peucker at 0.6 collapses it to 41 points, which is the
+    #   tell: a shape that survives that much decimation is straight edges plus arcs, not a
+    #   freeform curve. It resolves into exactly four straight edges joined by four circular
+    #   corners, so that is what is emitted - four L commands and four A commands.
+    #   Fitting it took two passes, and the second is the one worth recording. Pass one fitted
+    #   each line and each arc independently: good residuals (arc maxdev 0.47 to 0.89) but the
+    #   arcs were not quite tangent to their lines - the worst was 1.8 units of mismatch at
+    #   the top-right corner - and the resulting path kinks at the joins, giving IoU 0.9900.
+    #   Pass two ENFORCES tangency instead of hoping for it: each line is refitted by total
+    #   least squares over its middle 70% (the ends are contaminated by the arc transitions),
+    #   then each corner's centre is DEFINED as the intersection of its two lines offset
+    #   inward by r, leaving r as the only free parameter per corner and making the path
+    #   smooth by construction. That lifts IoU to 0.9959, with 83 model-only and 227
+    #   source-only pixels over a ~1100 unit perimeter - a sub-pixel rim, no misplaced corner.
+    #   Corners, in path order: left cap r 52.32 at (156.48, 179.67), rms 0.350; the concave
+    #   notch r 30.60 at (230.10, 283.38), rms 0.225 - the one reflex corner, where the
+    #   arrow's tail tucks in; bottom cap r 51.63 at (331.72, 359.09), rms 0.323; top-right
+    #   cap r 52.96 at (380.56, 130.67), rms 0.467. The left and bottom "corners" join edges
+    #   that are nearly antiparallel, so they are near-semicircular caps rather than corners,
+    #   which is why their notional vertices fall 229 and 236 units outside the shape - the
+    #   vertices are meaningless here and the path is built from tangent points instead.
+    #   Forcing one common radius on the three convex corners was tried and rejected: the best
+    #   single value is 51.97 but its rms is 0.866, about 2.4x worse than fitting them
+    #   separately, so the three really are slightly different and the measured values stand.
+    #   Measured bbox x 78..433, y 78..433 - exactly 355 x 355, aspect 1.00, centre exactly
+    #   (255.50, 255.50). The source tile is bbox-centred to the half pixel, so unlike
+    #   ic_revolut there was no centroid-versus-bbox question to settle and the translate is
+    #   just the tile centre.
+    #   Furthest point is (412.5, 88.5) on the top-right cap at r 229.21 - mass on a curve,
+    #   not a corner or a spike, so the style guide's corner warning does not bite here.
+    #   Sizing used the dense band, as ic_wetter_com did: fill ratio is 0.456, and of the 45
+    #   icons in the pack at density 0.42-0.50 the median reach is 58.50 and the median ink
+    #   5051. Scale 0.25740 gives reach 58.76 and ink 4981, landing on both.
+    #   At 48 px the dot is 8.1 px across and its gap to the arrow is 4.7 px, so the two-part
+    #   composition is never at risk; the render is exactly two connected components.
+    #   Note on the brand: the operator renamed itself Redcare Pharmacy, and Arcticons files
+    #   this under the drawable "shop_apotheke_redcare". The German app is still Shop Apotheke
+    #   and the tile traced here was fetched 2026-09-05, so this is current artwork and not
+    #   one of the retired logos the style guide warns about - but a rebrand of the app icon
+    #   itself is plausible, so re-check the tile before assuming a later retrace is wrong.
+    #   Components are three per-locale splash aliases, all from published appfilters rather
+    #   than `adb ... query-activities` - no device was reachable. AliasSplashActivityDE and
+    #   AliasSplashActivityIT are corroborated by Arcticons and Lawnicons (the latter naming
+    #   it "Shop Apotheke"); the unsuffixed AliasSplashActivity is Arcticons-only. All three
+    #   are mapped: the DE alias is what a German device exposes, but the country aliases are
+    #   switched by the install's locale and a launcher can report any of them. CandyBar,
+    #   snow, frost, MaterialOS, Whicons and Kaisericons have no entry. Confirm on a device
+    #   the next time Shop Apotheke is installed.
+    "ic_shop_apotheke": """<g transform="translate(96, 96) scale(0.25740) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <!-- the arrow: four straight edges joined by four arcs, the third of which
+             (r 30.60) is the concave notch where the tail tucks in -->
+        <path d="M 145.16 128.59 A 52.32 52.32 0 0 0 143.87 230.44
+                 L 237.47 253.68 A 30.60 30.60 0 0 1 259.93 276.57
+                 L 281.39 370.58 A 51.63 51.63 0 0 0 382.15 370.17
+                 L 432.28 142.03 A 52.96 52.96 0 0 0 369.10 78.96 Z"/>
+        <!-- the detached dot, a true circle in the source -->
+        <circle cx="141.19" cy="370.19" r="62.99"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

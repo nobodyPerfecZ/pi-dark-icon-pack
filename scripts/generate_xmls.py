@@ -1393,6 +1393,17 @@ categories = {
         # usual two-pack cross-check was not possible. No aliases or legacy names found.
         # Confirm on a device the next time DeutschlandCard is installed.
         ("ic_deutschlandcard", "de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity"),
+        # Shop Apotheke: not installed here and no device was reachable, so the components
+        # come from published appfilters. These are per-locale splash aliases: the DE and IT
+        # ones are corroborated by Arcticons and Lawnicons, the unsuffixed one is
+        # Arcticons-only. All three are mapped because the country aliases are switched by
+        # the install's locale and a launcher can report any of them. CandyBar, snow, frost,
+        # MaterialOS, Whicons and Kaisericons have no entry. Note the operator now trades as
+        # Redcare Pharmacy, which is why Arcticons files it under "shop_apotheke_redcare".
+        # Confirm on a device the next time Shop Apotheke is installed.
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

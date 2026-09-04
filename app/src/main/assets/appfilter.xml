@@ -1338,6 +1338,9 @@
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.MainActivity}" drawable="ic_kaufda" />
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity}" drawable="ic_kaufda" />
     <item component="ComponentInfo{de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity}" drawable="ic_deutschlandcard" />
+    <item component="ComponentInfo{shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE}" drawable="ic_shop_apotheke" />
+    <item component="ComponentInfo{shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT}" drawable="ic_shop_apotheke" />
+    <item component="ComponentInfo{shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity}" drawable="ic_shop_apotheke" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

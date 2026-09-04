@@ -1335,6 +1335,9 @@
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.MainActivity" image="ic_kaufda" />
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
     <AppIcon name="de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity" image="ic_deutschlandcard" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE" image="ic_shop_apotheke" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT" image="ic_shop_apotheke" />
+    <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity" image="ic_shop_apotheke" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
