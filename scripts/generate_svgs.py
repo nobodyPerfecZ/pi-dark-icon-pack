@@ -4195,6 +4195,130 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 269.5 399.0 L 269.7 407.0 L 272.6 416.0 L 276.6 422.0 L 281.0 426.1 L 286.0 429.2
               L 292.0 431.4 L 301.0 432.0 L 302.0 432.0 Z"/>
     </g>""",
+    # 332. Canva (com.canva.editor). Traced off the Play 512 tile: the white script wordmark
+    #   on a full-bleed teal-to-purple gradient square, no badge and no lockup mark.
+    #   A wordmark, so the ic_medimops / ic_momox / ic_momox_fashion / ic_momox_shop rule
+    #   applies - the ground cannot become the circle, because the pack's circle is a flat
+    #   #313133 and this ground is a gradient - and the lettering becomes the glyph.
+    #   What is new here is un-mixing it. Every wordmark before this one sat on a FLAT ground,
+    #   so one global threshold separated ink from paper. This ground varies across the mark:
+    #   min-channel runs 0 at the teal corner to 90 under the tail of the final a. An
+    #   antialiased edge pixel is white blended over the LOCAL gradient, so its coverage is
+    #   alpha = (min_channel - bg_min) / (255 - bg_min) and bg_min has to be known per pixel.
+    #   No global model supplies it: fitting each channel separately by least squares over a
+    #   quadratic leaves rms 6.9 / 11.0 / 3.6 for R / G / B, so the gradient is neither linear
+    #   nor quadratic in RGB. It is estimated locally instead - mask the wordmark plus a 14 px
+    #   halo, average what is left onto a 64 x 64 coarse grid, fill the holes by Laplace
+    #   relaxation, resample bilinearly - which lands at residual rms 0.40, max 2.7 against
+    #   the ground it was fitted on. It did not need to be that good: at the 0.5 isoline a
+    #   bg error of d shifts the threshold by d/2 against an edge gradient of about 200 per
+    #   pixel, so even d = 10 would move a contour 0.025 px.
+    #   The script joins C-a-n-v-a into ONE connected outline - there are no separate letters
+    #   to hold apart - with three counters: the two a bowls and the small loop in the v. One
+    #   even-odd path, four subpaths, 384 points.
+    #   Douglas-Peucker at 0.3 units, NOT the 0.4 that ic_momox_shop, ic_waze and ic_shazam
+    #   use. This is the most delicate glyph in the pack - the ridge median is 15.3 units and
+    #   the thinnest stroke 7.3, against a 24.7-unit thickest - so a fixed absolute tolerance
+    #   eats a much larger share of the stroke than it does on a blocky wordmark: at 0.4 the
+    #   IoU falls to 0.9858 where every other trace in the pack holds above 0.99. At 0.3 it is
+    #   0.9901, which is 0.092 px in the 192 tile, still well under the quarter-pixel the
+    #   render resolves. Straight segments throughout, as elsewhere.
+    #   Measured bbox x 58.63..462.62, y 180.94..310.96 (404.0 x 130.0, aspect 3.11), centre
+    #   (260.62, 245.95). The ink centroid is (250.94, 257.89) - 9.7 left and 11.9 low,
+    #   because the C throws its big upper bowl up and left over empty ground while the body
+    #   of the word sits on the baseline. The bbox centre is used anyway, on the
+    #   ic_babbel/ic_wow rule: on a wordmark it is the cap/baseline band that has to look
+    #   centred, not the ink.
+    #   Furthest point is the exit stroke of the final a at (462.2, 279.0), r 204.31. Scale
+    #   0.30737 lands it at r 62.8, the shared wordmark reach (momox 62.8, momox shop 62.8,
+    #   arte 62.8, Wero 62.8, Babbel 62.8, WOW 62.8) - measured 62.4 in the render. 1401 lit
+    #   px, inside the wordmark family's 867 (ic_medimops) to 2753 (ic_wow) and far under the
+    #   pack median of 3867.
+    #   Strokes land at 2.25 px thinnest, 4.71 median and 7.58 thickest in the 192 tile.
+    #   Checked at 48 px, and it behaves like ic_medimops: the word survives as a shape and
+    #   the C is unmistakable, but the hairlines are 0.56 px there and wash out, so what
+    #   carries the icon at that size is the script silhouette rather than the letters. That
+    #   is the cost of a script face and it is not fixable by scaling - going out to the
+    #   pack's r 66 ceiling would buy 0.03 px of hairline and break the wordmark family.
+    #   Components come from Arcticons alone: CandyBar, MaterialOS, snow and frost carry no
+    #   Canva at all, so the AGENTS.md two-pack cross-check cannot be met and this follows the
+    #   ic_sketchbook precedent of a single-source Arcticons entry. Nothing was read off a
+    #   device - none was reachable. com.canva.editor.samsung is the Samsung-preload package
+    #   of the same app and is mapped to this drawable too, on the ic_phone /
+    #   ic_contacts_system / ic_recorder precedent for OEM variants. Left out: cn.canva.editor
+    #   (the Chinese edition, a separate app) and com.google.android.archive.ReactivateActivity,
+    #   the Play archived-app stub. Confirm on a device the next time Canva is installed.
+    "ic_canva": """<g transform="translate(96, 96) scale(0.30737) translate(-260.62, -245.95)">
+        <!-- one even-odd path: the wordmark as a single connected outline - the script
+             joins C-a-n-v-a into one stroke - then its three counters, the two a bowls
+             and the small loop in the v -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 124.0 181.0 L 116.0 181.7 L 105.0 184.9 L 95.0 189.9 L 88.0 194.8 L 81.0 201.2 L 72.8 211.0
+              L 66.9 221.0 L 63.8 228.0 L 61.8 234.0 L 59.9 242.0 L 58.8 249.0 L 58.6 261.0 L 59.8 272.0
+              L 62.8 283.0 L 65.0 288.0 L 67.9 293.0 L 74.0 300.2 L 81.0 305.3 L 90.0 309.1 L 95.0 310.3
+              L 105.0 311.0 L 112.0 310.2 L 116.0 309.2 L 123.0 306.3 L 131.0 301.2 L 138.0 295.0
+              L 143.2 289.0 L 150.0 278.9 L 151.7 287.0 L 153.8 292.0 L 158.1 297.0 L 162.0 299.3
+              L 165.0 300.1 L 171.0 300.2 L 175.0 299.3 L 177.9 298.0 L 183.0 294.4 L 187.2 290.0
+              L 190.0 286.2 L 191.9 291.0 L 195.0 295.6 L 198.0 298.3 L 203.0 300.1 L 208.8 300.0
+              L 212.0 299.2 L 216.0 297.3 L 222.4 292.0 L 227.0 286.2 L 227.8 287.0 L 229.0 293.9
+              L 229.9 296.0 L 231.5 298.0 L 233.0 299.3 L 236.0 300.1 L 242.0 299.2 L 244.3 297.0
+              L 246.4 289.0 L 249.6 280.0 L 252.5 273.0 L 257.5 263.0 L 261.7 256.0 L 267.5 248.0
+              L 271.0 244.4 L 274.0 242.4 L 276.0 242.9 L 276.6 244.0 L 276.6 249.0 L 271.7 273.0
+              L 271.0 281.0 L 271.7 288.0 L 273.6 293.0 L 276.0 296.3 L 280.1 299.0 L 284.0 300.0
+              L 288.0 300.0 L 293.0 298.4 L 298.0 295.2 L 301.3 292.0 L 308.3 283.0 L 312.1 276.0
+              L 316.0 267.7 L 317.8 278.0 L 319.7 285.0 L 321.9 291.0 L 324.7 296.0 L 328.0 299.1
+              L 330.2 300.0 L 332.0 300.2 L 336.0 299.1 L 342.0 295.2 L 351.2 286.0 L 360.2 274.0
+              L 369.4 258.0 L 370.0 257.5 L 373.0 257.8 L 378.0 257.3 L 384.0 254.8 L 385.2 255.0
+              L 382.9 262.0 L 381.7 269.0 L 381.7 280.0 L 382.6 285.0 L 384.8 291.0 L 386.7 294.0
+              L 390.0 297.3 L 394.0 299.4 L 398.0 300.3 L 402.0 300.3 L 409.0 298.3 L 416.0 293.1
+              L 421.0 286.5 L 422.0 286.7 L 423.9 292.0 L 425.9 295.0 L 430.0 298.4 L 432.0 299.4
+              L 436.0 300.2 L 443.0 299.4 L 448.0 297.3 L 451.0 295.3 L 455.0 291.7 L 459.4 286.0
+              L 462.2 279.0 L 462.6 275.0 L 462.3 272.0 L 460.7 270.0 L 460.0 269.6 L 459.0 269.8
+              L 458.0 271.2 L 454.2 280.0 L 452.5 283.0 L 449.0 287.3 L 446.0 289.5 L 444.0 289.8
+              L 442.0 289.3 L 440.6 287.0 L 440.4 279.0 L 441.6 270.0 L 445.4 253.0 L 451.2 233.0
+              L 451.2 230.0 L 450.0 228.0 L 448.0 226.8 L 446.0 226.6 L 442.0 226.8 L 439.0 227.8
+              L 435.0 230.7 L 431.0 235.8 L 430.0 236.2 L 428.3 232.0 L 424.0 227.9 L 421.0 226.7
+              L 417.0 226.1 L 410.0 227.0 L 406.0 228.6 L 401.0 231.8 L 394.6 238.0 L 389.0 244.6
+              L 384.0 248.4 L 379.0 250.4 L 374.0 250.6 L 372.8 250.0 L 375.2 244.0 L 377.2 237.0
+              L 378.3 230.0 L 378.2 223.0 L 377.1 219.0 L 374.0 214.7 L 371.0 212.7 L 366.0 212.0
+              L 362.0 212.7 L 358.0 214.6 L 352.8 220.0 L 350.8 224.0 L 349.7 228.0 L 349.3 233.0
+              L 349.7 239.0 L 350.7 243.0 L 352.7 247.0 L 354.8 250.0 L 357.0 252.2 L 361.0 255.0
+              L 361.3 256.0 L 357.3 264.0 L 351.4 274.0 L 345.4 282.0 L 341.0 285.6 L 340.0 285.6
+              L 339.1 285.0 L 337.7 283.0 L 335.5 274.0 L 334.5 264.0 L 334.2 249.0 L 334.4 235.0
+              L 335.2 229.0 L 334.0 227.0 L 333.0 226.6 L 329.0 226.1 L 324.0 226.8 L 321.0 228.6
+              L 317.9 232.0 L 315.7 237.0 L 314.8 241.0 L 314.4 248.0 L 312.6 258.0 L 308.4 269.0
+              L 304.6 276.0 L 301.0 280.6 L 297.0 284.3 L 295.0 285.4 L 293.0 285.7 L 291.0 285.0
+              L 289.8 283.0 L 289.5 277.0 L 290.5 270.0 L 295.2 250.0 L 296.0 241.0 L 295.0 234.0
+              L 294.2 232.0 L 292.0 229.0 L 289.0 226.9 L 284.0 226.1 L 280.0 226.7 L 274.0 229.9
+              L 269.2 234.0 L 262.7 241.0 L 254.0 254.0 L 253.6 253.0 L 255.3 245.0 L 255.6 239.0
+              L 255.3 234.0 L 254.4 231.0 L 252.0 228.0 L 249.0 226.7 L 245.0 226.7 L 241.1 228.0
+              L 239.0 229.6 L 238.3 231.0 L 237.6 242.0 L 236.4 248.0 L 233.3 259.0 L 229.6 269.0
+              L 225.6 277.0 L 221.6 283.0 L 217.0 287.5 L 215.0 288.6 L 212.0 289.1 L 210.0 287.9
+              L 208.9 285.0 L 208.7 282.0 L 209.4 274.0 L 213.4 255.0 L 219.3 235.0 L 219.8 231.0
+              L 219.3 229.0 L 218.0 227.6 L 216.0 226.7 L 210.0 226.9 L 207.1 228.0 L 204.2 230.0
+              L 202.0 232.2 L 199.0 236.4 L 196.0 231.0 L 194.0 228.9 L 190.0 226.7 L 184.0 226.0
+              L 179.0 226.8 L 176.0 227.9 L 171.0 230.8 L 166.0 235.0 L 160.8 241.0 L 155.9 249.0
+              L 149.3 265.0 L 144.4 274.0 L 138.6 282.0 L 131.0 289.6 L 124.0 294.2 L 119.0 296.4
+              L 115.0 297.5 L 107.0 298.0 L 102.0 297.4 L 99.0 296.6 L 92.0 292.6 L 87.5 288.0 L 85.6 285.0
+              L 83.6 281.0 L 81.5 275.0 L 80.4 270.0 L 79.5 262.0 L 79.5 252.0 L 81.6 239.0 L 85.5 227.0
+              L 92.5 214.0 L 100.5 204.0 L 108.0 197.5 L 117.0 192.5 L 120.0 191.5 L 125.0 190.7
+              L 131.0 191.4 L 134.0 192.7 L 137.5 196.0 L 139.5 201.0 L 139.5 211.0 L 138.5 215.0
+              L 133.8 225.0 L 133.6 227.0 L 135.0 228.9 L 136.0 229.4 L 140.0 229.2 L 146.0 226.2
+              L 151.1 221.0 L 154.3 215.0 L 155.3 212.0 L 156.1 205.0 L 155.3 199.0 L 153.2 194.0
+              L 150.1 190.0 L 145.0 185.9 L 141.0 183.9 L 134.0 181.8 L 125.0 180.9 L 124.0 181.0 Z
+              M 189.0 236.9 L 186.0 237.4 L 184.0 238.6 L 179.6 243.0 L 174.4 252.0 L 171.4 260.0
+              L 169.4 269.0 L 169.0 275.0 L 169.4 281.0 L 170.6 285.0 L 174.0 288.4 L 177.0 288.7
+              L 179.0 288.3 L 182.0 286.0 L 184.0 283.7 L 188.6 276.0 L 192.3 266.0 L 194.4 257.0
+              L 195.1 251.0 L 195.0 246.0 L 194.5 242.0 L 193.6 240.0 L 192.0 237.9 L 189.8 237.0
+              L 189.0 236.9 Z
+              M 420.0 236.8 L 416.0 238.4 L 410.5 244.0 L 405.6 253.0 L 402.4 262.0 L 400.5 272.0
+              L 400.6 279.0 L 401.4 283.0 L 402.9 286.0 L 404.0 287.3 L 406.0 288.6 L 410.0 288.5
+              L 412.0 287.5 L 415.5 284.0 L 420.2 276.0 L 424.5 264.0 L 426.4 254.0 L 426.6 245.0
+              L 425.3 240.0 L 424.6 239.0 L 423.0 237.4 L 421.0 236.8 L 420.0 236.8 Z
+              M 365.0 221.4 L 363.0 223.2 L 361.7 226.0 L 361.0 233.0 L 361.5 238.0 L 362.4 241.0
+              L 365.0 245.5 L 366.4 242.0 L 368.5 231.0 L 368.5 224.0 L 367.3 222.0 L 366.0 221.4
+              L 365.0 221.4 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

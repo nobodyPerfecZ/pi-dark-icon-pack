@@ -301,6 +301,7 @@
     <item drawable="ic_miles" />
     <item drawable="ic_sketchbook" />
     <item drawable="ic_waze" />
+    <item drawable="ic_canva" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

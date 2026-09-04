@@ -1423,6 +1423,8 @@
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
     <AppIcon name="com.waze/com.waze.FreeMapAppActivity" image="ic_waze" />
+    <AppIcon name="com.canva.editor/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
+    <AppIcon name="com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity" image="ic_canva" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

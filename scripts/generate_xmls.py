@@ -1470,6 +1470,17 @@ categories = {
         # out on the ic_sketchbook precedent above. A launcher activity added since could
         # be missing; confirm on the device the next time Waze is installed.
         ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
+        # Canva: not installed here and no device was reachable. Arcticons is the ONLY
+        # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
+        # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
+        # precedent of a single-source Arcticons entry. com.canva.editor.samsung is the
+        # Samsung-preload package of the same app, mapped here too on the ic_phone /
+        # ic_contacts_system / ic_recorder precedent for OEM variants. Left out:
+        # cn.canva.editor (the Chinese edition, a separate app) and
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub.
+        # Confirm on a device the next time Canva is installed.
+        ("ic_canva", "com.canva.editor/com.canva.app.editor.splash.SplashActivity"),
+        ("ic_canva", "com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
