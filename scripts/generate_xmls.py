@@ -1447,6 +1447,14 @@ categories = {
         # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
         # which is left out because the pack maps no other app's archive stub.
         ("ic_sketchbook", "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook"),
+        # Waze: not installed here and no device was reachable, so the component comes
+        # from published appfilters rather than `adb ... query-activities`. Arcticons,
+        # snow and frost each carry exactly com.waze.FreeMapAppActivity and nothing else,
+        # so it is corroborated three ways. Arcticons additionally lists
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub, left
+        # out on the ic_sketchbook precedent above. A launcher activity added since could
+        # be missing; confirm on the device the next time Waze is installed.
+        ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

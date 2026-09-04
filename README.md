@@ -14,7 +14,7 @@
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-294-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-295-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">
@@ -30,7 +30,7 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 
 ## Features ✨
 
-- **291 hand-drawn icons**, with new ones added by request
+- **295 hand-drawn icons**, with new ones added by request
 - **Icon requests from inside the app** — missing an icon? Send a request in a few taps
 - **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
 - **Dark and light** theming, plus an icon-shape preview
