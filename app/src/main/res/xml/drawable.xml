@@ -303,6 +303,7 @@
     <item drawable="ic_sketchbook" />
     <item drawable="ic_waze" />
     <item drawable="ic_canva" />
+    <item drawable="ic_bitwarden" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

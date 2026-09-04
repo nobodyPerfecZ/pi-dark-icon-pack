@@ -1498,6 +1498,17 @@ categories = {
         # Confirm on a device the next time Canva is installed.
         ("ic_canva", "com.canva.editor/com.canva.app.editor.splash.SplashActivity"),
         ("ic_canva", "com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity"),
+        # Bitwarden: not installed here and no device was reachable, so the components
+        # come from published appfilters. MainActivity and the md5b95ad... SplashActivity
+        # are each corroborated by Arcticons, snow and frost; the md5fb78b... one is
+        # Arcticons-only. The md5-prefixed names are Xamarin/Mono generated activity names
+        # from before the app's Kotlin rewrite, and installs old enough still expose them,
+        # so all three are mapped. Not mapped: com.x8bit.bitwarden.beta and
+        # com.bitwarden.authenticator, which are separate apps with their own icons.
+        # Confirm on a device the next time Bitwarden is installed.
+        ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
