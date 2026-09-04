@@ -1337,6 +1337,7 @@
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity}" drawable="ic_kaufda" />
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.MainActivity}" drawable="ic_kaufda" />
     <item component="ComponentInfo{com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity}" drawable="ic_kaufda" />
+    <item component="ComponentInfo{de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity}" drawable="ic_deutschlandcard" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

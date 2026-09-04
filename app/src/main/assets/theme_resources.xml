@@ -1334,6 +1334,7 @@
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity" image="ic_kaufda" />
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.MainActivity" image="ic_kaufda" />
     <AppIcon name="com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity" image="ic_kaufda" />
+    <AppIcon name="de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity" image="ic_deutschlandcard" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

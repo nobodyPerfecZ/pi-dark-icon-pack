@@ -1387,6 +1387,12 @@ categories = {
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.MainActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
+        # DeutschlandCard: not installed here and no device was reachable, so the component
+        # comes from published appfilters. Single-sourced from Arcticons - the app is
+        # German-only and CandyBar, snow, frost and MaterialOS carry no entry for it, so the
+        # usual two-pack cross-check was not possible. No aliases or legacy names found.
+        # Confirm on a device the next time DeutschlandCard is installed.
+        ("ic_deutschlandcard", "de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

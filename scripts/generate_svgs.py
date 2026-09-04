@@ -4705,6 +4705,55 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               M 134.0 167.3 L 133.3 168.0 L 133.3 429.0 L 134.0 429.7 L 198.0 429.4 L 198.3 168.0
               L 197.0 167.3 L 135.0 167.3 L 134.0 167.3 Z"/>
     </g>""",
+    # 338. DeutschlandCard (de.deutschlandcard.app). Traced off the Play 512 tile: a flat
+    #   purple ground (#56246F) carrying three flat yellow (#F2B700) discs stepping down the
+    #   tile left-to-right-to-left, nothing else - no gradient, no shadow, no wordmark, no
+    #   card shape. The three dots are the whole mark.
+    #   Field is the two-tone form: coverage projected onto the purple->yellow axis rather
+    #   than a channel min/max, because neither tone is near black or white. The ground is
+    #   flat, so no inpainting.
+    #   The monochrome call is the easy direction here - the yellow dots become the glyph and
+    #   the purple ground is dropped, since the pack's circle is a flat #313133 that never
+    #   takes the source's ground (same call as ic_medimops and ic_revolut). Nothing merges:
+    #   the three discs are disjoint in the source and stay disjoint, so there is no
+    #   separation problem and no cutout.
+    #   No Douglas-Peucker step and no path literal: the mark is three exact circles, so it is
+    #   emitted as three <circle> elements measured rather than traced. Centres are the
+    #   coverage-weighted centroids (exact for a disc) and radii come from sqrt(area/pi)
+    #   (likewise exact), giving in source coords (245.47, 102.53) r 36.517,
+    #   (311.04, 220.82) r 56.184 and (218.19, 371.04) r 74.904. Checked against the source
+    #   mask: IoU 0.9985 over the three, and the largest radial deviation of the source edge
+    #   from the fitted circle is 0.12 units - 0.04 px in the 192 tile, i.e. antialiasing.
+    #   The radii step 1 : 1.538 : 2.051, close to but NOT 1 : 1.5 : 2, so the measured values
+    #   are kept rather than rounded to the tidy ratio.
+    #   Measured bbox x 143.29..367.22, y 66.01..445.94 (223.9 x 379.9, aspect 0.59 - the
+    #   tallest mark in the pack's recent batches), centre (255.26, 255.98). The source tile
+    #   is itself bbox-centred to within 0.3 units, so unlike ic_revolut there was no
+    #   centroid-vs-bbox question to settle.
+    #   Furthest point is the bottom of the largest disc at r 195.79 from that centre - thrown
+    #   by mass on a round edge, not by a corner, which is the case the style guide says can
+    #   carry the larger end of the reach range.
+    #   Sizing needed the density band rather than the global median, because three separated
+    #   discs are a SPARSE mark: fill ratio ink/(pi*rmax^2) is 0.264, so matching the global
+    #   median ink of 4128 would push the reach to ~70 and crowd the circle. Of the 55 icons
+    #   in the pack at density 0.22-0.31 the median reach is 62.5 and the median ink 3223.
+    #   Scale 0.31922 puts this at reach 62.50 and ink 3235 - on both.
+    #   At 48 px the smallest disc is 2.9 px across and the two gaps are 3.4 and 3.6 px, so
+    #   the three-dot rhythm still reads; below that it degrades to a single smear, which is
+    #   inherent to the mark and not something sizing can fix.
+    #   Component de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity comes from
+    #   published appfilters rather than `adb ... query-activities` - no device was reachable.
+    #   Corroboration is thin: the app is German-only, and of the packs the guide lists only
+    #   Arcticons carries it at all (CandyBar, snow, frost, MaterialOS all have no entry), so
+    #   this is a single-source component. No alternate-icon aliases and no legacy names were
+    #   found. A launcher activity added since could be missing - confirm on a device the next
+    #   time DeutschlandCard is installed.
+    "ic_deutschlandcard": """<g transform="translate(96, 96) scale(0.31922) translate(-255.26, -255.98)" fill="#D6DDF7">
+        <!-- three disjoint discs, small to large, stepping down the tile; measured, not traced -->
+        <circle cx="245.47" cy="102.53" r="36.517"/>
+        <circle cx="311.04" cy="220.82" r="56.184"/>
+        <circle cx="218.19" cy="371.04" r="74.904"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
