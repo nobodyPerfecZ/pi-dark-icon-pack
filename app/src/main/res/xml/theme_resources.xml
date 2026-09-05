@@ -1407,6 +1407,7 @@
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
     <AppIcon name="proton.android.pass/proton.android.pass.ui.MainActivity" image="ic_proton_pass" />
+    <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />
     <AppIcon name="de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity" image="ic_aldi_talk" />

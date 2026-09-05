@@ -1516,6 +1516,16 @@ categories = {
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
         ("ic_proton_pass", "proton.android.pass/proton.android.pass.ui.MainActivity"),
+        # congstar: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+        # this one and nothing else. The activity is de.congstar.meincongstar.ui.login
+        # .LoginActivity, and congstar's white-labels run the SAME class from their own
+        # packages -- de.congstar.ja (ja! mobil) and de.congstar.penny (Penny Mobil) both
+        # appear in the packs with it -- so the package qualifier is what makes this mapping
+        # specific; do not shorten it. Not mapped: those two, and de.congstar.fraenk
+        # (fraenk), which is a separate brand with its own icon. Confirm on a device the next
+        # time it is installed.
+        ("ic_congstar", "de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity"),
         ("ic_mein_o2", "canvasm.myo2/canvasm.myo2.SplashActivity"),
         ("ic_mein_o2", "canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity"),
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity"),
