@@ -60,7 +60,11 @@ object IconRequestBuilder {
     private fun issueBody(apps: List<InstalledApp>, dropped: Int): String = buildString {
         appendLine("## Description")
         appendLine()
-        appendLine("Requesting ${apps.size} app icon(s), selected in the pack's Request screen.")
+        appendLine("Requesting an icon for the following app(s):")
+        appendLine()
+        for (app in apps) {
+            appendLine("- ${app.label}")
+        }
         appendLine()
         appendLine("## Apps")
         appendLine()
