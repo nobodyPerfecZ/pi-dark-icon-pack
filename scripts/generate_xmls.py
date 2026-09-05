@@ -143,6 +143,12 @@ categories = {
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity"),
+        # HolidayCheck (com.holidaycheck): Hotel reviews and package-holiday booking.
+        # No icon pack carries HolidayCheck (Arcticons, Delta-Icons, Lawnicons all miss it) and no
+        # device was reachable, so the component comes from the decompiled APK manifest in a
+        # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of 54 activities exactly
+        # one carries MAIN + LAUNCHER, no aliases. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_holidaycheck", "com.holidaycheck/com.holidaycheck.splash.SplashActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.CityListActivity-Launcher"),

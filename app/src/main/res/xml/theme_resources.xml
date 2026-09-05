@@ -131,6 +131,7 @@
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity" image="ic_airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity" image="ic_airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity" image="ic_airbnb" />
+    <AppIcon name="com.holidaycheck/com.holidaycheck.splash.SplashActivity" image="ic_holidaycheck" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity" image="ic_airbnb" />
     <AppIcon name="com.booking/com.booking.startup.HomeActivity" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.CityListActivity-Launcher" image="ic_booking" />
