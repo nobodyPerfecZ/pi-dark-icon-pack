@@ -1367,6 +1367,8 @@
     <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative" image="ic_marktguru" />
     <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity" image="ic_marktguru" />
     <AppIcon name="ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity" image="ic_bring" />
+    <AppIcon name="de.rebuy.android/de.rebuy.android.app.activities.MainActivity" image="ic_rebuy" />
+    <AppIcon name="de.rebuy.android/rebuyapp.android.MainActivity" image="ic_rebuy" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

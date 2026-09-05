@@ -1522,6 +1522,12 @@ categories = {
         # Launcher component observed directly from the official APK's AndroidManifest.xml
         # (corroborated by Arcticons).
         ("ic_bring", "ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity"),
+        # rebuy (de.rebuy.android): Recommerce marketplace for used electronics and media.
+        # Launcher components observed directly from official APK AndroidManifest.xml:
+        # de.rebuy.android.app.activities.MainActivity (modern build) and legacy alias
+        # rebuyapp.android.MainActivity.
+        ("ic_rebuy", "de.rebuy.android/de.rebuy.android.app.activities.MainActivity"),
+        ("ic_rebuy", "de.rebuy.android/rebuyapp.android.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

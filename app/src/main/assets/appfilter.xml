@@ -1370,6 +1370,8 @@
     <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative}" drawable="ic_marktguru" />
     <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity}" drawable="ic_marktguru" />
     <item component="ComponentInfo{ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity}" drawable="ic_bring" />
+    <item component="ComponentInfo{de.rebuy.android/de.rebuy.android.app.activities.MainActivity}" drawable="ic_rebuy" />
+    <item component="ComponentInfo{de.rebuy.android/rebuyapp.android.MainActivity}" drawable="ic_rebuy" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />
