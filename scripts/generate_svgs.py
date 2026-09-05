@@ -7024,6 +7024,48 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: soft like the other wordmarks, but the distinctive angled-stem "t" survives and
     #   carries the silhouette.
     "ic_trivago": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2586) translate(-255.88, -256.25)" d="M339.4,308.6C333.9,306 326,299.5 326,297.6C326,297 329.4,294.4 333.5,291.8L341,287.1L344.8,289.6C352.2,294.7 363,290.7 364.6,282.3C365.4,277.9 365,277.7 360.7,279.5C339.1,288.5 318,263.9 327.9,241.4C334.2,227.2 353.2,221.1 362.8,230.1L365,232.1L365,229.5L365,227L374.5,227L384.1,227L383.8,257.8C383.5,292.4 383.3,293.4 375.2,301.4C366.1,310.6 350.2,313.8 339.4,308.6ZM83.7,282.5C67,276.3 63,267.3 63,236L63,213.3L71.7,207.7C82.5,200.8 82,200.3 82,217.1C82,224.7 82.2,231 82.3,231C82.5,231 90,227 99,222C119.3,210.8 118,210.8 118,222.3C118,233.6 119.6,231.9 98.2,243.6C79.6,253.8 79.2,254.4 86,261.2C93.1,268.3 104.3,265.4 107.2,255.8L108.3,251.9L117.4,252.2L126.5,252.5L126.3,256.7C125.5,275.3 102.3,289.3 83.7,282.5ZM273.9,281.2C257.9,272.9 254.8,247.1 268,233.9C277,224.9 292.2,223.4 300.2,230.7C301.9,232.2 302,232.1 302,229.7L302,227L311.5,227L321,227L321,255L321,283L311.5,283C302.9,283 302,282.8 302,281.1C302,279.4 301.7,279.4 297.3,281.6C290.4,285.1 281.1,285 273.9,281.2ZM404.3,281C376,266.7 386.9,226.5 419,226.5C458.9,226.5 459.9,282.2 420,283.8C411,284.1 410.2,284 404.3,281ZM131.2,255.2L131.5,227.5L140.8,227.2L150,226.9L150,230.1L150,233.2L153,230.6C156.7,227.6 162.7,225.8 167.8,226.2L171.5,226.5L171.5,235.4L171.5,244.4L165.5,244.1C153.8,243.6 150.8,248.5 150.2,268.8L149.7,283L140.4,283L131,283L131.2,255.2ZM177,255L177,227L186.5,227L196,227L196,255L196,283L186.5,283L177,283L177,255ZM211.6,256.2C205.6,241.5 200.5,228.9 200.3,228.2C199.9,227.3 202.3,227 210.3,227L220.7,227L226,241C229,248.7 231.6,255 231.9,255C232.3,255 234.8,248.8 237.7,241.2L242.8,227.5L252.9,227.2C258.4,227.1 263,227.2 263,227.6C263,228 258,240.6 251.9,255.7L240.7,283L231.6,283L222.4,283L211.6,256.2ZM299.2,264.2C307.6,255.8 300.1,240.4 288.6,242.5C277.1,244.7 274.8,262.5 285.5,267.1C289.4,268.8 296,267.4 299.2,264.2ZM424,266.7C429.1,264.2 431.5,254.9 428.6,249.2C422.2,236.8 407.3,242 408.3,256.4C408.9,265.9 416.2,270.6 424,266.7ZM363,262.5C370.3,255.9 365.4,242 355.8,242C344.9,242 340.3,258.2 349.8,263.5C353.2,265.4 360.4,264.9 363,262.5ZM179.1,219.4C174.7,215.8 174.7,209.2 178.9,204.9C185.6,198.3 197,202.8 197,212C197,221 186.3,225.5 179.1,219.4Z"/>""",
+    # 397. BlaBlaCar (com.comuto). Long-distance carpooling and bus marketplace.
+    #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+    #   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.comuto.json). Of its 274
+    #   activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+    #   com.comuto.proxy.ProxyActivity. Arcticons, Delta-Icons and Lawnicons all carry that one plus two
+    #   older names — com.comuto.SplashActivity and com.comuto.v3.activity.ProxyActivity — neither of
+    #   which survives in the 2024-12-18 build; both are mapped so older builds resolve. NOT mapped:
+    #   com.blablalines/com.comuto.squirrel.StartActivity (BlaBlaCar Daily in Arcticons), a separate
+    #   commuting app with its own listing. Confirm on the device the next time the app is installed.
+    #   Traced from the official Play Store 512 tile (com.comuto); BlaBlaCar publishes no vector and
+    #   simple-icons has no entry, so this is a bitmap trace, verified against the tile's own pixels at
+    #   IoU 0.9955.
+    #   The emblem is BlaBlaCar's paired quotation marks: two comma shapes, the left one navy and the
+    #   right one white, over a blue ground.
+    #   Monochrome: NO CUTOUT NEEDED, and that is worth recording because the mark looks like it should
+    #   need one. Navy and white both become the glyph colour, so if the two commas touched they would
+    #   merge into one blob and the "66" would be lost. A dilation-based seam was built first to hold them
+    #   apart — and measured only 19-78 px of navy-white contact at dilation radii 5-9, which is
+    #   antialiasing, not adjacency. Scanlines through the overlap region then showed why: the shapes are
+    #   separated by 33-51 px of BLUE GROUND at every row. The artwork already holds them apart, exactly
+    #   as in ic_radio_de and ic_gls, so the union traces as two disjoint subpaths and the gap falls out
+    #   as charcoal on its own. Check for a real gap before constructing a seam.
+    #   fill-rule="evenodd" opens the counters inside each comma.
+    #   Traced at the tile's NATIVE 512 px: 768 and 1024 score 0.9970 and 0.9981, but 512 and 1024 were
+    #   rendered at 192 px and give 4,955 vs 4,968 px of ink (0.3% apart) — invisible. Seventh time the
+    #   native trace has won on this precedent, and at 688 characters it is the cheapest path in this
+    #   batch by a wide margin.
+    #   NOTE THE OFF-CENTRE TRANSLATE: the pair's bounds centre on (261.00, 255.00), not the tile centre,
+    #   because the two commas sit slightly right of middle in the artwork. Mild compared to
+    #   ic_clever_tanken but the same principle — the glyph centres on the mark, not on the tile.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[77.00, 445.00] (width 368.00) and
+    #   y=[100.00, 410.00] (height 310.00).
+    #   Centered with transform="translate(96, 96) scale(0.26) translate(-261, -255)".
+    #   Scale 0.26 places the furthest reach at r = 53.1 px from center, BELOW the pack's r ≈ 58–66 band,
+    #   on the ic_flaconi / ic_dpd reasoning: this is a near-solid mark, so it is sized by visual weight.
+    #   Ink weight: 4,955 px, level with ic_jodel (4,973) and just under ic_mastodon (5,352); all three
+    #   were rendered side by side before settling here. At 0.29 (r 59.4, ink 6,180) the pair visibly
+    #   outweighed both.
+    #   The mark spans x in [49, 143] and y in [56, 135] — 95 x 80 px, wider than tall.
+    #   Tested at 48 px: the gap between the two commas stays open, which is the whole reading of the
+    #   mark; their inner counters close up, but that costs less than the pair merging would.
+    "ic_blablacar": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.26) translate(-261, -255)" d="M164,409C76.9,390.4 54,291.9 103.4,148.5C108,135.1 121.2,101.4 122.2,100.5C122.6,100.2 182.1,110.7 182.4,111.2C182.6,111.4 168.8,190.8 166.6,202L166.2,204.5L182.8,204.6C203,204.7 213.6,207.1 229.7,215C242.7,221.5 242.1,220.4 240,233.5C230.8,289.8 237,335.2 258.2,366.5L263.4,374.2L255,382.4C230.8,405.7 196.1,415.9 164,409ZM326.3,409.5C305.8,405.8 285.5,395.2 271.1,380.6L264.8,374.2L270.8,365C301.1,319.1 290.6,258.3 246.7,224.4L242.8,221.5L246,207.5C254.7,169.7 278.4,101 282.8,101C284.4,101 341.4,111 341.6,111.3C341.7,111.4 338,132.6 333.4,158.5C328.8,184.3 325.2,205.5 325.3,205.6C325.4,205.6 329.3,205.3 334,204.7C374.8,200 417.6,224.6 436,263.3C471.6,338.2 407.1,424.2 326.3,409.5Z"/>""",
 }
 
 # Write SVGs out to directory.

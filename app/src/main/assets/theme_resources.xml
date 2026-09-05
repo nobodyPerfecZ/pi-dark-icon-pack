@@ -1496,6 +1496,9 @@
     <AppIcon name="com.tier.app/app.LaunchActivity" image="ic_tier" />
     <AppIcon name="de.nextbike/net.nextbike.v3.presentation.ui.main.view.MapActivity" image="ic_nextbike" />
     <AppIcon name="de.nextbike/app.tier.MainActivity" image="ic_nextbike" />
+    <AppIcon name="com.comuto/com.comuto.proxy.ProxyActivity" image="ic_blablacar" />
+    <AppIcon name="com.comuto/com.comuto.v3.activity.ProxyActivity" image="ic_blablacar" />
+    <AppIcon name="com.comuto/com.comuto.SplashActivity" image="ic_blablacar" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity" image="ic_bolt" />
