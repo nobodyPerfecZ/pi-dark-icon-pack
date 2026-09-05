@@ -301,6 +301,7 @@
     <item drawable="ic_deepl" />
     <item drawable="ic_google_authenticator" />
     <item drawable="ic_aegis" />
+    <item drawable="ic_keepassdx" />
     <item drawable="ic_github" />
     <item drawable="ic_ledger" />
     <item drawable="ic_nfc_tools" />

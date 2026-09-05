@@ -1602,6 +1602,15 @@ categories = {
         ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"),
         ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity"),
         ("ic_aegis", "com.beemdevelopment.aegis.debug/com.beemdevelopment.aegis.ui.MainActivity"),
+        # KeePassDX Passkey-Tresor (com.kunzisoft.keepass.free): Open-source password & passkey manager.
+        # Main activity observed directly from upstream AndroidManifest.xml and corroborated by Arcticons & snow.
+        ("ic_keepassdx", "com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.pro/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FileSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FilePickerStylishActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.KeePass"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.password.PasswordActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.main.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.SplashScreenActivity"),
