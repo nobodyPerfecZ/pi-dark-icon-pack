@@ -1789,6 +1789,16 @@ categories = {
         ("ic_tier", "com.tier.app/com.tier.legacy.ui.splash.SplashActivity"),
         ("ic_tier", "com.tier.app/com.tier.app.ui.splash.SplashActivity"),
         ("ic_tier", "com.tier.app/app.LaunchActivity"),
+        # nextbike (de.nextbike): Bike-sharing.
+        # Unusual case -- the APK manifest and the appfilters each hold one name the other does not, and
+        # both are mapped. The taptrap dump (results 2025-05-20) shows MapActivity as the only one of 58
+        # activities with MAIN + LAUNCHER, no aliases. All three packs carry that one AND
+        # app.tier.MainActivity, which is absent from that 2024-12-18 build -- so it reads as the NEWER
+        # name: TIER acquired nextbike and app.tier.* is TIER's shared codebase (compare ic_tier's
+        # app.LaunchActivity in the same top-level "app" package, which this independently corroborates).
+        # Appfilters ahead of the manifest here, the reverse of the usual. Confirm on a device.
+        ("ic_nextbike", "de.nextbike/net.nextbike.v3.presentation.ui.main.view.MapActivity"),
+        ("ic_nextbike", "de.nextbike/app.tier.MainActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity"),
         ("ic_bolt", "ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity"),

@@ -1494,6 +1494,8 @@
     <item component="ComponentInfo{com.tier.app/com.tier.legacy.ui.splash.SplashActivity}" drawable="ic_tier" />
     <item component="ComponentInfo{com.tier.app/com.tier.app.ui.splash.SplashActivity}" drawable="ic_tier" />
     <item component="ComponentInfo{com.tier.app/app.LaunchActivity}" drawable="ic_tier" />
+    <item component="ComponentInfo{de.nextbike/net.nextbike.v3.presentation.ui.main.view.MapActivity}" drawable="ic_nextbike" />
+    <item component="ComponentInfo{de.nextbike/app.tier.MainActivity}" drawable="ic_nextbike" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity}" drawable="ic_bolt" />

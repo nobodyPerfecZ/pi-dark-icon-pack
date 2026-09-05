@@ -328,6 +328,7 @@
     <item drawable="ic_sim_de" />
     <item drawable="ic_blitzer_de_pro" />
     <item drawable="ic_tier" />
+    <item drawable="ic_nextbike" />
     <item drawable="ic_dott" />
     <item drawable="ic_bolt" />
     <item drawable="ic_uber" />

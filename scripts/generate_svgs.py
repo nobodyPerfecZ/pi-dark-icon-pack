@@ -6903,6 +6903,46 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: soft, comparable to ic_check24 at that size — four thin capitals in an 18 px band
     #   is the limit of what the format holds, and no scale within the convention improves it.
     "ic_tier": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2013) translate(-256.12, -256.62)" d="M70.2,302.8C69.3,301.9 69,292.2 69,265.3L69,229L40.2,229C5.8,229 7.8,229.7 8.2,218.5L8.5,210.5L77.9,210.2C156.1,210 150,209.3 150,218.5C150,228.3 150.3,228 138.6,228C132.9,228 119.5,228.3 108.7,228.7L89,229.3L89,265.5C89,292.2 88.7,301.9 87.8,302.8C86.2,304.4 71.8,304.4 70.2,302.8ZM175.1,302.6C174.3,301.7 174.1,288.6 174.2,255.9L174.5,210.5L182.8,210.2C188.1,210 191.7,210.3 192.6,211.1C195.1,213.2 194.6,301.6 192.1,303C189.1,304.5 176.5,304.3 175.1,302.6ZM219.7,302.8C218.1,301.6 218,297.9 218.2,256L218.5,210.5L280.5,210.5L342.5,210.5L342.5,219L342.5,227.5L290.5,228L238.5,228.5L238.5,238.5L238.5,248.5L284,249L329.5,249.5L329.5,257L329.5,264.5L283.8,264.8L238,265L238,275L238,285L289.2,285C317.4,285 341.1,285.4 341.8,285.9C342.7,286.4 343,288.9 342.8,294.6L342.5,302.5L324,303.1C287.7,304.3 221.5,304.1 219.7,302.8ZM369.2,256.8L369.5,210.5L416.5,210.2C466.7,209.9 473.9,210.4 482,214.5C493,220.1 497.4,227.9 497.4,242C497.6,260 489.1,268.7 469.7,270.7C462,271.5 461.6,271.1 484.5,285.9C508.9,301.7 509.3,302.4 493.8,302.8L483.1,303.1L468.3,293.4C460.2,288.1 449.2,280.9 444,277.4L434.5,271L411.5,271.2L388.5,271.5L388.2,287.2L387.9,303L378.5,303L369,303L369.2,256.8ZM471.7,251.8C477.9,248.4 479.8,241.5 476.5,235C473.2,228.6 472.7,228.5 428.5,228.5L388.5,228.5L388.2,239.9C388.1,246.2 388.2,252 388.5,252.7C389.3,255 467.4,254.1 471.7,251.8Z"/>""",
+    # 394. nextbike (de.nextbike). Bike-sharing.
+    #   Launcher components, and an unusual case: the APK manifest and the appfilters each hold one name
+    #   the other does not, and BOTH are mapped.
+    #   From the app's real APK manifest (beerphilipp/taptrap dump, results 2025-05-20, de.nextbike.json):
+    #   of 58 activities exactly ONE carries MAIN + LAUNCHER, with no aliases —
+    #   net.nextbike.v3.presentation.ui.main.view.MapActivity.
+    #   Arcticons, Delta-Icons and Lawnicons all carry that one AND de.nextbike/app.tier.MainActivity,
+    #   which does NOT appear anywhere in the 2024-12-18 build. That reads as the newer name rather than
+    #   an older one: TIER acquired nextbike, and app.tier.* is TIER's own shared codebase — compare
+    #   ic_tier, whose com.tier.app package exposes app.LaunchActivity in the same top-level "app"
+    #   package. So the appfilters are AHEAD of the manifest dump here, the reverse of the usual case,
+    #   and mapping both covers users on either build.
+    #   As a side effect this corroborates ic_tier's odd-looking app.LaunchActivity entry: a second,
+    #   independent package exposing app.tier.MainActivity confirms that top-level "app" package is real
+    #   and not a malformed appfilter entry.
+    #   Traced from the official Play Store 512 tile (de.nextbike); nextbike publishes no vector and
+    #   simple-icons has no entry, so this is a bitmap trace, verified against the tile's own white pixels
+    #   at IoU 0.9895.
+    #   Traced at the tile's NATIVE 512 px. 1024 scores 0.9958 for 3.7x the path data, but both were
+    #   rendered at 192 px and differ by 18 px of ink out of ~4,060 (0.4%) — invisible. This is the
+    #   ic_ups / ic_gls / ic_dpd / ic_clever_tanken / ic_tier precedent; native has now won six times.
+    #   The emblem is nextbike's two-wheel mark: a left wheel whose rim closes into a leaf-shaped solid at
+    #   the top left and carries a crescent cut out of its hub, and a plain right wheel with a separate
+    #   arc floating above it.
+    #   Monochrome: one flat colour on a plain ground, so it maps directly with no cutouts — one path,
+    #   and fill-rule="evenodd" opens both hubs and the crescent. The floating arc stays separate on its
+    #   own, since the artwork already holds it clear of the wheel.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[93.00, 422.25] (width 329.25) and
+    #   y=[151.75, 361.75] (height 210.00), centered at (257.62, 256.75).
+    #   Centered with transform="translate(96, 96) scale(0.34) translate(-257.62, -256.75)".
+    #   Scale 0.34 places the furthest reach at r = 61.5 px from center (leaving a 22.5 px margin to the
+    #   r=84 canvas circle), just above the pack median (r ≈ 60.9) and inside the r ≈ 58–66 band.
+    #   Ink weight: 4,054 px, a little over the median (~3,893) — right for a mark built from two thick
+    #   rings. Both signals agree here, which they often do not.
+    #   The mark is wide and low, spanning x in [40, 151] against y in [61, 130] (112 x 70 px), so the
+    #   reach comes from its width. 0.32 (r 58.4, ink 3,556) was rendered beside ic_dott, ic_bolt and
+    #   ic_radio_de first and read as slightly slight against them.
+    #   Tested at 48 px: both hubs stay open, the crescent survives as a notch, and the floating arc stays
+    #   clear of the right wheel.
+    "ic_nextbike": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-257.62, -256.75)" d="M158.6,360.5C103.4,350 75.6,288.1 105.3,241.8L108.7,236.5L104.4,227.5C94.2,206.3 89.7,174.9 96,169.8C100,166.6 163.3,167.1 176.6,170.5C251.7,189.5 280.8,299.1 222.9,344.5C205,358.5 180.4,364.6 158.6,360.5ZM330.5,361C272.7,351.9 244.3,288 276.6,239.3C310.4,188.4 389.8,195.2 415.4,251.2C441,307 391.8,370.6 330.5,361ZM187.3,328C206.1,322.2 221,302.8 221,284.3C221,283.3 216.7,283 200,283C169.8,283 157.2,279.9 139.1,267.9C129.6,261.5 129.9,261.5 127.5,268.5C115.5,304.6 150.4,339.4 187.3,328ZM357.3,327.9C391,316.7 401.2,275 376.3,250.1C350.4,224.3 305.7,236.2 296.5,271.5C287.3,306.9 322.5,339.6 357.3,327.9ZM268.5,193.8C258.4,181.7 258.3,181.1 266.5,175.3C283.8,163 309,154.1 331.4,152.4C343.2,151.5 343,151.1 343,167.6C343,183.6 343.1,183.5 332.3,184.3C317.5,185.5 297.9,192.5 285.6,200.9C278.9,205.6 278.1,205.3 268.5,193.8Z"/>""",
 }
 
 # Write SVGs out to directory.
