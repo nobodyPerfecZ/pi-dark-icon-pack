@@ -48,12 +48,14 @@
     <string name="apply_manual_unsupported">This launcher does not support third-party icon packs. To use the pack, install a launcher that does — Nova, Lawnchair or Niagara all work.</string>
 
     <!-- ==== Icon request ==== -->
-    <string name="request_email" translatable="false">nobodyperfecz@outlook.de</string>
-    <string name="request_email_subject">Icon Request - %1$s</string>
+    <string name="request_issue_title">[ICON] Icon request: %1$d app(s)</string>
     <string name="request_select_all">Select all</string>
     <string name="request_selected">%1$d of %2$d selected</string>
-    <string name="request_send">Send request</string>
-    <string name="request_building">Building…</string>
+    <plurals name="request_send">
+        <item quantity="one">Request 1 icon</item>
+        <item quantity="other">Request %1$d icons</item>
+    </plurals>
+    <string name="request_send_failed">No browser found to open the request.</string>
     <string name="request_all_covered">Every app on your device already has an icon. Nothing to request.</string>
 
     <!-- ==== Settings ==== -->

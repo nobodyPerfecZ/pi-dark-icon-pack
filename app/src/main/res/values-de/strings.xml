@@ -50,11 +50,14 @@
     <string name="apply_manual_unsupported">Dieser Launcher unterstützt keine Icon Packs von Drittanbietern. Nutze einen Launcher, der das kann — Nova, Lawnchair oder Niagara funktionieren alle.</string>
 
     <!-- ==== Icon-Anfrage ==== -->
-    <string name="request_email_subject">Icon-Anfrage - %1$s</string>
+    <string name="request_issue_title">[ICON] Icon-Anfrage: %1$d App(s)</string>
     <string name="request_select_all">Alle auswählen</string>
     <string name="request_selected">%1$d von %2$d ausgewählt</string>
-    <string name="request_send">Anfrage senden</string>
-    <string name="request_building">Wird erstellt…</string>
+    <plurals name="request_send">
+        <item quantity="one">1 Icon anfragen</item>
+        <item quantity="other">%1$d Icons anfragen</item>
+    </plurals>
+    <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>
     <string name="request_all_covered">Jede App auf deinem Gerät hat bereits ein Icon. Es gibt nichts anzufragen.</string>
 
     <!-- ==== Einstellungen ==== -->

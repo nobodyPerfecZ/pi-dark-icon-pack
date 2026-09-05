@@ -31,7 +31,8 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 ## Features ✨
 
 - **308 hand-drawn icons**, with new ones added by request
-- **Icon requests from inside the app** — missing an icon? Send a request in a few taps
+- **Icon requests from inside the app** — missing an icon? Pick the apps and the app opens a
+  prefilled GitHub issue for you
 - **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
 - **Dark and light** theming, plus an icon-shape preview
 - **English and German** localization
@@ -55,7 +56,8 @@ The APK lands in `app/build/outputs/apk/debug/`.
 1. Install the APK on your device
 2. Open your launcher's settings and select **nobodyPerfecZ Dark** as the icon pack —
    or open the app and apply it directly from the **Apply** section
-3. Missing an icon? Open the app and send an **icon request** in a few taps
+3. Missing an icon? Open the app, pick the apps under **Request**, and it opens a prefilled
+   [icon request issue](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues/new?template=icon_request.md) for you
 
 ## Icon Workflow 🎨
 

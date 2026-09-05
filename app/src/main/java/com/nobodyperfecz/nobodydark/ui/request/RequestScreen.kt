@@ -1,5 +1,10 @@
 package com.nobodyperfecz.nobodydark.ui.request
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.Image as ComposeImage
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -17,27 +22,39 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
-import com.nobodyperfecz.nobodydark.util.startSafely
+import com.nobodyperfecz.nobodydark.util.openUrl
 import com.nobodyperfecz.nobodydark.util.toImageBitmap
+import kotlinx.coroutines.launch
 
 @Composable
 fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val pm = context.packageManager
+    val snackbarHostState = remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    val failedMessage = stringResource(R.string.request_send_failed)
 
     Box(modifier = Modifier.fillMaxSize().padding(contentPadding)) {
         when {
@@ -117,25 +134,41 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
                 }
         }
 
-        if (state.selected.isNotEmpty()) {
+        // Kept mounted so the button grows and fades rather than popping in on the first tick, and
+        // so it keeps its label while it leaves — a count animating to zero on the way out reads as
+        // a glitch. `count` therefore remembers the last non-empty selection.
+        var count by remember { mutableIntStateOf(0) }
+        if (state.selected.isNotEmpty()) count = state.selected.size
+
+        AnimatedVisibility(
+            visible = state.selected.isNotEmpty(),
+            enter = scaleIn(initialScale = 0.8f) + fadeIn(),
+            exit = scaleOut(targetScale = 0.8f) + fadeOut(),
+            modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
+        ) {
             ExtendedFloatingActionButton(
                 onClick = {
-                    viewModel.buildRequest { intent ->
-                        context.startSafely(
-                            android.content.Intent.createChooser(
-                                intent,
-                                context.getString(R.string.request_send),
-                            )
-                        )
+                    val url = viewModel.issueUrl()
+                    if (url == null || !context.openUrl(url)) {
+                        scope.launch { snackbarHostState.showSnackbar(failedMessage) }
                     }
                 },
-                modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
             ) {
-                Text(
-                    if (state.building) stringResource(R.string.request_building)
-                    else stringResource(R.string.request_send)
+                Icon(
+                    painter = painterResource(R.drawable.ic_about_github),
+                    contentDescription = null,
+                    modifier = Modifier.size(20.dp),
                 )
+                Spacer(Modifier.width(12.dp))
+                Text(pluralStringResource(R.plurals.request_send, count, count))
             }
         }
+
+        SnackbarHost(
+            hostState = snackbarHostState,
+            modifier = Modifier.align(Alignment.BottomCenter).padding(16.dp),
+        )
     }
 }
