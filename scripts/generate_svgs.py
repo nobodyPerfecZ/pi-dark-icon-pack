@@ -6781,6 +6781,42 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: only three characters, so it holds up better than ic_flink or ic_wolt do; the
     #   dot stays clear of the "S".
     "ic_gls": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2284) translate(-255.88, -256.12)" d="M90,328.3C49.2,321.4 27.1,279.9 40.3,235C52.8,192.5 105.3,171.9 160,188.2L163,189.1L163.3,207.7C163.5,217.9 163.6,226.5 163.5,226.6C163.4,226.8 158.9,225.8 153.5,224.5C115.1,215 93.9,221.3 86.9,244.3C84.1,253.7 85.5,270.9 89.8,278.9C97.4,292.9 119.7,296.2 131.8,285.1C134.4,282.8 133.7,282.7 120.3,282.7L107.3,282.7L107.5,266.8L107.7,251L142.7,250.8C171.8,250.7 178,250.8 178.6,251.6C179.1,252.2 179.3,262.6 179.2,289.7L179,327L164,327L149,327L149.2,317.2C149.5,307.9 148.9,304.8 147.7,308.6C147,310.8 140.4,317.1 135.5,320.3C123.4,328.1 106.3,331.1 90,328.3ZM330,328.3C319.2,327.1 306.7,324.6 305.2,323.4C304.2,322.6 304.5,285 305.5,285.1C305.9,285.2 308.1,285.7 310.3,286.3C338.1,293.4 362.1,294.4 367,288.5C370.7,284.1 368.6,281 360.6,279.1C357.9,278.5 351.2,276.9 345.7,275.6C314.6,268.4 302.7,256.5 302.7,232.6C302.7,191.2 341.9,173.7 403.1,187.6L407,188.4L407,206.7C407,227.7 408,225.6 399.3,223.8C368.2,217.1 348,218 348,226.2C348,230.6 350.6,231.8 369,236C402.2,243.6 414.2,255.5 414.2,281C414.1,316.7 383.1,334.1 330,328.3ZM444,327.8C423.9,322.1 419.8,295.5 437.3,284.4C449.5,276.6 466.9,281.7 472.8,294.7C481.2,313.2 463.6,333.4 444,327.8ZM193.8,326.9C193.5,326.6 193.3,294.7 193.3,255.9L193.3,185.3L216.5,185.5L239.7,185.7L239.8,237.8L240,290L265,290L290,290L289.8,308.5L289.7,327L241.9,327.2C215.7,327.3 194,327.1 193.8,326.9Z"/>""",
+    # 391. DPD (de.dpd.mobile). German parcel shipping and tracking.
+    #   Launcher component observed from published appfilters: there is no manifest dump for this package
+    #   in the beerphilipp/taptrap dataset (404), no device was reachable, and a Sourcegraph search for
+    #   the component string returns nothing. Arcticons and Lawnicons both carry exactly
+    #   de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity and nothing else, so the
+    #   component itself is corroborated twice. Note that Arcticons files it under the drawable
+    #   "graphene_apps", which is a mislabel on their side (that drawable is GrapheneOS Apps) — the
+    #   COMPONENT string is identical in both packs, only Arcticons' icon assignment is wrong, so this is
+    #   not a disagreement between sources. Confirm on the device the next time the app is installed.
+    #   Traced from the official Play Store 512 tile (de.dpd.mobile); DPD publishes no vector and
+    #   simple-icons has no entry, so this is a bitmap trace, verified against the tile's own alpha
+    #   channel at IoU 0.9963.
+    #   Traced at the tile's NATIVE 512 px on the ic_ups / ic_gls precedent. 1024 scores 0.9983 for 6.7x
+    #   the path data; the two were rendered side by side at 192 px and differ by 16 px of ink out of
+    #   ~6,980 (0.2%), which is invisible. (768 -> 0.9960, i.e. no gain over 512 for double the data.)
+    #   The emblem is an isometric cube — a parcel — with the three seam edges radiating from its centre.
+    #   Monochrome: SIMPLER THAN IT LOOKS. The tile is transparent-backed and the seam lines are
+    #   transparent too, NOT white (there is not one opaque white pixel in the source), so the alpha mask
+    #   alone carries the whole mark: one path, fill-rule="evenodd", and the seams fall out as holes
+    #   showing the charcoal circle. No cutout path is needed, unlike ic_ups or ic_knuspr.
+    #   The source red is a gradient, which is irrelevant to a flat one-colour glyph and is dropped.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[72.25, 440.50] (width 368.25) and
+    #   y=[41.00, 476.00] (height 435.00), centered at (256.38, 258.50).
+    #   Centered with transform="translate(96, 96) scale(0.23) translate(-256.38, -258.5)".
+    #   Scale 0.23 places the furthest reach at r = 49.5 px from center, DELIBERATELY BELOW the pack's
+    #   r ≈ 58–66 band, for the ic_flaconi reason: this is a near-solid mark AND an angular one, a
+    #   hexagon whose corners throw much further than a disc's edge, so it is sized by visual weight.
+    #   Ink weight: 5,426 px, just under ic_flaconi (5,600) and ic_pinterest (5,556), the pack's densest
+    #   marks; all three were rendered side by side before settling on this. At 0.26 (r 55.6, ink 6,985)
+    #   the cube visibly outweighed both.
+    #   Instructive contrast: ic_nebenan is also an isometric cube but drawn as an OUTLINE, and sits at
+    #   r 62.4 — far larger — because it carries a third of the ink. Same shape, opposite sizing, and the
+    #   reason is weight, not geometry.
+    #   The mark spans x in [54, 137] and y in [46, 145] — taller than wide, as the cube is.
+    #   Tested at 48 px: the three seams stay open and the cube still reads as three faces, not a blob.
+    "ic_dpd": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.23) translate(-256.38, -258.5)" d="M242.9,469.8C86.8,377.6 75.7,370.7 73.4,365.3C72.1,362.2 71.1,170 72.4,170C73,170 238.3,265 239.8,266.2C240.7,267 241,283.2 241,341.2C241,423.7 240.3,417.3 249.4,422.4C257.6,427 263.5,425.9 272.2,418.2C273.9,416.8 274,411.4 274,332.5C274,253.6 273.9,248.2 272.2,246.8C271.3,245.9 228.4,220.8 177,191C125.6,161.2 83.1,136.5 82.7,136.1C81.1,134.6 252,41.5 257,41.2C261.3,40.9 427.8,132.5 428.3,135.5C428.4,135.9 402,152.4 369.6,172.1C337.2,191.8 310.3,208.5 309.8,209.2C308.7,211 308.8,225.8 310,228C311.3,230.4 322.2,237 324.8,237C326.6,237 435.6,171.7 438.5,168.9C439,168.4 439.8,168 440.2,168C440.6,168 441,211.7 441,265C441,369.4 441.2,365.9 435.9,370.6C433.7,372.6 271.3,470.7 264.1,474.4C258.4,477.4 254.3,476.5 242.9,469.8Z"/>""",
 }
 
 # Write SVGs out to directory.

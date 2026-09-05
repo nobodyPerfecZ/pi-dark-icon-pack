@@ -1748,6 +1748,13 @@ categories = {
         # business app), com.glsitaly.glstracking (Italy), com.gls.loyalty.hu, com.gls.loyalty.ro.
         ("ic_gls", "com.gls.glsappde.consumer/de.gls.features.main.MainActivity"),
         ("ic_gls", "com.gls.glsappde.consumer/com.gls.glsappde.consumer.MainActivity"),
+        # DPD (de.dpd.mobile): German parcel shipping and tracking.
+        # No taptrap manifest dump (404), no device, no Sourcegraph hit, so this comes from appfilters.
+        # Arcticons and Lawnicons both carry exactly this one component and nothing else. Arcticons
+        # files it under the drawable "graphene_apps", which is a mislabel on their side -- the
+        # component string is identical in both packs, so the sources do not actually disagree.
+        # Confirm on a device when the app is installed.
+        ("ic_dpd", "de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
