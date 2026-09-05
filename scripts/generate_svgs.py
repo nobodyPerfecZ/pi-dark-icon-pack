@@ -5927,6 +5927,26 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     "ic_barmer": """<g transform="translate(96, 96) scale(0.3200) translate(-255.50, -255.50)" fill="#D6DDF7">
         <path d="M 138.34 105.33 L 138.34 406.67 L 291.76 406.67 C 348.82 406.67 397.57 384.52 397.57 323.59 C 397.57 284.26 377.63 263.20 349.93 251.02 L 349.93 249.92 C 370.98 234.96 383.17 211.69 383.17 186.76 C 383.17 139.68 341.63 105.33 271.83 105.33 L 138.34 105.33 z M 213.11 166.27 L 263.52 166.27 C 291.21 166.27 307.28 178.45 307.28 198.39 C 307.28 229.41 274.05 226.09 274.05 251.02 C 274.05 280.37 321.69 272.63 321.69 314.73 C 321.69 337.99 306.73 345.75 281.25 345.75 L 213.11 345.75 L 213.11 166.27 z"/>
     </g>""",
+    # 354. DAK App (de.dak.dak_app). The brand's stylized "DAK" mark under its overhead bar,
+    #   traced from the Play Store 512 tile and the app's official vector assets
+    #   (ic_dak_launcher_foreground.xml and ic_dak_logo.xml).
+    #   Launcher component de.dak.dak_app/de.dak.startup.StartUpActivity observed directly
+    #   from the official APK's AndroidManifest.xml.
+    #   The Play Store tile contains "DAK" with an overhead bar and "Gesundheit" written underneath
+    #   on an orange gradient. At icon scale (and especially 48 px), the fine sub-line "Gesundheit"
+    #   degrades into illegible sub-pixel smudges, so following the pack convention (same as ic_tk
+    #   dropping "Die Techniker"), the subtitle is dropped in favor of the standalone DAK monogram
+    #   (which DAK itself provides as its primary standalone asset in ic_dak_logo.xml).
+    #   Measured bbox in 512 frame: x 134.22..376.97 (w 242.75), y 215.59..295.41 (h 79.82),
+    #   centered at (255.60, 255.50). Furthest point from center is at radius 127.86 px on the
+    #   top-bar corners.
+    #   Scale 0.4850 lands reach at 62.01 px (leaving a 22 px margin to the r=84 circle) and
+    #   ink at 2,789 px, well-proportioned alongside horizontal wordmark icons (ic_tk, ic_dazn).
+    #   Checked at 48 px: the counters in D and A, the slot under the top bar, and the K legs
+    #   remain crisp and legible.
+    "ic_dak": """<g transform="translate(96, 96) scale(0.4850) translate(-255.60, -255.50)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 376.97 215.59 L 376.97 230.65 L 267.74 230.65 L 300.28 295.41 L 279.33 295.41 L 273.26 284.81 L 236.84 284.79 L 231.88 295.39 L 210.35 295.41 L 242.90 230.65 L 134.22 230.65 L 134.22 215.59 Z M 212.56 261.35 C 212.75 261.31, 212.86 275.20, 212.56 275.31 C 212.75 275.62, 212.75 295.66, 194.91 295.41 C 194.68 295.66, 134.10 295.66, 134.22 295.41 L 134.22 240.70 L 192.16 240.70 C 214.17 240.85, 212.75 261.05, 212.58 261.35 Z M 193.80 271.40 C 193.91 268.65, 193.91 264.17, 193.80 264.14 C 193.91 259.50, 193.14 256.05, 187.18 256.32 L 152.43 256.33 C 152.57 256.06, 152.30 280.41, 152.43 280.34 C 166.72 280.42, 188.84 280.42, 188.84 280.34 C 192.50 280.42, 193.91 275.58, 193.80 271.41 Z M 243.46 269.73 L 267.19 269.73 L 255.60 244.05 Z M 346.63 268.05 L 383.59 295.41 L 354.35 295.41 L 330.63 275.86 L 320.70 275.86 L 320.70 295.41 L 301.94 295.41 L 301.94 240.70 L 320.70 240.70 L 320.70 260.23 L 330.63 260.23 L 353.80 240.70 L 381.93 240.70 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

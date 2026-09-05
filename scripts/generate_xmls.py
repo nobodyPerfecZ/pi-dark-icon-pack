@@ -210,6 +210,8 @@ categories = {
         # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
         # Confirm on a device the next time Meine Barmer is installed.
         ("ic_barmer", "de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity"),
+        # DAK App: component observed directly from the official APK's AndroidManifest.xml
+        ("ic_dak", "de.dak.dak_app/de.dak.startup.StartUpActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),

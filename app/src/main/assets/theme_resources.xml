@@ -195,6 +195,7 @@
     <AppIcon name="de.tk.tkapp/de.tk.tkapp.start.StartActivity" image="ic_tk" />
     <AppIcon name="de.tk.tkapp/de.tk.tkapp.StartActivity" image="ic_tk" />
     <AppIcon name="de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity" image="ic_barmer" />
+    <AppIcon name="de.dak.dak_app/de.dak.startup.StartUpActivity" image="ic_dak" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity" image="ic_hellofresh" />
     <AppIcon name="com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity" image="ic_hellofresh" />
