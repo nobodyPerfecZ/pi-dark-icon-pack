@@ -227,6 +227,8 @@
     <AppIcon name="de.komoot.android/de.komoot.android.app.CardListActivity" image="ic_komoot" />
     <AppIcon name="de.komoot.android/de.komoot.android.app.InspirationActivity" image="ic_komoot" />
     <AppIcon name="de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity" image="ic_komoot" />
+    <AppIcon name="com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity" image="ic_uber_eats" />
+    <AppIcon name="com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity" image="ic_uber_eats" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />

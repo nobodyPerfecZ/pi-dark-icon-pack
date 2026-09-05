@@ -272,6 +272,16 @@ categories = {
         ("ic_komoot", "de.komoot.android/de.komoot.android.app.CardListActivity"),
         ("ic_komoot", "de.komoot.android/de.komoot.android.app.InspirationActivity"),
         ("ic_komoot", "de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity"),
+        # Uber Eats (com.ubercab.eats): Food-delivery marketplace.
+        # core.activity.LauncherActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 146 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases. app.feature.launch.LauncherActivity is the other name for the same screen, carried by
+        # Arcticons, Delta-Icons and Lawnicons, so it is mapped too. Left out: the Play archived-app
+        # stub, on the ic_sketchbook/ic_waze precedent, and com.postmates.android, which Delta-Icons
+        # lists against the same class -- Postmates is a separate Uber-owned brand with its own logo.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity"),
+        ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
