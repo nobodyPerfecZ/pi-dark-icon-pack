@@ -215,6 +215,7 @@
     <item drawable="ic_wero" />
     <item drawable="ic_revolut" />
     <item drawable="ic_verivox" />
+    <item drawable="ic_vr_securego_plus" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />

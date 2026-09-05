@@ -1260,6 +1260,18 @@ categories = {
         # Treat this mapping as provisional and confirm on a device the next time Verivox
         # is installed.
         ("ic_verivox", "de.verivox.contractmanager/de.verivox.contractmanager.MainActivity"),
+        # VR SecureGo plus: not installed here and no device was reachable, so the component
+        # comes from published appfilters; Arcticons and Lawnicons carry exactly this one and
+        # nothing else for the package, the latter naming it "VR SecureGo plus". The activity
+        # class has NO "vr" in it -- every SecureGo white-label shares
+        # de.fiduciagad.securego.MainActivity (de.fiduciagad.securego.wl, de.bbbank.securego,
+        # de.sparda.securego, de.renaultbankdirekt.securego) -- so the package qualifier is
+        # what makes this mapping specific; do not shorten it. Not mapped: those white-labels,
+        # separate apps under their own banks' branding, and
+        # de.fiducia.smartphone.android.securego.vr, the retired predecessor "VR SecureGo".
+        # Note this is a THIRD fiducia package alongside the ic_vr_banking rows above.
+        # Confirm on a device the next time it is installed.
+        ("ic_vr_securego_plus", "de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),

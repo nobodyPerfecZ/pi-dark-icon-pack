@@ -5273,6 +5273,132 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               C 291.67 107.45 306.83 115.23 313.75 126.50
               C 321.22 138.66 316.64 147.85 312.43 159.80 Z"/>
     </g>""",
+    # 345. VR SecureGo plus (de.fiduciagad.securego.vr). The tile is a LOCKUP of three marks,
+    #   not one: the VR ligature on its blue block, the orange bar, and the "SecureGo plus"
+    #   wordmark with its padlock. Only one of them can survive at 192, and it is the padlock.
+    #   The VR ligature is already ic_vr_banking, and reusing it would leave two different
+    #   apps with the same picture in the launcher, which is the one failure a pack cannot
+    #   recover from; the wordmark is not this pack's standard. The padlock is the SecureGo
+    #   mark proper, and taking it follows the WISO family above, where each sibling wears
+    #   its own tile's distinguishing mark rather than the shared brand block.
+    #   Traced off the App Store's 1024 artwork rather than the Play 512 tile, and the reason
+    #   is worth recording: the padlock is a SMALL element of this tile, only 67 x 98 px on
+    #   the 512 raster, which is not enough to fit arcs to. Apple serves the same lockup at
+    #   1024, where it is 131 x 190, and the two agree - aspect 0.684 against 0.693, inside
+    #   the +/-1 px the 67-px-wide Play rendering allows. The App Store master is drawn about
+    #   3% smaller relative to its tile, which does not matter here because the glyph is
+    #   rescaled to the pack's own reach and ink targets anyway.
+    #   Two flat colours, #0066B3 on #FFFFFF, so the RED channel is the coverage axis:
+    #   (255 - R) / 255, no gradient to model. The padlock is 15,898 px in three parts -
+    #   shackle 3,546, body 12,352, and the keyhole, a 1,108 px hole in the body.
+    #   The mark is mirror-symmetric about x = 131.85 to 2% (residual 311 px of 15,898, which
+    #   is antialias noise), so it is measured on a symmetrised coverage image, fitted on the
+    #   right half only, and emitted with the control points mirrored - exactly symmetric by
+    #   construction rather than by luck. That is also why the IoU below is quoted twice.
+    #   The shackle is NOT a circular arch, which was the first guess and the wrong one. A
+    #   circle fit leaves rms 0.63 and max 1.05 px on the outer edge, and sweeping radius
+    #   against angle shows it running 51.6 to 53.9 with minima at 0, 90 and 180 degrees and
+    #   maxima near 30 and 150 - a four-lobe signature, i.e. a slightly SQUARED arch, not a
+    #   semicircle. So it is fitted as Beziers like the body.
+    #   The shackle's legs are cut off along a line 16.0 degrees from horizontal that parallels
+    #   the body's top edge (straight to within 0.54 px), leaving a white gap of a constant
+    #   7.06 units all the way across. That gap is the whole reason the two read as separate
+    #   pieces, and it is the tightest thing in the glyph - see the 48 px note below.
+    #   The body has NO corner anywhere: the sharpest turn over a 10-px window is 28.5 degrees,
+    #   and the local curvature radius sweeps continuously from 14 to 190 rather than settling
+    #   on any arc - an organic shield, not an arc construction. Its tightest bend is the top
+    #   shoulder, r about 14-19 near (152, 108) in crop coordinates.
+    #   The keyhole is the one part that IS primitives, and cleanly so: a circle of r 14.077
+    #   centred (91.85, 141.132), max dev 0.149 and rms 0.059; a stem whose edges are straight
+    #   at 11.036 degrees from vertical (rms 0.050, max 0.10); a flat bottom at y 176.198; and
+    #   bottom corners of r 3.114 (max dev 0.159). The stem meets the circle at y 152.277,
+    #   which the fitted line and circle predict to within 0.2 px of the measured junction. It
+    #   is emitted as arcs and lines, not Beziers, because that is what it is.
+    #   The fit is 16 cubics per half - 7 body, 5 shackle outer, 2 leg cut, 2 shackle inner -
+    #   at 0.20 / 0.25 px tolerance, by Schneider fitting with Newton reparameterisation.
+    #   Coordinates are the App Store 1024 frame, plus the usual 0.5 px for the pixel-centre
+    #   to pixel-corner convention. IoU is 0.99586 against the symmetrised source (25
+    #   model-only against 41 source-only px) and 0.99036 against the raw one - the gap
+    #   between those two figures IS the source's own asymmetry, removed on purpose.
+    #   Measured bbox x 66.95..197.86, y 733.00..922.70 - 130.91 x 189.70, aspect 0.690. The
+    #   x-centre is the symmetry axis 132.35 (the bbox centre lands at 132.41; the 0.06 is
+    #   contour noise and the axis is the better number), the y-centre 827.85.
+    #   Furthest points are the top of the shackle and the tip of the body, BOTH at r 94.85 -
+    #   the mark is exactly as tall above its centre as below - and both on curves.
+    #   Density is 0.640, so the dense band: of the 32 icons at 0.60-0.68 the median reach is
+    #   57.28 and the median ink 5409. As with ic_verivox the two cannot both be met - reach
+    #   wants scale 0.6039 and ink wants 0.5832 - and 0.5940 splits them at reach 55.77
+    #   (-2.6%) and ink 5465 (+1.0%), which a contact sheet against ic_bitwarden and
+    #   ic_sketchbook confirms.
+    #   At 48 px the numbers are: keyhole circle 4.18 px, stem 2.56 px at its narrowest, and
+    #   the shackle-to-body gap 1.05 px. That gap CLOSES at 48 - checked, not assumed - so the
+    #   shackle and body merge into one silhouette there. It still reads as a padlock, because
+    #   the arch and the keyhole both survive, and widening the gap would mean falsifying the
+    #   proportion this trace measured most carefully. Left faithful, as ic_hvv_switch's
+    #   0.99 px stroke was.
+    #   Components: Arcticons and Lawnicons both carry
+    #   de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity and nothing else for
+    #   this package, Lawnicons naming it "VR SecureGo plus". Note the activity class is
+    #   de.fiduciagad.securego.MainActivity with NO "vr" in it - every SecureGo white-label
+    #   shares that class (de.fiduciagad.securego.wl, de.bbbank.securego, de.sparda.securego,
+    #   de.renaultbankdirekt.securego all use it), so the PACKAGE qualifier is what makes this
+    #   mapping specific; do not shorten it. Not mapped: those white-labels, which are separate
+    #   apps under their own banks' branding, and de.fiducia.smartphone.android.securego.vr -
+    #   the retired predecessor "VR SecureGo", which Lawnicons carries with a
+    #   SecureGoSplashScreenActivity and a launcher_<hash> alias. Confirm on a device the next
+    #   time the app is installed.
+    "ic_vr_securego_plus": """<g transform="translate(96, 96) scale(0.5940) translate(-132.35, -827.85)">
+        <!-- the shackle: a slightly squared arch, its legs cut off parallel to the body's
+             top edge, leaving the 7.06-unit white gap that separates the two pieces -->
+        <path fill="#D6DDF7" d="
+              M 132.35 733.00
+              C 148.49 733.00 163.27 739.31 173.91 751.50
+              C 178.00 756.18 181.28 761.36 182.68 767.50
+              C 184.34 774.75 184.41 786.92 184.28 794.50
+              C 184.27 794.83 184.38 795.20 184.24 795.50
+              C 184.10 795.77 183.50 795.73 183.50 796.04
+              C 175.85 793.91 168.07 792.09 160.50 789.68
+              C 159.85 789.47 159.33 788.68 158.77 788.50
+              C 158.54 784.26 158.56 779.70 157.81 775.50
+              C 155.61 763.02 144.16 756.70 132.35 756.70
+              C 120.54 756.70 109.09 763.02 106.89 775.50
+              C 106.14 779.70 106.16 784.26 105.93 788.50
+              C 105.37 788.68 104.85 789.47 104.20 789.68
+              C 96.63 792.09 88.85 793.91 81.20 796.04
+              C 81.20 795.73 80.60 795.77 80.46 795.50
+              C 80.32 795.20 80.43 794.83 80.42 794.50
+              C 80.29 786.92 80.36 774.75 82.02 767.50
+              C 83.42 761.36 86.70 756.18 90.79 751.50
+              C 101.43 739.31 116.21 733.00 132.35 733.00 Z"/>
+        <!-- the body: a shield with no corner anywhere, its curvature sweeping r 14 to 190 -->
+        <path fill="#D6DDF7" d="
+              M 132.35 792.83
+              C 139.11 792.83 145.84 793.08 152.50 794.22
+              C 160.32 795.55 188.14 802.67 192.79 808.50
+              C 196.22 812.80 196.56 821.18 197.03 826.50
+              C 197.67 833.79 198.29 841.18 197.69 848.50
+              C 197.10 855.74 194.97 862.80 192.29 869.50
+              C 184.56 888.89 173.99 902.15 156.34 913.50
+              C 149.14 918.13 141.21 922.70 132.35 922.70
+              C 123.49 922.70 115.56 918.13 108.36 913.50
+              C 90.71 902.15 80.14 888.89 72.41 869.50
+              C 69.73 862.80 67.60 855.74 67.01 848.50
+              C 66.41 841.18 67.03 833.79 67.67 826.50
+              C 68.14 821.18 68.48 812.80 71.91 808.50
+              C 76.56 802.67 104.38 795.55 112.20 794.22
+              C 118.86 793.08 125.59 792.83 132.35 792.83 Z"/>
+        <!-- the keyhole, cut out in the background colour: circle + tapered stem, all measured
+             primitives rather than fitted curves -->
+        <path fill="#313133" d="
+              M 132.35 827.56
+              A 14.077 14.077 0 0 1 140.95 852.78
+              L 144.89 872.99
+              A 3.114 3.114 0 0 1 141.83 876.70
+              L 122.87 876.70
+              A 3.114 3.114 0 0 1 119.81 872.99
+              L 123.75 852.78
+              A 14.077 14.077 0 0 1 132.35 827.56 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

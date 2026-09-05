@@ -1195,6 +1195,7 @@
     <AppIcon name="eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity" image="ic_wero" />
     <AppIcon name="com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity" image="ic_revolut" />
     <AppIcon name="de.verivox.contractmanager/de.verivox.contractmanager.MainActivity" image="ic_verivox" />
+    <AppIcon name="de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity" image="ic_vr_securego_plus" />
 
     <!-- Shopping -->
     <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />
