@@ -602,6 +602,12 @@ categories = {
         # Launcher component observed from the upstream AndroidManifest.xml and the Arcticons appfilter:
         # MainActivity is the only activity carrying android.intent.category.LAUNCHER.
         ("ic_mastodon", "org.joinmastodon.android/org.joinmastodon.android.MainActivity"),
+        # Bluesky (xyz.blueskyweb.app): Decentralized social network built on the AT Protocol.
+        # No upstream manifest to read (Expo project, android/ is generated and not committed), so
+        # the component comes from published appfilters: Arcticons, Delta-Icons and Lawnicons each
+        # carry exactly this one. Arcticons also lists com.google.android.archive.ReactivateActivity,
+        # the Play archived-app stub, left out on the ic_sketchbook/ic_waze precedent.
+        ("ic_bluesky", "xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
