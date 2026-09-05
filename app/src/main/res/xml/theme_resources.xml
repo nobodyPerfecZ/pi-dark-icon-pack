@@ -736,6 +736,12 @@
     <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite" image="ic_deezer" />
     <AppIcon name="deezer.android.app/deezer.android.app.DZMidlet" image="ic_deezer" />
     <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="ic_deezer" />
+    <AppIcon name="de.radio.android/de.radio.android.ui.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android/de.radio.android.activity.LaunchActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android/de.radio.android.activity.StartupActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.ui.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.activity.SplashActivity" image="ic_radio_de" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />

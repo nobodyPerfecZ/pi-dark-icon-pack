@@ -6459,6 +6459,42 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path fill="#D6DDF7" fill-rule="evenodd" d="M237.7,405.2C231.7,404.3 219.9,402 217.7,401.3C216.6,401 213.6,400.1 211,399.3C208.4,398.5 205.8,397.6 205.2,397.3C204.5,396.9 203.7,396.7 203.3,396.7C202.9,396.7 201.6,396.2 200.4,395.7C199.3,395.2 195.8,393.7 192.7,392.4C186.2,389.8 171.5,382.3 163.8,377.8C160.9,376.1 158.4,374.7 158.1,374.7C157.9,374.7 156.9,374.3 156,373.8C150.2,370.8 140,368.2 124.4,365.6L121,365L121.2,359.3C122,336.6 106.9,322.7 81.6,322.7L74.5,322.7L75,320.2C77.3,306.9 83.8,282 86.3,276.3C86.8,275.2 88.5,271.5 90,268C95.5,255.6 105.3,239.7 113.5,229.8C116.2,226.5 116.7,225.6 116.3,223.8C116.1,222.6 115.7,219.6 115.3,217C114.9,214.4 114.2,209.3 113.6,205.7C105.6,152.2 106.4,118.5 115.6,115.5C125.4,112.3 158.5,128.2 209.5,160.5L217.9,165.9L222.5,165C239.1,161.6 277.1,161.4 289.3,164.7C294.1,166 295.5,165.5 308.4,158.4C362.5,128.9 400.8,114.1 408.2,120C415.4,125.7 413.9,156.2 404.4,200.7C403.9,203 403,207.2 402.4,210C401.8,212.8 400.9,217 400.3,219.3C398.8,225.9 398.4,228.8 399.1,229.2C402.5,231.5 414.9,251.1 420.9,263.7C428.2,278.8 430.9,286.6 435,305.7C435.6,308.6 436.6,312.9 437.1,315.3C437.6,317.7 438.2,320.3 438.4,321.2C438.7,322.6 438.6,322.7 431.8,322.7C406.8,322.7 393.1,334.3 392.2,356.2C392,361.2 391.8,365.3 391.7,365.3C387,365.3 364.4,370.1 363,371.4C362.7,371.7 362,372 361.5,372C360.1,372 352.3,375.8 346.3,379.3C324.5,392.4 299.1,401.7 276.7,405C268.9,406.1 244.5,406.3 237.7,405.2Z"/>
         <path fill="#313133" fill-rule="evenodd" d="M203.7,324.4C174.2,318.6 130.4,275.6 132.2,254.2C133.5,237.9 168.4,222.3 203.3,222.4C218.3,222.4 221.4,223.2 238.1,230.9C240.2,231.9 242.3,232.7 242.8,232.7C243.3,232.7 244,232.9 244.4,233.3C248.5,237.3 267.4,235.6 279.4,230.1C296.1,222.5 296.8,222.3 309.7,222.4C329.4,222.4 349.8,227.4 365.8,236C383.8,245.7 386.6,253.3 378.5,270C370.5,286.1 347.9,307.9 328.6,317.9C309.7,327.6 302.6,327.3 283.3,315.7C279.5,313.4 275,310.7 273.3,309.8C260.5,303 247.8,304.8 232.1,315.5C225,320.3 216.9,323.6 209,324.9C208.3,325.1 205.9,324.8 203.7,324.4ZM212.5,287C219.9,283.9 224.3,275.4 222.7,267C219.7,250.9 197.7,247.6 189.7,262.1C181.5,276.8 196.9,293.5 212.5,287ZM318.7,286.3C327,281.7 330,272 325.7,263C317.9,246.2 292,252.1 292,270.7C292,284.6 306.3,293 318.7,286.3Z"/>
     </g>""",
+    # 382. radio.de (de.radio.android). German internet-radio and podcast streaming app.
+    #   Launcher components observed from published appfilters rather than a device. Arcticons and
+    #   Delta-Icons do NOT agree for the free package and carry no component in common:
+    #   Arcticons has de.radio.android/de.radio.android.ui.AppActivity, Delta-Icons has
+    #   .../de.radio.android.activity.LaunchActivity and .../de.radio.android.activity.StartupActivity.
+    #   That reads as the app having renamed its launcher across releases with the packs recording
+    #   different eras, so all three are mapped — dropping one silently loses the icon on whichever
+    #   build a user has. A launcher activity added since could be missing; confirm on the device the
+    #   next time the app is installed.
+    #   Also mapped: de.radio.android.prime, the paid PRIME build (ui.AppActivity, AppActivity and
+    #   activity.SplashActivity, all three corroborated by BOTH packs). Its tile is the same mark with
+    #   the ring in magenta rather than white, which is the same glyph once monochrome — the
+    #   ic_keepassdx free/pro/libre precedent. NOT mapped: at.radio.android, which is radio.at, a
+    #   sibling brand with its own listing rather than a variant of this app.
+    #   Traced from the official Play Store 512 tile (de.radio.android); radio.de publishes no vector
+    #   and simple-icons has no entry, so this is a bitmap trace, made with potrace off a 1024-px
+    #   render of the tile and verified against the tile's own pixels at IoU 0.9913. 1024 was needed
+    #   here rather than the 768 used for ic_jodel: the thin ring is only ~4 px wide on the 512 tile,
+    #   so it dominates the error and a coarser trace cost real accuracy (768 -> 0.9878, 512 -> 0.9838).
+    #   The emblem is a tuning mark: a rounded-square "o" ring at bottom right and an arm running up-left
+    #   to a filled dot, itself encircled by a thin open ring.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[98.50, 413.00] (width 314.50) and
+    #   y=[99.50, 412.00] (height 312.50), centered at (255.75, 255.75) — the artwork is already centred.
+    #   Centered with transform="translate(96, 96) scale(0.34) translate(-255.75, -255.75)".
+    #   Scale 0.34 places the furthest reach at r = 65.2 px from center (leaving an 18.8 px margin to the
+    #   r=84 canvas circle), at the top of the pack's r ≈ 58–66 band. The upper end is deliberate: this is
+    #   a light, mostly-open mark laid out along a diagonal, and it needs the reach to carry weight.
+    #   Ink weight: 3,394 px, just under the pack median (~3,893) and nowhere near the solid marks
+    #   (Mastodon 5,352) — sized by reach, as an outline glyph should be.
+    #   Monochrome: the source is three colours (black ground, green mark, white ring) but collapses
+    #   cleanly, because the ring is already held off the dot by a ring of background in the artwork
+    #   itself. Everything non-black becomes glyph colour and that gap keeps ring and dot apart, so no
+    #   drawn cutout is needed; fill-rule="evenodd" opens the "o" counter and the ring.
+    #   Tested at 48 px: the thin ring goes faint but stays visible and closed, and the arm and "o" hold.
+    #   A scale of 0.32 was tried first and left the ring weaker still at that size.
+    "ic_radio_de": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-255.75, -255.75)" d="M290.5,411.5C263.5,408.4 249.3,402.7 232.4,387.9C224.9,381.3 216,368.1 212.5,358.5C212.2,357.5 211.7,356.3 211.5,355.8C207.5,345.7 205.8,332 205.8,310.2C205.8,290.4 206.5,282.6 209.6,271.2C211.4,264.8 214.7,256 215.4,256C215.6,256 224.4,264.6 234.9,275.2L254.1,294.3L254,309C254,325.5 254.6,332 256.9,341C260,352.9 273.3,364 288.2,367.1C297.3,368.9 313.4,369.6 321.2,368.5C334.9,366.5 339.8,364.9 347,359.9C359.2,351.5 363.2,342.3 364.5,319C366.7,281.6 359.4,264.5 337.2,255.5C336.7,255.3 335.7,254.9 335,254.8C334.3,254.6 333,254.2 332,254C326.1,252.4 320.2,251.9 309.2,251.9C296.3,251.8 294.1,252.1 282.7,255C277.5,256.3 269.5,261.5 264.4,266.9C260.8,270.8 259.8,271.5 259.4,270.6C259.3,270.4 241.3,252.4 219.4,230.5L179.6,190.8L177.4,191.9C158.2,201.4 135.9,187.5 135.8,166C135.7,132.9 181.6,125.8 192.4,157.2C194.7,163.8 193.6,175.7 190.4,179.2C189.4,180.4 191.4,182.6 213.6,204.9L237.3,228.5L240.2,226.3C243.2,224.1 244.5,223.3 250.8,220C267,211.5 287.3,208 315.8,208.7C322.4,208.8 329,209.2 330.5,209.5C332,209.7 335.1,210.2 337.2,210.5C343.2,211.4 352.5,213.7 357.2,215.5C357.8,215.7 359.1,216.2 360.2,216.7C375.6,222.4 392.2,236.2 400.1,249.9C405.8,259.6 409.8,271.5 411.5,283.5C412.8,293.1 413,296.6 413,310.4C413,331.4 411.7,341.7 407.4,354.8C398.5,381.7 375.4,402.1 346.5,408.4C345.3,408.7 343.2,409.2 342,409.4C339.8,409.9 336.4,410.4 327.5,411.5C322.5,412.1 296,412.1 290.5,411.5ZM154.2,231.3C106.6,223 83.1,169.6 109.4,129.5C110.9,127.2 112.3,125.1 112.5,125C112.6,124.9 114,123.4 115.4,121.8C149.3,84.1 210.2,96.4 227.4,144.2C233.1,159.9 231.8,179.8 224.1,195.2C222.3,198.9 222.2,198.9 217.4,194.1C212.3,189.1 212.6,189.8 214.5,185C224.4,159.3 213,130.4 188.2,118.1C152.8,100.6 111.8,126.1 111.8,165.8C111.8,174.5 112,175.6 114.4,183.3C123.7,212.4 156.3,226.4 186.8,214.4C188.4,213.8 188.4,213.8 192.7,218.1C198,223.4 198,223.4 192.5,225.9C180.9,231.3 166.1,233.3 154.2,231.3Z"/>""",
 }
 
 # Write SVGs out to directory.

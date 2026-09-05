@@ -828,6 +828,19 @@ categories = {
         ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite"),
         ("ic_deezer", "deezer.android.app/deezer.android.app.DZMidlet"),
         ("ic_deezer", "deezer.android.app/dz.ApplicationScreens"),
+        # radio.de: not installed here, so the components come from published appfilters. Arcticons and
+        # Delta-Icons carry NO component in common for the free package -- Arcticons has ui.AppActivity,
+        # Delta-Icons has activity.LaunchActivity and activity.StartupActivity -- which reads as a
+        # launcher rename recorded at different times. All three are mapped so every build resolves.
+        # The prime package is the paid PRIME build, same mark with a magenta ring, identical once
+        # monochrome, on the ic_keepassdx free/pro/libre precedent; its three are in both packs.
+        # Left out: at.radio.android, which is radio.at, a sibling brand rather than a variant.
+        ("ic_radio_de", "de.radio.android/de.radio.android.ui.AppActivity"),
+        ("ic_radio_de", "de.radio.android/de.radio.android.activity.LaunchActivity"),
+        ("ic_radio_de", "de.radio.android/de.radio.android.activity.StartupActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.ui.AppActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.AppActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.activity.SplashActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),

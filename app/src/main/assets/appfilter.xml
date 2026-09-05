@@ -739,6 +739,12 @@
     <item component="ComponentInfo{deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite}" drawable="ic_deezer" />
     <item component="ComponentInfo{deezer.android.app/deezer.android.app.DZMidlet}" drawable="ic_deezer" />
     <item component="ComponentInfo{deezer.android.app/dz.ApplicationScreens}" drawable="ic_deezer" />
+    <item component="ComponentInfo{de.radio.android/de.radio.android.ui.AppActivity}" drawable="ic_radio_de" />
+    <item component="ComponentInfo{de.radio.android/de.radio.android.activity.LaunchActivity}" drawable="ic_radio_de" />
+    <item component="ComponentInfo{de.radio.android/de.radio.android.activity.StartupActivity}" drawable="ic_radio_de" />
+    <item component="ComponentInfo{de.radio.android.prime/de.radio.android.ui.AppActivity}" drawable="ic_radio_de" />
+    <item component="ComponentInfo{de.radio.android.prime/de.radio.android.AppActivity}" drawable="ic_radio_de" />
+    <item component="ComponentInfo{de.radio.android.prime/de.radio.android.activity.SplashActivity}" drawable="ic_radio_de" />
 
     <!-- News -->
     <item component="ComponentInfo{de.sueddeutsche/de.sueddeutsche.LauncherActivity}" drawable="ic_sueddeutsche" />
