@@ -87,6 +87,7 @@
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
     <item drawable="ic_threads" />
+    <item drawable="ic_mastodon" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />

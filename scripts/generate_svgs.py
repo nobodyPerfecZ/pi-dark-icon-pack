@@ -6354,6 +6354,28 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Ink weight: 3,384 px, well-balanced for parallel diagonal bar elements.
     #   Tested at 48 px: parallel stripes and inter-stripe spacing remain distinct, crisp, and instantly recognizable.
     "ic_todoist": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.8) translate(-9.85, -16.0)" d="m6.764 14.993 6.374-3.668.008-.005 6.568-3.78c.277-.16.29-.65-.02-.828l-.217-.124c-.317-.18-.727-.414-.902-.516a1.02 1.02 0 0 0-.997.012c-.155.09-10.501 6.038-10.847 6.235a1.349 1.349 0 0 1-1.339 0L-.072 9.144v2.699l.056.032c1.364.795 4.592 2.675 5.382 3.12.479.27.937.264 1.398-.002Zm0 5.392 6.366-3.664.024-.014 6.56-3.775c.277-.16.29-.651-.02-.828l-.217-.124c-.316-.18-.727-.414-.902-.516a1.02 1.02 0 0 0-.997.012c-.155.089-10.501 6.038-10.847 6.234a1.349 1.349 0 0 1-1.339 0c-.326-.188-5.464-3.174-5.464-3.174v2.698l.056.033c1.365.795 4.592 2.674 5.382 3.12.479.27.937.264 1.398-.002Zm6.375 1.723-6.375 3.669c-.461.266-.92.272-1.398.002-.79-.446-4.017-2.325-5.382-3.12l-.056-.033v-2.698l5.464 3.174c.413.239.925.236 1.339 0 .346-.196 10.692-6.145 10.847-6.235a1.02 1.02 0 0 1 .997-.012 125.007 125.007 0 0 0 1.12.64c.31.178.296.669.019.829l-6.575 3.784Z"/>""",
+    # 378. Mastodon (org.joinmastodon.android). Decentralized, open-source social network on the fediverse.
+    #   Launcher component observed from the upstream AndroidManifest.xml (mastodon/mastodon-android) and
+    #   corroborated by the maintained Arcticons appfilter:
+    #   org.joinmastodon.android/org.joinmastodon.android.MainActivity — the only activity carrying
+    #   android.intent.category.LAUNCHER; OAuthActivity, ExternalShareActivity and DonationFragmentActivity
+    #   are not launcher entries. Sourced from appfilters/manifest rather than a device, so a launcher
+    #   activity added since could be missing — confirm on device the next time the app is installed.
+    #   Traced from the official Play Store 512 tile (org.joinmastodon.android) and the matching official
+    #   brand vector: the rounded "speech blob" silhouette with the lowercase "m" cut out of it and the
+    #   trunk-like tail sweeping out of the bottom-right corner.
+    #   In 24-unit coordinate space, the mark bounds span x=[0.64, 23.36] (width 22.72) and y=[0.00, 24.00]
+    #   (height 24.00), centered at (12.00, 12.00).
+    #   Centered with transform="translate(96, 96) scale(4.0) translate(-12, -12)".
+    #   Scale 4.0 places the furthest reach at r = 54.6 px from center. This sits below the pack's r ≈ 58–66
+    #   band on purpose: the glyph is a near-solid blob, so it is sized by visual weight like the other solid
+    #   marks — Pinterest (r 49.7), Discord (r 54.3), Threads (r 54.4) — not by bounding box.
+    #   Ink weight: 5,352 px, in line with Pinterest (5,556) and Discord (5,180); the pack median (~3,893)
+    #   belongs to thin, linear glyphs.
+    #   Monochrome: the "m" and the tail notch are holes in the fill (nonzero winding on the single path),
+    #   so no extra background-coloured cutouts are needed.
+    #   Tested at 48 px: the three "m" stems, the counters between them and the trunk all stay open and read.
+    "ic_mastodon": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.0) translate(-12, -12)" d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/>""",
 }
 
 # Write SVGs out to directory.

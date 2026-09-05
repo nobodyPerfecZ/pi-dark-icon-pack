@@ -598,6 +598,10 @@ categories = {
         ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.MainActivity"),
         ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.LauncherActivity"),
         ("ic_threads", "com.instagram.barcelona/com.instagram.mainactivity.MainActivity"),
+        # Mastodon (org.joinmastodon.android): Decentralized, open-source social network on the fediverse.
+        # Launcher component observed from the upstream AndroidManifest.xml and the Arcticons appfilter:
+        # MainActivity is the only activity carrying android.intent.category.LAUNCHER.
+        ("ic_mastodon", "org.joinmastodon.android/org.joinmastodon.android.MainActivity"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
