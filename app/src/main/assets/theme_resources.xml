@@ -1401,6 +1401,8 @@
     <AppIcon name="com.ubercab/com.ubercab.UBUberActivity" image="ic_uber" />
     <AppIcon name="com.ubercab/com.ubercab.activities.MapActivity" image="ic_uber" />
     <AppIcon name="com.ubercab/com.ubercab.UberActivity" image="ic_uber" />
+    <AppIcon name="taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity" image="ic_freenow" />
+    <AppIcon name="taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity" image="ic_freenow" />
     <AppIcon name="net.easypark.android/net.easypark.android.mvp.splash.SplashActivity" image="ic_easypark" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.Launcher" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />

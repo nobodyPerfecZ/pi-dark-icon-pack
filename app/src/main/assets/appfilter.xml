@@ -1404,6 +1404,8 @@
     <item component="ComponentInfo{com.ubercab/com.ubercab.UBUberActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{com.ubercab/com.ubercab.activities.MapActivity}" drawable="ic_uber" />
     <item component="ComponentInfo{com.ubercab/com.ubercab.UberActivity}" drawable="ic_uber" />
+    <item component="ComponentInfo{taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity}" drawable="ic_freenow" />
+    <item component="ComponentInfo{taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity}" drawable="ic_freenow" />
     <item component="ComponentInfo{net.easypark.android/net.easypark.android.mvp.splash.SplashActivity}" drawable="ic_easypark" />
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.Launcher}" drawable="ic_amazon_alexa" />
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity}" drawable="ic_amazon_alexa" />

@@ -6044,6 +6044,21 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M 76.56 440 A 269 269 0 0 1 482 213.71 L 482 231.30 A 254 254 0 0 0 91.56 440 Z"/>
         <path d="M 30 242.81 A 375 375 0 0 1 482 96.23 L 482 112.38 A 360 360 0 0 0 30 272.12 Z"/>
     </g>""",
+    # 359. Freenow (taxi.android.client). Ride-hailing, taxi & multi-mobility platform by Lyft.
+    #   Launcher component com.mytaxi.passenger.startup.impl.ui.RouterActivity observed directly
+    #   from the official APK's AndroidManifest.xml; legacy alias taxi.android.client.feature.startup.ui.StartupActivity
+    #   corroborated by Arcticons.
+    #   Traced from the official Play Store 512 tile and the app's own vector assets
+    #   (res/drawable/ic_freenow_logo.xml in the official APK), featuring the dynamic Freenow wave mark.
+    #   In 24 vector space, the glyph spans x=2.0..22.0 (w=20.0) and y=3.0..21.0 (h=18.0), centered
+    #   at (12.0, 12.0). Unlike the adaptive launcher tile that crops the stroke off the canvas bounds,
+    #   the official logo mark includes the finished, tapered top-right terminal.
+    #   Scale 5.2000 lands the furthest reach (top-right curve) at 65.06 px (18.94 px margin to the
+    #   r=84 canvas circle) with 2,945 px of ink, harmonizing with adjacent mobility marks ic_uber and ic_bolt.
+    #   Tested at 48 px: the bold dynamic wave remains crisp and instantly recognizable.
+    "ic_freenow": """<g transform="translate(96, 96) scale(5.2000) translate(-12.0, -12.0)" fill="#D6DDF7">
+        <path d="M20.835,3C21.011,3.198 21.172,3.41 21.313,3.636C21.792,4.402 21.947,5.352 22,6.828L11.684,21H10.261C9.337,21 8.547,20.997 7.863,20.98L6.357,12.246C6.009,10.315 5.197,9.482 3.189,9.482H2V9.461C2,8.185 2.001,7.17 2.05,6.338H3.189C6.898,6.338 8.908,8.042 9.525,11.678L10.452,17.247L20.835,3Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

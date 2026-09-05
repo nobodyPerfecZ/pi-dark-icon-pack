@@ -1543,6 +1543,10 @@ categories = {
         ("ic_uber", "com.ubercab/com.ubercab.UBUberActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.activities.MapActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.UberActivity"),
+        # Freenow: RouterActivity observed directly from the official APK's AndroidManifest.xml;
+        # StartupActivity is the legacy launcher component corroborated by Arcticons.
+        ("ic_freenow", "taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity"),
+        ("ic_freenow", "taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity"),
         ("ic_easypark", "net.easypark.android/net.easypark.android.mvp.splash.SplashActivity"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.Launcher"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity"),
