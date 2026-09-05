@@ -255,6 +255,12 @@ categories = {
         # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
         # com.nike.plusgps.SplashActivity). Confirm on a device the next time Nike Run Club is installed.
         ("ic_nike_run_club", "com.nike.plusgps/com.nike.plusgps.SplashActivity"),
+        # adidas Running (com.runtastic.android): GPS running & fitness tracker (formerly Runtastic).
+        # Launcher components observed from maintained appfilters (Arcticons, Lawnicons, MaterialOS:
+        # StartActivity and activities alias, plus legacy pro2 package alias). Confirm on a device the next time installed.
+        ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities.StartActivity"),
+        ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities"),
+        ("ic_adidas_running", "com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),

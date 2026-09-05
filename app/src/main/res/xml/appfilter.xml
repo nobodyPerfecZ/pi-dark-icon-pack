@@ -220,6 +220,9 @@
     <item component="ComponentInfo{com.strava/com.strava.SplashActivityRunningIcon}" drawable="ic_strava" />
     <item component="ComponentInfo{com.strava/com.strava.SplashActivityTealIcon}" drawable="ic_strava" />
     <item component="ComponentInfo{com.nike.plusgps/com.nike.plusgps.SplashActivity}" drawable="ic_nike_run_club" />
+    <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities.StartActivity}" drawable="ic_adidas_running" />
+    <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities}" drawable="ic_adidas_running" />
+    <item component="ComponentInfo{com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity}" drawable="ic_adidas_running" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity}" drawable="ic_babbel" />

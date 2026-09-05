@@ -54,6 +54,7 @@
     <item drawable="ic_e_rezept" />
     <item drawable="ic_strava" />
     <item drawable="ic_nike_run_club" />
+    <item drawable="ic_adidas_running" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />
