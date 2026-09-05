@@ -1364,6 +1364,9 @@
     <item component="ComponentInfo{shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity}" drawable="ic_shop_apotheke" />
     <item component="ComponentInfo{com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity}" drawable="ic_notino" />
     <item component="ComponentInfo{com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity}" drawable="ic_notino" />
+    <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault}" drawable="ic_marktguru" />
+    <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative}" drawable="ic_marktguru" />
+    <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity}" drawable="ic_marktguru" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

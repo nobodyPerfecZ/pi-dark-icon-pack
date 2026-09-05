@@ -1506,6 +1506,12 @@ categories = {
         # Confirm on a device the next time Notino is installed.
         ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity"),
         ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity"),
+        # marktguru (com.marktguru.mg2.de): Retail leaflets, brochures, deals & cashback app.
+        # Launcher components observed directly from the official APK's AndroidManifest.xml:
+        # LauncherAliasDefault and LauncherAliasAlternative point to MainActivity.
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
