@@ -1385,6 +1385,8 @@
     <AppIcon name="ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity" image="ic_bring" />
     <AppIcon name="de.rebuy.android/de.rebuy.android.app.activities.MainActivity" image="ic_rebuy" />
     <AppIcon name="de.rebuy.android/rebuyapp.android.MainActivity" image="ic_rebuy" />
+    <AppIcon name="org.shopage.demo/com.shopage.app.MainActivity" image="ic_aurora_store" />
+    <AppIcon name="org.shopage.demo/org.shopage.demo.MainActivity" image="ic_aurora_store" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

@@ -1563,6 +1563,12 @@ categories = {
         # rebuyapp.android.MainActivity.
         ("ic_rebuy", "de.rebuy.android/de.rebuy.android.app.activities.MainActivity"),
         ("ic_rebuy", "de.rebuy.android/rebuyapp.android.MainActivity"),
+        # Aurora Store (org.shopage.demo): Boutique clothing store demo app featuring the
+        # "Aurora Since 2019" wordmark lockup.
+        # Launcher components observed directly from official APK AndroidManifest.xml:
+        # com.shopage.app.MainActivity and fallback alias org.shopage.demo.MainActivity.
+        ("ic_aurora_store", "org.shopage.demo/com.shopage.app.MainActivity"),
+        ("ic_aurora_store", "org.shopage.demo/org.shopage.demo.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
