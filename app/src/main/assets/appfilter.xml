@@ -1070,6 +1070,7 @@
     <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.base.MainActivity}" drawable="ic_warnwetter" />
     <item component="ComponentInfo{de.dwd.warnapp/com.min.n.MainActivity}" drawable="ic_warnwetter" />
     <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.MainActivity}" drawable="ic_warnwetter" />
+    <item component="ComponentInfo{de.combirisk.katwarn/de.combirisk.katwarn.MainActivity}" drawable="ic_katwarn" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />

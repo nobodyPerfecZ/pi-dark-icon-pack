@@ -1123,6 +1123,9 @@ categories = {
         ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.base.MainActivity"),
         ("ic_warnwetter", "de.dwd.warnapp/com.min.n.MainActivity"),
         ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.MainActivity"),
+        # KATWARN: component observed directly from the official APK's AndroidManifest.xml;
+        # corroborated by Arcticons.
+        ("ic_katwarn", "de.combirisk.katwarn/de.combirisk.katwarn.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),

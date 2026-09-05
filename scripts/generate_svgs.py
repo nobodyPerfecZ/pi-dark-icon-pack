@@ -6019,6 +6019,31 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M451.5,673H470.1L483.1,733.7L496,673H514.7L527.5,733.7L540.5,673H558.9L541.2,756.5H518.8L505.2,693L491.7,756.5H469.4L451.5,673Z"/>
         <path d="M586.4,689.3V740.2H593.3C601.2,740.2 607.2,738 611.4,733.7C615.6,729.3 617.7,723 617.7,714.7C617.7,706.4 615.6,700.1 611.5,695.8C607.3,691.5 601.2,689.3 593.3,689.3H586.4ZM567,673H587.4C598.8,673 607.3,673.9 612.9,675.8C618.5,677.6 623.3,680.6 627.2,684.9C630.8,688.7 633.4,693 635.1,698C636.8,702.9 637.7,708.5 637.7,714.7C637.7,721 636.8,726.6 635.1,731.5C633.4,736.5 630.8,740.8 627.2,744.6C623.2,748.9 618.4,752 612.8,753.8C607.1,755.6 598.7,756.5 587.4,756.5H567V673Z"/>
     </g>""",
+    # 358. KATWARN (de.combirisk.katwarn). Official disaster & warning alert system by Fraunhofer FOKUS.
+    #   Launcher component de.combirisk.katwarn.MainActivity observed directly from the official
+    #   APK's AndroidManifest.xml (corroborated by Arcticons).
+    #   Traced from the official Play Store 512 tile (de.combirisk.katwarn), which features the
+    #   Fraunhofer FOKUS radar broadcast symbol: a central beacon hub and three concentric signal arcs.
+    #   Geometry measured from the 512 tile:
+    #   - Concentric circles centered at (345.5, 445.5), baseline clipped at y=440, side margins clipped
+    #     at x=30 (left) and x=482 (right).
+    #   - Hub: radius 66.5, clipped at y=440 (width 132.5).
+    #   - Arc 1: inner radius 155.5, outer radius 170.5 (thickness 15.0, stroke centerline r=163.0).
+    #   - Arc 2: inner radius 254.0, outer radius 269.0 (thickness 15.0, stroke centerline r=261.5).
+    #   - Arc 3: inner radius 360.0, outer radius 375.0 (thickness 15.0, stroke centerline r=367.5).
+    #   - Bounding box spans x=30..482 (w=452) and y=70.5..440 (h=369.5), centered at (256.00, 255.25).
+    #   In monochrome (#D6DDF7 on #313133), the hub and the three arcs are rendered as solid filled shapes,
+    #   separated by natural ~85 px gaps of dark background.
+    #   Scale 0.2350 lands the furthest reach (top-right arc corner) at 63.94 px (20.06 px margin to the
+    #   r=84 canvas circle), perfectly harmonizing with NINA's broadcast rings and WarnWetter.
+    #   At 48 px, the 3.5 px arcs and 20 px gaps scale to ~0.9 px stroke and ~5 px spacing, maintaining
+    #   crisp broadcast legibility without crowding.
+    "ic_katwarn": """<g transform="translate(96, 96) scale(0.2350) translate(-256.00, -255.25)" fill="#D6DDF7">
+        <path d="M 279.23 440 A 66.5 66.5 0 0 1 411.77 440 Z"/>
+        <path d="M 175.09 440 A 170.5 170.5 0 0 1 482 343.33 L 482 371.02 A 155.5 155.5 0 0 0 190.10 440 Z"/>
+        <path d="M 76.56 440 A 269 269 0 0 1 482 213.71 L 482 231.30 A 254 254 0 0 0 91.56 440 Z"/>
+        <path d="M 30 242.81 A 375 375 0 0 1 482 96.23 L 482 112.38 A 360 360 0 0 0 30 272.12 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
