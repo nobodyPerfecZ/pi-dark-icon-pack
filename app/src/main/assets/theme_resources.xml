@@ -152,6 +152,8 @@
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.MainActivity" image="ic_fitx" />
     <AppIcon name="de.fitx.mobile/io.noexcuse.android.MainActivity" image="ic_fitx" />
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.ui.MainActivity" image="ic_fitx" />
+    <AppIcon name="com.freeletics.lite/com.freeletics.activities.StartActivity" image="ic_freeletics" />
+    <AppIcon name="com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity" image="ic_freeletics" />
     <AppIcon name="com.gwh.home.saas/com.gwh.home.saas.MainActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.tns.NativeScriptActivity" image="ic_gwh_home" />

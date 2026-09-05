@@ -168,6 +168,11 @@ categories = {
         ("ic_fitx", "de.fitx.mobile/de.fitx.mobile.MainActivity"),
         ("ic_fitx", "de.fitx.mobile/io.noexcuse.android.MainActivity"),
         ("ic_fitx", "de.fitx.mobile/de.fitx.mobile.ui.MainActivity"),
+        # Freeletics (com.freeletics.lite): AI-powered fitness workouts & bodyweight training.
+        # Launcher components observed from official APK manifest and maintained appfilters
+        # (Arcticons and Lawnicons: StartActivity activity-alias, plus targetActivity KhonshuAppMainUiActivity).
+        ("ic_freeletics", "com.freeletics.lite/com.freeletics.activities.StartActivity"),
+        ("ic_freeletics", "com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity"),
         ("ic_gwh_home", "com.gwh.home.saas/com.gwh.home.saas.MainActivity"),
         ("ic_gwh_home", "com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity"),
         ("ic_gwh_home", "com.gwh.home.saas/com.tns.NativeScriptActivity"),
