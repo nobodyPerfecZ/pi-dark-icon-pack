@@ -1432,6 +1432,7 @@
     <item component="ComponentInfo{com.zzkko/com.shein.user_service.welcome.WelcomeActivity}" drawable="ic_shein" />
     <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity}" drawable="ic_shein" />
     <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity}" drawable="ic_shein" />
+    <item component="ComponentInfo{de.knuspr.app/cz.rohlik.app.ui.RohlikActivity}" drawable="ic_knuspr" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

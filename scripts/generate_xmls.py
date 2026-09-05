@@ -1657,6 +1657,15 @@ categories = {
         ("ic_shein", "com.zzkko/com.shein.user_service.welcome.WelcomeActivity"),
         ("ic_shein", "com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity"),
         ("ic_shein", "com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity"),
+        # Knuspr (de.knuspr.app): German grocery-delivery shop, the Rohlik group's German brand.
+        # No icon pack carries Knuspr and no device was reachable, so the component comes from the
+        # decompiled APK manifest in a security-research dataset (beerphilipp/taptrap, results
+        # 2025-05-20): of 22 activities exactly one carries MAIN + LAUNCHER, no aliases. The class is
+        # cz.rohlik.*, NOT de.knuspr.* -- Knuspr ships the Czech Rohlik group's app -- which is exactly
+        # why components are never inferred from the package name. APK was the 2024-12-18 build;
+        # confirm on a device. Not mapped: the sibling brands rohlik.cz, Gurkerl.at and Kifli.hu, which
+        # are separate packages with their own logos.
+        ("ic_knuspr", "de.knuspr.app/cz.rohlik.app.ui.RohlikActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

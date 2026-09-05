@@ -1429,6 +1429,7 @@
     <AppIcon name="com.zzkko/com.shein.user_service.welcome.WelcomeActivity" image="ic_shein" />
     <AppIcon name="com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity" image="ic_shein" />
     <AppIcon name="com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="de.knuspr.app/cz.rohlik.app.ui.RohlikActivity" image="ic_knuspr" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
