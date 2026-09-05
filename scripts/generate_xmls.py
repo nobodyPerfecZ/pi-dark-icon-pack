@@ -212,6 +212,10 @@ categories = {
         ("ic_barmer", "de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity"),
         # DAK App: component observed directly from the official APK's AndroidManifest.xml
         ("ic_dak", "de.dak.dak_app/de.dak.startup.StartUpActivity"),
+        # DocMorris: MainActivity observed directly from the official APK's AndroidManifest.xml;
+        # SplashActivity mapped as alias in case custom launchers look for it.
+        ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.MainActivity"),
+        ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.SplashActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),

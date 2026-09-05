@@ -199,6 +199,8 @@
     <item component="ComponentInfo{de.tk.tkapp/de.tk.tkapp.StartActivity}" drawable="ic_tk" />
     <item component="ComponentInfo{de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity}" drawable="ic_barmer" />
     <item component="ComponentInfo{de.dak.dak_app/de.dak.startup.StartUpActivity}" drawable="ic_dak" />
+    <item component="ComponentInfo{de.docmorris.pharmacyapp/de.comventure.commerce.MainActivity}" drawable="ic_docmorris" />
+    <item component="ComponentInfo{de.docmorris.pharmacyapp/de.comventure.commerce.SplashActivity}" drawable="ic_docmorris" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity}" drawable="ic_hellofresh" />
     <item component="ComponentInfo{com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity}" drawable="ic_hellofresh" />
