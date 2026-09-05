@@ -6428,6 +6428,37 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: a scale of 2.48 was tried first and its strokes went too thin there; at 2.6 the
     #   hexagon, the interior Y and both doorway notches stay open and the mark still reads as a cube.
     "ic_nebenan": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(2.6) translate(-22.1, -24.11)" d="M41.49 10.619 24.488.75a4.72 4.72 0 0 0-4.743 0L2.75 10.62A4.73 4.73 0 0 0 .4 14.697v18.834a4.71 4.71 0 0 0 2.35 4.07l7.096 4.122V30.767l3.541 2.035a.5.5 0 0 1 .232.41v10.703l6.113 3.563a4.77 4.77 0 0 0 4.751 0l6.114-3.563V33.212a.49.49 0 0 1 .24-.41l3.537-2.035v10.956l2.834-1.646 4.266-2.476a4.71 4.71 0 0 0 2.345-4.07V14.697a4.73 4.73 0 0 0-2.327-4.078M20.7 44.757l-4.248-2.467v-9.078a3.3 3.3 0 0 0-1.642-2.86l-5.305-3.057a1.65 1.65 0 0 0-2.476 1.432v8.065l-2.86-1.633a1.9 1.9 0 0 1-.935-1.629V15.256L20.7 25.396zM4.637 12.776l16.065 9.35V3.465zm18.908-9.31 16.06 9.31-16.06 9.35zM40.067 35.16a1.89 1.89 0 0 0 .943-1.629V15.256l-17.466 10.14v19.361l4.235-2.467v-9.074a3.32 3.32 0 0 1 1.66-2.86l5.314-3.057a1.65 1.65 0 0 1 2.471 1.432v8.061z"/>""",
+    # 381. Jodel (com.tellm.android.app). Hyperlocal, anonymous community app.
+    #   Launcher components observed from published appfilters rather than a device; Arcticons and
+    #   Delta-Icons carry the same three and nothing else:
+    #   com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity,
+    #   .../com.jodelapp.jodelandroidv3.view.LauncherActivity and .../com.jodelapp.jodelandroidv3.view.Launcher
+    #   — the app has moved its launcher class twice and still exposes the two older aliases, so all three
+    #   are needed. A launcher activity added since could be missing — confirm on the device the next time
+    #   the app is installed.
+    #   Traced from the official Play Store 512 tile (com.tellm.android.app); Jodel publishes no vector
+    #   anywhere (jodel.com serves only PNGs and simple-icons has no entry), so this is a bitmap trace of
+    #   the tile rather than a copy of a brand vector. Traced with potrace off a 768-px render of the tile
+    #   and verified against the tile's own pixels at IoU 0.9946; higher trace resolutions gained under
+    #   0.002 IoU for 50% more path data.
+    #   The emblem is the Jodel cat/fox face: pointed ears, a rounded muzzle, and a bandit mask band across
+    #   the eyes with two round eye holes.
+    #   In the tile's 512 coordinate space, the face bounds span x=[74.25, 438.50] (width 364.25) and
+    #   y=[115.00, 405.75] (height 290.75), centered at (256.38, 260.38).
+    #   Centered with transform="translate(96, 96) scale(0.3) translate(-256.38, -260.38)".
+    #   Scale 0.3 places the furthest reach — the ear tips — at r = 61.6 px from center (leaving a 22.4 px
+    #   margin to the r=84 canvas circle), inside the pack's r ≈ 58–66 band. The mark is wide and low,
+    #   spanning x in [42, 149] and y in [53, 138] (108 x 86 px), so the corner reach sets the scale.
+    #   Ink weight: 4,973 px, in line with the pack's other solid marks — Mastodon (5,352), Discord (5,180),
+    #   Pinterest (5,556) — rather than the median (~3,893), which belongs to thin glyphs.
+    #   Monochrome: the source is already two-tone, so it maps directly — the face is the glyph colour and
+    #   the mask band is drawn as a #313133 cutout on top of it, which leaves the two eyes standing in the
+    #   glyph colour without a third path. Both paths need fill-rule="evenodd".
+    #   Tested at 48 px: the ear notch, the mask band and both eye holes stay open and the face still reads.
+    "ic_jodel": """<g transform="translate(96, 96) scale(0.3) translate(-256.38, -260.38)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M237.7,405.2C231.7,404.3 219.9,402 217.7,401.3C216.6,401 213.6,400.1 211,399.3C208.4,398.5 205.8,397.6 205.2,397.3C204.5,396.9 203.7,396.7 203.3,396.7C202.9,396.7 201.6,396.2 200.4,395.7C199.3,395.2 195.8,393.7 192.7,392.4C186.2,389.8 171.5,382.3 163.8,377.8C160.9,376.1 158.4,374.7 158.1,374.7C157.9,374.7 156.9,374.3 156,373.8C150.2,370.8 140,368.2 124.4,365.6L121,365L121.2,359.3C122,336.6 106.9,322.7 81.6,322.7L74.5,322.7L75,320.2C77.3,306.9 83.8,282 86.3,276.3C86.8,275.2 88.5,271.5 90,268C95.5,255.6 105.3,239.7 113.5,229.8C116.2,226.5 116.7,225.6 116.3,223.8C116.1,222.6 115.7,219.6 115.3,217C114.9,214.4 114.2,209.3 113.6,205.7C105.6,152.2 106.4,118.5 115.6,115.5C125.4,112.3 158.5,128.2 209.5,160.5L217.9,165.9L222.5,165C239.1,161.6 277.1,161.4 289.3,164.7C294.1,166 295.5,165.5 308.4,158.4C362.5,128.9 400.8,114.1 408.2,120C415.4,125.7 413.9,156.2 404.4,200.7C403.9,203 403,207.2 402.4,210C401.8,212.8 400.9,217 400.3,219.3C398.8,225.9 398.4,228.8 399.1,229.2C402.5,231.5 414.9,251.1 420.9,263.7C428.2,278.8 430.9,286.6 435,305.7C435.6,308.6 436.6,312.9 437.1,315.3C437.6,317.7 438.2,320.3 438.4,321.2C438.7,322.6 438.6,322.7 431.8,322.7C406.8,322.7 393.1,334.3 392.2,356.2C392,361.2 391.8,365.3 391.7,365.3C387,365.3 364.4,370.1 363,371.4C362.7,371.7 362,372 361.5,372C360.1,372 352.3,375.8 346.3,379.3C324.5,392.4 299.1,401.7 276.7,405C268.9,406.1 244.5,406.3 237.7,405.2Z"/>
+        <path fill="#313133" fill-rule="evenodd" d="M203.7,324.4C174.2,318.6 130.4,275.6 132.2,254.2C133.5,237.9 168.4,222.3 203.3,222.4C218.3,222.4 221.4,223.2 238.1,230.9C240.2,231.9 242.3,232.7 242.8,232.7C243.3,232.7 244,232.9 244.4,233.3C248.5,237.3 267.4,235.6 279.4,230.1C296.1,222.5 296.8,222.3 309.7,222.4C329.4,222.4 349.8,227.4 365.8,236C383.8,245.7 386.6,253.3 378.5,270C370.5,286.1 347.9,307.9 328.6,317.9C309.7,327.6 302.6,327.3 283.3,315.7C279.5,313.4 275,310.7 273.3,309.8C260.5,303 247.8,304.8 232.1,315.5C225,320.3 216.9,323.6 209,324.9C208.3,325.1 205.9,324.8 203.7,324.4ZM212.5,287C219.9,283.9 224.3,275.4 222.7,267C219.7,250.9 197.7,247.6 189.7,262.1C181.5,276.8 196.9,293.5 212.5,287ZM318.7,286.3C327,281.7 330,272 325.7,263C317.9,246.2 292,252.1 292,270.7C292,284.6 306.3,293 318.7,286.3Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

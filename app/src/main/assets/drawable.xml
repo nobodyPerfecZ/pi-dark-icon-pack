@@ -90,6 +90,7 @@
     <item drawable="ic_mastodon" />
     <item drawable="ic_bluesky" />
     <item drawable="ic_nebenan" />
+    <item drawable="ic_jodel" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />

@@ -612,6 +612,13 @@ categories = {
         # Not installed here, so the component comes from published appfilters; Arcticons, Delta-Icons,
         # Lawnicons and snow each carry exactly this one and nothing else, so it is corroborated four ways.
         ("ic_nebenan", "de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity"),
+        # Jodel (com.tellm.android.app): Hyperlocal, anonymous community app.
+        # Not installed here, so the components come from published appfilters; Arcticons and Delta-Icons
+        # carry the same three and nothing else. The app has moved its launcher class twice and still
+        # exposes both older aliases, so all three are needed - dropping one silently loses the icon.
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity"),
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.view.LauncherActivity"),
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.view.Launcher"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),

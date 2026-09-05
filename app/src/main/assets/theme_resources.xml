@@ -550,6 +550,9 @@
     <AppIcon name="org.joinmastodon.android/org.joinmastodon.android.MainActivity" image="ic_mastodon" />
     <AppIcon name="xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity" image="ic_bluesky" />
     <AppIcon name="de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity" image="ic_nebenan" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity" image="ic_jodel" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.view.LauncherActivity" image="ic_jodel" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.view.Launcher" image="ic_jodel" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />

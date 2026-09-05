@@ -553,6 +553,9 @@
     <item component="ComponentInfo{org.joinmastodon.android/org.joinmastodon.android.MainActivity}" drawable="ic_mastodon" />
     <item component="ComponentInfo{xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity}" drawable="ic_bluesky" />
     <item component="ComponentInfo{de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity}" drawable="ic_nebenan" />
+    <item component="ComponentInfo{com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity}" drawable="ic_jodel" />
+    <item component="ComponentInfo{com.tellm.android.app/com.jodelapp.jodelandroidv3.view.LauncherActivity}" drawable="ic_jodel" />
+    <item component="ComponentInfo{com.tellm.android.app/com.jodelapp.jodelandroidv3.view.Launcher}" drawable="ic_jodel" />
 
     <!-- Messaging -->
     <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
