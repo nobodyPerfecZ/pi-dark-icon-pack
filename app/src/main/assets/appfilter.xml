@@ -1491,6 +1491,9 @@
     <item component="ComponentInfo{de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.plus.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
+    <item component="ComponentInfo{com.tier.app/com.tier.legacy.ui.splash.SplashActivity}" drawable="ic_tier" />
+    <item component="ComponentInfo{com.tier.app/com.tier.app.ui.splash.SplashActivity}" drawable="ic_tier" />
+    <item component="ComponentInfo{com.tier.app/app.LaunchActivity}" drawable="ic_tier" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{com.ridedott.rider/com.ridedott.rider.ui.MainActivity}" drawable="ic_dott" />
     <item component="ComponentInfo{ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity}" drawable="ic_bolt" />

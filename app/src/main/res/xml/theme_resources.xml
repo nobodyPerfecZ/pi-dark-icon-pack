@@ -1488,6 +1488,9 @@
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
+    <AppIcon name="com.tier.app/com.tier.legacy.ui.splash.SplashActivity" image="ic_tier" />
+    <AppIcon name="com.tier.app/com.tier.app.ui.splash.SplashActivity" image="ic_tier" />
+    <AppIcon name="com.tier.app/app.LaunchActivity" image="ic_tier" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity" image="ic_bolt" />

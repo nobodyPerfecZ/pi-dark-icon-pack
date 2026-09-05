@@ -6859,6 +6859,50 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: the "@" spiral closes up into a dot but the overall silhouette — ring, sweeping
     #   tail, nozzle head — still reads; the same limit ic_check24 hits, not a scale fault.
     "ic_clever_tanken": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.28) translate(-206.25, -260.75)" d="M84.5,393.3C67.3,392.4 55.2,390.1 49.3,386.8C47,385.6 37,369.4 37.5,367.8C37.8,367 41.3,372.8 41.3,374C41.3,374.4 41.6,374.6 42,374.4C42.3,374.1 41.9,372.6 41,370.8C40.1,369.1 38.8,365.7 38,363.4C37.1,361 36,358 35.5,356.7C34.9,355.4 33.6,352.1 32.6,349.3C31.6,346.6 29.8,341.9 28.7,339C27.5,336.1 25.9,331.7 25.2,329.3C24.4,326.9 23.4,324.5 22.9,323.9C22.4,323.4 22,322.3 22,321.6C22,320.9 21.7,320 21.4,319.6C21.1,319.3 20.3,317.5 19.8,315.7C19.2,313.8 18.3,311.1 17.7,309.7L16.6,307L17,311.7C17.6,317.6 17.2,317.2 15.4,309.7C11.2,292.5 9.9,281.9 11.4,277.4C31.7,218.1 115.6,190.3 169.4,225C217.3,255.9 207.6,339 154.9,350C129.1,355.3 75.4,352.1 64.9,344.5C43.9,329.4 52.4,279.4 78.3,265.9C88.4,260.6 98.4,259.8 126.2,261.7C140.1,262.6 144.8,262.7 149.3,262.2C156.1,261.3 155.4,260.9 154.2,265.3C146.8,293.4 140,324 140,329.5C140,331.7 149.7,330.8 155.6,328C177.2,317.8 182.4,277.1 165.1,254.1C140.4,221.3 71.2,227.6 45.3,265C25.7,293.4 27.4,341.1 48.6,358.4C60.4,368.2 76.5,371.6 110,371.6C170.2,371.6 191.5,362.5 208,329.8C214.4,317.1 215.6,312.6 219.3,289.3C226.2,245.8 236.5,219.2 250.4,209.2L253.4,207L253.6,201.3C253.9,195.1 255.5,189.9 258.2,186.7C259.6,185 285.7,164.4 300,153.5L303.7,150.8L307.3,152C316.6,155.2 323.9,153 340.3,142C350.3,135.3 355.3,132.8 363.7,130.2C373.9,127.1 400.1,127.8 402.3,131.3C402.7,131.9 400.3,151.9 399.8,152.4C399.7,152.5 397.2,152.2 394.4,151.7C377.7,148.5 363.4,152.4 346,164.9C336.3,171.8 335.5,173.2 337.7,179.8C340.3,187.2 340.7,199 338.8,205.9C330.7,234.4 289.2,252.1 268.6,235.9C264.5,232.7 264.5,232.7 258.7,241.3C249.8,254.8 244.8,271.1 241,299.7C233.9,353.4 208,384.5 163.9,392.4C156.8,393.7 102.7,394.3 84.5,393.3ZM100.6,329.9C112.7,323.9 121.9,296.3 115.9,284C110.3,272.6 95,277 87.7,292.2C75.2,318.3 82.3,339.1 100.6,329.9ZM16.1,304.2C15.5,303.2 15.4,303.2 15.4,305C15.3,306.4 15.5,306.7 16.1,306.2C16.6,305.7 16.6,305.1 16.1,304.2ZM298.6,216.9C307,214.9 312.6,210.1 314.9,203C316.2,199.1 316.4,191.3 315.2,191.3C313.8,191.4 284.1,215.6 284,216.8C283.9,218.2 293.2,218.3 298.6,216.9Z"/>""",
+    # 393. TIER (com.tier.app). E-scooter and e-moped sharing.
+    #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+    #   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.tier.app.json). Of its 101
+    #   activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+    #   com.tier.legacy.ui.splash.SplashActivity — note it is the "legacy" package that is current, not
+    #   the newer-looking com.tier.mytier.ui.splash.SplashActivity, which also exists in that build but
+    #   declares no launcher filter and is therefore NOT mapped. Guessing by name would have picked the
+    #   wrong one of those two.
+    #   Arcticons and Delta-Icons both additionally carry com.tier.app.ui.splash.SplashActivity (the name
+    #   before the legacy refactor) and app.LaunchActivity; both are mapped so older builds resolve.
+    #   app.LaunchActivity looks malformed but is an absolute class in a top-level "app" package, and it
+    #   is attested by two packs, so it is recorded as observed rather than corrected. Left out:
+    #   com.google.android.archive.ReactivateActivity, the Play archived-app stub, on the
+    #   ic_sketchbook/ic_waze precedent. The APK analysed was the 2024-12-18 build; confirm on the device
+    #   the next time the app is installed.
+    #   Related but separate: ic_dott (com.ridedott.rider). TIER and Dott merged as companies, but both
+    #   packages and both listings still exist with their own marks, so they stay separate entries.
+    #   Traced from the official Play Store 512 tile (com.tier.app); TIER has no standalone symbol — the
+    #   tile is the wordmark on a green-to-blue gradient — and publishes no vector, so this is a bitmap
+    #   trace, verified against the tile's own white pixels at IoU 0.9806. The gradient is irrelevant to a
+    #   flat one-colour glyph and is dropped.
+    #   The wordmark very nearly fills the tile, leaving only an 8 px margin each side, so it was checked
+    #   for clipping before tracing: it is NOT clipped — no white pixel touches column 0 or 511.
+    #   Traced as an outline, NOT set as a <text> element, as with ic_shein, ic_flink, ic_uber_eats,
+    #   ic_wolt and ic_gls.
+    #   Traced at the tile's NATIVE 512 px. 768 and 1024 score 0.9810 and 0.9835, but all three were
+    #   rendered at 192 px and produce 623, 627 and 626 px of ink — the same picture — so the cheapest
+    #   wins, on the ic_ups / ic_gls / ic_dpd / ic_clever_tanken precedent.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[7.75, 504.50] (width 496.75) and
+    #   y=[209.75, 303.50] (height 93.75), centered at (256.12, 256.62).
+    #   Centered with transform="translate(96, 96) scale(0.2013) translate(-256.12, -256.62)".
+    #   SIZED BY WIDTH, on the pack's wordmark convention rather than the r ≈ 58–66 symbol band: scale
+    #   0.2013 puts it at 99 px wide, with ic_rewe 100, ic_uber_eats 100, ic_wolt 100, ic_gls 100,
+    #   ic_bzst_iban 99, ic_check24 99, ic_otto 99, ic_ebay 99, ic_flink 98. Its r = 50.2 px follows.
+    #   At 5.3:1 this is the widest wordmark in the pack, so holding the width to 99 leaves it only 18 px
+    #   tall and makes it the LIGHTEST glyph here at 623 px of ink — under ic_check24 (794). That is the
+    #   convention working as intended, not an oversight: a wider mark at the same width is necessarily a
+    #   shorter one. Width 110 (r 55.3, ink 825) was rendered as an alternative and does read larger, but
+    #   it breaks a convention nine icons deep for one entry, so it was rejected.
+    #   Monochrome: one flat colour on a gradient ground, so it maps directly with no cutouts;
+    #   fill-rule="evenodd" keeps the counters of the "E" and "R" open.
+    #   Tested at 48 px: soft, comparable to ic_check24 at that size — four thin capitals in an 18 px band
+    #   is the limit of what the format holds, and no scale within the convention improves it.
+    "ic_tier": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2013) translate(-256.12, -256.62)" d="M70.2,302.8C69.3,301.9 69,292.2 69,265.3L69,229L40.2,229C5.8,229 7.8,229.7 8.2,218.5L8.5,210.5L77.9,210.2C156.1,210 150,209.3 150,218.5C150,228.3 150.3,228 138.6,228C132.9,228 119.5,228.3 108.7,228.7L89,229.3L89,265.5C89,292.2 88.7,301.9 87.8,302.8C86.2,304.4 71.8,304.4 70.2,302.8ZM175.1,302.6C174.3,301.7 174.1,288.6 174.2,255.9L174.5,210.5L182.8,210.2C188.1,210 191.7,210.3 192.6,211.1C195.1,213.2 194.6,301.6 192.1,303C189.1,304.5 176.5,304.3 175.1,302.6ZM219.7,302.8C218.1,301.6 218,297.9 218.2,256L218.5,210.5L280.5,210.5L342.5,210.5L342.5,219L342.5,227.5L290.5,228L238.5,228.5L238.5,238.5L238.5,248.5L284,249L329.5,249.5L329.5,257L329.5,264.5L283.8,264.8L238,265L238,275L238,285L289.2,285C317.4,285 341.1,285.4 341.8,285.9C342.7,286.4 343,288.9 342.8,294.6L342.5,302.5L324,303.1C287.7,304.3 221.5,304.1 219.7,302.8ZM369.2,256.8L369.5,210.5L416.5,210.2C466.7,209.9 473.9,210.4 482,214.5C493,220.1 497.4,227.9 497.4,242C497.6,260 489.1,268.7 469.7,270.7C462,271.5 461.6,271.1 484.5,285.9C508.9,301.7 509.3,302.4 493.8,302.8L483.1,303.1L468.3,293.4C460.2,288.1 449.2,280.9 444,277.4L434.5,271L411.5,271.2L388.5,271.5L388.2,287.2L387.9,303L378.5,303L369,303L369.2,256.8ZM471.7,251.8C477.9,248.4 479.8,241.5 476.5,235C473.2,228.6 472.7,228.5 428.5,228.5L388.5,228.5L388.2,239.9C388.1,246.2 388.2,252 388.5,252.7C389.3,255 467.4,254.1 471.7,251.8Z"/>""",
 }
 
 # Write SVGs out to directory.

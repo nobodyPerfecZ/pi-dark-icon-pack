@@ -1776,6 +1776,19 @@ categories = {
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.plus.activity.SplashScreen"),
+        # TIER (com.tier.app): E-scooter and e-moped sharing.
+        # com.tier.legacy.ui.splash.SplashActivity is observed from the real APK manifest
+        # (beerphilipp/taptrap dump, results 2025-05-20): of 101 activities it is the only one with
+        # MAIN + LAUNCHER, no aliases. Note it is the "legacy" package that is current -- the
+        # newer-looking com.tier.mytier.ui.splash.SplashActivity also exists but declares no launcher
+        # filter, so guessing by name would have picked the wrong one. The other two are older names
+        # carried by Arcticons and Delta-Icons; app.LaunchActivity looks malformed but is an absolute
+        # class in a top-level "app" package and is attested twice, so it is recorded as observed.
+        # Left out: the Play archived-app stub, on the ic_sketchbook/ic_waze precedent.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_tier", "com.tier.app/com.tier.legacy.ui.splash.SplashActivity"),
+        ("ic_tier", "com.tier.app/com.tier.app.ui.splash.SplashActivity"),
+        ("ic_tier", "com.tier.app/app.LaunchActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity"),
         ("ic_bolt", "ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity"),
