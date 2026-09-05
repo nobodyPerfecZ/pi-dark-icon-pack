@@ -1067,6 +1067,9 @@
     <item component="ComponentInfo{de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.MainActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity}" drawable="ic_ausweisapp" />
+    <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.base.MainActivity}" drawable="ic_warnwetter" />
+    <item component="ComponentInfo{de.dwd.warnapp/com.min.n.MainActivity}" drawable="ic_warnwetter" />
+    <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.MainActivity}" drawable="ic_warnwetter" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />

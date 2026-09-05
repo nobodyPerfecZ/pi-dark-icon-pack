@@ -5997,6 +5997,28 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
             <path fill-rule="evenodd" clip-rule="evenodd" d="M30.6029 28.7177C29.1938 28.7711 24.2953 28.8666 18.8165 27.6377L18.3663 29.6561C22.8289 30.6573 26.8731 30.8233 29.2011 30.8233C29.9015 30.8233 30.4364 30.8072 30.791 30.7915C30.7415 30.2566 30.6362 29.1012 30.6029 28.7177Z"/>
         </g>
     </g>""",
+    # 357. WarnWetter (de.dwd.warnapp). Deutscher Wetterdienst official weather & warning app.
+    #   Launcher components de.dwd.warnapp.base.MainActivity observed directly from the official
+    #   APK's AndroidManifest.xml; legacy aliases (com.min.n.MainActivity, de.dwd.warnapp.MainActivity)
+    #   corroborated by Arcticons.
+    #   Traced from the official Play Store 512 tile and the app's own vector assets
+    #   (res/drawable/ic_launcher_monochrome.xml in the official APK), which feature the silver cloud,
+    #   lightning bolt, and bold "DWD" mark. In flat monochrome, the official vector design separates
+    #   the cloud from the lightning bolt with a clean 16.4-unit horizontal cutout gap, keeping the
+    #   cloud and strike distinct.
+    #   In 1024 vector space, the mark spans x=343.5..684.4 (w=340.9) and y=243.9..756.5 (h=512.6),
+    #   perfectly centered at (513.95, 500.20).
+    #   Scale 0.2200 lands max reach at 63.69 px (20.31 px margin to the r=84 canvas circle) and ink
+    #   at 4,170 px, giving balanced visual weight alongside other solid/outline marks.
+    #   Top of cloud and bottom of DWD are precisely symmetric at 56.39 px from center.
+    #   Checked at 48 px: the cutout gap, lightning facets, and "DWD" lettering remain crisp.
+    "ic_warnwetter": """<g transform="translate(96, 96) scale(0.2200) translate(-513.95, -500.20)" fill="#D6DDF7">
+        <path d="M508.6,440.2H557.7H614.4C616.2,440.2 655.1,439 673.4,404.1C682.7,386.4 684.4,364.2 678.1,344.1C672,324.6 659.1,309 641.8,300.4C638.1,298.6 634.4,296.8 630.7,295.6C623.7,293.3 616.8,292.2 609.9,292.2C604.9,292.2 599.9,292.9 595.1,294.1L589,295.6L585.6,290.2C573.4,270.4 550.9,246.2 513.3,244.1C510.9,244 508.5,243.9 506.2,243.9C471.6,243.9 444.8,259.1 428.6,287.3C424.2,294.9 420.6,303.5 417.9,312.9L415.8,320L408.6,319.3C406.5,319 404.3,318.9 402.2,318.9C387,318.9 372.5,324.6 361.5,334.8C349.9,345.8 343.5,360.8 343.5,377.1C343.5,394.1 347.5,407.8 355.5,417.9C366,431.1 383.9,439.5 408.5,440.2H508.9"/>
+        <path d="M508.6,505.7H614.7L464.9,642.2L529,538.4H410.8L492.3,456.6H557.6L508.6,505.7Z"/>
+        <path d="M398.7,689.3V740.2H405.6C413.5,740.2 419.5,738 423.7,733.7C427.9,729.3 430,723 430,714.7C430,706.4 427.9,700.1 423.7,695.8C419.6,691.5 413.5,689.3 405.6,689.3H398.7ZM379.3,673H399.7C411.1,673 419.6,673.9 425.2,675.8C430.7,677.6 435.5,680.6 439.5,684.9C443.1,688.7 445.7,693 447.4,698C449.1,702.9 450,708.5 450,714.7C450,721 449.1,726.6 447.4,731.5C445.7,736.5 443.1,740.8 439.5,744.6C435.5,748.9 430.7,752 425,753.8C419.4,755.6 411,756.5 399.7,756.5H379.3V673Z"/>
+        <path d="M451.5,673H470.1L483.1,733.7L496,673H514.7L527.5,733.7L540.5,673H558.9L541.2,756.5H518.8L505.2,693L491.7,756.5H469.4L451.5,673Z"/>
+        <path d="M586.4,689.3V740.2H593.3C601.2,740.2 607.2,738 611.4,733.7C615.6,729.3 617.7,723 617.7,714.7C617.7,706.4 615.6,700.1 611.5,695.8C607.3,691.5 601.2,689.3 593.3,689.3H586.4ZM567,673H587.4C598.8,673 607.3,673.9 612.9,675.8C618.5,677.6 623.3,680.6 627.2,684.9C630.8,688.7 633.4,693 635.1,698C636.8,702.9 637.7,708.5 637.7,714.7C637.7,721 636.8,726.6 635.1,731.5C633.4,736.5 630.8,740.8 627.2,744.6C623.2,748.9 618.4,752 612.8,753.8C607.1,755.6 598.7,756.5 587.4,756.5H567V673Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

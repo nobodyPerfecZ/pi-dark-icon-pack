@@ -1118,6 +1118,11 @@ categories = {
         ("ic_elstersecure", "de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity"),
         ("ic_elstersecure", "de.elster.elstersecure.app/de.elster.elstersecure.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
+        # WarnWetter: MainActivity observed directly from the official APK's AndroidManifest.xml;
+        # legacy aliases corroborated by Arcticons.
+        ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.base.MainActivity"),
+        ("ic_warnwetter", "de.dwd.warnapp/com.min.n.MainActivity"),
+        ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),

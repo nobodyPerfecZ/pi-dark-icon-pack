@@ -1064,6 +1064,9 @@
     <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
+    <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.base.MainActivity" image="ic_warnwetter" />
+    <AppIcon name="de.dwd.warnapp/com.min.n.MainActivity" image="ic_warnwetter" />
+    <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.MainActivity" image="ic_warnwetter" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
