@@ -57,6 +57,7 @@
     <item drawable="ic_adidas_running" />
     <item drawable="ic_komoot" />
     <item drawable="ic_uber_eats" />
+    <item drawable="ic_wolt" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />

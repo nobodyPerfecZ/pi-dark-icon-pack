@@ -282,6 +282,15 @@ categories = {
         # APK was the 2024-12-18 build; confirm on a device.
         ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity"),
         ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity"),
+        # Wolt (com.wolt.android): Food and retail delivery marketplace.
+        # activities.LauncherActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 84 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # activities.MainActivity still exists in that build but no longer declares a launcher filter;
+        # Arcticons, Delta-Icons and Lawnicons all carry it, so it is mapped for older builds.
+        # Not mapped: com.wolt.courierapp (Wolt Courier Partner), a separate app for couriers rather
+        # than a variant of this one. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_wolt", "com.wolt.android/com.wolt.android.activities.LauncherActivity"),
+        ("ic_wolt", "com.wolt.android/com.wolt.android.activities.MainActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
