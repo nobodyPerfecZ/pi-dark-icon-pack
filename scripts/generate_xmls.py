@@ -216,6 +216,8 @@ categories = {
         # SplashActivity mapped as alias in case custom launchers look for it.
         ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.MainActivity"),
         ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.SplashActivity"),
+        # gesund.de: component observed directly from the official APK's AndroidManifest.xml
+        ("ic_gesund_de", "de.gesund.app/de.gesund.app.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
