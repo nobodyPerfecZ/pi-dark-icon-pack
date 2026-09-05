@@ -6110,6 +6110,34 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M14.85 27.2 C 14.85 25.31 14.31 11.14 14.17 4.39" stroke="#313133" stroke-width="0.6" stroke-linecap="round" fill="none"/>
         <path d="M6.52815 19.5111C7.24468 18.6353 12.8973 11.1118 12.9371 11.072L11.106 9.47974L6.32912 15.7692L3.74167 13.8585L2.229 15.6896L6.52815 19.5111Z" fill="#313133"/>
     </g>""",
+    # 363. Omio (com.goeuro.rosie). Travel booking platform for trains, buses, flights & ferries.
+    #   Launcher component com.goeuro.rosie.app.TopLevelActivity observed from maintained
+    #   appfilters (Arcticons and Lawnicons); legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity.
+    #   Traced from the official Play Store 512 tile (com.goeuro.rosie) and official brand SVG mark
+    #   (upload.wikimedia.org/wikipedia/commons/6/64/OMIO_blue.svg by DesignStudio). Features the signature
+    #   Omio coral dot in the upper-left quadrant and the sweeping upper-left quadrant of the "O" mark
+    #   in the bottom-right.
+    #   In 512 space:
+    #   - Coral dot: exact circle at (136.63, 131.00) with radius 76.23.
+    #   - "O" arc: centered at (429.0, 468.5), scaled 4.294 from the corporate brand SVG, spanning from the
+    #     bottom axis to the right axis with outer radius 287..303 and inner radius 128..130.
+    #   On the circular #313133 canvas (cx=96, cy=96, r=84), scale 0.2350 places the dot center at
+    #   (68.07, 66.74) with r=17.91, landing its furthest top-left reach at 58.36 px from canvas center
+    #   (25.64 px margin to the r=84 boundary circle). The sweeping "O" arc enters and exits the circular
+    #   boundary seamlessly via circleClip, leaving a crisp ~18.5 px gap between dot and arc crest (~4.6 px at 48 px).
+    #   Ink weight (~7,200 px) harmonizes naturally with adjacent marks like ic_youtube (6,913) and ic_bring (6,419).
+    #   Tested at 48 px: the dot, dark separation channel, and sweeping arc remain bold and instantly recognizable.
+    "ic_omio": """<defs>
+        <clipPath id="circleClip"><circle cx="96" cy="96" r="84"/></clipPath>
+    </defs>
+    <g clip-path="url(#circleClip)">
+        <g transform="translate(96, 96) scale(0.2350) translate(-255.5, -255.5)" fill="#D6DDF7">
+            <circle cx="136.63" cy="131.0" r="76.23"/>
+            <g transform="translate(429.0, 468.5) scale(4.294) translate(-116.35, -101.92)">
+                <path d="M 116.35 34.92 C 74.81 34.92 45.79 62.47 45.79 101.92 C 45.79 141.37 74.79 168.92 116.35 168.92 L 116.35 132.37 C 97.04 132.37 86.60 118.06 86.60 101.93 C 86.60 85.53 97.04 71.48 116.35 71.48 C 135.66 71.48 145.86 85.47 145.86 101.92 L 186.91 101.92 C 186.91 62.47 157.91 34.92 116.35 34.92 Z"/>
+            </g>
+        </g>
+    </g>""",
 }
 
 # Write SVGs out to directory.

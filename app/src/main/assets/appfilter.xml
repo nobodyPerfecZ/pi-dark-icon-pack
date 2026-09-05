@@ -143,6 +143,8 @@
     <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivityDefaultIcon}" drawable="ic_booking" />
     <item component="ComponentInfo{com.booking/com.booking.startup.HomeActivityMonochromeIcon}" drawable="ic_booking" />
     <item component="ComponentInfo{com.booking/com.booking.MainActivity}" drawable="ic_booking" />
+    <item component="ComponentInfo{com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity}" drawable="ic_omio" />
+    <item component="ComponentInfo{com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity}" drawable="ic_omio" />
     <item component="ComponentInfo{de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity}" drawable="ic_chefkoch" />
     <item component="ComponentInfo{de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_}" drawable="ic_chefkoch" />
     <item component="ComponentInfo{de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity}" drawable="ic_chefkoch" />

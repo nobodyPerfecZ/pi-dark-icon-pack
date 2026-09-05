@@ -152,6 +152,12 @@ categories = {
         ("ic_booking", "com.booking/com.booking.startup.HomeActivityDefaultIcon"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivityMonochromeIcon"),
         ("ic_booking", "com.booking/com.booking.MainActivity"),
+        # Omio (com.goeuro.rosie): Travel booking platform for trains, buses, flights & ferries.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.goeuro.rosie.app.TopLevelActivity; legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity).
+        # Confirm on a device the next time Omio is installed.
+        ("ic_omio", "com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity"),
+        ("ic_omio", "com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity"),

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <defs>
+        <clipPath id="circleClip"><circle cx="96" cy="96" r="84"/></clipPath>
+    </defs>
+    <g clip-path="url(#circleClip)">
+        <g transform="translate(96, 96) scale(0.2350) translate(-255.5, -255.5)" fill="#D6DDF7">
+            <circle cx="136.63" cy="131.0" r="76.23"/>
+            <g transform="translate(429.0, 468.5) scale(4.294) translate(-116.35, -101.92)">
+                <path d="M 116.35 34.92 C 74.81 34.92 45.79 62.47 45.79 101.92 C 45.79 141.37 74.79 168.92 116.35 168.92 L 116.35 132.37 C 97.04 132.37 86.60 118.06 86.60 101.93 C 86.60 85.53 97.04 71.48 116.35 71.48 C 135.66 71.48 145.86 85.47 145.86 101.92 L 186.91 101.92 C 186.91 62.47 157.91 34.92 116.35 34.92 Z"/>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -140,6 +140,8 @@
     <AppIcon name="com.booking/com.booking.startup.HomeActivityDefaultIcon" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.startup.HomeActivityMonochromeIcon" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.MainActivity" image="ic_booking" />
+    <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity" image="ic_omio" />
+    <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity" image="ic_omio" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity" image="ic_chefkoch" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_" image="ic_chefkoch" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity" image="ic_chefkoch" />
