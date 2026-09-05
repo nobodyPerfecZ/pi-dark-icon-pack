@@ -1147,6 +1147,15 @@ categories = {
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
+        # Tuta Mail: not installed here and no device was reachable, so the components come
+        # from published appfilters; Arcticons and Lawnicons carry the same two and
+        # Delta-Icons only the first. The package and BOTH activities still say "tutanota",
+        # from before the app was renamed to Tuta -- not a typo, and de.tutao.tutanota.Tutanota
+        # is the legacy launcher alias from that era. Not mapped: de.tutao.calendar (Tuta
+        # Calendar), a separate app with its own icon. Confirm on a device the next time it
+        # is installed.
+        ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.MainActivity"),
+        ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.Tutanota"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),

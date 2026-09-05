@@ -5753,6 +5753,82 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <circle cx="124.54" cy="252.65" r="22.8654" fill="#313133"/>
         <circle cx="387.45" cy="252.65" r="22.8684" fill="#313133"/>
     </g>""",
+    # 350. Tuta Mail (de.tutao.tutanota). A white "T" over an "M", drawn as three separate
+    #   flat pieces on the brand's dark red, and traced off the Play 512 tile - an opaque
+    #   image with only 48 distinct colours, white #FFFFFF on #850122, so the GREEN channel
+    #   separates them 1 against 255 and coverage is (G - 1) / 254 with nothing to model.
+    #   Three ink pieces and no holes: the top bar (16,117 px), the left wedge (7,644) and
+    #   the M (35,631). They never touch - the gaps measure 32.96, 33.67 and 34.40 units, one
+    #   separation of about 33.7 all round - so monochrome costs nothing and there is no
+    #   cutout anywhere.
+    #   The whole mark is POLYGONS. No curves at all: 4 + 3 + 13 = 20 straight edges, fitted
+    #   by total least squares at rms 0.04-0.07 and max 0.15. The directions fall into six
+    #   families - eight edges exactly horizontal, one exactly vertical, five at 107.02 +/-
+    #   0.05 (the M's three stems, its outer-right edge and the wedge's slant), three at 45.3
+    #   +/- 0.3, two at 135.7 +/- 0.2, and one each at 73.10 and 66.41. Worth noting that
+    #   180 - 107.02 = 72.98 against the measured 73.10: the M's inner-left diagonal is the
+    #   mirror of the stems, which is what makes the mark read as an isometric box rather than
+    #   a flat letterform.
+    #   Every corner is ROUNDED and all twenty share ONE radius. Fitting each corner
+    #   separately gives 2.13-2.42 where the fit is well conditioned and nonsense - up to
+    #   6.9 - where only four contour points span the corner, and the per-corner model scores
+    #   WORSE than a single global radius. Sweeping that one value puts the optimum at
+    #   rho = 2.05, coverage L1 87.9 against the per-corner version's 107.9.
+    #   THE VALIDATION, and this is the clearest case of the ic_nextcloud lesson the pack has
+    #   hit. IoU reads 0.98909 with a wildly one-sided residual - 652 model-only against 3
+    #   source-only - which anywhere else would mean gross dilation. It does not here. The
+    #   model's area is 59,866.5 against the source's coverage sum of 59,859.2, a match to
+    #   0.012%, and the coverage L1 error is 87.9 px spread over roughly 2,000 units of
+    #   boundary, i.e. 0.044 px of average edge error. The cause is visible pixel by pixel: on
+    #   an exactly axis-aligned edge the source's boundary pixel carries coverage of EXACTLY
+    #   0.500, which a "> 0.5" test drops, while the model renders 0.502 there and keeps it.
+    #   Nine long edges of this glyph are axis-aligned, so a knife-edge threshold flips a
+    #   one-pixel strip along every one of them. Scoring with ">= 0.5" instead flips the
+    #   residual to 57 against 333. Neither figure means anything; the area and the coverage
+    #   L1 do.
+    #   Measured bbox x 86.50..426.62, y 86.50..426.50 - 340.12 x 340.00, aspect 1.0004, so a
+    #   square to within 0.12 of a unit - centre (256.56, 256.50), the tile centre.
+    #   Furthest point is (106.8, 425.9), the M's bottom-left corner, at r 226.13.
+    #   Density 0.518, and because the mark is square the plain density band settles the scale
+    #   without the aspect selection ic_postbank and ic_nextcloud needed: of the 67 icons at
+    #   0.48-0.58 the median reach is 61.01 and the median ink 4,616, wanting scale 0.2698 and
+    #   0.2777 - 3% apart. Scale 0.2737 splits them at reach 60.91 and ink 4,278.
+    #   At 48 px the three pieces sit 2.26 px apart and stay distinct - checked; that gap is
+    #   the only thing in this glyph that could have closed.
+    "ic_tuta_mail": """<g transform="translate(96, 96) scale(0.2737) translate(-256.56, -256.50)" fill="#D6DDF7">
+        <!-- the T's crossbar: a parallelogram, its two long edges exactly horizontal -->
+        <path d="
+              M 114.97 86.50
+              L 365.29 86.50 A 2.050 2.050 0 0 1 366.75 87.11
+              L 426.01 147.01 A 2.050 2.050 0 0 1 424.55 150.50
+              L 174.06 150.50 A 2.050 2.050 0 0 1 172.60 149.89
+              L 113.51 89.99 A 2.050 2.050 0 0 1 114.97 86.50
+              Z"/>
+        <!-- the T's stem seen edge-on: a triangle whose left edge is exactly vertical -->
+        <path d="
+              M 90.00 114.08
+              L 146.05 169.89 A 2.050 2.050 0 0 1 146.57 171.94
+              L 90.51 356.03 A 2.050 2.050 0 0 1 86.50 355.43
+              L 86.50 115.53 A 2.050 2.050 0 0 1 90.00 114.08
+              Z"/>
+        <!-- the M: a 13-gon, the whole of it straight edges and 2.05 corners -->
+        <path d="
+              M 105.97 423.65
+              L 178.80 185.62 A 2.050 2.050 0 0 1 180.76 184.17
+              L 227.15 184.17 A 2.050 2.050 0 0 1 229.12 185.62
+              L 261.76 293.07 A 2.050 2.050 0 0 0 265.15 293.95
+              L 377.84 184.75 A 2.050 2.050 0 0 1 379.26 184.17
+              L 424.51 184.17 A 2.050 2.050 0 0 1 426.47 186.82
+              L 353.57 425.05 A 2.050 2.050 0 0 1 351.61 426.50
+              L 303.92 426.50 A 2.050 2.050 0 0 1 301.95 423.85
+              L 347.73 274.31 A 2.050 2.050 0 0 0 344.34 272.25
+              L 268.23 346.91 A 2.050 2.050 0 0 1 266.79 347.50
+              L 240.96 347.50 A 2.050 2.050 0 0 1 239.08 346.27
+              L 207.49 273.94 A 2.050 2.050 0 0 0 203.65 274.16
+              L 157.52 424.85 A 2.050 2.050 0 0 1 155.56 426.30
+              L 107.93 426.30 A 2.050 2.050 0 0 1 105.97 423.65
+              Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
