@@ -5399,6 +5399,110 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 123.75 852.78
               A 14.077 14.077 0 0 1 132.35 827.56 Z"/>
     </g>""",
+    # 346. HVB Mobile Banking (eu.unicreditgroup.hvbapptan). The tile carries the UniCredit
+    #   group mark, not an HVB-specific one - HVB is UniCredit's German bank and uses the
+    #   group logo - so this glyph would serve a sibling group app too. It is a full-bleed
+    #   red disc with a white ribbon slashed across it, and it is traced off the Play 512
+    #   tile, which is a genuine RGBA image: red #E30613, white #FFFFFF and TRANSPARENT
+    #   outside the disc. The ink is the red, so coverage is alpha * (255 - G) / 249, which
+    #   is 1 on red, 0 on white and 0 on transparent in one expression - both the disc's
+    #   outer edge (red against transparent, antialiased in alpha) and the ribbon's edge
+    #   (red against white, antialiased in G) come out of the same field. Red ink is
+    #   155,868 px, 59.5% of the tile.
+    #   The disc is the tile's inscribed circle: fitted on the 1,855 contour points within
+    #   4 px of r = 256 it lands at centre (255.508, 255.507) and r 256.112, rms 0.232 - the
+    #   tile centre to 0.01 px. It touches all four edges, so the artwork has NO padding.
+    #   The white ribbon overshoots the disc at both ends, reaching r 287.9 where the disc
+    #   is 256.1, and the red follows it out to r 291.8 in two sharp tips at (44.62, 453.0)
+    #   and (482.0, 80.89) - turn angles 149.3 and 143.5 degrees, the ONLY corners in the
+    #   whole mark. In monochrome the white overshoot is invisible, background on background,
+    #   but its effect survives anyway: the dark slash reads as running out past the disc,
+    #   which is exactly what the white tips do against the white page.
+    #   The red is TWO components, 86,572 and 69,209 px, so the glyph is two subpaths - the
+    #   upper-left lobe and the lower-right one - and needs no cutout. A third red "component"
+    #   of a single pixel at (481, 80) is a stray in the source and is dropped.
+    #   Each lobe is one circular arc plus a run of ribbon boundary: the upper-left lobe a
+    #   169.97 degree arc from (58.0, 418.5) to (421.0, 61.3) then 16 cubics back, the
+    #   lower-right lobe a 155.28 degree arc from (483.5, 136.0) to (98.7, 459.0) then 17
+    #   cubics in three runs, split at the two sharp tips.
+    #   THE TRAP, and it is a good one. Emitting each arc as a SINGLE SVG "A" command gave
+    #   IoU 0.9698 with a clean 1-px rim - green all along the upper-left, red all along the
+    #   lower-right - which is the exact signature of a half-pixel convention error and is
+    #   NOT one: sweeping the offset from 0.0 to 0.5 moved IoU by 0.0004. The real cause is
+    #   that both arcs are within 25 degrees of a semicircle, where the centre implied by two
+    #   endpoints plus a radius is ill-conditioned. A sub-pixel error in an endpoint swung the
+    #   RENDERED circle to centre (258.42, 259.08) on one lobe and radius 257.71 on the other,
+    #   against the source's (255.51, 255.51) and 256.11. What settled it was fitting a circle
+    #   to the model's own rendered boundary and comparing it with the source's - a rim that
+    #   is uniform in width but flips sign across the shape is a CENTRE error, not a
+    #   convention error. Fix: project the junction points onto the fitted circle and split
+    #   each arc into three arcs of at most 60 degrees through exactly computed points. IoU
+    #   went to 0.99892 and the rim vanished.
+    #   Fit tolerance 0.45 px, 33 cubics in all; 0.20 px buys 0.0004 of IoU for 71 cubics.
+    #   Final IoU 0.99892, 48 model-only against 121 source-only px out of 155,868.
+    #   Coordinates carry the usual +0.5 for pixel centres to pixel corners.
+    #   Measured bbox is the whole tile, -0.5..511.5 both ways, centre (255.5, 255.5) - the
+    #   tile centre - so no centring question. Density 0.595.
+    #   Sizing needed a different rule than usual, and this is the second full-disc glyph the
+    #   pack has taken after ic_chrome. A solid disc cannot meet a reach median and an ink
+    #   median at once: at the 0.56-0.72 band's median reach of 57.55 a disc carries about
+    #   10,400 ink against that band's median of 5,325. So it is sized on the DISC rather than
+    #   on the reach - scale 0.1940 puts the disc's radius at 49.69, which is ic_chrome's
+    #   measured reach of 49.68 to two decimals, i.e. the pack's two disc glyphs now match.
+    #   The two ribbon tips then throw to 55.93 and ink lands at 5,692, 7% over the band
+    #   median, which is simply what a disc costs.
+    #   At 48 px the disc is 24.8 px across and the slash is 1.53 px at its narrowest point
+    #   (the ribbon is 31.47 units wide there, down by the bottom-left tip). Checked at 48:
+    #   the slash stays open the whole way and even the ribbon's fold still reads.
+    "ic_hvb_mobile_banking": """<g transform="translate(96, 96) scale(0.1940) translate(-256.00, -256.00)" fill="#D6DDF7">
+        <!-- the upper-left lobe: a 169.97 degree arc, split in three so the centre stays put,
+             then the ribbon's upper edge with its fold -->
+        <path d="
+              M 58.51 419.07
+              A 256.1118 256.1118 0 0 1 11.24 180.65
+              A 256.1118 256.1118 0 0 1 184.43 10.10
+              A 256.1118 256.1118 0 0 1 422.09 61.05
+              C 421.20 61.04 420.39 61.66 419.50 61.76
+              C 418.84 61.84 418.17 61.64 417.50 61.66
+              C 416.50 61.69 415.50 61.53 414.50 61.51
+              C 412.50 61.47 410.50 61.34 408.50 61.29
+              C 403.83 61.19 399.17 61.23 394.50 61.21
+              C 385.50 61.17 376.50 61.08 367.50 61.28
+              C 350.18 61.65 332.80 62.29 315.50 63.19
+              C 296.43 64.18 246.62 66.92 230.50 72.33
+              C 227.71 73.27 224.26 75.08 222.50 77.62
+              C 220.00 81.24 219.66 85.45 221.30 89.50
+              C 224.55 97.55 267.59 115.35 268.83 123.50
+              C 269.06 125.00 269.03 126.73 268.50 128.17
+              C 265.84 135.45 244.11 161.53 238.02 169.50
+              C 216.51 197.64 194.66 225.62 174.16 254.50
+              C 150.31 288.09 126.64 321.78 103.17 355.50
+              C 88.36 376.77 73.79 398.26 58.51 419.07 Z"/>
+        <!-- the lower-right lobe: the ribbon's lower edge and the two sharp tips that curl
+             out past the disc, then a 155.28 degree arc back, split in three -->
+        <path d="
+              M 99.67 458.86
+              C 70.79 479.70 67.57 487.73 45.12 453.50
+              C 45.29 453.60 45.30 453.01 45.50 453.03
+              C 45.74 453.05 45.85 453.37 46.06 453.50
+              C 46.88 453.99 46.16 453.78 47.29 454.50
+              C 47.80 454.83 48.38 455.22 48.92 455.50
+              C 50.43 456.26 51.79 456.83 53.50 456.95
+              C 57.06 457.19 59.55 455.96 62.50 454.28
+              C 67.55 451.39 72.32 447.86 77.07 444.50
+              C 160.23 385.63 240.37 321.15 317.50 253.93
+              C 356.06 220.33 393.69 185.74 431.50 151.31
+              C 441.63 142.08 471.74 116.06 477.89 106.50
+              C 481.62 100.71 483.20 94.41 482.87 87.50
+              C 482.80 86.10 482.13 84.89 481.98 83.50
+              C 481.90 82.80 482.53 81.66 482.50 81.39
+              C 486.70 86.37 491.99 91.60 494.84 97.50
+              C 500.65 109.52 496.02 123.01 487.77 132.50
+              C 486.26 134.23 484.37 135.50 482.85 137.11
+              A 256.1118 256.1118 0 0 1 489.80 360.58
+              A 256.1118 256.1118 0 0 1 318.57 504.36
+              A 256.1118 256.1118 0 0 1 99.67 458.86 Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

@@ -1272,6 +1272,18 @@ categories = {
         # Note this is a THIRD fiducia package alongside the ic_vr_banking rows above.
         # Confirm on a device the next time it is installed.
         ("ic_vr_securego_plus", "de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity"),
+        # HVB Mobile Banking: not installed here and no device was reachable, so the
+        # component comes from published appfilters; Arcticons and Lawnicons carry exactly
+        # this one and nothing else, the latter naming it "HVB". The package still says
+        # "apptan", from the app's origin as HVB's appTAN authorisation app before it became
+        # the full banking app -- not a typo. Both packs point it at their generic UniCredit
+        # drawable, which is right: the tile carries the UniCredit group mark rather than an
+        # HVB-specific one. Not mapped: the group's other national apps (com.unicredit,
+        # com.bankaustria.android.olb, the hr.asseco.android.jimba.mUCI.* family,
+        # eu.unicredit.internet.buddybank) -- separate apps, and ic_hvb_mobile_banking would
+        # fit them if they are ever wanted. Confirm on a device the next time it is
+        # installed.
+        ("ic_hvb_mobile_banking", "eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),

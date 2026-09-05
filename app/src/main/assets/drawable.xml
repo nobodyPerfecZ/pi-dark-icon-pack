@@ -216,6 +216,7 @@
     <item drawable="ic_revolut" />
     <item drawable="ic_verivox" />
     <item drawable="ic_vr_securego_plus" />
+    <item drawable="ic_hvb_mobile_banking" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
