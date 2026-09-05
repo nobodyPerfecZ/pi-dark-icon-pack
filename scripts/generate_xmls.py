@@ -157,6 +157,17 @@ categories = {
         # by Arcticons and Lawnicons, and is mapped for older builds. Confirm on a device.
         ("ic_trivago", "com.trivago/com.trivago.ft.main.frontend.MainActivity"),
         ("ic_trivago", "com.trivago/com.trivago.ft.splash.frontend.SplashActivity"),
+        # Ryanair (com.ryanair.cheapflights): Airline booking and boarding passes.
+        # ui.SplashScreenActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 122 activities it is the only one with MAIN + LAUNCHER, no aliases;
+        # all three packs carry it too. The second entry, whose class string equals the package, parses
+        # as class "cheapflights" in package "com.ryanair" -- legal but unusual, absent from that build,
+        # and carried only by Arcticons and Lawnicons. It is either a genuine legacy launcher or a
+        # malformed icon request; mapped anyway, since a component that does not exist costs nothing
+        # while omitting a real one loses the icon silently. Left out: the Play archived-app stub.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_ryanair", "com.ryanair.cheapflights/com.ryanair.cheapflights.ui.SplashScreenActivity"),
+        ("ic_ryanair", "com.ryanair.cheapflights/com.ryanair.cheapflights"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.CityListActivity-Launcher"),
