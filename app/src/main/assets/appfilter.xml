@@ -1411,6 +1411,9 @@
     <item component="ComponentInfo{com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity}" drawable="ic_deepl" />
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_google_authenticator" />
     <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}" drawable="ic_google_authenticator" />
+    <item component="ComponentInfo{com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity}" drawable="ic_aegis" />
+    <item component="ComponentInfo{com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity}" drawable="ic_aegis" />
+    <item component="ComponentInfo{com.beemdevelopment.aegis.debug/com.beemdevelopment.aegis.ui.MainActivity}" drawable="ic_aegis" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_github" />
     <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="ic_github" />
     <item component="ComponentInfo{com.github.android/com.github.android.activities.SplashScreenActivity}" drawable="ic_github" />

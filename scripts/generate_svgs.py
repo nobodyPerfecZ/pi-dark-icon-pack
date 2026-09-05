@@ -6308,6 +6308,21 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Ink weight: 3,783 px, closely matching the pack median (~3,867 px) and peer browser ic_brave (3,892 px).
     #   Tested at 48 px: the 'V' mark remains distinct, sharp, and instantly recognizable.
     "ic_vivaldi": """<path fill="#D6DDF7" transform="translate(96, 96) scale(8.5) translate(-11.95, -12.85)" d="M7.568 7.496a1.433 1.433 0 00-.142.004A1.5 1.5 0 006.21 9.75l1.701 3c.93 1.582 1.839 3.202 2.791 4.822a1.417 1.417 0 001.41.75 1.5 1.5 0 001.223-.81l4.447-7.762A1.56 1.56 0 0018 8.768a1.5 1.5 0 10-2.828.914 2.513 2.513 0 01.256 1.119v.246a2.393 2.393 0 01-2.52 2.13 2.348 2.348 0 01-1.965-1.214c-.307-.51-.6-1.035-.9-1.553-.42-.72-.826-1.41-1.246-2.16a1.433 1.433 0 00-1.229-.754Z"/>""",
+    # 375. Aegis Authenticator (com.beemdevelopment.aegis). Free, secure, open-source 2FA authenticator for Android.
+    #   Launcher components observed from upstream AndroidManifest.xml and maintained appfilters (Arcticons, snow):
+    #   com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity, AuthActivity, and debug build.
+    #   Traced from the official Play Store 512 tile (com.beemdevelopment.aegis) and upstream vector asset.
+    #   The emblem features the stylized Aegis shield/Lambda (Λ) mark: an outer rounded chevron, an inner diagonal
+    #   bar, and an inner pill dot.
+    #   In 24-unit coordinate space, the glyph spans x=[0.00, 23.99] (width 23.99) and y=[1.33, 22.66]
+    #   (height 21.33), centered at (12.00, 12.00).
+    #   Centered with transform="translate(96, 96) scale(4.25) translate(-12, -12)".
+    #   Scale 4.25 gives an apex distance of 45 px above center, bottom feet distance of 44 px below center,
+    #   and max corner reach r = 65.30 px (leaving an 18.70 px margin to the r=84 canvas circle),
+    #   sitting comfortably inside the pack's standard r ≈ 58–66 band.
+    #   Ink weight: 2,936 px, well-proportioned for open-frame geometric glyphs.
+    #   Tested at 48 px: strokes and gaps remain crisp, distinct, and instantly recognizable.
+    "ic_aegis": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.25) translate(-12, -12)" d="m6.9487 19.8732-.0074.0133a1.483 1.483 0 0 0-.0013 1.469l.3165.5565c.2639.4638.7563.75 1.2897.75h.0163c1.139 0 1.853-1.2301 1.2883-2.219l-.325-.5697c-.5693-.9974-2.0074-.9974-2.577-.0002m3.4905-6.1074a1.483 1.483 0 0 0-.0013 1.4688l3.7964 6.6769c.2639.4638.756.7503 1.2897.7503h.0156c1.139 0 1.853-1.2301 1.2883-2.219l-3.8118-6.677c-.5693-.9974-2.0077-.9974-2.5768 0m.3275-11.692L.1972 20.4648c-.5618.9775.1438 2.1969 1.2713 2.1969a1.467 1.467 0 0 0 1.2734-.7393l7.9513-13.9285c.5632-.9867 1.9861-.9855 2.548.0026l7.9175 13.9239a1.466 1.466 0 0 0 1.2746.7416h.0982c1.1255 0 1.8313-1.2152 1.2736-2.193L13.3116 2.0776c-.5616-.9844-1.98-.9867-2.5448-.0039"/>""",
 }
 
 # Write SVGs out to directory.

@@ -1597,6 +1597,11 @@ categories = {
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity"),
+        # Aegis Authenticator (com.beemdevelopment.aegis): Free, secure, open-source 2FA authenticator.
+        # Main activity observed directly from upstream AndroidManifest.xml and corroborated by Arcticons & snow.
+        ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"),
+        ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity"),
+        ("ic_aegis", "com.beemdevelopment.aegis.debug/com.beemdevelopment.aegis.ui.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.main.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.SplashScreenActivity"),
