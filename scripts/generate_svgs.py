@@ -6817,6 +6817,48 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   The mark spans x in [54, 137] and y in [46, 145] — taller than wide, as the cube is.
     #   Tested at 48 px: the three seams stay open and the cube still reads as three faces, not a blob.
     "ic_dpd": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.23) translate(-256.38, -258.5)" d="M242.9,469.8C86.8,377.6 75.7,370.7 73.4,365.3C72.1,362.2 71.1,170 72.4,170C73,170 238.3,265 239.8,266.2C240.7,267 241,283.2 241,341.2C241,423.7 240.3,417.3 249.4,422.4C257.6,427 263.5,425.9 272.2,418.2C273.9,416.8 274,411.4 274,332.5C274,253.6 273.9,248.2 272.2,246.8C271.3,245.9 228.4,220.8 177,191C125.6,161.2 83.1,136.5 82.7,136.1C81.1,134.6 252,41.5 257,41.2C261.3,40.9 427.8,132.5 428.3,135.5C428.4,135.9 402,152.4 369.6,172.1C337.2,191.8 310.3,208.5 309.8,209.2C308.7,211 308.8,225.8 310,228C311.3,230.4 322.2,237 324.8,237C326.6,237 435.6,171.7 438.5,168.9C439,168.4 439.8,168 440.2,168C440.6,168 441,211.7 441,265C441,369.4 441.2,365.9 435.9,370.6C433.7,372.6 271.3,470.7 264.1,474.4C258.4,477.4 254.3,476.5 242.9,469.8Z"/>""",
+    # 392. clever tanken (de.mobilesoftwareag.clevertanken). German fuel-price comparison app.
+    #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+    #   security-research dataset (beerphilipp/taptrap, results 2025-05-20,
+    #   de.mobilesoftwareag.clevertanken.json). Of its 41 activities exactly ONE carries MAIN + LAUNCHER,
+    #   with no activity-aliases: de.mobilesoftwareag.clevertanken.activities.SplashActivity. Arcticons
+    #   and Delta-Icons both also carry the older de.mobilesoftwareag.clevertanken.CleverTankenActivity,
+    #   which still exists in that build but no longer declares a launcher filter; it is mapped so older
+    #   builds resolve. The APK analysed was the 2024-12-18 build; confirm on the device the next time
+    #   the app is installed.
+    #   Traced from the official Play Store 512 tile (de.mobilesoftwareag.clevertanken), verified against
+    #   the tile's own white pixels at IoU 0.9864.
+    #   THE BADGE IS DISCARDED. This is the first source in the pack that is a skeuomorphic badge rather
+    #   than a flat mark: a glossy blue disc with a bevelled rim, a gradient, a gloss highlight and a drop
+    #   shadow, carrying a white emblem. Only the emblem is traced. The blue disc is the artwork's own
+    #   background — this pack supplies its own charcoal circle — and the gradients, bevel, gloss and
+    #   shadow are exactly what the style guide's "Effects: None" rule excludes.
+    #   The emblem is an "@" whose tail sweeps up and becomes a fuel-pump nozzle.
+    #   Extracting it needed a low-saturation brightness threshold rather than a colour match, because
+    #   the emblem is shaded silver-to-white rather than flat. At a tight threshold the bevel shading
+    #   splits it into two large components (13,818 + 12,468 px); loosening it to min-channel > 140 with
+    #   saturation < 70 merges the emblem into one piece, and the trace then keeps only the largest
+    #   connected component, which drops the leftover bevel specks.
+    #   NOTE THE OFF-CENTRE TRANSLATE: the emblem sits left of centre inside the badge, so its own bounds
+    #   centre on (206.25, 260.75), NOT the tile centre (255.5, 255.5) that most entries here use. The
+    #   glyph is centred on the emblem, not on the artwork it was cut from — do not "fix" this to 255.5.
+    #   In the tile's 512 coordinate space, the emblem bounds span x=[10.50, 402.00] (width 391.50) and
+    #   y=[128.00, 393.50] (height 265.50).
+    #   Centered with transform="translate(96, 96) scale(0.28) translate(-206.25, -260.75)".
+    #   Scale 0.28 places the furthest reach at r = 65.0 px from center, at the top of the pack's
+    #   r ≈ 58–66 band, for the ic_radio_de reason: a light, open, mostly-linear mark laid out along a
+    #   diagonal needs the reach to carry weight. Sizing by ink instead would demand S ≈ 0.35 and a
+    #   r ≈ 82 that would all but touch the r=84 canvas circle, so reach governs here.
+    #   Ink weight: 2,112 px, well under the median (~3,893) — this is a ribbon of constant width, and
+    #   it is wide and low, spanning x in [42, 150] against y in [59, 132] (109 x 74 px).
+    #   0.26 (r 60.6) was rendered first and read as slighter than ic_radio_de beside it.
+    #   Traced at 768 px: 1024 scores 0.9887 for 64% more path data but renders 2 px of ink differently
+    #   out of 2,112, i.e. identically — the ic_ups / ic_gls / ic_dpd precedent. (512 -> 0.9813.)
+    #   Monochrome: one path, no cutouts — the emblem is a single connected ribbon and fill-rule="evenodd"
+    #   opens the "@" counter, its inner spiral and the nozzle's eye.
+    #   Tested at 48 px: the "@" spiral closes up into a dot but the overall silhouette — ring, sweeping
+    #   tail, nozzle head — still reads; the same limit ic_check24 hits, not a scale fault.
+    "ic_clever_tanken": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.28) translate(-206.25, -260.75)" d="M84.5,393.3C67.3,392.4 55.2,390.1 49.3,386.8C47,385.6 37,369.4 37.5,367.8C37.8,367 41.3,372.8 41.3,374C41.3,374.4 41.6,374.6 42,374.4C42.3,374.1 41.9,372.6 41,370.8C40.1,369.1 38.8,365.7 38,363.4C37.1,361 36,358 35.5,356.7C34.9,355.4 33.6,352.1 32.6,349.3C31.6,346.6 29.8,341.9 28.7,339C27.5,336.1 25.9,331.7 25.2,329.3C24.4,326.9 23.4,324.5 22.9,323.9C22.4,323.4 22,322.3 22,321.6C22,320.9 21.7,320 21.4,319.6C21.1,319.3 20.3,317.5 19.8,315.7C19.2,313.8 18.3,311.1 17.7,309.7L16.6,307L17,311.7C17.6,317.6 17.2,317.2 15.4,309.7C11.2,292.5 9.9,281.9 11.4,277.4C31.7,218.1 115.6,190.3 169.4,225C217.3,255.9 207.6,339 154.9,350C129.1,355.3 75.4,352.1 64.9,344.5C43.9,329.4 52.4,279.4 78.3,265.9C88.4,260.6 98.4,259.8 126.2,261.7C140.1,262.6 144.8,262.7 149.3,262.2C156.1,261.3 155.4,260.9 154.2,265.3C146.8,293.4 140,324 140,329.5C140,331.7 149.7,330.8 155.6,328C177.2,317.8 182.4,277.1 165.1,254.1C140.4,221.3 71.2,227.6 45.3,265C25.7,293.4 27.4,341.1 48.6,358.4C60.4,368.2 76.5,371.6 110,371.6C170.2,371.6 191.5,362.5 208,329.8C214.4,317.1 215.6,312.6 219.3,289.3C226.2,245.8 236.5,219.2 250.4,209.2L253.4,207L253.6,201.3C253.9,195.1 255.5,189.9 258.2,186.7C259.6,185 285.7,164.4 300,153.5L303.7,150.8L307.3,152C316.6,155.2 323.9,153 340.3,142C350.3,135.3 355.3,132.8 363.7,130.2C373.9,127.1 400.1,127.8 402.3,131.3C402.7,131.9 400.3,151.9 399.8,152.4C399.7,152.5 397.2,152.2 394.4,151.7C377.7,148.5 363.4,152.4 346,164.9C336.3,171.8 335.5,173.2 337.7,179.8C340.3,187.2 340.7,199 338.8,205.9C330.7,234.4 289.2,252.1 268.6,235.9C264.5,232.7 264.5,232.7 258.7,241.3C249.8,254.8 244.8,271.1 241,299.7C233.9,353.4 208,384.5 163.9,392.4C156.8,393.7 102.7,394.3 84.5,393.3ZM100.6,329.9C112.7,323.9 121.9,296.3 115.9,284C110.3,272.6 95,277 87.7,292.2C75.2,318.3 82.3,339.1 100.6,329.9ZM16.1,304.2C15.5,303.2 15.4,303.2 15.4,305C15.3,306.4 15.5,306.7 16.1,306.2C16.6,305.7 16.6,305.1 16.1,304.2ZM298.6,216.9C307,214.9 312.6,210.1 314.9,203C316.2,199.1 316.4,191.3 315.2,191.3C313.8,191.4 284.1,215.6 284,216.8C283.9,218.2 293.2,218.3 298.6,216.9Z"/>""",
 }
 
 # Write SVGs out to directory.

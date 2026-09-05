@@ -1757,6 +1757,14 @@ categories = {
         ("ic_dpd", "de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
+        # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
+        # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # CleverTankenActivity is the older launcher name -- it still exists in that build but no longer
+        # declares a launcher filter -- and Arcticons and Delta-Icons both carry it, so it is mapped for
+        # older builds. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity"),
+        ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),

@@ -1475,6 +1475,8 @@
     <AppIcon name="de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity" image="ic_dpd" />
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
+    <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity" image="ic_clever_tanken" />
+    <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
