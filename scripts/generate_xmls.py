@@ -1501,6 +1501,11 @@ categories = {
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE"),
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT"),
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity"),
+        # Notino: not installed here and no device was reachable, so the components come from
+        # published appfilters (Arcticons). Maps both LauncherActivity and CoreActivity.
+        # Confirm on a device the next time Notino is installed.
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity"),
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

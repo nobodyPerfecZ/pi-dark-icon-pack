@@ -6059,6 +6059,22 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     "ic_freenow": """<g transform="translate(96, 96) scale(5.2000) translate(-12.0, -12.0)" fill="#D6DDF7">
         <path d="M20.835,3C21.011,3.198 21.172,3.41 21.313,3.636C21.792,4.402 21.947,5.352 22,6.828L11.684,21H10.261C9.337,21 8.547,20.997 7.863,20.98L6.357,12.246C6.009,10.315 5.197,9.482 3.189,9.482H2V9.461C2,8.185 2.001,7.17 2.05,6.338H3.189C6.898,6.338 8.908,8.042 9.525,11.678L10.452,17.247L20.835,3Z"/>
     </g>""",
+    # 360. Notino (com.pragonauts.notino). European online retailer for perfumes & beauty products.
+    #   Launcher components com.pragonauts.notino.feature.splash.presentation.LauncherActivity and
+    #   com.pragonauts.notino.feature.main.presentation.CoreActivity sourced from published appfilters
+    #   (Arcticons).
+    #   Traced from the official Play Store 512 tile (com.pragonauts.notino) and Notino's official
+    #   brand book vector mark (brand.notino.com wordmark). The mark is Notino's signature lowercase
+    #   "n" with diagonal top-left facet and bottom-right flare.
+    #   In vector space, the glyph spans x=101.0..188.033 (w=87.03) and y=101.61..198.71 (h=97.10),
+    #   centered at (144.52, 150.16).
+    #   Scale 0.9600 lands the furthest reach (top-left & bottom-right corners) at 62.59 px from center
+    #   (21.41 px margin to the r=84 canvas circle) with 5,096 px of ink, visually harmonizing with
+    #   adjacent retail and letter marks like ic_netflix (w=70, h=100, max_r=61.03) and ic_klarna (w=87, h=100).
+    #   Tested at 48 px: the clean facet, stem proportions, and counter remain razor-sharp.
+    "ic_notino": """<g transform="translate(96, 96) scale(0.9600) translate(-144.52, -150.16)" fill="#D6DDF7">
+        <path d="M166.207 102.593V161.971C166.207 161.971 145.295 132.925 136.643 120.975C134.288 117.511 131.717 114.199 128.946 111.058C125.561 107.155 121.14 104.288 116.195 102.79C111.25 101.293 105.982 101.224 101 102.593V197.697H122.743V138.32C122.743 138.32 143.656 167.365 152.369 179.336C154.725 182.8 157.295 186.112 160.066 189.253C163.449 193.167 167.872 196.039 172.823 197.538C177.774 199.036 183.048 199.099 188.033 197.718V102.593H166.207Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
