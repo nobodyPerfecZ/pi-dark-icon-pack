@@ -44,6 +44,10 @@
     <item drawable="ic_samsung_health" />
     <item drawable="ic_lufthansa" />
     <item drawable="ic_tk" />
+    <item drawable="ic_barmer" />
+    <item drawable="ic_dak" />
+    <item drawable="ic_docmorris" />
+    <item drawable="ic_gesund_de" />
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
     <item drawable="ic_strava" />
@@ -115,6 +119,8 @@
     <item drawable="ic_kindle" />
     <item drawable="ic_kicker" />
     <item drawable="ic_dazn" />
+    <item drawable="ic_bundesliga" />
+    <item drawable="ic_onefootball" />
     <item drawable="ic_apple_tv" />
     <item drawable="ic_shazam" />
     <item drawable="ic_deezer" />
@@ -163,6 +169,8 @@
     <item drawable="ic_meinmagenta" />
     <item drawable="ic_elstersecure" />
     <item drawable="ic_ausweisapp" />
+    <item drawable="ic_warnwetter" />
+    <item drawable="ic_katwarn" />
     <item drawable="ic_nina" />
     <item drawable="ic_recorder" />
     <item drawable="ic_uestra" />
@@ -186,11 +194,13 @@
     <item drawable="ic_notion" />
     <item drawable="ic_goodnotes" />
     <item drawable="ic_indeed" />
+    <item drawable="ic_tuta_mail" />
     <item drawable="ic_proton_mail" />
     <item drawable="ic_xing" />
     <item drawable="ic_web_de_mail" />
     <item drawable="ic_gmx_mail" />
     <item drawable="ic_stepstone" />
+    <item drawable="ic_nextcloud" />
     <item drawable="ic_dropbox" />
 
     <category title="Finance" />
@@ -214,6 +224,10 @@
     <item drawable="ic_finanztip" />
     <item drawable="ic_wero" />
     <item drawable="ic_revolut" />
+    <item drawable="ic_verivox" />
+    <item drawable="ic_vr_securego_plus" />
+    <item drawable="ic_hvb_mobile_banking" />
+    <item drawable="ic_postbank" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
@@ -284,6 +298,7 @@
     <item drawable="ic_dott" />
     <item drawable="ic_bolt" />
     <item drawable="ic_uber" />
+    <item drawable="ic_freenow" />
     <item drawable="ic_easypark" />
     <item drawable="ic_amazon_alexa" />
     <item drawable="ic_meta_ai" />
@@ -293,6 +308,7 @@
     <item drawable="ic_samsung_smart_tutor" />
     <item drawable="ic_phone_clone" />
     <item drawable="ic_proton_pass" />
+    <item drawable="ic_congstar" />
     <item drawable="ic_mein_o2" />
     <item drawable="ic_aldi_talk" />
     <item drawable="ic_mein_vodafone" />
