@@ -1512,6 +1512,10 @@ categories = {
         ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault"),
         ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative"),
         ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity"),
+        # Bring! (ch.publisheria.bring): Grocery shopping list & recipe companion app.
+        # Launcher component observed directly from the official APK's AndroidManifest.xml
+        # (corroborated by Arcticons).
+        ("ic_bring", "ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
