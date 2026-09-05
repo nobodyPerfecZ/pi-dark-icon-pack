@@ -909,6 +909,17 @@ categories = {
         ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App"),
         ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark"),
         ("ic_tor_browser", "org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App"),
+        # Vivaldi Browser (com.vivaldi.browser): Fast, privacy-focused browser with built-in ad blocker.
+        # Launcher components observed from maintained appfilters (Arcticons and snow):
+        # com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,
+        # IconAlt19, IconAlt20, plus Vivaldi Snapshot (com.vivaldi.browser.snapshot).
+        ("ic_vivaldi", "com.vivaldi.browser/com.google.android.apps.chrome.Main"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt0"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt17"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt19"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt20"),
+        ("ic_vivaldi", "com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main"),
+        ("ic_vivaldi", "com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0"),
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),

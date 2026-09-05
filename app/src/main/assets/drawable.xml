@@ -156,6 +156,7 @@
     <item drawable="ic_duckduckgo" />
     <item drawable="ic_ecosia" />
     <item drawable="ic_tor_browser" />
+    <item drawable="ic_vivaldi" />
 
     <category title="System" />
     <item drawable="ic_settings" />

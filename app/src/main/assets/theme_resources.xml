@@ -829,6 +829,13 @@
     <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" image="ic_tor_browser" />
     <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark" image="ic_tor_browser" />
     <AppIcon name="org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App" image="ic_tor_browser" />
+    <AppIcon name="com.vivaldi.browser/com.google.android.apps.chrome.Main" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt0" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt17" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt19" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt20" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0" image="ic_vivaldi" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />

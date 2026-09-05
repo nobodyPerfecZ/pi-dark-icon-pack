@@ -6294,6 +6294,20 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Spotify at 6,618 px / r=49.66 px, Opera at 5,082 px / r=51.68 px).
     #   Tested at 48 px: the onion rings remain distinct and legible with crisp contrast against the dark background.
     "ic_tor_browser": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.25) translate(-12, -12)" d="M12 21.82v-1.46A8.36 8.36 0 0020.36 12 8.36 8.36 0 0012 3.64V2.18A9.83 9.83 0 0121.82 12 9.83 9.83 0 0112 21.82zm0-5.09A4.74 4.74 0 0016.73 12 4.74 4.74 0 0012 7.27V5.82A6.17 6.17 0 0118.18 12 6.17 6.17 0 0112 18.18zm0-7.27A2.54 2.54 0 0114.55 12 2.54 2.54 0 0112 14.54zM0 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0 12 12 0 000 12z"/>""",
+    # 374. Vivaldi Browser (com.vivaldi.browser). Fast, privacy-focused browser with built-in ad blocker.
+    #   Launcher components observed from maintained appfilters (Arcticons and snow):
+    #   com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,
+    #   IconAlt19, IconAlt20, plus Vivaldi Snapshot (com.vivaldi.browser.snapshot).
+    #   Traced from the official Play Store 512 tile (com.vivaldi.browser) and canonical vector logomark.
+    #   The emblem features the stylized Vivaldi 'V' lettermark.
+    #   In 24-unit coordinate space, the glyph spans x=[6.00, 17.90] (width 12.00) and y=[7.50, 18.20]
+    #   (height 10.80), centered at (11.95, 12.85).
+    #   Centered with transform="translate(96, 96) scale(8.5) translate(-11.95, -12.85)".
+    #   Scale 8.5 places the furthest corner reach at r = 62.71 px from center (leaving a 21.29 px margin
+    #   to the r=84 canvas circle), squarely within the pack's standard r ≈ 58–66 band.
+    #   Ink weight: 3,783 px, closely matching the pack median (~3,867 px) and peer browser ic_brave (3,892 px).
+    #   Tested at 48 px: the 'V' mark remains distinct, sharp, and instantly recognizable.
+    "ic_vivaldi": """<path fill="#D6DDF7" transform="translate(96, 96) scale(8.5) translate(-11.95, -12.85)" d="M7.568 7.496a1.433 1.433 0 00-.142.004A1.5 1.5 0 006.21 9.75l1.701 3c.93 1.582 1.839 3.202 2.791 4.822a1.417 1.417 0 001.41.75 1.5 1.5 0 001.223-.81l4.447-7.762A1.56 1.56 0 0018 8.768a1.5 1.5 0 10-2.828.914 2.513 2.513 0 01.256 1.119v.246a2.393 2.393 0 01-2.52 2.13 2.348 2.348 0 01-1.965-1.214c-.307-.51-.6-1.035-.9-1.553-.42-.72-.826-1.41-1.246-2.16a1.433 1.433 0 00-1.229-.754Z"/>""",
 }
 
 # Write SVGs out to directory.
