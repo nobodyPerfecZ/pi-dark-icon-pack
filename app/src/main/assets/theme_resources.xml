@@ -685,6 +685,7 @@
     <AppIcon name="com.dazn/com.dazn.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.app.MainActivity" image="ic_dazn" />
     <AppIcon name="com.dazn/com.dazn.home.view.HomeActivity" image="ic_dazn" />
+    <AppIcon name="com.bundesliga/com.bundesliga.MainActivity" image="ic_bundesliga" />
     <AppIcon name="com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity" image="ic_apple_tv" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.SplashActivity" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.Splash" image="ic_shazam" />

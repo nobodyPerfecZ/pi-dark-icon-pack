@@ -706,6 +706,10 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
+        # Bundesliga: not installed here and no device was reachable, so the component
+        # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
+        # Confirm on a device the next time Bundesliga is installed.
+        ("ic_bundesliga", "com.bundesliga/com.bundesliga.MainActivity"),
         ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
         # Shazam: not installed here and no device was reachable, so the components come
         # from published appfilters rather than `adb ... query-activities`. SplashActivity
