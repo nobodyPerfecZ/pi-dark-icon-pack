@@ -1168,6 +1168,17 @@ categories = {
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity"),
+        # Nextcloud: not installed here and no device was reachable, so the components come
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry the same
+        # two and no others. Neither activity package is a typo:
+        # com.owncloud.android.ui.activity.FileDisplayActivity because Nextcloud is an
+        # ownCloud fork, and com.nmc.android.ui.LauncherActivity from the code it shares with
+        # Telekom's MagentaCLOUD white-label. Not mapped: com.nextcloud.android.beta
+        # (Nextcloud dev), and the third-party ecosystem apps -- Deck, Cookbook, News,
+        # Passwords and the rest -- which are separate apps by other authors with their own
+        # icons. Confirm on a device the next time it is installed.
+        ("ic_nextcloud", "com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity"),
+        ("ic_nextcloud", "com.nextcloud.client/com.nmc.android.ui.LauncherActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DbxMainActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"),
     ],

@@ -191,6 +191,7 @@
     <item drawable="ic_web_de_mail" />
     <item drawable="ic_gmx_mail" />
     <item drawable="ic_stepstone" />
+    <item drawable="ic_nextcloud" />
     <item drawable="ic_dropbox" />
 
     <category title="Finance" />
