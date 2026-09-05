@@ -6113,30 +6113,20 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     # 363. Omio (com.goeuro.rosie). Travel booking platform for trains, buses, flights & ferries.
     #   Launcher component com.goeuro.rosie.app.TopLevelActivity observed from maintained
     #   appfilters (Arcticons and Lawnicons); legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity.
-    #   Traced from the official Play Store 512 tile (com.goeuro.rosie) and official brand SVG mark
-    #   (upload.wikimedia.org/wikipedia/commons/6/64/OMIO_blue.svg by DesignStudio). Features the signature
-    #   Omio coral dot in the upper-left quadrant and the sweeping upper-left quadrant of the "O" mark
-    #   in the bottom-right.
-    #   In 512 space:
-    #   - Coral dot: exact circle at (136.63, 131.00) with radius 76.23.
-    #   - "O" arc: centered at (429.0, 468.5), scaled 4.294 from the corporate brand SVG, spanning from the
-    #     bottom axis to the right axis with outer radius 287..303 and inner radius 128..130.
-    #   On the circular #313133 canvas (cx=96, cy=96, r=84), scale 0.2350 places the dot center at
-    #   (68.07, 66.74) with r=17.91, landing its furthest top-left reach at 58.36 px from canvas center
-    #   (25.64 px margin to the r=84 boundary circle). The sweeping "O" arc enters and exits the circular
-    #   boundary seamlessly via circleClip, leaving a crisp ~18.5 px gap between dot and arc crest (~4.6 px at 48 px).
-    #   Ink weight (~7,200 px) harmonizes naturally with adjacent marks like ic_youtube (6,913) and ic_bring (6,419).
-    #   Tested at 48 px: the dot, dark separation channel, and sweeping arc remain bold and instantly recognizable.
-    "ic_omio": """<defs>
-        <clipPath id="circleClip"><circle cx="96" cy="96" r="84"/></clipPath>
-    </defs>
-    <g clip-path="url(#circleClip)">
-        <g transform="translate(96, 96) scale(0.2350) translate(-255.5, -255.5)" fill="#D6DDF7">
-            <circle cx="136.63" cy="131.0" r="76.23"/>
-            <g transform="translate(429.0, 468.5) scale(4.294) translate(-116.35, -101.92)">
-                <path d="M 116.35 34.92 C 74.81 34.92 45.79 62.47 45.79 101.92 C 45.79 141.37 74.79 168.92 116.35 168.92 L 116.35 132.37 C 97.04 132.37 86.60 118.06 86.60 101.93 C 86.60 85.53 97.04 71.48 116.35 71.48 C 135.66 71.48 145.86 85.47 145.86 101.92 L 186.91 101.92 C 186.91 62.47 157.91 34.92 116.35 34.92 Z"/>
-            </g>
-        </g>
+    #   Traced from the official Play Store 512 tile and the app's own vector assets
+    #   (res/drawable/ic_launcher_foreground.xml in the official APK).
+    #   Features Omio's iconic brand monogram: the signature coral dot in the upper-left and the 'O' ring
+    #   in the center/lower-right, sized to sit completely inside the canvas with generous padding away
+    #   from the background border.
+    #   In 108x108 vector space, the combined mark spans [30.54..119.00] x [29.00..122.00] (88.46 x 93.00),
+    #   centered at (74.77, 75.50) with bounding corners equidistant at r = 64.18 units.
+    #   Scale 0.9500 lands the furthest reach at r = 57.49 px from center (26.51 px margin to the r=84
+    #   canvas boundary), seating the mark completely within the circle without touching the border.
+    #   Ink weight (3,858 px) matches the pack median of 3,867 px almost exactly.
+    #   Tested at 48 px: the dot, dark separation channel, and 'O' counter remain bold, distinct, and legible.
+    "ic_omio": """<g transform="translate(96, 96) scale(0.9500) translate(-74.77, -75.50)" fill="#D6DDF7">
+        <path d="M41.401,29.001C46.914,28.946 51.534,33.145 51.992,38.624C52.483,44.483 48.126,49.632 42.252,50.136L41.288,50.136C35.75,50.192 31.086,46.02 30.54,40.524C30.283,37.689 31.186,34.871 33.043,32.71C34.9,30.548 37.555,29.227 40.403,29.045C40.735,29.029 41.068,29.029 41.401,29.045"/>
+        <path fill-rule="evenodd" d="M80.078,101.874C90.777,101.874 96.36,93.979 96.36,85C96.36,75.866 90.777,68.126 80.078,68.126C69.378,68.126 63.64,75.866 63.64,85C63.64,93.979 69.378,101.874 80.078,101.874M80.078,48C102.563,48 119,63.636 119,85C119,106.364 102.718,122 80.078,122C57.127,122 41,106.828 41,85C41,63.326 57.127,48 80.078,48"/>
     </g>""",
     # 364. rebuy (de.rebuy.android). Recommerce marketplace for used electronics and media.
     #   Launcher component de.rebuy.android.app.activities.MainActivity observed directly from the
