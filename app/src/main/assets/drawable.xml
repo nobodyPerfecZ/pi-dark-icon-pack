@@ -53,6 +53,7 @@
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
     <item drawable="ic_strava" />
+    <item drawable="ic_nike_run_club" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />

@@ -251,6 +251,10 @@ categories = {
         ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
+        # Nike Run Club (com.nike.plusgps): GPS running tracker, audio guided runs & training plans.
+        # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.nike.plusgps.SplashActivity). Confirm on a device the next time Nike Run Club is installed.
+        ("ic_nike_run_club", "com.nike.plusgps/com.nike.plusgps.SplashActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),

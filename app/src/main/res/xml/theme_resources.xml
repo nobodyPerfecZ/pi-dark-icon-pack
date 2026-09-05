@@ -216,6 +216,7 @@
     <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
+    <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
