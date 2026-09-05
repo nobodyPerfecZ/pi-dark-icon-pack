@@ -341,6 +341,7 @@
     <item drawable="ic_canva" />
     <item drawable="ic_bitwarden" />
     <item drawable="ic_wetter_com" />
+    <item drawable="ic_termux" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

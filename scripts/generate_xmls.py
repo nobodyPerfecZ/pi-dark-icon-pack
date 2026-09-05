@@ -1775,6 +1775,14 @@ categories = {
         # time wetter.com is installed.
         ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.EntryActivity"),
         ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity"),
+        # Termux (com.termux): Terminal emulator and Linux environment for Android.
+        # Launcher components observed directly from official GitHub repository
+        # AndroidManifest.xml (termux/termux-app) and corroborated by Arcticons:
+        # com.termux.app.TermuxActivity and relative alias .app.TermuxActivity, plus
+        # com.termux.app.TermuxFailsafeActivity.
+        ("ic_termux", "com.termux/com.termux.app.TermuxActivity"),
+        ("ic_termux", "com.termux/.app.TermuxActivity"),
+        ("ic_termux", "com.termux/com.termux.app.TermuxFailsafeActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

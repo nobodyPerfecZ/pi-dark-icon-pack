@@ -1516,6 +1516,9 @@
     <item component="ComponentInfo{com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity}" drawable="ic_bitwarden" />
     <item component="ComponentInfo{com.wetter.androidclient/com.wetter.androidclient.EntryActivity}" drawable="ic_wetter_com" />
     <item component="ComponentInfo{com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity}" drawable="ic_wetter_com" />
+    <item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="ic_termux" />
+    <item component="ComponentInfo{com.termux/.app.TermuxActivity}" drawable="ic_termux" />
+    <item component="ComponentInfo{com.termux/com.termux.app.TermuxFailsafeActivity}" drawable="ic_termux" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />

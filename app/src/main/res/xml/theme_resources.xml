@@ -1513,6 +1513,9 @@
     <AppIcon name="com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity" image="ic_bitwarden" />
     <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.EntryActivity" image="ic_wetter_com" />
     <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity" image="ic_wetter_com" />
+    <AppIcon name="com.termux/com.termux.app.TermuxActivity" image="ic_termux" />
+    <AppIcon name="com.termux/.app.TermuxActivity" image="ic_termux" />
+    <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="ic_termux" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />
