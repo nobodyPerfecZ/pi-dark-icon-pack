@@ -1,7 +1,6 @@
 package com.nobodyperfecz.nobodydark.ui.request
 
 import android.content.Context
-import android.content.Intent
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.nobodyperfecz.nobodydark.data.InstalledAppsRepository
@@ -16,7 +15,6 @@ data class RequestUiState(
     val apps: List<InstalledApp> = emptyList(),
     val selected: Set<String> = emptySet(),
     val loading: Boolean = true,
-    val building: Boolean = false,
 )
 
 class RequestViewModel(
@@ -50,16 +48,15 @@ class RequestViewModel(
             current.copy(selected = if (current.selected.size == all.size) emptySet() else all)
     }
 
-    /** Builds the zip off the main thread and hands the share intent back for the UI to launch. */
-    fun buildRequest(onReady: (Intent) -> Unit) {
+    /**
+     * The URL of a GitHub issue prefilled with the selected apps, or null if nothing is selected.
+     * Cheap enough to build on the main thread — it is a few kilobytes of string formatting, with
+     * none of the bitmap encoding the old zip needed.
+     */
+    fun issueUrl(): String? {
         val current = _state.value
         val apps = current.apps.filter { it.component in current.selected }
-        if (apps.isEmpty() || current.building) return
-        _state.value = current.copy(building = true)
-        viewModelScope.launch {
-            val intent = runCatching { IconRequestBuilder.build(context, apps) }.getOrNull()
-            _state.value = _state.value.copy(building = false)
-            if (intent != null) onReady(intent)
-        }
+        if (apps.isEmpty()) return null
+        return IconRequestBuilder.issueUrl(context, apps)
     }
 }

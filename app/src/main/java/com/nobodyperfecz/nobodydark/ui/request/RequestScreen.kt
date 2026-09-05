@@ -30,7 +30,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
-import com.nobodyperfecz.nobodydark.util.startSafely
+import com.nobodyperfecz.nobodydark.util.openUrl
 import com.nobodyperfecz.nobodydark.util.toImageBitmap
 
 @Composable
@@ -119,22 +119,10 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
 
         if (state.selected.isNotEmpty()) {
             ExtendedFloatingActionButton(
-                onClick = {
-                    viewModel.buildRequest { intent ->
-                        context.startSafely(
-                            android.content.Intent.createChooser(
-                                intent,
-                                context.getString(R.string.request_send),
-                            )
-                        )
-                    }
-                },
+                onClick = { viewModel.issueUrl()?.let(context::openUrl) },
                 modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
             ) {
-                Text(
-                    if (state.building) stringResource(R.string.request_building)
-                    else stringResource(R.string.request_send)
-                )
+                Text(stringResource(R.string.request_send))
             }
         }
     }

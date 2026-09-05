@@ -43,11 +43,12 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │       │   ├── data/              # IconPackRepository (parses the generated XMLs),
 │       │   │                      #   InstalledAppsRepository (coverage + missing apps),
 │       │   │                      #   SettingsRepository, LauncherCatalog
-│       │   ├── domain/            # IconRequestBuilder (the request zip), LauncherApplier
+│       │   ├── domain/            # IconRequestBuilder (the prefilled GitHub issue URL),
+│       │   │                       #   LauncherApplier
 │       │   └── util/              # drawable-by-name lookup, HTML text, icon mask shapes
 │       └── res/
 │           ├── xml/            # appfilter/drawable/theme_resources GENERATED; shortcuts,
-│           │                   #   file_provider_paths, themecfg, themeinfo hand-kept
+│           │                   #   themecfg, themeinfo hand-kept
 │           ├── drawable-nodpi/ # ic_*.png — GENERATED from icons/svg/ (192×192)
 │           │                   #   plus dashboard art (home_image, about_image,
 │           │                   #   profile_picture)
@@ -83,6 +84,8 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │   ├── images/                 # README logo + preview
 │   └── fonts/                  # Space Grotesk licence
 ├── .github/
+│   ├── ISSUE_TEMPLATE/         # icon_request.yml — the form the app's Request screen
+│   │                           #   prefills; field ids are part of that contract
 │   └── workflows/              # build.yml, lint.yml
 ├── build.gradle                # Spotless config + shared SDK levels (ext block)
 ├── settings.gradle
@@ -118,8 +121,10 @@ Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`
 
 ## Templates
 
-No issue or pull request templates exist yet. Add them under `.github/ISSUE_TEMPLATE/` and
-`.github/pull_request_template.md` if wanted.
+`.github/ISSUE_TEMPLATE/icon_request.yml` is the icon-request form. Its field `id`s (`apps`,
+`device`, `notes`) are what `IconRequestBuilder` passes as query parameters — renaming one breaks
+the app's prefill silently, leaving the user an empty form. No pull request template exists yet;
+add `.github/pull_request_template.md` if wanted.
 
 ## Coding Standards
 
@@ -163,6 +168,11 @@ No issue or pull request templates exist yet. Add them under `.github/ISSUE_TEMP
 - **`<queries>`:** the MAIN/LAUNCHER entry in `AndroidManifest.xml` is load-bearing. Without it
   `queryIntentActivities` returns a filtered subset on API 30+, and the coverage percentage and the
   icon-request list both go silently wrong — no crash, just wrong numbers.
+- **Icon requests:** the app has no network access, so a request is not posted through the GitHub
+  API — `IconRequestBuilder` builds an `issues/new` URL prefilled from the issue form and the
+  browser takes it from there. Keep the query parameter names in step with the field `id`s in
+  `.github/ISSUE_TEMPLATE/icon_request.yml`, and keep the `<item>` lines in the exact shape
+  `generate_xmls.py` expects — pasteability into `categories` is the whole point of the format.
 - **Apply screen:** `data/LauncherCatalog.kt` holds one entry per launcher. Only add a
   `DIRECT_INTENT` entry whose apply intent you have verified on a device — a wrong action string
   fails silently and reads as a broken pack. Unverified launchers belong in `MANUAL`.
