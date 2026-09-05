@@ -149,6 +149,14 @@ categories = {
         # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of 54 activities exactly
         # one carries MAIN + LAUNCHER, no aliases. APK was the 2024-12-18 build; confirm on a device.
         ("ic_holidaycheck", "com.holidaycheck/com.holidaycheck.splash.SplashActivity"),
+        # trivago (com.trivago): Hotel price comparison.
+        # ft.main.frontend.MainActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 50 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases; all three packs carry it too. ft.splash.frontend.SplashActivity no longer exists in
+        # that build at all -- the app dropped its splash activity -- so it is the older name, carried
+        # by Arcticons and Lawnicons, and is mapped for older builds. Confirm on a device.
+        ("ic_trivago", "com.trivago/com.trivago.ft.main.frontend.MainActivity"),
+        ("ic_trivago", "com.trivago/com.trivago.ft.splash.frontend.SplashActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.CityListActivity-Launcher"),
