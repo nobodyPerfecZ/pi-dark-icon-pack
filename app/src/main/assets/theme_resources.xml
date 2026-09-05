@@ -323,6 +323,8 @@
     <AppIcon name="com.freeit.java/com.freeit.java.onboarding.ActivityStart" image="ic_programming_hub" />
     <AppIcon name="com.studysmarter/com.studysmarter.MainActivity" image="ic_studysmarter" />
     <AppIcon name="com.studysmarter/com.studysmarter.ui.MainActivity" image="ic_studysmarter" />
+    <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity" image="ic_moodle" />
+    <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle" image="ic_moodle" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />

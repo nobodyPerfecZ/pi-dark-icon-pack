@@ -368,6 +368,11 @@ categories = {
         ("ic_programming_hub", "com.freeit.java/com.freeit.java.onboarding.ActivityStart"),
         ("ic_studysmarter", "com.studysmarter/com.studysmarter.MainActivity"),
         ("ic_studysmarter", "com.studysmarter/com.studysmarter.ui.MainActivity"),
+        # Moodle (com.moodle.moodlemobile): Open-source learning management system & course portal.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # MainActivity and Moodle launcher alias). Confirm on a device the next time Moodle is installed.
+        ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity"),
+        ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
