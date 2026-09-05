@@ -1247,6 +1247,19 @@ categories = {
         # to its parent drawable, which looks like an error there; different package
         # either way). Confirm on a device the next time Revolut is installed.
         ("ic_revolut", "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity"),
+        # Verivox: not installed here, no device was reachable, and -- unlike every other
+        # entry above -- NO published appfilter carries it. Arcticons, Lawnicons,
+        # Delta-Icons, CandyBar, MaterialOS, snow and frost were all fetched and grepped and
+        # none has a Verivox entry, so neither the two-pack cross-check nor the appfilter
+        # fallback could be met. This component comes from a public Appium test config
+        # (clarabez/appium, receitas/python/verivox/conftest.py), where it is the
+        # `appActivity` used to launch the app on a real device -- observed rather than
+        # guessed, but a single old source, so a launcher activity added since is very
+        # likely missing. The package still says "contractmanager" from the app's origin as
+        # a contract manager, before it became the general comparison portal it is now.
+        # Treat this mapping as provisional and confirm on a device the next time Verivox
+        # is installed.
+        ("ic_verivox", "de.verivox.contractmanager/de.verivox.contractmanager.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),

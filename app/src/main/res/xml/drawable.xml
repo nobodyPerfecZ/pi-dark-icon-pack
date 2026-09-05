@@ -214,6 +214,7 @@
     <item drawable="ic_finanztip" />
     <item drawable="ic_wero" />
     <item drawable="ic_revolut" />
+    <item drawable="ic_verivox" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
