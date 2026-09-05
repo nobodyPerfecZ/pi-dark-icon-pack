@@ -217,6 +217,7 @@
     <item drawable="ic_verivox" />
     <item drawable="ic_vr_securego_plus" />
     <item drawable="ic_hvb_mobile_banking" />
+    <item drawable="ic_postbank" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />

@@ -1197,6 +1197,7 @@
     <AppIcon name="de.verivox.contractmanager/de.verivox.contractmanager.MainActivity" image="ic_verivox" />
     <AppIcon name="de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity" image="ic_vr_securego_plus" />
     <AppIcon name="eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity" image="ic_hvb_mobile_banking" />
+    <AppIcon name="de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity" image="ic_postbank" />
 
     <!-- Shopping -->
     <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />

@@ -1284,6 +1284,16 @@ categories = {
         # fit them if they are ever wanted. Confirm on a device the next time it is
         # installed.
         ("ic_hvb_mobile_banking", "eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity"),
+        # Postbank: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+        # this one and nothing else. The activity sits under com.db.dbmobile -- Deutsche
+        # Bank's shared mobile shell, which Postbank runs on since the merger -- and
+        # de.postbank.bestsign exposes the SAME class name, so the package qualifier is what
+        # makes this mapping specific; do not shorten it. Not mapped: de.postbank.bestsign
+        # (BestSign), de.postbank.finanzassistent (Finanzassistent) and com.postbank.wallet,
+        # separate apps with their own icons, and the bg.postbank.* packages, which are the
+        # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
+        ("ic_postbank", "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
