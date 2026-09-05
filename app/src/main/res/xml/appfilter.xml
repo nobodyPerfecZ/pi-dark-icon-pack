@@ -1427,6 +1427,7 @@
     <item component="ComponentInfo{de.rebuy.android/rebuyapp.android.MainActivity}" drawable="ic_rebuy" />
     <item component="ComponentInfo{org.shopage.demo/com.shopage.app.MainActivity}" drawable="ic_aurora_store" />
     <item component="ComponentInfo{org.shopage.demo/org.shopage.demo.MainActivity}" drawable="ic_aurora_store" />
+    <item component="ComponentInfo{de.flaconi.shop/de.flaconi.shop.MainActivity}" drawable="ic_flaconi" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

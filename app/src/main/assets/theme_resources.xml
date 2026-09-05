@@ -1424,6 +1424,7 @@
     <AppIcon name="de.rebuy.android/rebuyapp.android.MainActivity" image="ic_rebuy" />
     <AppIcon name="org.shopage.demo/com.shopage.app.MainActivity" image="ic_aurora_store" />
     <AppIcon name="org.shopage.demo/org.shopage.demo.MainActivity" image="ic_aurora_store" />
+    <AppIcon name="de.flaconi.shop/de.flaconi.shop.MainActivity" image="ic_flaconi" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

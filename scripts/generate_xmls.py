@@ -1638,6 +1638,13 @@ categories = {
         # com.shopage.app.MainActivity and fallback alias org.shopage.demo.MainActivity.
         ("ic_aurora_store", "org.shopage.demo/com.shopage.app.MainActivity"),
         ("ic_aurora_store", "org.shopage.demo/org.shopage.demo.MainActivity"),
+        # flaconi (de.flaconi.shop): German beauty and fragrance online shop.
+        # No icon pack carries flaconi (Arcticons, Delta-Icons, Lawnicons, snow all miss it) and no
+        # device was reachable, so the component comes from a dump of the decompiled APK manifest in a
+        # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of the 15 activities it
+        # lists, exactly one carries MAIN + LAUNCHER and there are no aliases. That is the manifest
+        # itself, but from the 2024-12-18 build -- confirm on a device when the app is installed.
+        ("ic_flaconi", "de.flaconi.shop/de.flaconi.shop.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

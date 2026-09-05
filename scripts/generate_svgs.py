@@ -6495,6 +6495,38 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: the thin ring goes faint but stays visible and closed, and the arm and "o" hold.
     #   A scale of 0.32 was tried first and left the ring weaker still at that size.
     "ic_radio_de": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-255.75, -255.75)" d="M290.5,411.5C263.5,408.4 249.3,402.7 232.4,387.9C224.9,381.3 216,368.1 212.5,358.5C212.2,357.5 211.7,356.3 211.5,355.8C207.5,345.7 205.8,332 205.8,310.2C205.8,290.4 206.5,282.6 209.6,271.2C211.4,264.8 214.7,256 215.4,256C215.6,256 224.4,264.6 234.9,275.2L254.1,294.3L254,309C254,325.5 254.6,332 256.9,341C260,352.9 273.3,364 288.2,367.1C297.3,368.9 313.4,369.6 321.2,368.5C334.9,366.5 339.8,364.9 347,359.9C359.2,351.5 363.2,342.3 364.5,319C366.7,281.6 359.4,264.5 337.2,255.5C336.7,255.3 335.7,254.9 335,254.8C334.3,254.6 333,254.2 332,254C326.1,252.4 320.2,251.9 309.2,251.9C296.3,251.8 294.1,252.1 282.7,255C277.5,256.3 269.5,261.5 264.4,266.9C260.8,270.8 259.8,271.5 259.4,270.6C259.3,270.4 241.3,252.4 219.4,230.5L179.6,190.8L177.4,191.9C158.2,201.4 135.9,187.5 135.8,166C135.7,132.9 181.6,125.8 192.4,157.2C194.7,163.8 193.6,175.7 190.4,179.2C189.4,180.4 191.4,182.6 213.6,204.9L237.3,228.5L240.2,226.3C243.2,224.1 244.5,223.3 250.8,220C267,211.5 287.3,208 315.8,208.7C322.4,208.8 329,209.2 330.5,209.5C332,209.7 335.1,210.2 337.2,210.5C343.2,211.4 352.5,213.7 357.2,215.5C357.8,215.7 359.1,216.2 360.2,216.7C375.6,222.4 392.2,236.2 400.1,249.9C405.8,259.6 409.8,271.5 411.5,283.5C412.8,293.1 413,296.6 413,310.4C413,331.4 411.7,341.7 407.4,354.8C398.5,381.7 375.4,402.1 346.5,408.4C345.3,408.7 343.2,409.2 342,409.4C339.8,409.9 336.4,410.4 327.5,411.5C322.5,412.1 296,412.1 290.5,411.5ZM154.2,231.3C106.6,223 83.1,169.6 109.4,129.5C110.9,127.2 112.3,125.1 112.5,125C112.6,124.9 114,123.4 115.4,121.8C149.3,84.1 210.2,96.4 227.4,144.2C233.1,159.9 231.8,179.8 224.1,195.2C222.3,198.9 222.2,198.9 217.4,194.1C212.3,189.1 212.6,189.8 214.5,185C224.4,159.3 213,130.4 188.2,118.1C152.8,100.6 111.8,126.1 111.8,165.8C111.8,174.5 112,175.6 114.4,183.3C123.7,212.4 156.3,226.4 186.8,214.4C188.4,213.8 188.4,213.8 192.7,218.1C198,223.4 198,223.4 192.5,225.9C180.9,231.3 166.1,233.3 154.2,231.3Z"/>""",
+    # 383. flaconi (de.flaconi.shop). German beauty and fragrance online shop.
+    #   Launcher component observed from the app's real APK manifest: no icon pack carries flaconi at
+    #   all (Arcticons, Delta-Icons, Lawnicons, snow all miss it) and no device was reachable, so the
+    #   usual two channels both failed. The component instead comes from a dump of the decompiled
+    #   manifest published in a security-research dataset (beerphilipp/taptrap,
+    #   vulnerable_app_detection/results/2025-05-20/output/de.flaconi.shop.json), which lists all 15
+    #   activities with their intent filters: exactly ONE carries MAIN + LAUNCHER, and there are no
+    #   activity-aliases. That is the manifest itself rather than a second-hand appfilter entry, so it
+    #   is stronger evidence than the appfilter route — but the APK analysed was the 2024-12-18 build,
+    #   so a launcher activity added since would be missing. Confirm on the device when it is installed.
+    #   Traced from the official Play Store 512 tile (de.flaconi.shop); flaconi publishes no vector and
+    #   simple-icons has no entry, so this is a bitmap trace, made with potrace off a 768-px render of
+    #   the tile and verified against the tile's own pixels at IoU 0.9974. A 1024-px trace reached
+    #   0.9984 but cost 2.5x the path data, which is not worth 0.001 on a mark this coarse.
+    #   The emblem is flaconi's brush-scribble mark: a single dense zigzag stroke doubling back on
+    #   itself, with thin gaps of ground between the passes.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[61.00, 450.00] (width 389.00) and
+    #   y=[24.00, 487.75] (height 463.75), centered at (255.50, 255.88).
+    #   Centered with transform="translate(96, 96) scale(0.22) translate(-255.5, -255.88)".
+    #   Scale 0.22 places the furthest reach at r = 52.3 px from center, DELIBERATELY BELOW the pack's
+    #   r ≈ 58–66 band. This is the densest glyph in the pack: the scribble is both angular and almost
+    #   solid, so sizing it by reach would have made it tower over everything around it. Sized by visual
+    #   weight instead, exactly as the style guide prescribes, which puts it with Pinterest (r 49.7) and
+    #   Discord (r 54.3) rather than with the thin marks. Scales of 0.24 (r 56.7) and 0.26 (r 61.8) were
+    #   rendered next to ic_pinterest and ic_mastodon for comparison and both read as too heavy.
+    #   Ink weight: 5,600 px, within 1% of Pinterest (5,556), the heaviest mark already in the pack.
+    #   The mark spans x in [54, 138] and y in [45, 146] — taller than wide, as the artwork is.
+    #   Monochrome: the source is one flat colour on a plain ground, so it maps directly with no
+    #   cutouts; fill-rule="evenodd" keeps the gaps between the scribble's passes open.
+    #   Tested at 48 px: the gaps between the strokes narrow but stay open and the zigzag still reads as
+    #   a scribble rather than a blob — the main reason this was not sized down any further.
+    "ic_flaconi": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.22) translate(-255.5, -255.88)" d="M262.3,486.8C250.5,479.2 262.3,451.8 289.9,423.2C293.7,419.2 296.6,415.7 296.3,415.3C295.4,413.9 291.1,415.1 286.1,418.3C284.8,419.1 279.6,422.1 274.7,425C260.6,433.1 234.7,450 217.3,462.3C198.4,475.7 187.3,475.4 173,461.1C149.4,437.4 152.4,401.1 180.1,373.9C187.1,366.9 188.4,365 186.4,364.3C184.6,363.6 172,372 157.3,383.7C117.4,415.4 104.6,420.1 89.1,408.8C78,400.7 70.5,384 63.6,351.7C60.9,339.1 62.6,327.3 68.6,316.1C76.8,301 117.7,265.6 158.5,238.3C165.2,233.9 166.7,232 163.9,231.5C163.3,231.3 154.2,235.6 143.8,240.9C108.8,258.9 99.8,261.4 87.2,256.9C70.6,251.1 57.7,219.9 62,196.2C66.6,170.4 99.2,131.6 145,97.2C186.8,65.9 262.3,31.4 303.1,25C317.6,22.8 321.9,24.3 326.1,33.1C327.1,35.3 330,39.4 332.6,42.2C341,51.4 341.3,53.5 335,61C329.8,67.2 329.7,68 333,74.4C336,80.4 336,80.6 331.8,85.1C327.4,89.9 326.4,91.6 327,93.8C328,97.7 325.9,99.1 308,106.3C303.8,108.1 299.1,110 297.7,110.7C262.2,126.6 252.9,131.9 257.7,133.8C258.9,134.2 260.8,133.8 271.3,131C283.6,127.7 307.9,123.4 336.7,119.4C406,109.7 427.2,118.7 427.4,157.9C427.6,197.6 420.7,205.7 375,220.3C359,225.5 354.3,227.5 353.6,229.4C353,231.5 354.4,232 357.9,231C362,229.8 375.6,226.8 382.3,225.6C385.3,225.1 391.1,224 395.3,223.2C405.4,221.3 424.7,221.1 431.2,222.9C448.3,227.5 452.9,237.1 449,259.8C445.9,277.3 442.4,279.6 386.2,299.9C363.8,308 341.1,318.3 325.5,327.2C321.2,329.7 316.8,332.1 315.9,332.6C310.2,335.5 310.4,339 316.1,337.2C338.5,330.2 374.4,327.7 394.5,331.7C416.8,336.3 426.9,355.6 419.2,379.1C416.1,388.5 409.8,395.1 392.3,407.1C358.8,430.3 344.2,441.9 323.7,462C300.5,484.7 299.2,485.6 295.2,481C292.4,477.9 291.3,478 284.7,482C275.8,487.3 266.4,489.4 262.3,486.8Z"/>""",
 }
 
 # Write SVGs out to directory.
