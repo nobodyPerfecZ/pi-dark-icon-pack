@@ -825,6 +825,10 @@
     <AppIcon name="com.ecosia.android/com.ecosia.android.MainActivity" image="ic_ecosia" />
     <AppIcon name="com.ecosia.android/com.ecosia.android.Main" image="ic_ecosia" />
     <AppIcon name="com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity" image="ic_ecosia" />
+    <AppIcon name="org.torproject.torbrowser/org.torproject.torbrowser.App" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App" image="ic_tor_browser" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />

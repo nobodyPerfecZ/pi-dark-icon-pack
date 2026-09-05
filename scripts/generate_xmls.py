@@ -902,6 +902,13 @@ categories = {
         ("ic_ecosia", "com.ecosia.android/com.ecosia.android.MainActivity"),
         ("ic_ecosia", "com.ecosia.android/com.ecosia.android.Main"),
         ("ic_ecosia", "com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity"),
+        # Tor Browser (org.torproject.torbrowser): Privacy-focused web browser based on Mozilla Firefox.
+        # Launcher components observed from maintained appfilters (Arcticons and snow):
+        # org.torproject.torbrowser.App, plus alpha and nightly variants.
+        ("ic_tor_browser", "org.torproject.torbrowser/org.torproject.torbrowser.App"),
+        ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App"),
+        ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark"),
+        ("ic_tor_browser", "org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App"),
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),

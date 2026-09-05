@@ -155,6 +155,7 @@
     <item drawable="ic_opera" />
     <item drawable="ic_duckduckgo" />
     <item drawable="ic_ecosia" />
+    <item drawable="ic_tor_browser" />
 
     <category title="System" />
     <item drawable="ic_settings" />

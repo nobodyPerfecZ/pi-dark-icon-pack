@@ -828,6 +828,10 @@
     <item component="ComponentInfo{com.ecosia.android/com.ecosia.android.MainActivity}" drawable="ic_ecosia" />
     <item component="ComponentInfo{com.ecosia.android/com.ecosia.android.Main}" drawable="ic_ecosia" />
     <item component="ComponentInfo{com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity}" drawable="ic_ecosia" />
+    <item component="ComponentInfo{org.torproject.torbrowser/org.torproject.torbrowser.App}" drawable="ic_tor_browser" />
+    <item component="ComponentInfo{org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App}" drawable="ic_tor_browser" />
+    <item component="ComponentInfo{org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark}" drawable="ic_tor_browser" />
+    <item component="ComponentInfo{org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App}" drawable="ic_tor_browser" />
 
     <!-- System -->
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />

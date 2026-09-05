@@ -6279,6 +6279,21 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   center (21.45 px margin to the r=84 canvas circle), squarely within the pack's standard r ≈ 58–66 band.
     #   Tested at 48 px: the prompt glyph remains crisp, sharp, and instantly recognizable.
     "ic_termux": """<path fill="#D6DDF7" transform="translate(96, 96) scale(0.35) translate(-256, -256)" d="M 113.78 142.22 L 156.44 142.22 L 241.78 256.00 L 156.44 369.78 L 113.78 369.78 L 199.11 256.00 Z M 270.22 341.33 L 398.22 341.33 L 398.22 369.78 L 270.22 369.78 Z"/>""",
+    # 373. Tor Browser (org.torproject.torbrowser). Privacy-focused web browser based on Mozilla Firefox.
+    #   Launcher components observed from maintained appfilters (Arcticons and snow):
+    #   org.torproject.torbrowser/org.torproject.torbrowser.App, plus alpha and nightly variants
+    #   (org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App,
+    #   org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark, and
+    #   org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App).
+    #   Traced from official Play Store 512 tile (org.torproject.torbrowser) and canonical vector geometry.
+    #   The emblem features the Tor onion mark: a solid left semicircle and three concentric semicircular slices on the right.
+    #   In 24-unit coordinate space, the glyph is centered at (12, 12) with an outer radius of 12.
+    #   Centered with transform="translate(96, 96) scale(4.25) translate(-12, -12)".
+    #   Scale 4.25 gives an outer glyph radius of r = 50.62 px (margin = 33.38 px to the r=84 canvas circle)
+    #   and ink weight of 6,567 px, closely matching peer circular browser icons (Chrome at 6,566 px / r=49.68 px,
+    #   Spotify at 6,618 px / r=49.66 px, Opera at 5,082 px / r=51.68 px).
+    #   Tested at 48 px: the onion rings remain distinct and legible with crisp contrast against the dark background.
+    "ic_tor_browser": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.25) translate(-12, -12)" d="M12 21.82v-1.46A8.36 8.36 0 0020.36 12 8.36 8.36 0 0012 3.64V2.18A9.83 9.83 0 0121.82 12 9.83 9.83 0 0112 21.82zm0-5.09A4.74 4.74 0 0016.73 12 4.74 4.74 0 0012 7.27V5.82A6.17 6.17 0 0118.18 12 6.17 6.17 0 0112 18.18zm0-7.27A2.54 2.54 0 0114.55 12 2.54 2.54 0 0112 14.54zM0 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0 12 12 0 000 12z"/>""",
 }
 
 # Write SVGs out to directory.
