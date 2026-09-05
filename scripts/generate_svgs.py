@@ -6744,6 +6744,43 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path fill="#D6DDF7" fill-rule="evenodd" d="M238,439.4C133.8,391.9 111.1,372.1 97.3,317C95.8,311.2 95.6,298.4 95.3,205.4L94.9,100.3L105.2,95.3C150.2,73.2 192.7,64.5 256,64.5C319.3,64.5 361.8,73.2 406.8,95.3L417.1,100.3L416.7,205.4C416.4,298.4 416.2,311.2 414.7,317C400.9,372.2 376.9,393 271.8,440.4C254.1,448.4 257.9,448.5 238,439.4Z"/>
         <path fill="#313133" fill-rule="evenodd" d="M235,437.4C140.1,393.7 115.4,373.8 101.6,330.2C95.5,310.8 95.7,314.8 95.3,203.3L94.9,101.1L104.7,96.2C190,53.4 322,53.4 407.3,96.2L417.1,101.1L416.7,203.3C416.3,314.8 416.5,310.8 410.4,330.2C400.7,360.8 383.1,381.3 349,401.3C333.3,410.4 257.1,447.7 255.6,446.9C255.6,446.9 246.3,442.6 235,437.4ZM271.7,433.4C359.2,394 385.2,375 400.9,339.3C410.7,316.9 411,312.7 411,200.4L411,104.3L400.8,99.5C315.8,60 193,60 108.2,99.5L98,104.3L98,200.4C98,301.2 98.2,306.3 102.5,322.8C110.7,354 127.7,375.4 159.3,394.2C176.8,404.7 249.3,440.3 254.2,440.9C254.5,441 262.4,437.6 271.7,433.4ZM252,424.3C234.9,417.8 174.1,387 159,377.2C139.4,364.5 125.1,346.3 118.1,325C112.9,309 112.8,307.5 112.3,243.4L111.8,183.3L122.2,174.8C171.7,134.1 227.4,112.9 300.5,106.9C314.8,105.7 376.7,106.3 390,107.8L396.5,108.5L396.5,204.5C396.5,307.6 396.5,306.6 391.3,323.5C379.4,361.5 355.2,380.3 267.9,419.4C255,425.1 254.6,425.3 252,424.3ZM249,347.8L249,319.5L260.2,319.4C289.7,319.3 306.4,298.7 308.6,259.5C311.9,203.5 275.2,174.4 228.2,195.5L222,198.3L222,287.1L222,376L235.5,376L249,376L249,347.8ZM186.3,318.4C190.3,317.5 196.8,315.3 200.8,313.4L208,309.9L208,251L208,192L194.5,192L181,192L181,243.1L181,294.1L177.3,295.7C172.2,297.8 161.9,297.1 158.9,294.5C154.1,290.2 154,289.2 154,239L154,192L140,192L126,192L126,236.2C126,290.4 126.7,295.7 134.6,307.2C142.4,318.5 164.4,323.3 186.3,318.4ZM364.2,316.8C379.5,309.7 387.8,293.6 385.2,276C383.1,262.1 376.6,254.1 358.1,242.6C342.4,232.9 338.9,227.8 342.1,219.3C346.4,208.2 365,207.7 377.8,218.5C382.1,222.1 382.1,222.1 381.8,209.3L381.5,197.5L375,194.3C342.6,178 307.9,202.4 316.5,235.4C319.3,246.2 324.3,251.6 342.5,263.5C355.4,272 358.2,275.4 358.3,282.8C358.5,298.6 341.3,302.8 322.6,291.5C319.4,289.6 316.6,288 316.4,288C316.2,288 316,293.4 316,300L316,311.9L319.2,313.6C332.7,320.7 352.8,322.1 364.2,316.8ZM252,297.1L249.5,296.4L249.2,254.7C248.9,207 247.9,211.5 259,211.5C274.3,211.5 280.9,224 281,253C281,286.5 270.7,302.3 252,297.1Z"/>
     </g>""",
+    # 390. GLS Pakete (com.gls.glsappde.consumer). German parcel shipping and tracking.
+    #   Launcher components are SINGLE-SOURCED, which is weaker evidence than the rest of this file:
+    #   there is no manifest dump for this package in the beerphilipp/taptrap dataset (404), no device was
+    #   reachable, a Sourcegraph search for the component string returns nothing, and of the published
+    #   appfilters only ARCTICONS carries this package at all — Delta-Icons and Lawnicons do not.
+    #   Arcticons lists two, both mapped: de.gls.features.main.MainActivity and
+    #   com.gls.glsappde.consumer.MainActivity. They read as a rename pair (the package-prefixed name is
+    #   the older style, de.gls.features.* the rebuilt one), which is the usual pattern here, but that is
+    #   inference about WHY there are two — the names themselves are observed, not guessed. Re-observe
+    #   both on a device at the first opportunity; this is the least-corroborated entry in the file.
+    #   NOT mapped, all separate apps rather than variants of this one: com.gls.glsone.hybridapp (GLS
+    #   ONE, the business app), com.glsitaly.glstracking (GLS Italy), com.gls.loyalty.hu and
+    #   com.gls.loyalty.ro (the Hungarian and Romanian loyalty apps).
+    #   Traced from the official Play Store 512 tile (com.gls.glsappde.consumer); GLS publishes no vector
+    #   and simple-icons has no entry, so this is a bitmap trace, made with potrace off a 768-px render
+    #   and verified against the tile's own pixels at IoU 0.9909.
+    #   768 was chosen over the more accurate 1536 (IoU 0.9961, 3x the path data) on the ic_ups
+    #   precedent: the two were rendered side by side at 192 px and produce IDENTICAL ink, 1,771 px each.
+    #   The extra fidelity falls below the output resolution. (512 -> 0.9893, 1024 -> 0.9909, i.e. no
+    #   gain over 768 for 65% more data.)
+    #   The emblem is the GLS wordmark — no standalone symbol — in heavy sans with the yellow dot after
+    #   the "S". Traced as an outline, NOT set as a <text> element, as with ic_shein, ic_flink,
+    #   ic_uber_eats and ic_wolt.
+    #   Monochrome: the source is three colours (blue ground, white letters, yellow dot) but needs no
+    #   cutouts — the dot is already held off the "S" by a gap of ground, so letters and dot both become
+    #   glyph colour and stay separate. fill-rule="evenodd" keeps the counters of the "G" and "S" open.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[37.00, 474.75] (width 437.75) and
+    #   y=[183.00, 329.25] (height 146.25), centered at (255.88, 256.12).
+    #   Centered with transform="translate(96, 96) scale(0.2284) translate(-255.88, -256.12)".
+    #   SIZED BY WIDTH, on the pack's wordmark convention rather than the r ≈ 58–66 symbol band: scale
+    #   0.2284 puts it at exactly 100 px wide, alongside ic_rewe 100, ic_uber_eats 100, ic_wolt 100,
+    #   ic_bzst_iban 99, ic_check24 99, ic_otto 99, ic_ebay 99, ic_flink 98. Its r = 50.8 px follows from
+    #   that and matches the other one-line wordmarks (ic_rewe 50.8, ic_wolt 50.9, ic_ebay 50.8).
+    #   Ink weight: 1,771 px, between ic_rewe (1,608) and ic_otto (1,913) — three heavy glyphs and a dot.
+    #   Tested at 48 px: only three characters, so it holds up better than ic_flink or ic_wolt do; the
+    #   dot stays clear of the "S".
+    "ic_gls": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2284) translate(-255.88, -256.12)" d="M90,328.3C49.2,321.4 27.1,279.9 40.3,235C52.8,192.5 105.3,171.9 160,188.2L163,189.1L163.3,207.7C163.5,217.9 163.6,226.5 163.5,226.6C163.4,226.8 158.9,225.8 153.5,224.5C115.1,215 93.9,221.3 86.9,244.3C84.1,253.7 85.5,270.9 89.8,278.9C97.4,292.9 119.7,296.2 131.8,285.1C134.4,282.8 133.7,282.7 120.3,282.7L107.3,282.7L107.5,266.8L107.7,251L142.7,250.8C171.8,250.7 178,250.8 178.6,251.6C179.1,252.2 179.3,262.6 179.2,289.7L179,327L164,327L149,327L149.2,317.2C149.5,307.9 148.9,304.8 147.7,308.6C147,310.8 140.4,317.1 135.5,320.3C123.4,328.1 106.3,331.1 90,328.3ZM330,328.3C319.2,327.1 306.7,324.6 305.2,323.4C304.2,322.6 304.5,285 305.5,285.1C305.9,285.2 308.1,285.7 310.3,286.3C338.1,293.4 362.1,294.4 367,288.5C370.7,284.1 368.6,281 360.6,279.1C357.9,278.5 351.2,276.9 345.7,275.6C314.6,268.4 302.7,256.5 302.7,232.6C302.7,191.2 341.9,173.7 403.1,187.6L407,188.4L407,206.7C407,227.7 408,225.6 399.3,223.8C368.2,217.1 348,218 348,226.2C348,230.6 350.6,231.8 369,236C402.2,243.6 414.2,255.5 414.2,281C414.1,316.7 383.1,334.1 330,328.3ZM444,327.8C423.9,322.1 419.8,295.5 437.3,284.4C449.5,276.6 466.9,281.7 472.8,294.7C481.2,313.2 463.6,333.4 444,327.8ZM193.8,326.9C193.5,326.6 193.3,294.7 193.3,255.9L193.3,185.3L216.5,185.5L239.7,185.7L239.8,237.8L240,290L265,290L290,290L289.8,308.5L289.7,327L241.9,327.2C215.7,327.3 194,327.1 193.8,326.9Z"/>""",
 }
 
 # Write SVGs out to directory.

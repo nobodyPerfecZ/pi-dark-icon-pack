@@ -1739,6 +1739,15 @@ categories = {
         ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.MainActivity"),
         ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity"),
         ("ic_ups", "com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity"),
+        # GLS Pakete (com.gls.glsappde.consumer): German parcel shipping and tracking.
+        # SINGLE-SOURCED and the least-corroborated entry here: no taptrap manifest dump (404), no
+        # device, no Sourcegraph hit, and only Arcticons carries this package -- Delta-Icons and
+        # Lawnicons do not. Both of its entries are mapped; they read as a rename pair, the
+        # package-prefixed name being the older style. Re-observe on a device at the first chance.
+        # Not mapped, all separate apps rather than variants: com.gls.glsone.hybridapp (GLS ONE
+        # business app), com.glsitaly.glstracking (Italy), com.gls.loyalty.hu, com.gls.loyalty.ro.
+        ("ic_gls", "com.gls.glsappde.consumer/de.gls.features.main.MainActivity"),
+        ("ic_gls", "com.gls.glsappde.consumer/com.gls.glsappde.consumer.MainActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
