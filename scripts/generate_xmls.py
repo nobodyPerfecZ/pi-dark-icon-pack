@@ -1501,6 +1501,21 @@ categories = {
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE"),
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT"),
         ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity"),
+        # Notino: not installed here and no device was reachable, so the components come from
+        # published appfilters (Arcticons). Maps both LauncherActivity and CoreActivity.
+        # Confirm on a device the next time Notino is installed.
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity"),
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity"),
+        # marktguru (com.marktguru.mg2.de): Retail leaflets, brochures, deals & cashback app.
+        # Launcher components observed directly from the official APK's AndroidManifest.xml:
+        # LauncherAliasDefault and LauncherAliasAlternative point to MainActivity.
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity"),
+        # Bring! (ch.publisheria.bring): Grocery shopping list & recipe companion app.
+        # Launcher component observed directly from the official APK's AndroidManifest.xml
+        # (corroborated by Arcticons).
+        ("ic_bring", "ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

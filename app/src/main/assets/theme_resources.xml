@@ -1359,6 +1359,12 @@
     <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE" image="ic_shop_apotheke" />
     <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT" image="ic_shop_apotheke" />
     <AppIcon name="shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity" image="ic_shop_apotheke" />
+    <AppIcon name="com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity" image="ic_notino" />
+    <AppIcon name="com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity" image="ic_notino" />
+    <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault" image="ic_marktguru" />
+    <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative" image="ic_marktguru" />
+    <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity" image="ic_marktguru" />
+    <AppIcon name="ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity" image="ic_bring" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
