@@ -1425,6 +1425,10 @@
     <AppIcon name="org.shopage.demo/com.shopage.app.MainActivity" image="ic_aurora_store" />
     <AppIcon name="org.shopage.demo/org.shopage.demo.MainActivity" image="ic_aurora_store" />
     <AppIcon name="de.flaconi.shop/de.flaconi.shop.MainActivity" image="ic_flaconi" />
+    <AppIcon name="com.zzkko/com.shein.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.shein.user_service.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity" image="ic_shein" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

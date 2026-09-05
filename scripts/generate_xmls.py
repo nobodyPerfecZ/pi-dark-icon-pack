@@ -1645,6 +1645,18 @@ categories = {
         # lists, exactly one carries MAIN + LAUNCHER and there are no aliases. That is the manifest
         # itself, but from the 2024-12-18 build -- confirm on a device when the app is installed.
         ("ic_flaconi", "de.flaconi.shop/de.flaconi.shop.MainActivity"),
+        # SHEIN (com.zzkko): Global fast-fashion online shop.
+        # com.shein.welcome.WelcomeActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 254 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases. The other three are older names for the same welcome screen, attested by Arcticons,
+        # Delta-Icons and Lawnicons -- the class migrated com.zzkko.bussiness.login.ui ->
+        # com.zzkko.bussiness.welcome -> com.shein.user_service.welcome -> com.shein.welcome -- so all
+        # four are mapped and older builds still resolve. Left out: the Play archived-app stub, on the
+        # ic_sketchbook/ic_waze precedent. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_shein", "com.zzkko/com.shein.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.shein.user_service.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

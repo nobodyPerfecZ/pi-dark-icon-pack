@@ -1428,6 +1428,10 @@
     <item component="ComponentInfo{org.shopage.demo/com.shopage.app.MainActivity}" drawable="ic_aurora_store" />
     <item component="ComponentInfo{org.shopage.demo/org.shopage.demo.MainActivity}" drawable="ic_aurora_store" />
     <item component="ComponentInfo{de.flaconi.shop/de.flaconi.shop.MainActivity}" drawable="ic_flaconi" />
+    <item component="ComponentInfo{com.zzkko/com.shein.welcome.WelcomeActivity}" drawable="ic_shein" />
+    <item component="ComponentInfo{com.zzkko/com.shein.user_service.welcome.WelcomeActivity}" drawable="ic_shein" />
+    <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity}" drawable="ic_shein" />
+    <item component="ComponentInfo{com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity}" drawable="ic_shein" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />
