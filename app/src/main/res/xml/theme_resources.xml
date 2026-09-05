@@ -325,6 +325,7 @@
     <AppIcon name="com.studysmarter/com.studysmarter.ui.MainActivity" image="ic_studysmarter" />
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity" image="ic_moodle" />
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle" image="ic_moodle" />
+    <AppIcon name="com.simpleclub.android/com.simpleclub.android.Activity" image="ic_simpleclub" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />

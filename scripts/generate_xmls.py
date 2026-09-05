@@ -373,6 +373,10 @@ categories = {
         # MainActivity and Moodle launcher alias). Confirm on a device the next time Moodle is installed.
         ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity"),
         ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle"),
+        # simpleclub (com.simpleclub.android): Learning platform for German school & vocational training.
+        # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.simpleclub.android.Activity). Confirm on a device the next time simpleclub is installed.
+        ("ic_simpleclub", "com.simpleclub.android/com.simpleclub.android.Activity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),

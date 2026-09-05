@@ -328,6 +328,7 @@
     <item component="ComponentInfo{com.studysmarter/com.studysmarter.ui.MainActivity}" drawable="ic_studysmarter" />
     <item component="ComponentInfo{com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity}" drawable="ic_moodle" />
     <item component="ComponentInfo{com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle}" drawable="ic_moodle" />
+    <item component="ComponentInfo{com.simpleclub.android/com.simpleclub.android.Activity}" drawable="ic_simpleclub" />
 
     <!-- AI -->
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />

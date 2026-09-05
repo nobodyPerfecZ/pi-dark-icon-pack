@@ -66,6 +66,7 @@
     <item drawable="ic_programming_hub" />
     <item drawable="ic_studysmarter" />
     <item drawable="ic_moodle" />
+    <item drawable="ic_simpleclub" />
 
     <category title="AI" />
     <item drawable="ic_claude" />
