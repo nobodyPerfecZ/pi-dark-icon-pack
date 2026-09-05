@@ -1470,6 +1470,9 @@
     <item component="ComponentInfo{de.dhl.paket/de.dhl.packet.MigrationScreenActivity}" drawable="ic_post_dhl" />
     <item component="ComponentInfo{de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity}" drawable="ic_post_dhl" />
     <item component="ComponentInfo{de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity}" drawable="ic_post_dhl" />
+    <item component="ComponentInfo{com.ups.mobile.android/com.ups.mobile.android.MainActivity}" drawable="ic_ups" />
+    <item component="ComponentInfo{com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity}" drawable="ic_ups" />
+    <item component="ComponentInfo{com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity}" drawable="ic_ups" />
     <item component="ComponentInfo{com.siber.roboform/com.siber.roboform.StarterActivity}" drawable="ic_roboform" />
     <item component="ComponentInfo{de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity}" drawable="ic_fritz_smart_home" />
     <item component="ComponentInfo{tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity}" drawable="ic_spritpreise" />

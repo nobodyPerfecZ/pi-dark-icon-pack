@@ -1729,6 +1729,16 @@ categories = {
         ("ic_post_dhl", "de.dhl.paket/de.dhl.packet.MigrationScreenActivity"),
         ("ic_post_dhl", "de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity"),
         ("ic_post_dhl", "de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity"),
+        # UPS (com.ups.mobile.android): Parcel shipping and tracking.
+        # No taptrap manifest dump exists for this package (404), so unlike the other recent additions
+        # the components come from published appfilters only. Arcticons, Delta-Icons and Lawnicons all
+        # carry MainActivity and crc6466778ac8e5630834.SplashActivity; Arcticons and Lawnicons also
+        # carry beta.MainActivity. The crc64... class is a Xamarin/MAUI build-generated name, stable
+        # only while UPS keeps that managed type where it is -- re-observe it on a device first if the
+        # icon ever stops applying. Confirm on a device when the app is installed.
+        ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.MainActivity"),
+        ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity"),
+        ("ic_ups", "com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),

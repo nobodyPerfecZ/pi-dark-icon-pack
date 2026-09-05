@@ -1467,6 +1467,9 @@
     <AppIcon name="de.dhl.paket/de.dhl.packet.MigrationScreenActivity" image="ic_post_dhl" />
     <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity" image="ic_post_dhl" />
     <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity" image="ic_post_dhl" />
+    <AppIcon name="com.ups.mobile.android/com.ups.mobile.android.MainActivity" image="ic_ups" />
+    <AppIcon name="com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity" image="ic_ups" />
+    <AppIcon name="com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity" image="ic_ups" />
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />

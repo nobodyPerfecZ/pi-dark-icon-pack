@@ -318,6 +318,7 @@
     <item drawable="ic_ledger" />
     <item drawable="ic_nfc_tools" />
     <item drawable="ic_post_dhl" />
+    <item drawable="ic_ups" />
     <item drawable="ic_roboform" />
     <item drawable="ic_fritz_smart_home" />
     <item drawable="ic_spritpreise" />
