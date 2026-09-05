@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.2600) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <!-- the top-left curved beak -->
+        <path d="M 193.50 77.00 A 102.50 102.50 0 0 1 80.00 149.50 L 51.50 229.00 C 187.00 245.50, 247.50 178.50, 281.00 77.00 Z"/>
+        <!-- the diagonal parallelogram stem -->
+        <path d="M 296.50 77.00 L 386.50 77.00 L 260.85 431.00 L 170.85 431.00 Z"/>
+        <!-- the ball -->
+        <circle cx="386.75" cy="361.53" r="73.50"/>
+    </g>
+</svg>

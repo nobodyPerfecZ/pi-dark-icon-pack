@@ -710,6 +710,12 @@ categories = {
         # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
         # Confirm on a device the next time Bundesliga is installed.
         ("ic_bundesliga", "com.bundesliga/com.bundesliga.MainActivity"),
+        # OneFootball: not installed here and no device was reachable, so the components
+        # come from published appfilters (Arcticons, Lawnicons, Delta) rather than
+        # `adb ... query-activities`. Confirm on a device the next time OneFootball is installed.
+        ("ic_onefootball", "de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity"),
+        ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity"),
+        ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity"),
         ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
         # Shazam: not installed here and no device was reachable, so the components come
         # from published appfilters rather than `adb ... query-activities`. SplashActivity

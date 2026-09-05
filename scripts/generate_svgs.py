@@ -5883,6 +5883,34 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               C 240.24 236.85, 259.72 239.19, 275.64 246.75 C 279.20 247.60, 288.14 246.27, 294.00 248.98 C 294.42 248.72, 295.38 247.76, 295.76 247.49 C 316.51 253.88, 333.65 264.74, 353.72 269.58
               C 353.72 269.58, 363.03 271.87, 366.23 272.51 C 373.63 273.95, 378.36 274.27, 382.25 274.58 C 388.69 275.06, 392.26 274.96, 396.94 275.22 C 400.24 275.44, 404.29 274.90, 405.62 279.75 Z"/>
     </g>""",
+    # 352. OneFootball (de.motain.iliga). The stylized "1" mark with its ball, traced off
+    #   the Play Store 512 tile.
+    #   Components de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity,
+    #   de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity, and
+    #   de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity observed from
+    #   maintained appfilters (Arcticons, Lawnicons, Delta) rather than a live device; confirm
+    #   on a device the next time the app is installed.
+    #   Flat #1A1A1A glyph on neon yellow-green #E1FF57, green channel separates them 26 to
+    #   255 and gives (255 - G) / 229 coverage with no gradient.
+    #   Three disconnected pieces and no holes: the top-left curved beak (18,528 px), the
+    #   diagonal parallelogram stem (32,126 px, edges at -19.56 deg from vertical), and the
+    #   ball (a circle of r 73.50 centred at 386.75, 361.53, 16,911 px). Total ink 67,240 px.
+    #   Matches the brand geometry to IoU 0.98707 across 67,565 px.
+    #   Measured bbox in 512 frame: x 51.50..460.25 (w 408.75), y 77.00..431.00 (h 354.00),
+    #   aspect 1.155, density 0.465, centre (255.88, 254.00), placed at the tile centre
+    #   (255.50, 255.50). Furthest point is at radius 230.6 px on the ball's outer edge.
+    #   Scale 0.2600 lands reach at 62.20 and ink at 4,661 px, dead-centre on the pack's
+    #   aspect-matched medians (reach 60.8-62.3, ink 4,685).
+    #   Checked at 48 px: the beak-stem gap (4.2 px at 192, 1.05 px at 48) and stem-ball
+    #   gap (5.9 px at 192, 1.48 px at 48) stay open and readable.
+    "ic_onefootball": """<g transform="translate(96, 96) scale(0.2600) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <!-- the top-left curved beak -->
+        <path d="M 193.50 77.00 A 102.50 102.50 0 0 1 80.00 149.50 L 51.50 229.00 C 187.00 245.50, 247.50 178.50, 281.00 77.00 Z"/>
+        <!-- the diagonal parallelogram stem -->
+        <path d="M 296.50 77.00 L 386.50 77.00 L 260.85 431.00 L 170.85 431.00 Z"/>
+        <!-- the ball -->
+        <circle cx="386.75" cy="361.53" r="73.50"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
