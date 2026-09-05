@@ -57,7 +57,7 @@ The APK lands in `app/build/outputs/apk/debug/`.
 2. Open your launcher's settings and select **nobodyPerfecZ Dark** as the icon pack —
    or open the app and apply it directly from the **Apply** section
 3. Missing an icon? Open the app, pick the apps under **Request**, and it opens a prefilled
-   [icon request issue](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues/new?template=icon_request.yml) for you
+   [icon request issue](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues/new?template=icon_request.md) for you
 
 ## Icon Workflow 🎨
 

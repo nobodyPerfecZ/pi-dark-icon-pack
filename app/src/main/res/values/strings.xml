@@ -48,7 +48,7 @@
     <string name="apply_manual_unsupported">This launcher does not support third-party icon packs. To use the pack, install a launcher that does — Nova, Lawnchair or Niagara all work.</string>
 
     <!-- ==== Icon request ==== -->
-    <string name="request_issue_title">Icon request: %1$d app(s)</string>
+    <string name="request_issue_title">[ICON] Icon request: %1$d app(s)</string>
     <string name="request_select_all">Select all</string>
     <string name="request_selected">%1$d of %2$d selected</string>
     <string name="request_send">Request on GitHub</string>

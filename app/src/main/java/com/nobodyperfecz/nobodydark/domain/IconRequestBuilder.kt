@@ -12,10 +12,13 @@ import com.nobodyperfecz.nobodydark.data.model.InstalledApp
  *
  * The app has no network access and never will, so a request is not posted through the API — it is
  * handed to the browser as a prefilled `issues/new` form and the user presses Submit themselves.
- * The parameter names are the `id`s of the fields in `.github/ISSUE_TEMPLATE/icon_request.yml`;
- * renaming a field there breaks the prefill silently, leaving an empty form.
  *
- * The `apps` field carries `<item>` lines written in exactly the form `scripts/generate_xmls.py`
+ * `.github/ISSUE_TEMPLATE/icon_request.md` is a markdown template, not an issue form, so GitHub
+ * accepts no per-field parameters: the whole issue body arrives as one `body` value that replaces
+ * the template's own text. The headings written here therefore have to mirror the template's, so a
+ * prefilled issue and a hand-filed one read the same in the issue list.
+ *
+ * The Apps section carries `<item>` lines written in exactly the form `scripts/generate_xmls.py`
  * expects, so they paste straight into the generator's `categories` table with no reformatting. No
  * icons are attached: the pack traces from the app's Play Store artwork, so the launcher's own PNG
  * would only be thrown away on the receiving end.
@@ -47,13 +50,32 @@ object IconRequestBuilder {
     private fun build(base: String, title: String, apps: List<InstalledApp>, dropped: Int): String =
         Uri.parse(base)
             .buildUpon()
-            .appendQueryParameter("template", "icon_request.yml")
+            .appendQueryParameter("template", "icon_request.md")
             .appendQueryParameter("labels", "enhancement")
             .appendQueryParameter("title", title)
-            .appendQueryParameter("apps", appfilterFragment(apps, dropped))
-            .appendQueryParameter("device", deviceInfo())
+            .appendQueryParameter("body", issueBody(apps, dropped))
             .build()
             .toString()
+
+    private fun issueBody(apps: List<InstalledApp>, dropped: Int): String = buildString {
+        appendLine("## Description")
+        appendLine()
+        appendLine("Requesting ${apps.size} app icon(s), selected in the pack's Request screen.")
+        appendLine()
+        appendLine("## Apps")
+        appendLine()
+        appendLine("```xml")
+        append(appfilterFragment(apps, dropped))
+        appendLine("```")
+        appendLine()
+        appendLine("## Device and pack version")
+        appendLine()
+        appendLine("```text")
+        append(deviceInfo())
+        appendLine("```")
+        appendLine()
+        appendLine("## Notes")
+    }
 
     private fun appfilterFragment(apps: List<InstalledApp>, dropped: Int): String = buildString {
         for (app in apps) {

@@ -1,0 +1,11 @@
+# Issue template chooser configuration
+# https://docs.github.com/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+
+# Disable the "Open a blank issue" link so every issue uses one of the templates.
+blank_issues_enabled: false
+# Links shown below the templates in the issue chooser.
+# Enable Discussions on the repository before uncommenting this.
+# contact_links:
+#   - name: Question / Discussion
+#     url: https://github.com/<owner>/<repo>/discussions
+#     about: Ask usage questions here instead of opening an issue.
