@@ -223,6 +223,13 @@
     <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities.StartActivity}" drawable="ic_adidas_running" />
     <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities}" drawable="ic_adidas_running" />
     <item component="ComponentInfo{com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity}" drawable="ic_adidas_running" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivityDefault}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivityClassic}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivityInverted}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.app.CardListActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.app.InspirationActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity}" drawable="ic_komoot" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity}" drawable="ic_babbel" />

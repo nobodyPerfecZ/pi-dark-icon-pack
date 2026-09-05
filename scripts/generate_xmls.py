@@ -261,6 +261,17 @@ categories = {
         ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities.StartActivity"),
         ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities"),
         ("ic_adidas_running", "com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity"),
+        # komoot (de.komoot.android): Cycling, hiking, and outdoor route planner & navigation.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # RootActivity, alternate icon aliases RootActivityDefault/Classic/Inverted, and CardList/Inspiration activities).
+        # Confirm on a device the next time komoot is installed.
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityDefault"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityClassic"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityInverted"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.app.CardListActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.app.InspirationActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),

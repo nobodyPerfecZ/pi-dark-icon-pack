@@ -220,6 +220,13 @@
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities" image="ic_adidas_running" />
     <AppIcon name="com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityDefault" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityClassic" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityInverted" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.app.CardListActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.app.InspirationActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity" image="ic_komoot" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
