@@ -6598,6 +6598,41 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path fill="#D6DDF7" fill-rule="evenodd" d="M300.7,437.5C294.2,437.2 294,437 298.4,433.9C306.8,428.1 328,408.5 328,406.6C328,405.4 314.2,404.3 307.1,405L301.9,405.5L292.8,412.6C269.8,430.5 264.3,432.5 252.5,426.8C238.9,420.2 216.1,399 204.1,381.7C200.8,377 200.8,376.9 203.5,376.3C212.5,374.3 231.7,366.5 253.3,355.8L268.3,348.5L265.7,347.8C257,345.8 229.4,348.5 221.2,352.3C195.5,364 181.9,367.2 174,363.2C143.7,348.1 122.5,263.5 140.2,228.7C143.8,221.7 153,219.3 181.7,217.7L197,216.9L203.3,214.4C213,210.5 230.6,200.7 230.7,199.2C230.7,196.7 173.9,198.1 156.2,201L153.3,201.5L153.3,198.6C153.4,182.9 165.5,146.3 175,133C182.8,122.1 189.5,120.3 209.9,123.9C217.7,125.4 219,125.4 221.5,124.6C228.7,122.3 244,114.4 244,112.9C244,111.2 216,104 209.1,104L205.7,103.9L208,101.9C212.2,98.3 234.3,83.9 241.3,80.2C263.4,68.6 289.8,80.2 286.7,100.1C285.4,108.4 278.9,127.3 277.3,127.3C276.7,127.3 267.8,136.4 267.5,137.3C267.4,137.6 268.1,138 269,138.3C285.5,142.4 285.8,144.7 276,189.3C275.2,192.8 274.3,197 274,198.7C272.8,204.8 269.9,210.7 265.2,216.8C263.1,219.4 263.2,220.7 265.4,220.7C275.5,220.7 278.5,225.7 281,246.7C284,271.7 285.6,277.5 294.5,296C299.2,305.7 299.6,309.6 296.2,312.7C293.3,315.3 293.3,315.3 298.7,317.9C308.2,322.4 310.7,324.7 322.5,339.3C341,362.4 342.5,365.4 338.3,371.5C337.1,373.3 336.8,374.1 337.5,374.3C337.9,374.4 340.6,375.1 343.3,375.7C367.8,381.4 382.7,399.7 376.9,417C370.8,435.3 352.5,440.2 300.7,437.5Z"/>
         <path fill="#313133" fill-rule="evenodd" d="M321.3,405.2C318.9,404.9 313.8,404.7 309.8,404.9C305.9,405.1 302.7,405.1 302.7,405C302.7,404.9 306.6,401.4 311.5,397.3C316.4,393.1 323.9,386.2 328.4,381.9L336.4,374L342.2,375.4C345.4,376.2 348,377.1 348,377.4C348,379.5 337,396.4 331.6,402.5C328.3,406.3 328.5,406.2 321.3,405.2ZM231.1,348.1C232.3,347.3 238.5,344.2 244.8,341C255.9,335.6 262,332.4 273.7,326C281.5,321.7 283.2,320.8 288.2,317.9C293.2,314.9 293.3,314.9 299.7,318.3C305.2,321.2 309.3,324 309.3,325C309.3,326 294,334.9 273.9,345.5L269.4,347.8L259.2,347.5C250.3,347.2 237.2,347.9 231,349.1L229,349.5L231.1,348.1ZM254,219.3C247.3,218.5 223.7,217.4 209.8,217.3C202.9,217.2 197.5,217 197.6,216.8C197.8,216.6 200.9,215.3 204.4,213.9C213.9,210.1 229.2,201.5 230.8,199.1C231.7,197.7 269.8,201.2 271.8,202.8C272.9,203.7 272.4,205.4 269.5,210.3C263.3,220.6 263.6,220.5 254,219.3ZM263.3,136.4C257.5,134.7 239.6,130.1 234.3,129C231.4,128.3 226.8,127.3 224.1,126.7L219.2,125.6L221.4,124.7C230.7,121.2 243,114.9 244.1,113.2C244.4,112.6 253.4,115.8 260.7,119.1C267.2,122.1 276.7,126.8 276.7,127.1C276.7,127.7 267.2,137.3 266.7,137.3C266.5,137.2 265,136.8 263.3,136.4Z"/>
     </g>""",
+    # 386. Flink (com.pickery.app). German grocery-delivery shop.
+    #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+    #   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.pickery.app.json). Of its
+    #   99 activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+    #   com.flink.consumer.feature.splash.LauncherSplashActivity. Arcticons additionally carries the
+    #   older plain .splash.SplashActivity, which is mapped too so older builds still resolve; in the
+    #   current build the sibling .splash.DeepLinkSplashActivity handles deep links and is NOT a launcher
+    #   entry, so it is left out. The APK analysed was the 2024-12-18 build; confirm on the device the
+    #   next time the app is installed.
+    #   Note the classes are com.flink.consumer.*, NOT com.pickery.* — Pickery is the company behind the
+    #   Flink brand — another case of the component not following the package name.
+    #   Traced from the official Play Store 512 tile (com.pickery.app); Flink publishes no vector and
+    #   simple-icons has no entry, so this is a bitmap trace. Traced with potrace at the tile's NATIVE
+    #   512 px and verified against the tile's own pixels at IoU 0.9947. Unusually, upsampling first hurt
+    #   (768 -> 0.9931) before helping again (1024 -> 0.9954, 1536 -> 0.9984 at 7x the path data):
+    #   resampling fine italic type just moves the aliasing around, so the native trace is both the most
+    #   faithful cheap option and the shortest.
+    #   The emblem is the Flink wordmark — no standalone symbol exists — set in bold italic with the
+    #   accent tick above the "k". It is traced as an outline, NOT set as a <text> element, for the same
+    #   reason as ic_shein: the legacy <text> entries render in whatever font the rasteriser picks.
+    #   In the tile's 512 coordinate space, the mark bounds span x=[49.00, 462.75] (width 413.75) and
+    #   y=[203.00, 308.75] (height 105.75), centered at (255.88, 255.88).
+    #   Centered with transform="translate(96, 96) scale(0.242) translate(-255.88, -255.88)".
+    #   SIZED BY WIDTH, not by reach: every wordmark already in the pack spans 99-100 px across the
+    #   192 tile — ic_rewe 100, ic_check24 99, ic_otto 99, ic_ebay 99, ic_temu 99 — and their r falls
+    #   out at ~50 as a consequence. Scale 0.242 puts this one at 98 px wide and r = 50.1, matching that
+    #   cluster. The pack's r ≈ 58–66 band does not apply here: it describes symbol glyphs, and stretching
+    #   a 4:1 wordmark to reach it would overrun the tile horizontally.
+    #   Ink weight: 1,151 px, in the wordmark range (ic_check24 794, ic_ebay 1,256, ic_rewe 1,608) and
+    #   far below the symbol marks, as a line of type should be.
+    #   Monochrome: the source is one flat colour on a plain ground, so it maps directly with no cutouts;
+    #   fill-rule="evenodd" keeps the counters of the "F", "l", "i" and "n" open.
+    #   Tested at 48 px: legible as a wordmark but soft, the same as ic_check24 at that size — inherent
+    #   to five characters in a 48 px tile, not a fault of the scale.
+    "ic_flink": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.242) translate(-255.88, -255.88)" d="M50.4,305.2C51.2,303.2 59.8,280.6 69.5,255C79.2,229.4 87.6,207.3 88.2,205.8L89.2,203L128.1,203C149.9,203 167,203.4 167,203.9C167,204.4 165.8,207.9 164.4,211.6C163,215.4 160.9,220.9 159.8,223.8L157.9,229L134.5,229L111.2,229L108.1,237.1C106.4,241.5 105,245.6 105,246.1C105,246.6 114,247 126.1,247C142.6,247 147.1,247.3 146.7,248.2C146.5,248.9 144.3,254.8 141.9,261.2L137.5,273L116,273L94.5,273L91.6,280.8C90,285 86.9,293.1 84.8,298.8L80.8,309L64.9,309L49.1,309L50.4,305.2ZM137,308.3C137,307.9 145.9,284 156.8,255.3L176.5,203L190.8,203C198.6,203 205,203.3 205,203.8C205,204.2 196.1,228 185.3,256.7L165.5,309L151.2,309C143.4,309 137,308.7 137,308.3ZM192.9,270.5L207.5,232L221.7,232C229.6,232 236,232.3 236,232.8C235.9,233.2 229.5,250.4 221.7,271L207.5,308.5L192.9,308.8L178.3,309.1L192.9,270.5ZM220,308.8C220,308.6 226.5,291.4 234.4,270.5L248.9,232.5L263,232.2C276.3,232 277.2,232.1 276.5,233.7C274.3,239 274.5,239.6 277.4,237.2C290.1,227.3 312.2,229 317.9,240.4C321.2,247 320.5,249.9 308.1,282.5L298.3,308.5L283.6,308.8L269,309.1L270.1,306.3C291.1,251.4 291,252 281.4,252C270.8,252 269.8,253.7 251.6,301.8L248.8,309L234.4,309C226.5,309 220,308.9 220,308.8ZM311,308.5C311,307.5 350.3,204.5 350.9,203.7C351.3,203.3 358,203.1 365.7,203.2L379.7,203.5L369.3,230.9C363.6,245.9 359,258.4 359.2,258.5C359.4,258.7 365.8,252.8 373.5,245.5L387.5,232.1L403.5,232.1L419.5,232L412,239.3C407.9,243.3 399,251.7 392.3,258L380.1,269.5L387.5,287.2C391.5,296.9 395.1,305.8 395.5,306.9C396.1,309 395.9,309 381.7,309L367.3,309L360.4,291.6C356.6,282 353.2,274.4 352.9,274.8C352.5,275.2 349.4,283 345.9,292.2L339.6,309L325.3,309C317.4,309 311,308.8 311,308.5ZM425,226.8C425,226.6 427,221.3 429.4,215L433.8,203.5L448.4,203.2L463,202.9L460.4,209.7C459,213.5 456.9,218.9 455.8,221.8L453.9,227L439.4,227C431.5,227 425,226.9 425,226.8Z"/>""",
 }
 
 # Write SVGs out to directory.

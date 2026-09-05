@@ -1430,6 +1430,8 @@
     <AppIcon name="com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity" image="ic_shein" />
     <AppIcon name="com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity" image="ic_shein" />
     <AppIcon name="de.knuspr.app/cz.rohlik.app.ui.RohlikActivity" image="ic_knuspr" />
+    <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity" image="ic_flink" />
+    <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.SplashActivity" image="ic_flink" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

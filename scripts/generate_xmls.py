@@ -1666,6 +1666,15 @@ categories = {
         # confirm on a device. Not mapped: the sibling brands rohlik.cz, Gurkerl.at and Kifli.hu, which
         # are separate packages with their own logos.
         ("ic_knuspr", "de.knuspr.app/cz.rohlik.app.ui.RohlikActivity"),
+        # Flink (com.pickery.app): German grocery-delivery shop.
+        # LauncherSplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 99 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # The plain SplashActivity is the older name, carried by Arcticons, and is mapped so older
+        # builds still resolve. DeepLinkSplashActivity handles deep links and is not a launcher entry.
+        # The classes are com.flink.consumer.*, not com.pickery.* -- Pickery is the company behind the
+        # Flink brand. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity"),
+        ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.SplashActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
