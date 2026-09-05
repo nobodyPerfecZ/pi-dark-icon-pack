@@ -206,6 +206,10 @@ categories = {
         ("ic_lufthansa", "de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity"),
         ("ic_tk", "de.tk.tkapp/de.tk.tkapp.start.StartActivity"),
         ("ic_tk", "de.tk.tkapp/de.tk.tkapp.StartActivity"),
+        # Meine Barmer: not installed here and no device was reachable, so the component
+        # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
+        # Confirm on a device the next time Meine Barmer is installed.
+        ("ic_barmer", "de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
