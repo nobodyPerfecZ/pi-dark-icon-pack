@@ -131,6 +131,11 @@
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity" image="ic_airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity" image="ic_airbnb" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity" image="ic_airbnb" />
+    <AppIcon name="com.holidaycheck/com.holidaycheck.splash.SplashActivity" image="ic_holidaycheck" />
+    <AppIcon name="com.trivago/com.trivago.ft.main.frontend.MainActivity" image="ic_trivago" />
+    <AppIcon name="com.trivago/com.trivago.ft.splash.frontend.SplashActivity" image="ic_trivago" />
+    <AppIcon name="com.ryanair.cheapflights/com.ryanair.cheapflights.ui.SplashScreenActivity" image="ic_ryanair" />
+    <AppIcon name="com.ryanair.cheapflights/com.ryanair.cheapflights" image="ic_ryanair" />
     <AppIcon name="com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity" image="ic_airbnb" />
     <AppIcon name="com.booking/com.booking.startup.HomeActivity" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.CityListActivity-Launcher" image="ic_booking" />
@@ -140,6 +145,8 @@
     <AppIcon name="com.booking/com.booking.startup.HomeActivityDefaultIcon" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.startup.HomeActivityMonochromeIcon" image="ic_booking" />
     <AppIcon name="com.booking/com.booking.MainActivity" image="ic_booking" />
+    <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity" image="ic_omio" />
+    <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity" image="ic_omio" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity" image="ic_chefkoch" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_" image="ic_chefkoch" />
     <AppIcon name="de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity" image="ic_chefkoch" />
@@ -150,6 +157,8 @@
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.MainActivity" image="ic_fitx" />
     <AppIcon name="de.fitx.mobile/io.noexcuse.android.MainActivity" image="ic_fitx" />
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.ui.MainActivity" image="ic_fitx" />
+    <AppIcon name="com.freeletics.lite/com.freeletics.activities.StartActivity" image="ic_freeletics" />
+    <AppIcon name="com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity" image="ic_freeletics" />
     <AppIcon name="com.gwh.home.saas/com.gwh.home.saas.MainActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_gwh_home" />
     <AppIcon name="com.gwh.home.saas/com.tns.NativeScriptActivity" image="ic_gwh_home" />
@@ -212,6 +221,21 @@
     <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
+    <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
+    <AppIcon name="com.runtastic.android/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
+    <AppIcon name="com.runtastic.android/com.runtastic.android.activities" image="ic_adidas_running" />
+    <AppIcon name="com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityDefault" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityClassic" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.RootActivityInverted" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.app.CardListActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.app.InspirationActivity" image="ic_komoot" />
+    <AppIcon name="de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity" image="ic_komoot" />
+    <AppIcon name="com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity" image="ic_uber_eats" />
+    <AppIcon name="com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity" image="ic_uber_eats" />
+    <AppIcon name="com.wolt.android/com.wolt.android.activities.LauncherActivity" image="ic_wolt" />
+    <AppIcon name="com.wolt.android/com.wolt.android.activities.MainActivity" image="ic_wolt" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
@@ -308,6 +332,9 @@
     <AppIcon name="com.freeit.java/com.freeit.java.onboarding.ActivityStart" image="ic_programming_hub" />
     <AppIcon name="com.studysmarter/com.studysmarter.MainActivity" image="ic_studysmarter" />
     <AppIcon name="com.studysmarter/com.studysmarter.ui.MainActivity" image="ic_studysmarter" />
+    <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity" image="ic_moodle" />
+    <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle" image="ic_moodle" />
+    <AppIcon name="com.simpleclub.android/com.simpleclub.android.Activity" image="ic_simpleclub" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
@@ -529,6 +556,12 @@
     <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.MainActivity" image="ic_threads" />
     <AppIcon name="com.instagram.barcelona/com.instagram.barcelona.LauncherActivity" image="ic_threads" />
     <AppIcon name="com.instagram.barcelona/com.instagram.mainactivity.MainActivity" image="ic_threads" />
+    <AppIcon name="org.joinmastodon.android/org.joinmastodon.android.MainActivity" image="ic_mastodon" />
+    <AppIcon name="xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity" image="ic_bluesky" />
+    <AppIcon name="de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity" image="ic_nebenan" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity" image="ic_jodel" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.view.LauncherActivity" image="ic_jodel" />
+    <AppIcon name="com.tellm.android.app/com.jodelapp.jodelandroidv3.view.Launcher" image="ic_jodel" />
 
     <!-- Messaging -->
     <AppIcon name="com.whatsapp/com.whatsapp.Main" image="ic_whatsapp" />
@@ -712,6 +745,12 @@
     <AppIcon name="deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite" image="ic_deezer" />
     <AppIcon name="deezer.android.app/deezer.android.app.DZMidlet" image="ic_deezer" />
     <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="ic_deezer" />
+    <AppIcon name="de.radio.android/de.radio.android.ui.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android/de.radio.android.activity.LaunchActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android/de.radio.android.activity.StartupActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.ui.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.AppActivity" image="ic_radio_de" />
+    <AppIcon name="de.radio.android.prime/de.radio.android.activity.SplashActivity" image="ic_radio_de" />
 
     <!-- News -->
     <AppIcon name="de.sueddeutsche/de.sueddeutsche.LauncherActivity" image="ic_sueddeutsche" />
@@ -807,6 +846,17 @@
     <AppIcon name="com.ecosia.android/com.ecosia.android.MainActivity" image="ic_ecosia" />
     <AppIcon name="com.ecosia.android/com.ecosia.android.Main" image="ic_ecosia" />
     <AppIcon name="com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity" image="ic_ecosia" />
+    <AppIcon name="org.torproject.torbrowser/org.torproject.torbrowser.App" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark" image="ic_tor_browser" />
+    <AppIcon name="org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App" image="ic_tor_browser" />
+    <AppIcon name="com.vivaldi.browser/com.google.android.apps.chrome.Main" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt0" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt17" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt19" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser/com.vivaldi.browser.IconAlt20" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main" image="ic_vivaldi" />
+    <AppIcon name="com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0" image="ic_vivaldi" />
 
     <!-- System -->
     <AppIcon name="com.android.settings/com.android.settings.Settings" image="ic_settings" />
@@ -1111,6 +1161,20 @@
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.MainActivity" image="ic_goodnotes" />
+    <AppIcon name="com.todoist/com.todoist.activity.HomeActivity" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityDefault" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityTodoist" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityDark" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityBlack" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityNoir" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityNeutral" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityGraphite" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityMoonstone" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityBlueberry" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityClover" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityKale" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityRaspberry" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityTangerine" image="ic_todoist" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
@@ -1365,6 +1429,18 @@
     <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative" image="ic_marktguru" />
     <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity" image="ic_marktguru" />
     <AppIcon name="ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity" image="ic_bring" />
+    <AppIcon name="de.rebuy.android/de.rebuy.android.app.activities.MainActivity" image="ic_rebuy" />
+    <AppIcon name="de.rebuy.android/rebuyapp.android.MainActivity" image="ic_rebuy" />
+    <AppIcon name="org.shopage.demo/com.shopage.app.MainActivity" image="ic_aurora_store" />
+    <AppIcon name="org.shopage.demo/org.shopage.demo.MainActivity" image="ic_aurora_store" />
+    <AppIcon name="de.flaconi.shop/de.flaconi.shop.MainActivity" image="ic_flaconi" />
+    <AppIcon name="com.zzkko/com.shein.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.shein.user_service.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity" image="ic_shein" />
+    <AppIcon name="de.knuspr.app/cz.rohlik.app.ui.RohlikActivity" image="ic_knuspr" />
+    <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity" image="ic_flink" />
+    <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.SplashActivity" image="ic_flink" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
@@ -1375,6 +1451,16 @@
     <AppIcon name="com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity" image="ic_deepl" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity" image="ic_google_authenticator" />
     <AppIcon name="com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity" image="ic_google_authenticator" />
+    <AppIcon name="com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity" image="ic_aegis" />
+    <AppIcon name="com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity" image="ic_aegis" />
+    <AppIcon name="com.beemdevelopment.aegis.debug/com.beemdevelopment.aegis.ui.MainActivity" image="ic_aegis" />
+    <AppIcon name="com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.pro/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FileSelectActivity" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FilePickerStylishActivity" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.KeePass" image="ic_keepassdx" />
+    <AppIcon name="com.kunzisoft.keepass.libre/com.kunzisoft.keepass.password.PasswordActivity" image="ic_keepassdx" />
     <AppIcon name="com.github.android/com.github.android.activities.MainActivity" image="ic_github" />
     <AppIcon name="com.github.android/com.github.android.main.MainActivity" image="ic_github" />
     <AppIcon name="com.github.android/com.github.android.activities.SplashScreenActivity" image="ic_github" />
@@ -1386,8 +1472,16 @@
     <AppIcon name="de.dhl.paket/de.dhl.packet.MigrationScreenActivity" image="ic_post_dhl" />
     <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity" image="ic_post_dhl" />
     <AppIcon name="de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity" image="ic_post_dhl" />
+    <AppIcon name="com.ups.mobile.android/com.ups.mobile.android.MainActivity" image="ic_ups" />
+    <AppIcon name="com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity" image="ic_ups" />
+    <AppIcon name="com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity" image="ic_ups" />
+    <AppIcon name="com.gls.glsappde.consumer/de.gls.features.main.MainActivity" image="ic_gls" />
+    <AppIcon name="com.gls.glsappde.consumer/com.gls.glsappde.consumer.MainActivity" image="ic_gls" />
+    <AppIcon name="de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity" image="ic_dpd" />
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
+    <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity" image="ic_clever_tanken" />
+    <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
@@ -1399,6 +1493,14 @@
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/de.blitzer.plus.activity.SplashScreen" image="ic_blitzer_de_pro" />
+    <AppIcon name="com.tier.app/com.tier.legacy.ui.splash.SplashActivity" image="ic_tier" />
+    <AppIcon name="com.tier.app/com.tier.app.ui.splash.SplashActivity" image="ic_tier" />
+    <AppIcon name="com.tier.app/app.LaunchActivity" image="ic_tier" />
+    <AppIcon name="de.nextbike/net.nextbike.v3.presentation.ui.main.view.MapActivity" image="ic_nextbike" />
+    <AppIcon name="de.nextbike/app.tier.MainActivity" image="ic_nextbike" />
+    <AppIcon name="com.comuto/com.comuto.proxy.ProxyActivity" image="ic_blablacar" />
+    <AppIcon name="com.comuto/com.comuto.v3.activity.ProxyActivity" image="ic_blablacar" />
+    <AppIcon name="com.comuto/com.comuto.SplashActivity" image="ic_blablacar" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.MainActivity" image="ic_dott" />
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity" image="ic_bolt" />
@@ -1491,6 +1593,9 @@
     <AppIcon name="com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity" image="ic_bitwarden" />
     <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.EntryActivity" image="ic_wetter_com" />
     <AppIcon name="com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity" image="ic_wetter_com" />
+    <AppIcon name="com.termux/com.termux.app.TermuxActivity" image="ic_termux" />
+    <AppIcon name="com.termux/.app.TermuxActivity" image="ic_termux" />
+    <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="ic_termux" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

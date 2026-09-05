@@ -29,10 +29,15 @@
 
     <category title="Lifestyle" />
     <item drawable="ic_airbnb" />
+    <item drawable="ic_holidaycheck" />
+    <item drawable="ic_trivago" />
+    <item drawable="ic_ryanair" />
     <item drawable="ic_booking" />
+    <item drawable="ic_omio" />
     <item drawable="ic_chefkoch" />
     <item drawable="ic_doctolib" />
     <item drawable="ic_fitx" />
+    <item drawable="ic_freeletics" />
     <item drawable="ic_gwh_home" />
     <item drawable="ic_mi_fitness" />
     <item drawable="ic_aok" />
@@ -51,6 +56,11 @@
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
     <item drawable="ic_strava" />
+    <item drawable="ic_nike_run_club" />
+    <item drawable="ic_adidas_running" />
+    <item drawable="ic_komoot" />
+    <item drawable="ic_uber_eats" />
+    <item drawable="ic_wolt" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />
@@ -60,6 +70,8 @@
     <item drawable="ic_leetcode" />
     <item drawable="ic_programming_hub" />
     <item drawable="ic_studysmarter" />
+    <item drawable="ic_moodle" />
+    <item drawable="ic_simpleclub" />
 
     <category title="AI" />
     <item drawable="ic_claude" />
@@ -80,6 +92,10 @@
     <item drawable="ic_discord" />
     <item drawable="ic_pinterest" />
     <item drawable="ic_threads" />
+    <item drawable="ic_mastodon" />
+    <item drawable="ic_bluesky" />
+    <item drawable="ic_nebenan" />
+    <item drawable="ic_jodel" />
 
     <category title="Messaging" />
     <item drawable="ic_whatsapp" />
@@ -124,6 +140,7 @@
     <item drawable="ic_apple_tv" />
     <item drawable="ic_shazam" />
     <item drawable="ic_deezer" />
+    <item drawable="ic_radio_de" />
 
     <category title="News" />
     <item drawable="ic_sueddeutsche" />
@@ -148,6 +165,8 @@
     <item drawable="ic_opera" />
     <item drawable="ic_duckduckgo" />
     <item drawable="ic_ecosia" />
+    <item drawable="ic_tor_browser" />
+    <item drawable="ic_vivaldi" />
 
     <category title="System" />
     <item drawable="ic_settings" />
@@ -193,6 +212,7 @@
     <item drawable="ic_word" />
     <item drawable="ic_notion" />
     <item drawable="ic_goodnotes" />
+    <item drawable="ic_todoist" />
     <item drawable="ic_indeed" />
     <item drawable="ic_tuta_mail" />
     <item drawable="ic_proton_mail" />
@@ -282,6 +302,12 @@
     <item drawable="ic_notino" />
     <item drawable="ic_marktguru" />
     <item drawable="ic_bring" />
+    <item drawable="ic_rebuy" />
+    <item drawable="ic_aurora_store" />
+    <item drawable="ic_flaconi" />
+    <item drawable="ic_shein" />
+    <item drawable="ic_knuspr" />
+    <item drawable="ic_flink" />
     <item drawable="ic_momox_fashion" />
     <item drawable="ic_momox_shop" />
 
@@ -289,15 +315,24 @@
     <item drawable="ic_1password" />
     <item drawable="ic_deepl" />
     <item drawable="ic_google_authenticator" />
+    <item drawable="ic_aegis" />
+    <item drawable="ic_keepassdx" />
     <item drawable="ic_github" />
     <item drawable="ic_ledger" />
     <item drawable="ic_nfc_tools" />
     <item drawable="ic_post_dhl" />
+    <item drawable="ic_ups" />
+    <item drawable="ic_gls" />
+    <item drawable="ic_dpd" />
     <item drawable="ic_roboform" />
     <item drawable="ic_fritz_smart_home" />
+    <item drawable="ic_clever_tanken" />
     <item drawable="ic_spritpreise" />
     <item drawable="ic_sim_de" />
     <item drawable="ic_blitzer_de_pro" />
+    <item drawable="ic_tier" />
+    <item drawable="ic_nextbike" />
+    <item drawable="ic_blablacar" />
     <item drawable="ic_dott" />
     <item drawable="ic_bolt" />
     <item drawable="ic_uber" />
@@ -332,6 +367,7 @@
     <item drawable="ic_canva" />
     <item drawable="ic_bitwarden" />
     <item drawable="ic_wetter_com" />
+    <item drawable="ic_termux" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
