@@ -1143,6 +1143,20 @@
     <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
     <item component="ComponentInfo{com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity}" drawable="ic_goodnotes" />
     <item component="ComponentInfo{com.goodnotes.android.app/com.goodnotes.android.app.MainActivity}" drawable="ic_goodnotes" />
+    <item component="ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDefault}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTodoist}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDark}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlack}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNoir}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNeutral}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityGraphite}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityMoonstone}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlueberry}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityClover}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityKale}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityRaspberry}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTangerine}" drawable="ic_todoist" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity}" drawable="ic_indeed" />
     <item component="ComponentInfo{com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity}" drawable="ic_indeed" />

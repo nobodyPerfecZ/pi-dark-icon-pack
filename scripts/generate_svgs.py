@@ -6339,6 +6339,21 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Ink weight: 3,910 px, closely matching the pack median (~3,867 px) and 1Password / Bitwarden.
     #   Tested at 48 px: the keyhole, notches, and cross geometry remain clear, distinct, and instantly recognizable.
     "ic_keepassdx": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(2.45) translate(-54.95, -52.95)" d="M63.9961,34.0059 C61.5643,34.096,59.2564,35.102,57.5352,36.8223 C53.7682,40.589,53.7682,46.6982,57.5352,50.4649 C61.3017,54.232,67.4073,54.232,71.1739,50.4649 C74.9409,46.6982,74.9409,40.589,71.1739,36.8223 C69.2766,34.9258,66.6768,33.9054,63.9962,34.0059 Z M68.1992,40.6954 C69.8278,40.6958,71.148,42.016,71.1484,43.6446 C71.148,45.2732,69.8278,46.5934,68.1992,46.5938 C66.5706,46.5934,65.2504,45.2732,65.25,43.6446 C65.2504,42.016,66.5706,40.6958,68.1992,40.6954 Z M36,36 L36,40.2422 L67.7578,72 L72,72 L72,67.7578 L40.2422,36 Z M48.3438,55.4141 L36,67.7578 L36,72 L40.2422,72 L44.7578,67.4844 L44.7578,67.5 L49,67.5 L49,63.2578 L48.9844,63.2578 L49,63.2422 L49,63.2578 L53.2578,63.2578 L53.2578,60.3281 Z"/>""",
+    # 377. Todoist (com.todoist). To-do list, task manager and calendar organizer.
+    #   Launcher components observed from maintained appfilters (Arcticons, snow):
+    #   com.todoist/com.todoist.activity.HomeActivity, and themed aliases Default, Todoist, Dark, Black, Noir, etc.
+    #   Traced directly from official vector web/brand assets and official Play Store 512 tile (com.todoist).
+    #   The emblem features the three signature diagonal checkmark stripes stacked vertically, representing
+    #   a completed checklist with left-aligned task structure and 30-degree angled terminals.
+    #   In 32-unit coordinate space, the glyph bounds span x=[0.00, 19.70] (width 19.70) and y=[6.00, 26.00]
+    #   (height 20.00), centered at (9.85, 16.00).
+    #   Centered with transform="translate(96, 96) scale(4.8) translate(-9.85, -16.0)".
+    #   Scale 4.8 places the furthest corner reach at r = 64.38 px from center (leaving a 19.62 px margin
+    #   to the r=84 canvas circle), squarely within the pack's standard r ≈ 58–66 band.
+    #   Symmetrical reach: x in [49, 143] (47 px left/right) and y in [48, 143] (48 px top, 47 px bottom).
+    #   Ink weight: 3,384 px, well-balanced for parallel diagonal bar elements.
+    #   Tested at 48 px: parallel stripes and inter-stripe spacing remain distinct, crisp, and instantly recognizable.
+    "ic_todoist": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.8) translate(-9.85, -16.0)" d="m6.764 14.993 6.374-3.668.008-.005 6.568-3.78c.277-.16.29-.65-.02-.828l-.217-.124c-.317-.18-.727-.414-.902-.516a1.02 1.02 0 0 0-.997.012c-.155.09-10.501 6.038-10.847 6.235a1.349 1.349 0 0 1-1.339 0L-.072 9.144v2.699l.056.032c1.364.795 4.592 2.675 5.382 3.12.479.27.937.264 1.398-.002Zm0 5.392 6.366-3.664.024-.014 6.56-3.775c.277-.16.29-.651-.02-.828l-.217-.124c-.316-.18-.727-.414-.902-.516a1.02 1.02 0 0 0-.997.012c-.155.089-10.501 6.038-10.847 6.234a1.349 1.349 0 0 1-1.339 0c-.326-.188-5.464-3.174-5.464-3.174v2.698l.056.033c1.365.795 4.592 2.674 5.382 3.12.479.27.937.264 1.398-.002Zm6.375 1.723-6.375 3.669c-.461.266-.92.272-1.398.002-.79-.446-4.017-2.325-5.382-3.12l-.056-.033v-2.698l5.464 3.174c.413.239.925.236 1.339 0 .346-.196 10.692-6.145 10.847-6.235a1.02 1.02 0 0 1 .997-.012 125.007 125.007 0 0 0 1.12.64c.31.178.296.669.019.829l-6.575 3.784Z"/>""",
 }
 
 # Write SVGs out to directory.

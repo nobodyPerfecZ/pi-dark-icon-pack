@@ -1233,6 +1233,23 @@ categories = {
         ("ic_notion", "notion.id/notion.id.MainActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.MainActivity"),
+        # Todoist (com.todoist): To-do list, task manager and calendar app.
+        # Main activity and custom theme aliases observed from maintained appfilters (Arcticons, snow):
+        # com.todoist/com.todoist.activity.HomeActivity, HomeActivityDefault, HomeActivityTodoist, etc.
+        ("ic_todoist", "com.todoist/com.todoist.activity.HomeActivity"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityDefault"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityTodoist"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityDark"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityBlack"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityNoir"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityNeutral"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityGraphite"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityMoonstone"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityBlueberry"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityClover"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityKale"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityRaspberry"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityTangerine"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),

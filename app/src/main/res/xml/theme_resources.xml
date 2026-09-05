@@ -1140,6 +1140,20 @@
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity" image="ic_goodnotes" />
     <AppIcon name="com.goodnotes.android.app/com.goodnotes.android.app.MainActivity" image="ic_goodnotes" />
+    <AppIcon name="com.todoist/com.todoist.activity.HomeActivity" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityDefault" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityTodoist" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityDark" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityBlack" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityNoir" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityNeutral" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityGraphite" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityMoonstone" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityBlueberry" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityClover" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityKale" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityRaspberry" image="ic_todoist" />
+    <AppIcon name="com.todoist/com.todoist.alias.HomeActivityTangerine" image="ic_todoist" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
