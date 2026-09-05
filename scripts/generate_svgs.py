@@ -6401,6 +6401,33 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   upper and lower wings meet only at the body, which keeps the silhouette readable in one colour.
     #   Tested at 48 px: the four wings stay distinct and the notch between the upper pair stays open.
     "ic_bluesky": """<path fill="#D6DDF7" transform="translate(96, 96) scale(4.0) translate(-12, -12)" d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/>""",
+    # 380. nebenan.de (de.nebenan.app). German neighbourhood social network.
+    #   Launcher component observed from published appfilters rather than a device; corroborated four
+    #   ways — Arcticons, Delta-Icons, Lawnicons and snow each carry exactly
+    #   de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity and nothing else. A launcher activity added
+    #   since could be missing — confirm on the device the next time the app is installed.
+    #   Traced from the official brand vector served by nebenan.de (the 44x49 standalone mark), checked
+    #   against the official Play Store 512 tile (de.nebenan.app): the tile's glyph has the identical
+    #   aspect ratio (0.9035 measured off the tile vs 0.9042 for the vector) and matches it at IoU 0.85,
+    #   the residual being stroke weight alone — so the vector is the same mark the tile renders.
+    #   The emblem is an isometric cube drawn as an outline: rounded outer hexagon, a Y of interior edges
+    #   meeting at the centre, and two doorway notches cut into the bottom of the front faces, which is
+    #   what makes it read as houses rather than as a plain box.
+    #   In the 44x49 coordinate space of the official vector, the mark bounds span x=[0.40, 43.80]
+    #   (width 43.40) and y=[0.12, 48.10] (height 47.98), centered at (22.10, 24.11).
+    #   Centered with transform="translate(96, 96) scale(2.6) translate(-22.1, -24.11)".
+    #   Scale 2.6 places the furthest reach at r = 62.4 px from center (leaving a 21.6 px margin to the
+    #   r=84 canvas circle), inside the pack's r ≈ 58–66 band and close to the proportion the Play tile
+    #   itself uses (r ≈ 64.5 in 192-px terms). The taller-than-wide mark spans x in [40, 151] and
+    #   y in [34, 157].
+    #   Ink weight: 4,602 px. Above the pack median (~3,893) because the strokes are heavy, but far below
+    #   the solid marks (Mastodon 5,352, Pinterest 5,556) — this is an outline glyph, sized by reach.
+    #   Monochrome: the source is already one colour on a flat ground, and the single path carries
+    #   fill-rule="evenodd", which is what opens the cube interior and the two doorways — KEEP that
+    #   attribute, without it the mark fills in solid.
+    #   Tested at 48 px: a scale of 2.48 was tried first and its strokes went too thin there; at 2.6 the
+    #   hexagon, the interior Y and both doorway notches stay open and the mark still reads as a cube.
+    "ic_nebenan": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(2.6) translate(-22.1, -24.11)" d="M41.49 10.619 24.488.75a4.72 4.72 0 0 0-4.743 0L2.75 10.62A4.73 4.73 0 0 0 .4 14.697v18.834a4.71 4.71 0 0 0 2.35 4.07l7.096 4.122V30.767l3.541 2.035a.5.5 0 0 1 .232.41v10.703l6.113 3.563a4.77 4.77 0 0 0 4.751 0l6.114-3.563V33.212a.49.49 0 0 1 .24-.41l3.537-2.035v10.956l2.834-1.646 4.266-2.476a4.71 4.71 0 0 0 2.345-4.07V14.697a4.73 4.73 0 0 0-2.327-4.078M20.7 44.757l-4.248-2.467v-9.078a3.3 3.3 0 0 0-1.642-2.86l-5.305-3.057a1.65 1.65 0 0 0-2.476 1.432v8.065l-2.86-1.633a1.9 1.9 0 0 1-.935-1.629V15.256L20.7 25.396zM4.637 12.776l16.065 9.35V3.465zm18.908-9.31 16.06 9.31-16.06 9.35zM40.067 35.16a1.89 1.89 0 0 0 .943-1.629V15.256l-17.466 10.14v19.361l4.235-2.467v-9.074a3.32 3.32 0 0 1 1.66-2.86l5.314-3.057a1.65 1.65 0 0 1 2.471 1.432v8.061z"/>""",
 }
 
 # Write SVGs out to directory.

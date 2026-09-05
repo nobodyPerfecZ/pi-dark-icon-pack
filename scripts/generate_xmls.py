@@ -608,6 +608,10 @@ categories = {
         # carry exactly this one. Arcticons also lists com.google.android.archive.ReactivateActivity,
         # the Play archived-app stub, left out on the ic_sketchbook/ic_waze precedent.
         ("ic_bluesky", "xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity"),
+        # nebenan.de (de.nebenan.app): German neighbourhood social network.
+        # Not installed here, so the component comes from published appfilters; Arcticons, Delta-Icons,
+        # Lawnicons and snow each carry exactly this one and nothing else, so it is corroborated four ways.
+        ("ic_nebenan", "de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
