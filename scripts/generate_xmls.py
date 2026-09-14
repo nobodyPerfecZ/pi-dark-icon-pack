@@ -1725,6 +1725,12 @@ categories = {
         # and splash.SplashScreenActivity are absent from that build and left out (issue #327). Confirm on
         # a device the next time AutoScout24 is installed.
         ("ic_autoscout24", "com.autoscout24/com.autoscout24.splash.ui.StartUpActivity"),
+        # Thalia (eu.thalia.app): App from the German bookseller Thalia.
+        # ui.MainActivity is observed from the official APK manifest (7.15.1): the only activity with
+        # MAIN + LAUNCHER, no aliases. Arcticons' ui.appstart.BootActivity is absent from that build and
+        # left out (issue #320). Not mapped: eu.thalia.consumer.app, a separate package. Confirm on a
+        # device the next time Thalia is installed.
+        ("ic_thalia", "eu.thalia.app/eu.thalia.app.ui.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

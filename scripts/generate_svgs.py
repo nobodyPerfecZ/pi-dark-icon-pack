@@ -7149,6 +7149,26 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
             <path d="M118.35,80.43C116.16,80.43 114.29,81.24 112.92,82.77C111.63,84.21 110.93,86.19 110.93,88.35C110.93,90.51 111.63,92.5 112.92,93.94C114.29,95.46 116.16,96.27 118.35,96.27C122.65,96.27 125.77,92.94 125.77,88.35C125.77,83.76 122.65,80.43 118.35,80.43ZM118.38,93.65C116.05,93.65 113.69,91.84 113.69,88.35C113.69,85.3 115.66,83.09 118.38,83.09C121.06,83.09 123,85.3 123,88.35C123,91.83 120.68,93.65 118.38,93.65L118.38,93.65Z"/>
         </g>
     </g>""",
+    # 400. Thalia – Bücher entdecken (eu.thalia.app). App from the German bookseller Thalia.
+    #   Launcher component eu.thalia.app/eu.thalia.app.ui.MainActivity observed from the official APK's
+    #   AndroidManifest.xml (7.15.1, apkpure XAPK): it is the only activity with MAIN + LAUNCHER, no
+    #   activity-aliases. Arcticons' ui.appstart.BootActivity (the component in issue #320) does not exist
+    #   in that build, so it is left out, as with ic_autoscout24.
+    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_foreground.xml (also the
+    #   adaptive icon's monochrome layer), dumped with aapt2 — one even-odd path of the Thalia woman in
+    #   profile, hair streaming back and one arm outstretched, in a 738.462 viewport under a
+    #   translate(193.231, 207.731) group. The path coordinates are used as-is, without that group.
+    #   Checked against the Play Store 512 tile: same artwork at 1.097 px/unit, IoU 0.9886, area
+    #   46,454 vs 46,492 px.
+    #   Monochrome: the mark is already one colour on a plain ground, so no cutouts are needed.
+    #   In path space the silhouette spans x=[0, 352], y=[0, 323] and is centred on its bounds (176, 161.5).
+    #   Scale 0.31 puts the furthest reach (the crown of the head, top right) at r = 64.5 px, inside the
+    #   pack's r ≈ 58–66 band, with a 108 x 100 px glyph and 3,711 px of ink, close to the median (~3,760).
+    #   0.30 (r 62.4, ink 3,476) and 0.32 (r 66.7, ink 3,954) were rendered; 0.32 leaves the band, and 0.30
+    #   makes the thin arm and fingers weaker for no gain.
+    #   Tested at 48 px: head, streaming hair and the outstretched arm still read; the two fingertips
+    #   merge into one.
+    "ic_thalia": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.31) translate(-176, -161.5)" d="M77.738,140.293c25.466,2.034 64.079,-2.156 107.267,-19.161 8.29,-3.559 18.18,-7.048 29.707,-10.536 33.368,-10.361 39.546,-7.45 39.546,-7.45 -2.71,-8.503 -13.217,-7.977 -35.427,-3.63 -21.788,4.067 -33.157,10.764 -55.35,13.64 -22.333,2.874 -44.35,-16.55 -40.988,-38.446 0,0 29.919,10.43 65.557,-5.785 -12.32,0.122 -23.284,-4.944 -18.356,-22.948 23.811,23.93 51.512,-8.345 76.186,-27.84a67.98,67.98 0,0 1,8.87 -6.416c3.397,-2.19 6.706,-3.944 9.891,-5.066 0.862,-0.35 1.725,-0.666 2.605,-0.982 1.355,-0.508 15.452,-6.24 33.526,-5.627 5.051,0.193 9.715,1.262 13.903,4.523 2.042,2.349 1.813,3.822 1.655,5.487 11.685,1.7 20.749,17.32 20.749,27.962 4.241,3.716 8.888,7.38 13.85,10.255 0.652,0.421 0.458,0.754 0.564,1.473 -0.018,2.945 -2.306,6.013 -4.611,7.59 -0.387,0.264 -0.352,0.685 0.088,1.333 0.193,0.246 0.405,0.438 0.686,0.614 4.435,1.455 3.027,5.014 0.51,6.048 2.43,1.087 2.992,3.243 1.215,5.19 -0.74,0.718 -1.355,1.402 -1.303,1.998 0.194,1.928 2.588,2.103 3.538,5.434 0.792,2.665 0.51,4.979 -2.288,7.766 -1.918,1.753 -4.734,2.122 -7.603,2.437 -7.075,0.772 -14.431,0.684 -24.797,7.153 -5.244,3.822 -7.937,7.976 -9.363,11.535 -0.58,1.648 -1.003,3.506 -1.302,5.47 -1.62,11.167 1.355,18.337 1.9,19.81l0.23,0.543c6.916,21.055 -4.048,49.788 -34.812,76.733 -16.648,14.533 -69.094,57.378 -58.34,113.6 0,0 -117.563,-39.778 -84.37,-85.62 9.82,-13.57 29.988,-21.81 53.43,-32.328l1.813,-0.806c24.955,-11.343 41.604,-32.345 32.435,-45.914 -2.376,-2.997 -4.84,-3.558 -8.13,-2.734 -25.379,5.802 -94.138,4.47 -132.874,0.35 -4.066,-0.473 -7.955,-0.824 -11.334,-0.929a59.471,59.471 0,0 0,-4.98 -0.035c-7.075,0.28 -14.925,-1.332 -21.401,-4.54 -4.118,-2.262 -9.222,-4.716 -17.318,-6.189 -3.66,-0.684 -9.222,-1 -8.993,-3.77 0.599,-6.556 12.408,-1.384 20.327,-1.612 0.634,-0.035 0.423,-1.087 -0.704,-1.543 -15.1,-6.223 -23.882,-13.358 -32.787,-25.104 -1.337,-2.226 1.478,-3.611 2.253,-2.893 17.317,15.34 36.852,23.404 59.784,28.681 2.71,0.596 10.542,1.806 15.346,2.279"/>""",
 }
 
 # Write SVGs out to directory.
