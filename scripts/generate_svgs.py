@@ -7340,6 +7340,38 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   the disc sets the scale, as for the other roundels.
     #   Tested at 48 px: the ring stays closed and the V over W reads; the strokes are about 1.5 px wide.
     "ic_volkswagen": """<path fill="#D6DDF7" transform="translate(96, 96) scale(0.9315) translate(-53.335, -53.335)" d="M53.33,100.38C27.62,100.38 6.48,79.05 6.48,53.33C6.48,48 7.43,42.86 9.14,37.9L36.57,91.24C36.95,92 37.33,92.57 38.29,92.57C39.24,92.57 39.62,92 40,91.24L52.76,62.86C52.95,62.48 53.14,62.29 53.33,62.29C53.71,62.29 53.71,62.67 53.9,62.86L66.86,91.24C67.24,92 67.62,92.57 68.57,92.57C69.52,92.57 69.9,92 70.29,91.24L97.71,37.9C99.43,42.67 100.38,47.81 100.38,53.33C100.19,79.05 79.05,100.38 53.33,100.38ZM53.33,41.14C52.95,41.14 52.95,40.76 52.76,40.57L38.1,8.95C42.86,7.24 48,6.29 53.33,6.29C58.67,6.29 63.81,7.24 68.57,8.95L53.9,40.57C53.71,40.76 53.71,41.14 53.33,41.14ZM37.9,75.43C37.52,75.43 37.52,75.05 37.33,74.86L13.33,28.76C17.52,21.9 23.62,16.19 30.67,12.19L47.62,48.76C48,49.52 48.38,49.71 48.95,49.71H57.71C58.29,49.71 58.67,49.52 59.05,48.76L75.81,12.19C82.86,16.19 88.95,21.9 93.14,28.76L69.33,74.86C69.14,75.24 68.95,75.43 68.76,75.43C68.38,75.43 68.38,75.05 68.19,74.86L59.05,54.67C58.67,53.9 58.29,53.71 57.71,53.71H48.95C48.38,53.71 48,53.9 47.62,54.67L38.48,74.86C38.29,75.05 38.29,75.43 37.9,75.43ZM53.33,106.67C82.86,106.67 106.67,82.86 106.67,53.33C106.67,23.81 82.86,0 53.33,0C23.81,0 0,23.81 0,53.33C0,82.86 23.81,106.67 53.33,106.67Z"/>""",
+    # 407. immowelt – Immobilien Suche (de.immowelt.android.immobiliensuche). German property portal.
+    #   Launcher component de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity
+    #   observed from the official APK's AndroidManifest.xml (11.51.0, versionCode 1462, apkpure XAPK): the
+    #   only activity with MAIN + LAUNCHER, no activity-aliases. Arcticons' second entry,
+    #   de.immowelt.mobile.android.iw.search.launch.LaunchActivity, does not exist in that build at all,
+    #   so it is left out, as issue #328 asks.
+    #   The artwork is the square immowelt tile: a dark upper half with a white "immo", a yellow lower half
+    #   with a dark "welt".
+    #   Letters are the app's own vectors, not a trace: res/drawable/ic_launcher_foreground.xml, dumped with
+    #   aapt2 — one path per word in a 108 viewport ("immo" white, "welt" #303038). The adaptive foreground
+    #   sets both words at the same width, but the Play Store tile does NOT: there "welt" is ~16% smaller and
+    #   each word is centred in its own half. The pack follows the Play Store artwork, so each word was
+    #   fitted to the tile separately and placed in the tile's 512 space: "immo" at 8.1928 px/unit
+    #   (IoU 0.9969), "welt" at 6.8784 px/unit (IoU 0.9952). The whole two-tone tile rebuilt from them
+    #   scores IoU 0.9988.
+    #   Monochrome: a filled square cannot show two coloured halves, so they are held apart as filled vs
+    #   outline, per the style guide — the upper half is a solid light block with "immo" cut out in
+    #   #313133; the lower half is a light frame, 22 units wide (the tile's letter stems measure 21–22 px),
+    #   enclosing a light "welt". The square's outline, split line and both words stay where the tile has
+    #   them. (The APK's own monochrome layer fills only the upper half and leaves "welt" floating; it loses
+    #   the square, so it was not used.)
+    #   Geometry in tile space: square [0, 512], split at y = 256, centred on (256, 256).
+    #   Scale 0.16 gives an 82 px square with its corners at r = 57.3 px and 3,853 px of ink, right on the
+    #   pack medians (~57.8, ~3,760); a square throws its corners far, so it is sized on the corners.
+    #   0.155 (r 55.2) looked small beside ic_immobilienscout24; 0.165 (r 58.7, ink 4,096) heavier.
+    #   Tested at 48 px: the square with its filled top and framed bottom reads, and "immo" / "welt" are
+    #   still readable, if small.
+    "ic_immowelt": """<g transform="translate(96, 96) scale(0.16) translate(-256, -256)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M0,0H512V512H0Z M22,256V490H490V256Z"/>
+        <path fill="#313133" transform="translate(-186.37, -169.70) scale(8.1928)" d="m32.71,34.18c0.85,0 1.52,-0.67 1.52,-1.46 0,-0.4 -0.16,-0.79 -0.45,-1.07 -0.29,-0.28 -0.67,-0.44 -1.07,-0.44 -0.87,0 -1.54,0.67 -1.54,1.52 0,0.81 0.67,1.46 1.54,1.46zM38.39,44.36L35.82,44.36L35.82,35.07l2.4,0l0,1.04c0.58,-0.81 1.56,-1.29 2.69,-1.29 1.13,0 2.03,0.46 2.63,1.36 0.76,-0.93 1.7,-1.36 2.85,-1.36 2.19,0 3.61,1.39 3.61,3.58l0,5.96l-2.56,0l0,-5.49c0,-1.02 -0.6,-1.73 -1.5,-1.73 -0.72,0 -1.45,0.46 -1.73,1.11l0,6.1l-2.56,0l0,-5.49c0,-1.02 -0.64,-1.73 -1.54,-1.73 -0.69,0 -1.38,0.46 -1.71,1.11zM51.68,44.36l2.56,0l0,-6.1c0.34,-0.65 1.03,-1.11 1.71,-1.11 0.9,0 1.54,0.71 1.54,1.73l0,5.49l2.56,0l0,-6.1c0.28,-0.65 1.01,-1.11 1.73,-1.11 0.9,0 1.5,0.71 1.5,1.73l0,5.49l2.56,0l0,-5.96c0,-2.19 -1.41,-3.58 -3.61,-3.58 -1.15,0 -2.09,0.42 -2.85,1.36 -0.6,-0.9 -1.5,-1.36 -2.63,-1.36 -1.13,0 -2.1,0.48 -2.69,1.29L54.08,35.07L51.68,35.07ZM76.82,39.72c0,2.84 -2.07,4.9 -4.91,4.9 -2.83,0 -4.91,-2.08 -4.91,-4.9 0,-2.82 2.09,-4.9 4.91,-4.9 2.86,0 4.91,2.05 4.91,4.9zM69.56,39.72c0,1.52 0.95,2.56 2.35,2.56 1.4,0 2.35,-1.04 2.35,-2.56 0,-1.55 -0.92,-2.56 -2.35,-2.56 -1.4,0 -2.35,1.04 -2.35,2.56zM33.99,44.36l-2.56,0L31.42,35.07l2.56,0z"/>
+        <path fill="#D6DDF7" transform="translate(-115.47, -112.95) scale(6.8784)" d="m65.62,72.74c0,0.78 0.34,1.16 1.03,1.16 0.3,-0 0.59,-0.07 0.86,-0.19l0.38,2.54c-0.55,0.25 -1.22,0.38 -1.94,0.38 -2.15,0 -3.45,-1.28 -3.45,-3.45L62.5,61.78l3.12,0zM42,65.4 L44.55,71.95 46.62,65.4l3.1,0L46.11,76.48L43.03,76.48L40.44,69.55 37.9,76.48L34.82,76.48L31.18,65.4l3.27,0l2.06,6.58 2.53,-6.58zM75.73,73.39c-0.53,0.34 -1.05,0.5 -1.66,0.5 -0.97,0 -1.54,-0.53 -1.54,-1.41l0,-4.37l3.77,0l0,-2.71l-3.77,0l0,-2.67l-3.12,0l0,2.67L67.3,65.4l0,2.71l2.11,0l0,4.65c0,2.48 1.64,4.04 4.26,4.04 1.2,0 2.23,-0.29 3.16,-0.9zM49.84,70.95c0,-3.36 2.46,-5.82 5.79,-5.82 3.24,0 5.37,2.27 5.37,5.78 0,0.38 0,0.76 -0.04,1.05L52.86,71.96c0.34,1.37 1.39,2.21 2.85,2.21 1.1,0 1.96,-0.46 2.51,-1.32l2.13,1.7c-0.93,1.39 -2.61,2.25 -4.61,2.25 -3.39,0 -5.9,-2.5 -5.9,-5.85zM58.01,69.73c-0.24,-1.27 -1.17,-2.04 -2.44,-2.04 -1.28,0 -2.27,0.79 -2.65,2.04z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

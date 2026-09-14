@@ -1385,6 +1385,7 @@
     <AppIcon name="de.is24.android/de.is24.mobile.splash.SplashScreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.android.ui.Splash" image="ic_immobilienscout24" />
+    <AppIcon name="de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity" image="ic_immowelt" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />

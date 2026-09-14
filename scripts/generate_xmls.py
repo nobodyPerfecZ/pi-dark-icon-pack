@@ -1613,6 +1613,11 @@ categories = {
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.SplashScreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.android.ui.Splash"),
+        # immowelt (de.immowelt.android.immobiliensuche): German property portal.
+        # com.avivgroup.seeker.common.MainActivity is observed from the official APK manifest (11.51.0): the
+        # only activity with MAIN + LAUNCHER, no aliases. Arcticons' iw.search.launch.LaunchActivity is
+        # absent from that build and left out (issue #328). Confirm on a device.
+        ("ic_immowelt", "de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity"),
