@@ -276,6 +276,11 @@ categories = {
         ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
+        # bergfex: Wandern & Tracking (com.bergfex.tour): Hiking and outdoor-tour planner and tracker.
+        # app.screen.main.MainActivity is observed from the official APK manifest (4.54.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Issue #333's screen.main.MainActivity (TapTrap, Dec 2024 build) has
+        # moved under .app. and no longer exists, so it is left out. Confirm on a device.
+        ("ic_bergfex_tour", "com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity"),
         # Nike Run Club (com.nike.plusgps): GPS running tracker, audio guided runs & training plans.
         # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
         # com.nike.plusgps.SplashActivity). Confirm on a device the next time Nike Run Club is installed.
@@ -316,6 +321,11 @@ categories = {
         # than a variant of this one. APK was the 2024-12-18 build; confirm on a device.
         ("ic_wolt", "com.wolt.android/com.wolt.android.activities.LauncherActivity"),
         ("ic_wolt", "com.wolt.android/com.wolt.android.activities.MainActivity"),
+        # FC Bayern München (de.fcbayern.android): Official app of the German football club.
+        # FlavorSplashActivity is observed from the official APK manifest (5.11.1): the only activity with
+        # MAIN + LAUNCHER (plus LEANBACK_LAUNCHER), no aliases; matches Arcticons (issue #324). Confirm on a
+        # device the next time the app is installed.
+        ("ic_fc_bayern", "de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
@@ -754,6 +764,11 @@ categories = {
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.swr.avp.ard.MainActivity"),
+        # ARD Sounds (de.ard.audiothek): ARD's podcast and radio app, formerly ARD Audiothek.
+        # MainActivity is observed from the official APK manifest (4.6.1, already "ARD Sounds"): the only
+        # activity with MAIN + LAUNCHER, no aliases; matches Arcticons and snow (issue #331). Confirm on a
+        # device the next time the app is installed.
+        ("ic_ard_sounds", "de.ard.audiothek/de.ard.audiothek.MainActivity"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.leanback.MainActivity"),
@@ -1344,6 +1359,14 @@ categories = {
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
+        # Thunderbird (net.thunderbird.android): Mozilla's open-source email app, grown out of K-9 Mail.
+        # Each component is observed from an official APK manifest, the only MAIN + LAUNCHER activity in
+        # its build: app.common.MainActivity in 23.0 (current), com.fsck.k9.activity.MainActivity in 16.1,
+        # com.fsck.k9.activity.MessageList in 10.0. All match Arcticons (issue #325). Not mapped: the beta
+        # and K-9 Mail, separate packages. Confirm on a device the next time Thunderbird is installed.
+        ("ic_thunderbird", "net.thunderbird.android/net.thunderbird.app.common.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MessageList"),
         ("ic_xing", "com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),
@@ -1498,6 +1521,11 @@ categories = {
         # separate apps with their own icons, and the bg.postbank.* packages, which are the
         # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
         ("ic_postbank", "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity"),
+        # Finanzguru (de.dwins.financeguru): German personal-finance app for accounts and contracts.
+        # MainActivity is observed from the official APK manifest (2.155.8): the only activity with MAIN +
+        # LAUNCHER, no aliases. Arcticons' SplashActivity is absent from that build and left out, as is its
+        # malformed package-only entry (issue #329). Confirm on a device.
+        ("ic_finanzguru", "de.dwins.financeguru/de.dwins.financeguru.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
@@ -1536,6 +1564,21 @@ categories = {
         ("ic_vinted", "fr.vinted/com.vinted.feature.shell.MDActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher"),
+        # ALDI Nord (de.aldiNord.android): Official app of the German discount supermarket chain.
+        # applobby.AppLobbyActivity is observed from the official APK manifest (5.13.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
+        # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
+        ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
+        # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
+        # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
+        # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
+        # matches Arcticons and TapTrap (issue #334). Confirm on a device.
+        ("ic_tchibo", "de.tchibo.app/de.tchibo.beta.MainActivity"),
+        # Fressnapf (com.fressnapf.mobileapp): App of the European pet-supplies retailer (Maxi Zoo abroad).
+        # app.ui.main.MainActivity is observed from the official APK manifest (2026.9.0): the only activity
+        # with MAIN + LAUNCHER, no aliases; matches Arcticons (filed as maxi_zoo) and TapTrap (issue #335).
+        # One icon for both brands. Confirm on a device.
+        ("ic_fressnapf", "com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),
@@ -1600,6 +1643,11 @@ categories = {
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.SplashScreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.android.ui.Splash"),
+        # immowelt (de.immowelt.android.immobiliensuche): German property portal.
+        # com.avivgroup.seeker.common.MainActivity is observed from the official APK manifest (11.51.0): the
+        # only activity with MAIN + LAUNCHER, no aliases. Arcticons' iw.search.launch.LaunchActivity is
+        # absent from that build and left out (issue #328). Confirm on a device.
+        ("ic_immowelt", "de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity"),
@@ -1719,6 +1767,34 @@ categories = {
         # Flink brand. APK was the 2024-12-18 build; confirm on a device.
         ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity"),
         ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.SplashActivity"),
+        # AutoScout24 (com.autoscout24): Online marketplace for buying and selling cars.
+        # splash.ui.StartUpActivity is observed from the official APK manifest (26.36.9): of 60
+        # activities it is the only one with MAIN + LAUNCHER, no aliases. Arcticons' splash.StartUpActivity
+        # and splash.SplashScreenActivity are absent from that build and left out (issue #327). Confirm on
+        # a device the next time AutoScout24 is installed.
+        ("ic_autoscout24", "com.autoscout24/com.autoscout24.splash.ui.StartUpActivity"),
+        # Thalia (eu.thalia.app): App from the German bookseller Thalia.
+        # ui.MainActivity is observed from the official APK manifest (7.15.1): the only activity with
+        # MAIN + LAUNCHER, no aliases. Arcticons' ui.appstart.BootActivity is absent from that build and
+        # left out (issue #320). eu.thalia.consumer.app is a separate app with its own drawable, below.
+        # Confirm on a device the next time Thalia is installed.
+        ("ic_thalia", "eu.thalia.app/eu.thalia.app.ui.MainActivity"),
+        # Thalia – Lesen & Hören (eu.thalia.consumer.app): Thalia's eBook and audiobook reading app.
+        # com.musketeer.host.MainActivity is observed from the official APK manifest (2.1.1_android): the
+        # only activity with MAIN + LAUNCHER, no aliases; matches Arcticons (issue #321). Confirm on a
+        # device the next time the app is installed.
+        ("ic_thalia_lesen_hoeren", "eu.thalia.consumer.app/com.musketeer.host.MainActivity"),
+        # Osiander – Bücher & mehr (eu.thalia.osi): App from the German bookseller Osiander.
+        # eu.thalia.app.ui.appstart.BootActivity is observed from the official APK manifest (7.14.0): the
+        # only activity with MAIN + LAUNCHER, no aliases; no icon pack carries the app (issue #322). It is a
+        # rebranded Thalia build, whose 7.15.1 moved LAUNCHER to ui.MainActivity -- not mapped here until
+        # observed. Confirm on a device the next time Osiander is installed.
+        ("ic_osiander", "eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity"),
+        # Storytel (grit.storytel.app): Audiobook and e-book subscription app.
+        # MainActivity is observed from the official phone APK manifest (26.35): the only activity with
+        # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
+        # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
+        ("ic_storytel", "grit.storytel.app/grit.storytel.app.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
@@ -1792,6 +1868,11 @@ categories = {
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
+        # Volkswagen (com.volkswagen.weconnect): The carmaker's connected-vehicle app, formerly We Connect.
+        # SingleActivity is observed from the official APK manifest (4.3.2): the only activity with MAIN +
+        # LAUNCHER, no aliases; matches Arcticons (issue #326). Confirm on a device the next time the app
+        # is installed.
+        ("ic_volkswagen", "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.serviceworld.ui.MainActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
@@ -1863,6 +1944,11 @@ categories = {
         ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity"),
+        # Roborock (com.roborock.smart): Companion app for Roborock robot vacuums and mops.
+        # refactor.ui.splash.SplashActivity is observed from the official APK manifest (4.74.04): the only
+        # activity with MAIN + LAUNCHER, no aliases. Arcticons' older activity.SplashActivity is absent from
+        # that build and left out (issue #330). Confirm on a device.
+        ("ic_roborock", "com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),

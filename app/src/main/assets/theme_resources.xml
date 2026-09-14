@@ -221,6 +221,7 @@
     <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
+    <AppIcon name="com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity" image="ic_bergfex_tour" />
     <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities" image="ic_adidas_running" />
@@ -236,6 +237,7 @@
     <AppIcon name="com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity" image="ic_uber_eats" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.LauncherActivity" image="ic_wolt" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.MainActivity" image="ic_wolt" />
+    <AppIcon name="de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity" image="ic_fc_bayern" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />
@@ -653,6 +655,7 @@
     <AppIcon name="com.soundcloud.android/com.soundcloud.android.main.LauncherActivity" image="ic_soundcloud" />
     <AppIcon name="de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity" image="ic_ard_mediathek" />
     <AppIcon name="de.swr.avp.ard/de.swr.avp.ard.MainActivity" image="ic_ard_mediathek" />
+    <AppIcon name="de.ard.audiothek/de.ard.audiothek.MainActivity" image="ic_ard_sounds" />
     <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile" image="ic_arte" />
     <AppIcon name="tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile" image="ic_arte" />
     <AppIcon name="tv.arte.plus7/tv.arte.plus7.leanback.MainActivity" image="ic_arte" />
@@ -1184,6 +1187,9 @@
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
+    <AppIcon name="net.thunderbird.android/net.thunderbird.app.common.MainActivity" image="ic_thunderbird" />
+    <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MainActivity" image="ic_thunderbird" />
+    <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MessageList" image="ic_thunderbird" />
     <AppIcon name="com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />
@@ -1279,6 +1285,7 @@
     <AppIcon name="de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity" image="ic_vr_securego_plus" />
     <AppIcon name="eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity" image="ic_hvb_mobile_banking" />
     <AppIcon name="de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity" image="ic_postbank" />
+    <AppIcon name="de.dwins.financeguru/de.dwins.financeguru.MainActivity" image="ic_finanzguru" />
 
     <!-- Shopping -->
     <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />
@@ -1317,6 +1324,9 @@
     <AppIcon name="fr.vinted/com.vinted.feature.shell.MDActivity" image="ic_vinted" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity" image="ic_lidl_plus" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher" image="ic_lidl_plus" />
+    <AppIcon name="de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity" image="ic_aldi_nord" />
+    <AppIcon name="de.tchibo.app/de.tchibo.beta.MainActivity" image="ic_tchibo" />
+    <AppIcon name="com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity" image="ic_fressnapf" />
     <AppIcon name="com.media.markt/com.media.markt.MainActivity" image="ic_mediamarkt" />
     <AppIcon name="com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity" image="ic_mediamarkt" />
     <AppIcon name="com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity" image="ic_mydealz" />
@@ -1381,6 +1391,7 @@
     <AppIcon name="de.is24.android/de.is24.mobile.splash.SplashScreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity" image="ic_immobilienscout24" />
     <AppIcon name="de.is24.android/de.is24.mobile.android.ui.Splash" image="ic_immobilienscout24" />
+    <AppIcon name="de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity" image="ic_immowelt" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
@@ -1441,6 +1452,11 @@
     <AppIcon name="de.knuspr.app/cz.rohlik.app.ui.RohlikActivity" image="ic_knuspr" />
     <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity" image="ic_flink" />
     <AppIcon name="com.pickery.app/com.flink.consumer.feature.splash.SplashActivity" image="ic_flink" />
+    <AppIcon name="com.autoscout24/com.autoscout24.splash.ui.StartUpActivity" image="ic_autoscout24" />
+    <AppIcon name="eu.thalia.app/eu.thalia.app.ui.MainActivity" image="ic_thalia" />
+    <AppIcon name="eu.thalia.consumer.app/com.musketeer.host.MainActivity" image="ic_thalia_lesen_hoeren" />
+    <AppIcon name="eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity" image="ic_osiander" />
+    <AppIcon name="grit.storytel.app/grit.storytel.app.MainActivity" image="ic_storytel" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
@@ -1484,6 +1500,7 @@
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
+    <AppIcon name="com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity" image="ic_volkswagen" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
@@ -1528,6 +1545,7 @@
     <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity" image="ic_perplexity" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
+    <AppIcon name="com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity" image="ic_roborock" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />

@@ -56,11 +56,13 @@
     <item drawable="ic_hellofresh" />
     <item drawable="ic_e_rezept" />
     <item drawable="ic_strava" />
+    <item drawable="ic_bergfex_tour" />
     <item drawable="ic_nike_run_club" />
     <item drawable="ic_adidas_running" />
     <item drawable="ic_komoot" />
     <item drawable="ic_uber_eats" />
     <item drawable="ic_wolt" />
+    <item drawable="ic_fc_bayern" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />
@@ -113,6 +115,7 @@
     <item drawable="ic_twitch" />
     <item drawable="ic_soundcloud" />
     <item drawable="ic_ard_mediathek" />
+    <item drawable="ic_ard_sounds" />
     <item drawable="ic_arte" />
     <item drawable="ic_audible" />
     <item drawable="ic_prime_video" />
@@ -216,6 +219,7 @@
     <item drawable="ic_indeed" />
     <item drawable="ic_tuta_mail" />
     <item drawable="ic_proton_mail" />
+    <item drawable="ic_thunderbird" />
     <item drawable="ic_xing" />
     <item drawable="ic_web_de_mail" />
     <item drawable="ic_gmx_mail" />
@@ -248,6 +252,7 @@
     <item drawable="ic_vr_securego_plus" />
     <item drawable="ic_hvb_mobile_banking" />
     <item drawable="ic_postbank" />
+    <item drawable="ic_finanzguru" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
@@ -262,6 +267,9 @@
     <item drawable="ic_kleinanzeigen" />
     <item drawable="ic_vinted" />
     <item drawable="ic_lidl_plus" />
+    <item drawable="ic_aldi_nord" />
+    <item drawable="ic_tchibo" />
+    <item drawable="ic_fressnapf" />
     <item drawable="ic_mediamarkt" />
     <item drawable="ic_mydealz" />
     <item drawable="ic_mein_dm" />
@@ -285,6 +293,7 @@
     <item drawable="ic_check24" />
     <item drawable="ic_finanzfluss" />
     <item drawable="ic_immobilienscout24" />
+    <item drawable="ic_immowelt" />
     <item drawable="ic_ikea" />
     <item drawable="ic_saturn" />
     <item drawable="ic_obi" />
@@ -308,6 +317,11 @@
     <item drawable="ic_shein" />
     <item drawable="ic_knuspr" />
     <item drawable="ic_flink" />
+    <item drawable="ic_autoscout24" />
+    <item drawable="ic_thalia" />
+    <item drawable="ic_thalia_lesen_hoeren" />
+    <item drawable="ic_osiander" />
+    <item drawable="ic_storytel" />
     <item drawable="ic_momox_fashion" />
     <item drawable="ic_momox_shop" />
 
@@ -328,6 +342,7 @@
     <item drawable="ic_fritz_smart_home" />
     <item drawable="ic_clever_tanken" />
     <item drawable="ic_spritpreise" />
+    <item drawable="ic_volkswagen" />
     <item drawable="ic_sim_de" />
     <item drawable="ic_blitzer_de_pro" />
     <item drawable="ic_tier" />
@@ -342,6 +357,7 @@
     <item drawable="ic_meta_ai" />
     <item drawable="ic_perplexity" />
     <item drawable="ic_smartthings" />
+    <item drawable="ic_roborock" />
     <item drawable="ic_samsung_creative_studio" />
     <item drawable="ic_samsung_smart_tutor" />
     <item drawable="ic_phone_clone" />

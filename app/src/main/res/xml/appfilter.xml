@@ -224,6 +224,7 @@
     <item component="ComponentInfo{com.strava/com.strava.SplashActivityRoadIcon}" drawable="ic_strava" />
     <item component="ComponentInfo{com.strava/com.strava.SplashActivityRunningIcon}" drawable="ic_strava" />
     <item component="ComponentInfo{com.strava/com.strava.SplashActivityTealIcon}" drawable="ic_strava" />
+    <item component="ComponentInfo{com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity}" drawable="ic_bergfex_tour" />
     <item component="ComponentInfo{com.nike.plusgps/com.nike.plusgps.SplashActivity}" drawable="ic_nike_run_club" />
     <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities.StartActivity}" drawable="ic_adidas_running" />
     <item component="ComponentInfo{com.runtastic.android/com.runtastic.android.activities}" drawable="ic_adidas_running" />
@@ -239,6 +240,7 @@
     <item component="ComponentInfo{com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity}" drawable="ic_uber_eats" />
     <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.LauncherActivity}" drawable="ic_wolt" />
     <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.MainActivity}" drawable="ic_wolt" />
+    <item component="ComponentInfo{de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity}" drawable="ic_fc_bayern" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity}" drawable="ic_babbel" />
@@ -656,6 +658,7 @@
     <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.LauncherActivity}" drawable="ic_soundcloud" />
     <item component="ComponentInfo{de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity}" drawable="ic_ard_mediathek" />
     <item component="ComponentInfo{de.swr.avp.ard/de.swr.avp.ard.MainActivity}" drawable="ic_ard_mediathek" />
+    <item component="ComponentInfo{de.ard.audiothek/de.ard.audiothek.MainActivity}" drawable="ic_ard_sounds" />
     <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile}" drawable="ic_arte" />
     <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile}" drawable="ic_arte" />
     <item component="ComponentInfo{tv.arte.plus7/tv.arte.plus7.leanback.MainActivity}" drawable="ic_arte" />
@@ -1187,6 +1190,9 @@
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.MainActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.SplashActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{net.thunderbird.android/net.thunderbird.app.common.MainActivity}" drawable="ic_thunderbird" />
+    <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MainActivity}" drawable="ic_thunderbird" />
+    <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MessageList}" drawable="ic_thunderbird" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity}" drawable="ic_xing" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.core.navigation.StartActivity}" drawable="ic_xing" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.activities.StartActivity}" drawable="ic_xing" />
@@ -1282,6 +1288,7 @@
     <item component="ComponentInfo{de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity}" drawable="ic_vr_securego_plus" />
     <item component="ComponentInfo{eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity}" drawable="ic_hvb_mobile_banking" />
     <item component="ComponentInfo{de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity}" drawable="ic_postbank" />
+    <item component="ComponentInfo{de.dwins.financeguru/de.dwins.financeguru.MainActivity}" drawable="ic_finanzguru" />
 
     <!-- Shopping -->
     <item component="ComponentInfo{de.momox/de.momox.inbound.ui.MainActivity}" drawable="ic_momox" />
@@ -1320,6 +1327,9 @@
     <item component="ComponentInfo{fr.vinted/com.vinted.feature.shell.MDActivity}" drawable="ic_vinted" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher}" drawable="ic_lidl_plus" />
+    <item component="ComponentInfo{de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity}" drawable="ic_aldi_nord" />
+    <item component="ComponentInfo{de.tchibo.app/de.tchibo.beta.MainActivity}" drawable="ic_tchibo" />
+    <item component="ComponentInfo{com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity}" drawable="ic_fressnapf" />
     <item component="ComponentInfo{com.media.markt/com.media.markt.MainActivity}" drawable="ic_mediamarkt" />
     <item component="ComponentInfo{com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity}" drawable="ic_mydealz" />
@@ -1384,6 +1394,7 @@
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.splash.SplashScreenActivity}" drawable="ic_immobilienscout24" />
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity}" drawable="ic_immobilienscout24" />
     <item component="ComponentInfo{de.is24.android/de.is24.mobile.android.ui.Splash}" drawable="ic_immobilienscout24" />
+    <item component="ComponentInfo{de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity}" drawable="ic_immowelt" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity}" drawable="ic_ikea" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity}" drawable="ic_ikea" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity}" drawable="ic_ikea" />
@@ -1444,6 +1455,11 @@
     <item component="ComponentInfo{de.knuspr.app/cz.rohlik.app.ui.RohlikActivity}" drawable="ic_knuspr" />
     <item component="ComponentInfo{com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity}" drawable="ic_flink" />
     <item component="ComponentInfo{com.pickery.app/com.flink.consumer.feature.splash.SplashActivity}" drawable="ic_flink" />
+    <item component="ComponentInfo{com.autoscout24/com.autoscout24.splash.ui.StartUpActivity}" drawable="ic_autoscout24" />
+    <item component="ComponentInfo{eu.thalia.app/eu.thalia.app.ui.MainActivity}" drawable="ic_thalia" />
+    <item component="ComponentInfo{eu.thalia.consumer.app/com.musketeer.host.MainActivity}" drawable="ic_thalia_lesen_hoeren" />
+    <item component="ComponentInfo{eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity}" drawable="ic_osiander" />
+    <item component="ComponentInfo{grit.storytel.app/grit.storytel.app.MainActivity}" drawable="ic_storytel" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />
@@ -1487,6 +1503,7 @@
     <item component="ComponentInfo{de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity}" drawable="ic_clever_tanken" />
     <item component="ComponentInfo{tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity}" drawable="ic_spritpreise" />
     <item component="ComponentInfo{com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity}" drawable="ic_spritpreise" />
+    <item component="ComponentInfo{com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity}" drawable="ic_volkswagen" />
     <item component="ComponentInfo{de.sim.servicewelt/de.sim.servicewelt.MainActivity}" drawable="ic_sim_de" />
     <item component="ComponentInfo{de.sim.servicewelt/de.serviceworld.ui.MainActivity}" drawable="ic_sim_de" />
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
@@ -1531,6 +1548,7 @@
     <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity}" drawable="ic_perplexity" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
+    <item component="ComponentInfo{com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity}" drawable="ic_roborock" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity}" drawable="ic_samsung_creative_studio" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity}" drawable="ic_samsung_creative_studio" />
     <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity}" drawable="ic_samsung_creative_studio" />
