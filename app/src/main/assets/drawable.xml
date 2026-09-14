@@ -114,6 +114,7 @@
     <item drawable="ic_twitch" />
     <item drawable="ic_soundcloud" />
     <item drawable="ic_ard_mediathek" />
+    <item drawable="ic_ard_sounds" />
     <item drawable="ic_arte" />
     <item drawable="ic_audible" />
     <item drawable="ic_prime_video" />

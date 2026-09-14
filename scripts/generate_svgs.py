@@ -7426,6 +7426,34 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   the band.
     #   Tested at 48 px: the Z and the gap before its return stroke both read.
     "ic_roborock": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(1.2) translate(-60.000, -59.847)" d="M99.853,87.197L98.53,85.895L71.889,59.719L65.753,65.742L86.295,85.895L33.756,85.895L87.784,33.542L88.838,32.521C91.58,29.864 89.664,25.28 85.812,25.28L38.127,25.28L30.236,32.962C30.017,33.175 30.171,33.542 30.479,33.542L75.453,33.542L21.486,85.895L20.168,87.174C17.429,89.833 19.347,94.414 23.199,94.414L24.962,94.414L94.973,94.414L96.803,94.414C100.639,94.414 102.562,89.862 99.853,87.197"/>""",
+    # 410. ARD Sounds: Podcast & Radio (de.ard.audiothek). Podcast and radio app of Germany's public
+    #   broadcaster ARD, formerly ARD Audiothek.
+    #   Launcher component de.ard.audiothek/de.ard.audiothek.MainActivity observed from the official APK's
+    #   AndroidManifest.xml (4.6.1, versionCode 42365, apkpure XAPK, already labelled "ARD Sounds"): the only
+    #   activity with MAIN + LAUNCHER, no activity-aliases — the rename added none. Matches Arcticons and
+    #   snow (issue #331). Separate from ic_ard_mediathek (de.swr.avp.ard).
+    #   The current ARD Sounds mark, not the retired Audiothek logo: a white "S" in front of two overlapping
+    #   gradient stadium shapes. Gradients and overlaps cannot be carried in one colour, so the pack uses
+    #   the designers' own one-colour cut instead of inventing one.
+    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_sounds_monochrome.xml, the
+    #   adaptive icon's monochrome layer, dumped with aapt2 — three nonzero paths in a 108 viewport (under a
+    #   0.66 scale group that is dropped; the paths are used in their own coordinates): the "S", and a left
+    #   and a right crescent, each held off the "S" by a clear gap.
+    #   Checked against the Play Store 512 tile: the outer silhouette agrees at IoU 0.9648 (row-filled
+    #   outlines at 5.95 px/unit). That score only covers the outline, because the tile's "S" is near-white
+    #   on a white ground and cannot be masked; the "S" position was checked visually in the diff.
+    #   In path space the mark spans x=[21.00, 87.00], y=[31.75, 76.50] (66.0 x 44.8, wide) and is centred on
+    #   its bounds (54.000, 54.123).
+    #   Scale 1.6 gives a 106 x 72 px glyph, reach r = 52.7 px, ink 4,457 px. A wide and dense
+    #   mark splits the two medians — reach under (57.8), ink over (~3,760) — so it is sized between them,
+    #   in the family of wide dense marks such as ic_zdf (114 x 66, r 58.1, ink 3,710). 1.5 (r 49.2, ink
+    #   3,918) read small beside ic_ard_mediathek; 1.7 (r 56.0, ink 5,033) too heavy.
+    #   Tested at 48 px: the "S" and both crescents stay separate; the gaps are ~1 px but hold.
+    "ic_ard_sounds": """<g fill="#D6DDF7" transform="translate(96, 96) scale(1.6) translate(-54.000, -54.123)">
+        <path d="M78.47,36.77C80.25,38.03 81.85,39.58 83.26,41.41C85.75,44.66 87,48.82 87,53.88C87,59.07 85.78,63.33 83.35,66.66C80.92,69.99 77.85,72.41 74.13,73.92C70.41,75.42 66.53,76.25 62.5,76.25L63.23,76.19C71.64,76.05 78.46,69.03 78.46,60.46L78.44,36.75"/>
+        <path d="M30.94,35.76C24.96,39.72 21,46.53 21,54.23C21,66.38 30.89,76.22 42.94,76.22C43.42,76.22 45.53,76.24 46,76.24C46.99,76.24 50.16,76.25 50.68,76.25C50.71,76.25 50.73,76.25 50.75,76.25C44.35,76.24 39.45,74.7 36.06,71.45C32.66,68.18 30.96,63.72 30.96,58.07V35.75"/>
+        <path d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

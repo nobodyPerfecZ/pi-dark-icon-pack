@@ -759,6 +759,11 @@ categories = {
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.swr.avp.ard.MainActivity"),
+        # ARD Sounds (de.ard.audiothek): ARD's podcast and radio app, formerly ARD Audiothek.
+        # MainActivity is observed from the official APK manifest (4.6.1, already "ARD Sounds"): the only
+        # activity with MAIN + LAUNCHER, no aliases; matches Arcticons and snow (issue #331). Confirm on a
+        # device the next time the app is installed.
+        ("ic_ard_sounds", "de.ard.audiothek/de.ard.audiothek.MainActivity"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.leanback.MainActivity"),
