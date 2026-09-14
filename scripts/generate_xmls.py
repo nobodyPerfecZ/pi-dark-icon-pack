@@ -1349,6 +1349,14 @@ categories = {
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
+        # Thunderbird (net.thunderbird.android): Mozilla's open-source email app, grown out of K-9 Mail.
+        # Each component is observed from an official APK manifest, the only MAIN + LAUNCHER activity in
+        # its build: app.common.MainActivity in 23.0 (current), com.fsck.k9.activity.MainActivity in 16.1,
+        # com.fsck.k9.activity.MessageList in 10.0. All match Arcticons (issue #325). Not mapped: the beta
+        # and K-9 Mail, separate packages. Confirm on a device the next time Thunderbird is installed.
+        ("ic_thunderbird", "net.thunderbird.android/net.thunderbird.app.common.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MessageList"),
         ("ic_xing", "com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),

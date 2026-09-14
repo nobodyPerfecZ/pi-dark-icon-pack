@@ -1185,6 +1185,9 @@
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
+    <AppIcon name="net.thunderbird.android/net.thunderbird.app.common.MainActivity" image="ic_thunderbird" />
+    <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MainActivity" image="ic_thunderbird" />
+    <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MessageList" image="ic_thunderbird" />
     <AppIcon name="com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.core.navigation.StartActivity" image="ic_xing" />
     <AppIcon name="com.xing.android/com.xing.android.activities.StartActivity" image="ic_xing" />

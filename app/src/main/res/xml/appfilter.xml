@@ -1188,6 +1188,9 @@
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.MainActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.SplashActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{net.thunderbird.android/net.thunderbird.app.common.MainActivity}" drawable="ic_thunderbird" />
+    <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MainActivity}" drawable="ic_thunderbird" />
+    <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MessageList}" drawable="ic_thunderbird" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity}" drawable="ic_xing" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.core.navigation.StartActivity}" drawable="ic_xing" />
     <item component="ComponentInfo{com.xing.android/com.xing.android.activities.StartActivity}" drawable="ic_xing" />
