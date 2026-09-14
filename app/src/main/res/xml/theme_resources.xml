@@ -1540,6 +1540,7 @@
     <AppIcon name="ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity" image="ic_perplexity" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
+    <AppIcon name="com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity" image="ic_roborock" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity" image="ic_samsung_creative_studio" />
     <AppIcon name="com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity" image="ic_samsung_creative_studio" />

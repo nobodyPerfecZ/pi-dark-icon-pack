@@ -7405,6 +7405,27 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M54.32,76.67C54.47,76.67 54.7,76.63 54.91,76.51L54.94,76.49C58.52,74.05 60.59,70.01 60.46,65.68C60.45,65.03 59.94,64.53 59.3,64.53H59.22C58.57,64.57 58.08,65.1 58.12,65.73C58.24,69.23 56.58,72.51 53.69,74.51C53.34,74.7 53.12,75.09 53.12,75.53V75.56C53.14,75.87 53.27,76.15 53.49,76.36C53.7,76.56 53.97,76.67 54.26,76.67C54.28,76.67 54.3,76.67 54.32,76.67Z"/>
         <path d="M47.39,49.44C47.39,50.29 48.08,50.98 48.93,50.98C49.78,50.98 50.47,50.29 50.47,49.44C50.47,48.59 49.78,47.9 48.93,47.9C48.08,47.9 47.39,48.59 47.39,49.44Z"/>
     </g>""",
+    # 409. Roborock (com.roborock.smart). Companion app for Roborock robot vacuums and mops.
+    #   Launcher component com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity observed
+    #   from the official APK's AndroidManifest.xml (4.74.04, versionCode 100932, apkpure APK): the only
+    #   activity with MAIN + LAUNCHER, no activity-aliases. Arcticons' older com.roborock.smart.activity.
+    #   SplashActivity does not exist in that build, so it is left out, as issue #330 asks.
+    #   Paths are the app's own vector, not a trace: the launcher foreground drawable ic_launcher_foreground
+    #   (shipped under the obfuscated name res/Qr.xml), dumped with aapt2 — one even-odd path in a 192.208
+    #   viewport (its translate(36.1039, 36.9937) group is dropped; the path is used in its own coordinates):
+    #   the Roborock "Z", a rounded top bar, a diagonal down to a wide base, and a short return stroke rising
+    #   from the base's right end, with a gap where it would meet the diagonal.
+    #   Checked against the Play Store 512 tile: the same artwork at 4.276 px/unit, IoU 0.9875, area 37,697
+    #   vs 37,855 px.
+    #   Monochrome: one colour on a plain ground, so no cutouts are needed.
+    #   In path space the mark spans x=[18.88, 101.12], y=[25.28, 94.41] and is centred on its bounds
+    #   (60.000, 59.847).
+    #   Scale 1.2 gives a 98 x 82 px glyph with its furthest reach (the base's rounded corners) at r = 61.9
+    #   px, inside the pack's r ≈ 58–66 band; ink is 2,980 px, light, as for any stroke mark. It is an
+    #   angular mark whose corners throw far, so it is sized on reach: 1.3 (r 67.4) and 1.4 (r 72.5) leave
+    #   the band.
+    #   Tested at 48 px: the Z and the gap before its return stroke both read.
+    "ic_roborock": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(1.2) translate(-60.000, -59.847)" d="M99.853,87.197L98.53,85.895L71.889,59.719L65.753,65.742L86.295,85.895L33.756,85.895L87.784,33.542L88.838,32.521C91.58,29.864 89.664,25.28 85.812,25.28L38.127,25.28L30.236,32.962C30.017,33.175 30.171,33.542 30.479,33.542L75.453,33.542L21.486,85.895L20.168,87.174C17.429,89.833 19.347,94.414 23.199,94.414L24.962,94.414L94.973,94.414L96.803,94.414C100.639,94.414 102.562,89.862 99.853,87.197"/>""",
 }
 
 # Write SVGs out to directory.

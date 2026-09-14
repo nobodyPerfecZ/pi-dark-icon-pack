@@ -1919,6 +1919,11 @@ categories = {
         ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity"),
+        # Roborock (com.roborock.smart): Companion app for Roborock robot vacuums and mops.
+        # refactor.ui.splash.SplashActivity is observed from the official APK manifest (4.74.04): the only
+        # activity with MAIN + LAUNCHER, no aliases. Arcticons' older activity.SplashActivity is absent from
+        # that build and left out (issue #330). Confirm on a device.
+        ("ic_roborock", "com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
