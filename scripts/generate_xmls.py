@@ -1728,9 +1728,14 @@ categories = {
         # Thalia (eu.thalia.app): App from the German bookseller Thalia.
         # ui.MainActivity is observed from the official APK manifest (7.15.1): the only activity with
         # MAIN + LAUNCHER, no aliases. Arcticons' ui.appstart.BootActivity is absent from that build and
-        # left out (issue #320). Not mapped: eu.thalia.consumer.app, a separate package. Confirm on a
-        # device the next time Thalia is installed.
+        # left out (issue #320). eu.thalia.consumer.app is a separate app with its own drawable, below.
+        # Confirm on a device the next time Thalia is installed.
         ("ic_thalia", "eu.thalia.app/eu.thalia.app.ui.MainActivity"),
+        # Thalia – Lesen & Hören (eu.thalia.consumer.app): Thalia's eBook and audiobook reading app.
+        # com.musketeer.host.MainActivity is observed from the official APK manifest (2.1.1_android): the
+        # only activity with MAIN + LAUNCHER, no aliases; matches Arcticons (issue #321). Confirm on a
+        # device the next time the app is installed.
+        ("ic_thalia_lesen_hoeren", "eu.thalia.consumer.app/com.musketeer.host.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

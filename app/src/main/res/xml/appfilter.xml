@@ -1446,6 +1446,7 @@
     <item component="ComponentInfo{com.pickery.app/com.flink.consumer.feature.splash.SplashActivity}" drawable="ic_flink" />
     <item component="ComponentInfo{com.autoscout24/com.autoscout24.splash.ui.StartUpActivity}" drawable="ic_autoscout24" />
     <item component="ComponentInfo{eu.thalia.app/eu.thalia.app.ui.MainActivity}" drawable="ic_thalia" />
+    <item component="ComponentInfo{eu.thalia.consumer.app/com.musketeer.host.MainActivity}" drawable="ic_thalia_lesen_hoeren" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />
