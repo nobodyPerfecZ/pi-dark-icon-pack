@@ -1569,6 +1569,11 @@ categories = {
         # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
         # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
         ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
+        # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
+        # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
+        # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
+        # matches Arcticons and TapTrap (issue #334). Confirm on a device.
+        ("ic_tchibo", "de.tchibo.app/de.tchibo.beta.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),
