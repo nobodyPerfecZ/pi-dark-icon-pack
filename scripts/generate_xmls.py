@@ -1574,6 +1574,11 @@ categories = {
         # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
         # matches Arcticons and TapTrap (issue #334). Confirm on a device.
         ("ic_tchibo", "de.tchibo.app/de.tchibo.beta.MainActivity"),
+        # Fressnapf (com.fressnapf.mobileapp): App of the European pet-supplies retailer (Maxi Zoo abroad).
+        # app.ui.main.MainActivity is observed from the official APK manifest (2026.9.0): the only activity
+        # with MAIN + LAUNCHER, no aliases; matches Arcticons (filed as maxi_zoo) and TapTrap (issue #335).
+        # One icon for both brands. Confirm on a device.
+        ("ic_fressnapf", "com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),
