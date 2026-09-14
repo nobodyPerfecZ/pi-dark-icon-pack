@@ -1742,6 +1742,11 @@ categories = {
         # rebranded Thalia build, whose 7.15.1 moved LAUNCHER to ui.MainActivity -- not mapped here until
         # observed. Confirm on a device the next time Osiander is installed.
         ("ic_osiander", "eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity"),
+        # Storytel (grit.storytel.app): Audiobook and e-book subscription app.
+        # MainActivity is observed from the official phone APK manifest (26.35): the only activity with
+        # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
+        # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
+        ("ic_storytel", "grit.storytel.app/grit.storytel.app.MainActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

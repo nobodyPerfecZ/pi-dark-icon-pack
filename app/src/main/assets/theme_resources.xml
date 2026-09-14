@@ -1445,6 +1445,7 @@
     <AppIcon name="eu.thalia.app/eu.thalia.app.ui.MainActivity" image="ic_thalia" />
     <AppIcon name="eu.thalia.consumer.app/com.musketeer.host.MainActivity" image="ic_thalia_lesen_hoeren" />
     <AppIcon name="eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity" image="ic_osiander" />
+    <AppIcon name="grit.storytel.app/grit.storytel.app.MainActivity" image="ic_storytel" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

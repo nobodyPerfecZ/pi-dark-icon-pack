@@ -7222,6 +7222,28 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Tested at 48 px: head, collar and the open book still read as a person reading; the page lines on
     #   the book close up.
     "ic_osiander": """<path fill="#D6DDF7" transform="translate(96, 96) scale(1.9) translate(-55.39, -54.52)" d="M75.89,38.46a1,1 0,0 0,-0.67 0.37l-0.87,2.27a19.63,19.63 0,0 1,4.83 1.83s-2.93,-0.91 -5.09,-1.31a31.09,31.09 0,0 0,-3.52 -0.42l-1.23,-0.07c-0.8,0 -0.86,0.49 -0.86,0.49s-8.67,16.83 -9,17.61 0,0.74 0,0.74l6.13,1.19s-0.23,0.53 -0.4,1.06a5.74,5.74 0,0 0,0.14 1.92A9.5,9.5 0,0 0,64 63.73c-0.28,0 -0.83,2.75 -0.83,2.75s-0.88,3.46 -1.48,3.88 -0.84,-0.84 -0.84,-0.84 -1.62,-4.33 -2.15,-5.46 -2.26,-5 -2.48,-5.4 -0.46,-0.3 -0.46,-0.3a13.47,13.47 0,0 1,-1.42 0.24c-0.64,0.06 -0.44,-0.5 -0.44,-0.5L54.39,57a1.26,1.26 0,0 0,0.09 -0.89l-1.26,-1.55 -2,-2a8,8 0,0 0,2.45 0.48A1.93,1.93 0,0 0,55 51.78a3.3,3.3 0,0 0,0.13 -1.09c0,-0.17 0.28,-0.17 0.28,-0.17s0.15,0.09 0.47,-0.31a0.46,0.46 0,0 0,0 -0.68s0.48,-0.13 0.62,-0.37 -0.12,-0.68 0,-1S58.2,48 58.2,48a1.18,1.18 0,0 0,1.09 -0.51c0.32,-0.63 -0.11,-2.07 -0.23,-2.68s-0.55,-3.07 -0.55,-3.07 0.69,-0.57 0.78,-1c0.2,-0.91 0.35,-2.67 0.35,-2.67l0,-1c1.15,1 1.07,-0.34 1.07,-0.34a10.73,10.73 0,0 0,0 -3.9A5.48,5.48 0,0 0,58.35 30a7,7 0,0 0,-8.48 -3.57A12.87,12.87 0,0 0,46 26.11a6.66,6.66 0,0 0,-2.78 1.67,10.37 10.37,0 0,0 -3.08,1 5.81,5.81 0,0 0,-1.34 2.6,5.58 5.58,0 0,0 -1.62,1.89 4.59,4.59 0,0 0,-0.28 1.15,6.36 6.36,0 0,0 0.29,1.69c-2,2.44 0.35,6.93 0.35,6.93A15.75,15.75 0,0 1,42.35 46s-3.76,-2.39 -5.89,-2.6a5.29,5.29 0,0 0,-3.83 1l0,0.13s1.66,1.16 2.4,1.83 2.3,2.45 2.32,3.14a6.21,6.21 0,0 1,-1 2.21,44.05 44.05,0 0,0 -4.54,9.11 38.54,38.54 0,0 0,-2 9.18,29.4 29.4,0 0,0 47,2.35 12.24,12.24 0,0 0,-1 -4.22c-0.26,-0.49 -1.51,-0.84 -1.51,-0.84L72.9,67a21.06,21.06 0,0 0,1.87 -2.71c0.62,-1.15 0,-4.16 0.1,-4.7s0.18,-0.92 0.21,-1.26S75,56.83 75,56.83s5.81,-12.48 5.89,-12.77a1.34,1.34 0,0 0,0.08 -0.29L77.23,38.2l-1.34,0.26"/>""",
+    # 403. Storytel – Hörbücher & Bücher (grit.storytel.app). Audiobook and e-book subscription app.
+    #   Launcher component grit.storytel.app/grit.storytel.app.MainActivity observed from the official APK's
+    #   AndroidManifest.xml (26.35, versionCode 2289319, apkpure XAPK): the only activity with MAIN +
+    #   LAUNCHER, no activity-aliases. Matches Arcticons and smooty (issue #323). NOTE: apkpure's "latest"
+    #   download is the Wear OS build (25.44.1-wearos), whose launcher is ui.launch.LaunchActivity — that is
+    #   the watch app, not this one, and is not mapped. Pin the phone versionCode when re-checking.
+    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_foreground.xml, dumped with
+    #   aapt2 — one nonzero path in a 108 viewport, the Storytel drop: a round head tapering down-left into
+    #   a curved tail. (The launcher actually uses a PNG foreground; this drawable is its vector original.)
+    #   Checked against the Play Store 512 tile: the same artwork at 8.803 px/unit, IoU 0.9978, area 80,043
+    #   vs 79,916 px. The APK's ic_launcher_monochrome.xml is a slightly different redraw (IoU 0.9853), so
+    #   it was not used.
+    #   Monochrome: one colour on a plain ground, so no cutouts are needed.
+    #   In viewport space the drop spans x=[36.00, 71.79], y=[34.00, 74.00] and is centred on its bounds
+    #   (53.896, 54.000).
+    #   Sized as a SOLID mass, like ic_osiander: it has no cutouts at all, so it is matched on ink to the
+    #   pack's solid glyphs — ic_osiander (6,548 px) and ic_chrome (6,758 px). Scale 2.5 gives 6,442 px of
+    #   ink with a 90 x 99 px glyph; the furthest reach (the tail tip, bottom left) is r = 61.9 px, inside
+    #   the band. 2.4 (ink 5,937, r 59.7) reads lighter than its neighbours and 2.6 (ink 6,967, r 64.7)
+    #   heavier.
+    #   Tested at 48 px: the drop's silhouette and tail read cleanly; there is no inner detail to lose.
+    "ic_storytel": """<path fill="#D6DDF7" transform="translate(96, 96) scale(2.5) translate(-53.896, -54.000)" d="M71.523,53.145C73.044,44.808 67.965,37.353 60.013,34.875C45.894,30.479 35.887,43.414 36.001,56.456C36.094,66.991 38.353,73.995 38.353,74C38.252,73.687 41.022,72.229 41.34,72.064C42.426,71.507 43.562,71.053 44.717,70.671C47.099,69.879 49.563,69.38 52.005,68.823C59.647,67.076 67.859,63.783 70.782,55.85C71.111,54.955 71.355,54.05 71.523,53.145Z"/>""",
 }
 
 # Write SVGs out to directory.
