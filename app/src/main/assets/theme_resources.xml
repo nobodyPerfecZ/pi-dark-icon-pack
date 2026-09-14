@@ -236,6 +236,7 @@
     <AppIcon name="com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity" image="ic_uber_eats" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.LauncherActivity" image="ic_wolt" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.MainActivity" image="ic_wolt" />
+    <AppIcon name="de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity" image="ic_fc_bayern" />
 
     <!-- Education -->
     <AppIcon name="com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity" image="ic_babbel" />

@@ -316,6 +316,11 @@ categories = {
         # than a variant of this one. APK was the 2024-12-18 build; confirm on a device.
         ("ic_wolt", "com.wolt.android/com.wolt.android.activities.LauncherActivity"),
         ("ic_wolt", "com.wolt.android/com.wolt.android.activities.MainActivity"),
+        # FC Bayern München (de.fcbayern.android): Official app of the German football club.
+        # FlavorSplashActivity is observed from the official APK manifest (5.11.1): the only activity with
+        # MAIN + LAUNCHER (plus LEANBACK_LAUNCHER), no aliases; matches Arcticons (issue #324). Confirm on a
+        # device the next time the app is installed.
+        ("ic_fc_bayern", "de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity"),
     ],
     "Education": [
         ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),

@@ -61,6 +61,7 @@
     <item drawable="ic_komoot" />
     <item drawable="ic_uber_eats" />
     <item drawable="ic_wolt" />
+    <item drawable="ic_fc_bayern" />
 
     <category title="Education" />
     <item drawable="ic_babbel" />
