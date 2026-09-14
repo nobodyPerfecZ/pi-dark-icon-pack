@@ -1736,6 +1736,12 @@ categories = {
         # only activity with MAIN + LAUNCHER, no aliases; matches Arcticons (issue #321). Confirm on a
         # device the next time the app is installed.
         ("ic_thalia_lesen_hoeren", "eu.thalia.consumer.app/com.musketeer.host.MainActivity"),
+        # Osiander – Bücher & mehr (eu.thalia.osi): App from the German bookseller Osiander.
+        # eu.thalia.app.ui.appstart.BootActivity is observed from the official APK manifest (7.14.0): the
+        # only activity with MAIN + LAUNCHER, no aliases; no icon pack carries the app (issue #322). It is a
+        # rebranded Thalia build, whose 7.15.1 moved LAUNCHER to ui.MainActivity -- not mapped here until
+        # observed. Confirm on a device the next time Osiander is installed.
+        ("ic_osiander", "eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),

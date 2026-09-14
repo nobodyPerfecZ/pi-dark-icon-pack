@@ -1444,6 +1444,7 @@
     <AppIcon name="com.autoscout24/com.autoscout24.splash.ui.StartUpActivity" image="ic_autoscout24" />
     <AppIcon name="eu.thalia.app/eu.thalia.app.ui.MainActivity" image="ic_thalia" />
     <AppIcon name="eu.thalia.consumer.app/com.musketeer.host.MainActivity" image="ic_thalia_lesen_hoeren" />
+    <AppIcon name="eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity" image="ic_osiander" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />
