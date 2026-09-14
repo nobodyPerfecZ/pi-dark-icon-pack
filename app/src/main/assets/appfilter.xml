@@ -1326,6 +1326,7 @@
     <item component="ComponentInfo{fr.vinted/com.vinted.feature.shell.MDActivity}" drawable="ic_vinted" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher}" drawable="ic_lidl_plus" />
+    <item component="ComponentInfo{de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity}" drawable="ic_aldi_nord" />
     <item component="ComponentInfo{com.media.markt/com.media.markt.MainActivity}" drawable="ic_mediamarkt" />
     <item component="ComponentInfo{com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity}" drawable="ic_mydealz" />

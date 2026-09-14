@@ -1559,6 +1559,11 @@ categories = {
         ("ic_vinted", "fr.vinted/com.vinted.feature.shell.MDActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher"),
+        # ALDI Nord (de.aldiNord.android): Official app of the German discount supermarket chain.
+        # applobby.AppLobbyActivity is observed from the official APK manifest (5.13.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
+        # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
+        ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),

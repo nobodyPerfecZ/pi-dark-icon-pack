@@ -7454,6 +7454,38 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M30.94,35.76C24.96,39.72 21,46.53 21,54.23C21,66.38 30.89,76.22 42.94,76.22C43.42,76.22 45.53,76.24 46,76.24C46.99,76.24 50.16,76.25 50.68,76.25C50.71,76.25 50.73,76.25 50.75,76.25C44.35,76.24 39.45,74.7 36.06,71.45C32.66,68.18 30.96,63.72 30.96,58.07V35.75"/>
         <path d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
     </g>""",
+    # 411. ALDI Nord (de.aldiNord.android). Official app of the German discount supermarket chain.
+    #   Launcher component de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity observed from the
+    #   official APK's AndroidManifest.xml (5.13.0, versionCode 808815, apkpure XAPK): the only activity with
+    #   MAIN + LAUNCHER, no activity-aliases. Of Arcticons' two older names, main.MainActivity still exists
+    #   in that build but WITHOUT a launcher filter, and activities.MainActivity does not exist at all, so
+    #   both are left out, as issue #332 asks. Separate from ic_aldi_talk.
+    #   Paths are the app's own vector, not a trace. The launcher foreground is PNG only, but the splash
+    #   screen draws res/drawable/ic_aldi_nord_logo.xml, the full logo, dumped with aapt2 — six paths in a
+    #   44 x 46 viewport: [0] white ground, [1] red frame (outer and inner rectangles wound opposite, so a
+    #   ring), [2] navy bar, [3] white "ALDI" letters, [4] cyan stripes, [5] navy stripes of the "A".
+    #   Checked against the Play Store 512 tile: the same artwork at 6.854 px/unit, IoU 0.9569 for all
+    #   coloured parts together (area 44,580 vs 42,141 px). That is lower than a solid mark scores because
+    #   the logo is mostly thin stripes and hairline white gaps, where every edge pixel counts.
+    #   Monochrome: in the logo every coloured part is already held apart by white, so red, navy and cyan
+    #   all become the light glyph and white becomes the #313133 background: the frame [1], bar [2] and both
+    #   stripe sets [4, 5] are light, the letters [3] are cut out of the bar, and the white ground [0] is
+    #   dropped. The stripes stay separate by the logo's own gaps; no outline or cutout had to be invented.
+    #   The logo is centred on its viewport (22, 23); the frame is 42.3 x 44.3.
+    #   Scale 1.9 gives an 80 x 84 px glyph with its corners at r = 57.3 px and 3,238 px of ink — the same
+    #   corner reach as ic_immowelt, the other framed square in the pack; a square throws its corners far, so
+    #   it is sized on them. 1.8 (r 54.5) read small beside it.
+    #   Tested at 48 px: the frame, the "A" and the "ALDI" bar read; the stripes inside the "A" merge into
+    #   two bands.
+    "ic_aldi_nord": """<g transform="translate(96, 96) scale(1.9) translate(-22, -23)">
+        <g fill="#D6DDF7">
+            <path d="M43.154,45.156V0.844H0.846V45.156H43.154ZM41.461,43.468H2.538V2.532H41.461V43.468L41.461,43.468Z"/>
+            <path d="M4.654,32.495H39.346V41.358H4.654V32.495Z"/>
+            <path d="M33.752,31.651C34.227,30.808 34.467,29.854 34.448,28.887C34.426,27.753 33.956,27.024 33.312,26.06L23.912,11.982L25.442,9.68L35.905,25.287C36.766,26.571 37.259,27.529 37.293,28.96C37.283,29.892 37.069,30.81 36.668,31.651L33.752,31.651ZM21.848,4.642L8.095,25.287C7.234,26.571 6.742,27.529 6.707,28.96C6.718,29.892 6.931,30.81 7.332,31.651H10.249C9.774,30.808 9.534,29.854 9.553,28.887C9.574,27.753 10.045,27.024 10.688,26.061L24.901,4.642H21.848ZM13.259,26.592H29.892L28.756,24.891H14.379L13.714,25.885C13.562,26.113 13.405,26.357 13.259,26.592Z"/>
+            <path d="M37.1,31.651C37.177,31.485 37.215,31.386 37.275,31.227C37.502,30.629 37.775,29.809 37.755,28.954C37.718,27.455 37.196,26.449 36.325,25.153L25.691,9.312L26.921,7.473L38.489,24.778C39.505,26.298 39.981,27.185 39.981,28.596C39.981,30.205 39.551,30.914 39.224,31.651L37.1,31.651ZM30.608,31.651H33.255C33.751,30.817 34.004,29.861 33.987,28.892C33.966,27.836 33.536,27.159 32.891,26.195L23.649,12.364L22.449,14.162L30.286,25.885C30.984,26.93 31.567,27.869 31.619,28.824C31.647,29.339 31.572,29.854 31.399,30.339C31.225,30.824 30.956,31.271 30.608,31.651L30.608,31.651ZM18.872,4.642L5.512,24.778C4.496,26.298 4.02,27.185 4.019,28.596C4.019,30.205 4.449,30.914 4.776,31.651H6.91C6.854,31.526 6.793,31.382 6.733,31.224C6.447,30.501 6.301,29.731 6.302,28.954C6.338,27.455 6.861,26.449 7.731,25.153L21.394,4.642L18.872,4.642ZM25.355,4.642L11.053,26.195C10.408,27.159 9.978,27.836 9.957,28.892C9.94,29.861 10.193,30.817 10.689,31.651H13.392C13.044,31.271 12.776,30.824 12.602,30.339C12.429,29.854 12.354,29.339 12.382,28.824C12.395,28.572 12.437,28.321 12.505,28.078H30.706C30.585,27.69 30.399,27.326 30.155,27.002H13.013C13.211,26.658 13.47,26.25 13.714,25.885L14.653,24.482H28.482L27.724,23.348H15.41L27.816,4.642L25.355,4.642Z"/>
+        </g>
+        <path fill="#313133" d="M36.173,40.303V33.55H33.13V40.303H36.173ZM32.447,36.927C32.45,36.035 32.098,35.178 31.468,34.545C30.837,33.911 29.981,33.554 29.086,33.55H24.589V40.303H29.086C29.981,40.3 30.837,39.942 31.467,39.309C32.097,38.676 32.45,37.819 32.447,36.927ZM29.652,36.927C29.652,37.737 29.037,38.394 28.277,38.394H27.625V35.46H28.278C29.037,35.46 29.652,36.117 29.652,36.927H29.652ZM18.256,40.303H24.003V38.352H21.346V33.55H18.256V40.303ZM14.788,40.303H17.856L14.389,33.55H11.294L7.827,40.303H10.895L11.221,39.593H14.462L14.788,40.303ZM13.552,37.816H12.132L12.824,36.317L13.552,37.816Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
