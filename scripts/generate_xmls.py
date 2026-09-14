@@ -1833,6 +1833,11 @@ categories = {
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
         ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
+        # Volkswagen (com.volkswagen.weconnect): The carmaker's connected-vehicle app, formerly We Connect.
+        # SingleActivity is observed from the official APK manifest (4.3.2): the only activity with MAIN +
+        # LAUNCHER, no aliases; matches Arcticons (issue #326). Confirm on a device the next time the app
+        # is installed.
+        ("ic_volkswagen", "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.serviceworld.ui.MainActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),

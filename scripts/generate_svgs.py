@@ -7321,6 +7321,25 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path fill-rule="evenodd" d="M440.1,249.7L440,249.7L439.9,249.7C372.1,277.6 364.9,339.8 375.8,373.2C375.8,373.2 375.8,373.5 375.8,374C415,346.4 465.1,331.5 512.5,331.5C627.5,331.5 720.8,407.6 720.8,501.4C720.8,595.3 627.5,671.4 512.5,671.4C511.6,671.4 510.6,671.4 509.6,671.3L509.6,671.3C504.1,671.1 497.1,670.8 494.2,675.5C490.8,681 498.3,689.5 502.6,694.4C547.6,745.3 612.8,751.7 630,753.4C631.1,753.5 632,753.6 632.6,753.6C481.5,768.3 304.3,671.7 304.2,503.9C304.2,464.4 318.8,430.8 342.1,404C342,404 342,404 341.9,404C347,318.1 314,215.4 252.4,195.2C248,193.8 243.7,197.1 243.1,201.6C235,269.6 217.5,293.1 198.5,318.5C170.1,356.6 149.4,400.6 150.3,449C140,427.4 131.7,404.9 125.5,381.6C124.6,378.4 119.4,368.7 113.7,372C109.1,374.6 105.7,381.7 103.2,389.1C93.8,424.3 89,462 89,498.4C89,729.1 282.2,921.9 512.5,921.9C746.4,921.9 936,732.3 936,498.4C936,409.2 908.4,326.5 861.4,258.2C863.3,258.2 865.3,258.2 867.3,258.2C885.5,258.2 903.4,259.7 920.6,262.7C894.7,233.9 859.7,210.7 819,195.5C846.2,185.7 875.8,179.6 907,178C856.7,136.9 783.2,111 701.4,111C583,111 466.8,156.5 440.1,249.7ZM562.1,217.4C562.1,217.4 564,239.5 541.7,246.5C516.2,254.5 504.9,233.1 504.9,233.1C504.9,233.1 508.2,218.4 528.8,211.6C550.9,204.3 562.1,217.4 562.1,217.4Z"/>
         <path d="M464.2,573.2C433.5,541.3 341.6,435.3 341.6,435.3L348.7,435.6L492.5,543C503.3,550.8 518.7,550.7 529.3,542.8L670.4,435.7L677.9,435.1C677.9,435.1 589,538.7 555,572.8C520.9,606.9 494.8,605.2 464.2,573.2Z"/>
     </g>""",
+    # 406. Volkswagen (com.volkswagen.weconnect). The carmaker's connected-vehicle app, formerly We Connect.
+    #   Launcher component com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity observed from the
+    #   official APK's AndroidManifest.xml (4.3.2, versionCode 403020, apkpure XAPK): the only activity with
+    #   MAIN + LAUNCHER, no activity-aliases. Matches Arcticons (issue #326).
+    #   Paths are the app's own vector, not a trace: res/drawable/vw_launcher_foreground_full.xml (the
+    #   launcher foreground ic_launcher shows at 50% through a <scale> wrapper), dumped with aapt2 — one
+    #   nonzero path in a 107 viewport: a disc of radius 53.33 centred on (53.335, 53.335) with the four
+    #   blue fields between ring, "V" and "W" wound the other way, so they are holes.
+    #   Checked against the Play Store 512 tile: the same artwork at 3.450 px/unit centred on the tile,
+    #   IoU 0.9893, area 49,260 vs 49,841 px.
+    #   Monochrome: the logo is already white on one colour, so the white becomes the light glyph and the
+    #   holes show the #313133 background. The issue's concern about the outer ring is answered by the
+    #   artwork itself — the ring is an outline by construction, separated from the letters by the holes,
+    #   and needs no extra outline against the pack circle.
+    #   Sized as a disc, like ic_fc_bayern: radius 53.335 set to ic_chrome's measured 49.68, scale 0.9315
+    #   (reach 49.7 px, 100 px wide). Ink is 3,629 px — light for a disc, since the mark is all thin strokes;
+    #   the disc sets the scale, as for the other roundels.
+    #   Tested at 48 px: the ring stays closed and the V over W reads; the strokes are about 1.5 px wide.
+    "ic_volkswagen": """<path fill="#D6DDF7" transform="translate(96, 96) scale(0.9315) translate(-53.335, -53.335)" d="M53.33,100.38C27.62,100.38 6.48,79.05 6.48,53.33C6.48,48 7.43,42.86 9.14,37.9L36.57,91.24C36.95,92 37.33,92.57 38.29,92.57C39.24,92.57 39.62,92 40,91.24L52.76,62.86C52.95,62.48 53.14,62.29 53.33,62.29C53.71,62.29 53.71,62.67 53.9,62.86L66.86,91.24C67.24,92 67.62,92.57 68.57,92.57C69.52,92.57 69.9,92 70.29,91.24L97.71,37.9C99.43,42.67 100.38,47.81 100.38,53.33C100.19,79.05 79.05,100.38 53.33,100.38ZM53.33,41.14C52.95,41.14 52.95,40.76 52.76,40.57L38.1,8.95C42.86,7.24 48,6.29 53.33,6.29C58.67,6.29 63.81,7.24 68.57,8.95L53.9,40.57C53.71,40.76 53.71,41.14 53.33,41.14ZM37.9,75.43C37.52,75.43 37.52,75.05 37.33,74.86L13.33,28.76C17.52,21.9 23.62,16.19 30.67,12.19L47.62,48.76C48,49.52 48.38,49.71 48.95,49.71H57.71C58.29,49.71 58.67,49.52 59.05,48.76L75.81,12.19C82.86,16.19 88.95,21.9 93.14,28.76L69.33,74.86C69.14,75.24 68.95,75.43 68.76,75.43C68.38,75.43 68.38,75.05 68.19,74.86L59.05,54.67C58.67,53.9 58.29,53.71 57.71,53.71H48.95C48.38,53.71 48,53.9 47.62,54.67L38.48,74.86C38.29,75.05 38.29,75.43 37.9,75.43ZM53.33,106.67C82.86,106.67 106.67,82.86 106.67,53.33C106.67,23.81 82.86,0 53.33,0C23.81,0 0,23.81 0,53.33C0,82.86 23.81,106.67 53.33,106.67Z"/>""",
 }
 
 # Write SVGs out to directory.
