@@ -1511,6 +1511,11 @@ categories = {
         # separate apps with their own icons, and the bg.postbank.* packages, which are the
         # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
         ("ic_postbank", "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity"),
+        # Finanzguru (de.dwins.financeguru): German personal-finance app for accounts and contracts.
+        # MainActivity is observed from the official APK manifest (2.155.8): the only activity with MAIN +
+        # LAUNCHER, no aliases. Arcticons' SplashActivity is absent from that build and left out, as is its
+        # malformed package-only entry (issue #329). Confirm on a device.
+        ("ic_finanzguru", "de.dwins.financeguru/de.dwins.financeguru.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
