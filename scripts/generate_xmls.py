@@ -1719,6 +1719,12 @@ categories = {
         # Flink brand. APK was the 2024-12-18 build; confirm on a device.
         ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity"),
         ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.SplashActivity"),
+        # AutoScout24 (com.autoscout24): Online marketplace for buying and selling cars.
+        # splash.ui.StartUpActivity is observed from the official APK manifest (26.36.9): of 60
+        # activities it is the only one with MAIN + LAUNCHER, no aliases. Arcticons' splash.StartUpActivity
+        # and splash.SplashScreenActivity are absent from that build and left out (issue #327). Confirm on
+        # a device the next time AutoScout24 is installed.
+        ("ic_autoscout24", "com.autoscout24/com.autoscout24.splash.ui.StartUpActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
