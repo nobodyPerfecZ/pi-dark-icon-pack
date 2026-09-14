@@ -221,6 +221,7 @@
     <AppIcon name="com.strava/com.strava.SplashActivityRoadIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityRunningIcon" image="ic_strava" />
     <AppIcon name="com.strava/com.strava.SplashActivityTealIcon" image="ic_strava" />
+    <AppIcon name="com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity" image="ic_bergfex_tour" />
     <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities.StartActivity" image="ic_adidas_running" />
     <AppIcon name="com.runtastic.android/com.runtastic.android.activities" image="ic_adidas_running" />

@@ -276,6 +276,11 @@ categories = {
         ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
         ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
+        # bergfex: Wandern & Tracking (com.bergfex.tour): Hiking and outdoor-tour planner and tracker.
+        # app.screen.main.MainActivity is observed from the official APK manifest (4.54.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Issue #333's screen.main.MainActivity (TapTrap, Dec 2024 build) has
+        # moved under .app. and no longer exists, so it is left out. Confirm on a device.
+        ("ic_bergfex_tour", "com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity"),
         # Nike Run Club (com.nike.plusgps): GPS running tracker, audio guided runs & training plans.
         # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
         # com.nike.plusgps.SplashActivity). Confirm on a device the next time Nike Run Club is installed.

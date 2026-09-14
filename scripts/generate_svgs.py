@@ -7486,6 +7486,35 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         </g>
         <path fill="#313133" d="M36.173,40.303V33.55H33.13V40.303H36.173ZM32.447,36.927C32.45,36.035 32.098,35.178 31.468,34.545C30.837,33.911 29.981,33.554 29.086,33.55H24.589V40.303H29.086C29.981,40.3 30.837,39.942 31.467,39.309C32.097,38.676 32.45,37.819 32.447,36.927ZM29.652,36.927C29.652,37.737 29.037,38.394 28.277,38.394H27.625V35.46H28.278C29.037,35.46 29.652,36.117 29.652,36.927H29.652ZM18.256,40.303H24.003V38.352H21.346V33.55H18.256V40.303ZM14.788,40.303H17.856L14.389,33.55H11.294L7.827,40.303H10.895L11.221,39.593H14.462L14.788,40.303ZM13.552,37.816H12.132L12.824,36.317L13.552,37.816Z"/>
     </g>""",
+    # 412. bergfex: Wandern & Tracking (com.bergfex.tour). bergfex's app for planning and recording hikes and
+    #   outdoor tours.
+    #   Launcher component com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity observed from the
+    #   official APK's AndroidManifest.xml (4.54.0, versionCode 5037, apkpure XAPK): the only activity with
+    #   MAIN + LAUNCHER, no activity-aliases. NOTE the ".app." segment: issue #333 carried
+    #   com.bergfex.tour.screen.main.MainActivity, read from the TapTrap dump of a December 2024 build; the
+    #   class has since moved, and the old name does not exist in 4.54.0 at all, so only the current one is
+    #   mapped. No icon pack carries the app. Separate from bergfex Ski and bergfex Wetter.
+    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_foreground.xml, dumped with
+    #   aapt2 — three nonzero paths in a 154 x 86 viewport: the tall centre peak with its broken foot, the
+    #   right-hand peak, and the small left-hand peak. The drawable wraps them in a group with a NON-uniform
+    #   scale (0.5 x 0.279) that the launcher squeezes back into shape; it is dropped and the paths are used
+    #   in their own coordinates, which match the Play Store tile at a uniform scale.
+    #   Checked against the Play Store 512 tile: the same artwork at 2.56 px/unit, IoU 0.9900, area 33,735
+    #   vs 33,573 px.
+    #   Monochrome: white on one colour, so the three shapes become the light glyph; the gaps between the
+    #   peaks are the artwork's own and hold them apart.
+    #   The mark spans the whole viewport, x=[0, 154], y=[0, 86] (aspect 1.79), centred on (77, 43).
+    #   Scale 0.84 gives a 128 x 72 px glyph with 3,602 px of ink and its furthest reach (the right peak's
+    #   base corner) at r = 66.7 px. A wide mark throws its corners out while its ink stays put, so it is
+    #   sized in the wide family: ink matches ic_freeletics (3,724) and the pack median, and the reach sits
+    #   at the bottom of the wide-mark range (66–74, e.g. ic_sixt r 70.5). 0.78 (r 62.3, ink 3,105) read
+    #   light beside them.
+    #   Tested at 48 px: the three peaks and the gaps between them read.
+    "ic_bergfex_tour": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.84) translate(-77, -43)">
+        <path d="M27.42,71.45L38.86,86L80.99,71.45H59.38L103.15,23.82L86.62,0L27.42,71.45Z"/>
+        <path d="M69.19,67.27H154L113.32,20L69.19,67.27Z"/>
+        <path d="M24.88,67.45H0L47.94,28L52.67,33.82L24.88,67.45Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
