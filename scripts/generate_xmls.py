@@ -1861,6 +1861,12 @@ categories = {
         # thermostats and templates. Arcticons and Lawnicons both carry exactly this one component
         # and nothing else; no device. Confirm on a device when the app is installed.
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
+        # FRITZ!App WLAN (de.avm.android.wlanapp): AVM's Wi-Fi companion -- signal strength,
+        # channel and mesh diagnostics. Arcticons and Lawnicons both carry exactly this one
+        # component and nothing else; no device. The activity is the location-permission gate
+        # (a Wi-Fi scan needs location), which is what the app declares as its launcher.
+        # Confirm on a device when the app is installed.
+        ("ic_fritz_wlan", "de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity"),
         # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
         # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
         # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one
