@@ -1858,6 +1858,12 @@ categories = {
         ("ic_dpd", "de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
+        # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
+        # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
+        # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one
+        # package rather than under the app's own package, so it could not have been inferred. Delta-Icons
+        # and CandyBar do not carry the package. Confirm on a device when the app is installed.
+        ("ic_myfritz", "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity"),
         # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
         # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
         # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.

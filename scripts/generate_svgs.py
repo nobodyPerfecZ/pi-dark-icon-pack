@@ -7566,6 +7566,37 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M296.16,175.39c-5.69,-7.13 -7.34,-16.47 -4.43,-24.99 4.5,-13.14 10.94,-22.95 19.14,-29.15 6.84,-5.17 14.79,-7.75 23.76,-7.75 5.27,0 10.9,0.89 16.85,2.68 13.06,3.93 21.11,16.36 19.14,29.57 -1.48,9.97 -5.64,18.31 -12.37,24.79 -8.77,8.44 -21.74,13.47 -38.56,14.95a27.84,27.84 0,0 1,-4.42 0.03c-7.46,-0.56 -14.43,-4.26 -19.12,-10.13ZM142.8,147.82c4.76,0 9.43,0.88 13.98,2.64 9.82,3.79 18.96,11.6 27.14,23.23 5.31,7.54 6.37,17.17 2.83,25.76a27.37,27.37 0,0 1,-20.2 16.5c-16.85,3.24 -31.14,1.92 -42.11,-3.89 -8.45,-4.47 -14.93,-11.49 -19.25,-20.85 -5.72,-12.41 -1.39,-26.87 10.3,-34.37 9.35,-6.01 18.49,-9.02 27.31,-9.02ZM279.89,362.46a123.55,123.55 0,0 1,-4.38 6.71c7.63,7.66 22.2,15.33 39.06,15.86h0.04c13.26,0 25.94,-1.06 29.06,-8.64 2.3,-5.6 3.13,-11.85 2.33,-17.6 -0.76,-5.47 -2.89,-9.8 -6.02,-12.2 -2.21,-1.7 -4.92,-2.39 -8.06,-2.04 -3.97,0.44 -8.49,2.48 -13.45,6.05 -10.12,8.03 -20.03,12.33 -29.47,12.79 -3.84,0.19 -6.92,-0.32 -9.12,-0.92Z"/>
         <path d="M410.57,280.59c5,2.47 10.49,5.69 13.22,10.78l-0.01,0c2.59,4.82 2.53,10.7 -0.19,18.49 -0.81,2.31 -5.35,14.51 -15.92,27.73 -14.03,17.56 -32.64,29.07 -53.88,33.33 0.81,-4.42 0.95,-8.94 0.35,-13.24 -1.05,-7.58 -4.29,-13.8 -9.11,-17.51 -4.72,-3.63 -15.08,-7.96 -31.51,3.91l-0.15,0.12c-8.56,6.8 -17.06,10.62 -24.58,11.05 -5.55,0.31 -8.7,-1.35 -8.73,-1.36l-3.66,-2.26 -0.76,1.36c-12.65,22.67 -33.46,37.68 -60.17,43.42 -0.87,0.19 -1.73,0.36 -2.55,0.51a92.34,92.34 0,0 1,-16.87 1.58c-43.38,0 -70.79,-31.7 -71.93,-33.05 -9.02,-10.59 -4.59,-24.57 2.56,-34.11 4.2,-5.6 8.82,-7.73 13.59,-7.73 7.13,0 14.59,4.75 21.45,9.73 0.76,0.56 1.62,1.35 2.77,2.41l0.06,0.06c6.6,6.12 20.33,18.85 45.76,12.24 12.91,-3.35 19.34,-8.04 25.77,-28.4 1.79,-5.66 2.88,-11.92 3.23,-18.59l0.05,-0.99 -0.95,-0.3a57.09,57.09 0,0 1,-7.46 -2.92,28.79 28.79,0 0,1 -4.78,-2.34 37.81,37.81 0,0 1,-7.28 -4.94l-0.17,-0.12c-4.95,-3.05 -8.78,-7.94 -11.71,-14.95 -1.32,-3.16 -4.01,-11.11 -0.44,-16.77 0.87,-1.74 2.03,-3.38 3.66,-5.18 0.57,-0.62 3.17,-3.11 4.35,-4.02 2.49,-2.03 3.96,-3.04 6.57,-4.05l0.15,-0.07c8.46,-4.55 20.02,-7.66 32.12,-10.72l1.86,-0.55c9.46,-3.58 18.82,-4.94 29.5,-4.31 7.91,0.47 17.65,2.26 22.79,12.06 7.74,14.77 0.45,34.4 -11.13,44.92 -1.19,1.24 -4.57,4.2 -4.57,4.2l0.39,0.87c2.84,6.29 6.25,11.91 10.14,16.7 12.27,15.1 25.15,20.64 39.38,16.93 24.68,-6.41 33.43,-27.69 33.81,-28.66 2.24,-6.5 8.02,-12.19 15.45,-15.22 6.82,-2.78 13.93,-2.8 19.49,-0.06Z"/>
     </g>""",
+    # 415. MyFRITZ! (de.avm.android.myfritz2). AVM's app for reaching a FRITZ!Box from outside the
+    #   home network -- remote access, call list, answering machine, smart-home status.
+    #   Launcher component de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity comes from
+    #   appfilters, not from a device: Arcticons (drawable "myfritz") and Lawnicons (drawable "my_fritz")
+    #   both carry exactly this one component and nothing else -- note the activity lives in the shared
+    #   de.avm.android.one package, not under the app's own package, so it cannot be inferred. Delta-Icons
+    #   and CandyBar do not carry the package. A launcher activity added since could be missing; confirm
+    #   on a device the next time the app is installed. Sibling ic_fritz_smart_home maps the separate
+    #   de.avm.android.smarthome package; de.avm.android.fritzapp (FRITZ!App Fon) is not mapped.
+    #   Traced from the Play Store 512 tile, which is the two-band lockup: the red FRITZ! logotype on the
+    #   yellow band and the white "My" on the blue one. Both bands are flat, so the glyph is the two
+    #   wordmarks and the band split is dropped -- one colour cannot carry it, and the wordmarks are what
+    #   names the app. They stay apart on their own: the 74 px gutter between them (FRITZ! ends y=165,
+    #   "My" starts y=239) is far wider than any counter, so no cutout is needed.
+    #   The paths are the tile's own pixel boundaries, traced off the red and the white mask and
+    #   simplified to 1.2 px -- the logotype is straight-edged throughout, so line segments are exact and
+    #   not an approximation: 6 loops / 69 nodes for FRITZ! at IoU 0.9881 (13,875 vs 13,893 px), 2 loops /
+    #   34 nodes for "My" at IoU 0.9863 (22,299 vs 22,286 px). The R's counter and the "!" dot come out as
+    #   their own loops and are held open by the nonzero winding, not by a background-coloured cutout.
+    #   In viewport space FRITZ! spans x=[114, 397] y=[71, 165] and "My" x=[101, 410] y=[239, 437] (the
+    #   y descender); together x=[101, 411] y=[71, 437], centred on its bounds at (255.5, 253.5).
+    #   Scale 0.28 gives an 86 x 102 px glyph reaching r = 62.7 px with 2,587 px of ink. The reach sits
+    #   just inside the pack's q3 (63.2); the ink is below the 3,849 median, as every wordmark lockup here
+    #   is -- ic_flixbus is 2,904 and ic_fritz_smart_home 2,238. Sizing follows the reach for that reason.
+    #   0.30 (r 67.7) pushes the "y" descender past every icon in the pack; 0.27 (r 60.5) left FRITZ!
+    #   spindly. Tested at 48 px: "My" reads cleanly, FRITZ! reads as the wordmark rather than as letters,
+    #   which is how it sits on the tile too.
+    "ic_myfritz": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-255.5, -253.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M154,239L158,240L202,315L205,314L247,243L251,242L308,370L269,387L250,336L244,320L241,318L204,375L201,379L198,379L168,333L161,319L159,319L139,387L102,374L102,368ZM300,287L334,271L357,333L359,331L378,270L411,288L407,300L382,351L343,437L318,425L317,422L339,376L339,367L301,293Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.
