@@ -7686,6 +7686,34 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M193.1,258.11A7.51,7.51 0 0 1 198.48,259.19A7.51,7.51 0 0 1 201.59,263.75L210.88,306.09A11.84,11.84 0 0 1 210.49,312.81A11.84,11.84 0 0 1 206.44,318.2L197.75,324.4A7.87,7.87 0 0 0 193.89,327.6A7.87,7.87 0 0 0 194.43,332.89A146.18,146.18 0 0 0 267.82,403.82L278.27,389.1A10.91,10.91 0 0 1 283.28,385.47A10.91,10.91 0 0 1 289.43,385.08L332.01,394.75A7.77,7.77 0 0 1 336.93,397.12A7.77,7.77 0 0 1 338.16,402.71L333.52,430.55A12.69,12.69 0 0 1 328.53,438.55A12.69,12.69 0 0 1 319.54,441.11L298.96,439.36A171.78,171.78 0 0 1 204.42,390.91A171.78,171.78 0 0 1 156.51,296.08L154.84,275.55L156.08,271.53A13.33,13.33 0 0 1 160.12,265.4A13.33,13.33 0 0 1 166.76,262.3L193.1,258.11Z"/>
         <path d="M263.33,235.79A118.05,118.05 0 0 1 323.24,267.89A118.05,118.05 0 0 1 355.53,327.69A9.58,9.58 0 0 1 352.51,336.78A9.58,9.58 0 0 1 343.13,338.71A9.58,9.58 0 0 1 336.77,331.55A98.9,98.9 0 0 0 309.72,281.45A98.9,98.9 0 0 0 259.53,254.56A9.58,9.58 0 0 1 252.36,248.22A9.58,9.58 0 0 1 254.26,238.84A9.58,9.58 0 0 1 263.33,235.79ZM257.87,280.47A73.26,73.26 0 0 1 291.62,299.6A73.26,73.26 0 0 1 310.87,333.3A9.58,9.58 0 0 1 308.29,342.52A9.58,9.58 0 0 1 299.01,344.89A9.58,9.58 0 0 1 292.32,338.05A54.11,54.11 0 0 0 278.1,313.17A54.11,54.11 0 0 0 253.17,299.03A9.58,9.58 0 0 1 246.31,292.36A9.58,9.58 0 0 1 248.66,283.07A9.58,9.58 0 0 1 257.87,280.47Z"/>
     </g>""",
+    # 418. FRITZ!App TV (de.avm.android.fritzapptv). Streams the FRITZ!Box's live TV (DVB-C/S over
+    #   the cable connection) to the phone.
+    #   Launcher component de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity comes
+    #   from appfilters, not a device: Arcticons and Lawnicons both carry exactly this one and nothing
+    #   else. Confirm on a device when the app is installed.
+    #   Fifth tile in the family lockup, and the last of AVM's set here. Its red FRITZ! mask matches
+    #   ic_myfritz's to one antialiased pixel, so the wordmark literal is reused and the scale stays
+    #   0.28, as for the other four.
+    #   The set is a stroked rounded rectangle plus a separate stand, so the screen is two contours in
+    #   one path with opposite winding -- nonzero fill opens the screen, no background-coloured cutout.
+    #   Measured in pixel-centre coordinates: outer edges x = 127.5 / 383.5 and y = 235.5 / 410.25,
+    #   inner x = 145.0 / 366.0 and y = 253.0 / 392.5, i.e. a flat 17.7 stroke all round; centreline
+    #   rectangle 136.18 to 374.75 by 244.10 to 401.38 with corner radius 14.65. The stand is a
+    #   horizontal stadium, x = 195.6 to 315.25, y = 421.5 to 439.25, r = 8.875. It is drawn detached
+    #   from the screen in the artwork, and stays detached here -- the 11 px gap is what reads as a
+    #   stand rather than a bezel.
+    #   Coordinates carry the +0.5 px pixel-centre to SVG user space shift.
+    #   Verified against the tile's coverage field: L1 74.5 over ~1,750 units of boundary = 0.04 px
+    #   average edge error, area within 0.23%. IoU reads 0.986, which understates it: the mark is thin
+    #   walled and almost entirely axis aligned, so the whole score lives on the rim -- the thresholded
+    #   difference is one-sided (223 px source-only, 0 model-only) while the coverage sums agree, the
+    #   signature of a fraction-of-a-pixel edge bias rather than a geometry error.
+    #   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px, matching all four siblings.
+    #   Ink 1,983 px. Tested at 48 px: the screen's opening stays open and the stand stays separate.
+    "ic_fritz_tv": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M127.89,259.25A23.5,23.5 0 0 1 134.77,242.63A23.5,23.5 0 0 1 151.39,235.75L360.66,235.75A23.5,23.5 0 0 1 377.28,242.63A23.5,23.5 0 0 1 384.16,259.25L384.16,387.22A23.5,23.5 0 0 1 377.28,403.84A23.5,23.5 0 0 1 360.66,410.72L151.39,410.72A23.5,23.5 0 0 1 134.77,403.84A23.5,23.5 0 0 1 127.89,387.22ZM145.58,387.22A5.8,5.8 0 0 0 147.28,391.33A5.8,5.8 0 0 0 151.39,393.02L360.66,393.02A5.8,5.8 0 0 0 364.76,391.33A5.8,5.8 0 0 0 366.46,387.22L366.46,259.25A5.8,5.8 0 0 0 364.76,255.15A5.8,5.8 0 0 0 360.66,253.45L151.39,253.45A5.8,5.8 0 0 0 147.28,255.15A5.8,5.8 0 0 0 145.58,259.25ZM205.03,422L306.94,422A8.88,8.88 0 0 1 314.62,426.44A8.88,8.88 0 0 1 314.62,435.31A8.88,8.88 0 0 1 306.94,439.75L205.03,439.75A8.88,8.88 0 0 1 197.35,435.31A8.88,8.88 0 0 1 197.35,426.44A8.88,8.88 0 0 1 205.04,422Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

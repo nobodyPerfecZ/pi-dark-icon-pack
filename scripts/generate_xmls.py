@@ -1874,6 +1874,10 @@ categories = {
         # app with its own listing. Confirm on a device when the app is installed.
         ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity"),
         ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp"),
+        # FRITZ!App TV (de.avm.android.fritzapptv): streams the FRITZ!Box's live TV to the phone.
+        # No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly this
+        # one component and nothing else. Confirm on a device when the app is installed.
+        ("ic_fritz_tv", "de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity"),
         # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
         # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
         # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one
