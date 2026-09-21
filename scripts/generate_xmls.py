@@ -1867,6 +1867,13 @@ categories = {
         # (a Wi-Fi scan needs location), which is what the app declares as its launcher.
         # Confirm on a device when the app is installed.
         ("ic_fritz_wlan", "de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity"),
+        # FRITZ!App Fon (de.avm.android.fritzapp): turns the phone into a DECT handset on the
+        # FRITZ!Box. No device, so this comes from appfilters. Arcticons carries both names,
+        # Lawnicons only StartActivity; they read as a rename pair with gui.FRITZApp the older,
+        # so both are mapped. Not mapped: de.avm.android.fritzapptv (FRITZ!App TV), a separate
+        # app with its own listing. Confirm on a device when the app is installed.
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity"),
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp"),
         # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
         # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
         # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one

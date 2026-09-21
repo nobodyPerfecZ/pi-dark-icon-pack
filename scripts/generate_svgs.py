@@ -7652,6 +7652,40 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
         <path d="M146.64,266.4A210.67,210.67 0 0 1 255.67,235.16A210.67,210.67 0 0 1 365.09,264.97A11.77,11.77 0 0 1 370.82,275.25A11.77,11.77 0 0 1 364.79,285.36A11.77,11.77 0 0 1 353.02,285.18A187.13,187.13 0 0 0 255.82,258.7A187.13,187.13 0 0 0 158.98,286.45A11.77,11.77 0 0 1 147.21,286.78A11.77,11.77 0 0 1 141.05,276.76A11.77,11.77 0 0 1 146.64,266.4ZM178.96,311.68A155.22,155.22 0 0 1 257.05,290.6A155.22,155.22 0 0 1 335.14,311.68A11.77,11.77 0 0 1 340.99,321.89A11.77,11.77 0 0 1 335.06,332.07A11.77,11.77 0 0 1 323.29,332.02A131.68,131.68 0 0 0 257.05,314.14A131.68,131.68 0 0 0 190.8,332.02A11.77,11.77 0 0 1 179.03,332.07A11.77,11.77 0 0 1 173.11,321.89A11.77,11.77 0 0 1 178.96,311.68ZM212.51,356.55A99.77,99.77 0 0 1 301.7,356.61A11.77,11.77 0 0 1 308.18,366.43A11.77,11.77 0 0 1 302.91,376.96A11.77,11.77 0 0 1 291.16,377.66A76.23,76.23 0 0 0 223.02,377.61A11.77,11.77 0 0 1 211.27,376.9A11.77,11.77 0 0 1 206.02,366.36A11.77,11.77 0 0 1 212.51,356.55ZM237.7,419.9A20.1,20.1 0 0 1 247.75,402.49A20.1,20.1 0 0 1 267.85,402.49A20.1,20.1 0 0 1 277.9,419.9A20.1,20.1 0 0 1 267.85,437.31A20.1,20.1 0 0 1 247.75,437.31A20.1,20.1 0 0 1 237.7,419.9Z"/>
     </g>""",
+    # 417. FRITZ!App Fon (de.avm.android.fritzapp). Turns the phone into a DECT handset on the
+    #   FRITZ!Box -- calls over the home line, call list, answering machine.
+    #   Components come from appfilters, not a device. Arcticons carries two:
+    #   de.avm.android.fritzapp.StartActivity and de.avm.android.fritzapp.gui.FRITZApp; Lawnicons
+    #   carries only the first. They read as a rename pair, the gui.* name being the older one, so
+    #   both are mapped. Confirm on a device when the app is installed.
+    #   Fourth tile in the family lockup. Its red FRITZ! mask is identical to ic_myfritz's, pixel for
+    #   pixel, so the wordmark literal is reused and the scale stays 0.28, as for ic_fritz_smart_home
+    #   and ic_fritz_wlan.
+    #   The handset is NOT the Material "phone" glyph -- fitting Material's own path with a similarity
+    #   transform only reached IoU 0.855, so AVM drew their own and it had to be measured.
+    #   Method: the component's boundary was lifted to subpixel accuracy (each pixel-contour vertex
+    #   pushed along its normal onto the coverage field's 0.5 level; that raw 806-point polygon scores
+    #   0.08 px), then segmented and refitted as 18 primitives -- 11 straight edges and 7 arcs -- whose
+    #   endpoints are recomputed as tangencies and intersections, not as contour samples.
+    #   What that measured: the sweep is a true annulus, centre (326.27, 269.83), outer r 171.68,
+    #   inner r 146.19, band 25.49 wide (the two edges agree on a common centre to 1.1 px, which is
+    #   inside the noise of such a shallow arc). The two pads are rounded quadrilaterals: every edge
+    #   is straight to within 0.35 px, with corner radii 7.7 to 14.8.
+    #   The signal arcs are two concentric round-capped strokes about (239.9, 351.5), centreline radii
+    #   108.48 and 63.69, stroke 19.15, both centred on -45.09 deg (the tile's own diagonal) with
+    #   half-spans 33.46 and 30.71 deg.
+    #   Coordinates carry the +0.5 px pixel-centre to SVG user space shift; arcs are split to <= 60 deg.
+    #   Verified against the tile's coverage field: L1 310.8 over ~1,210 units of boundary = 0.26 px
+    #   average edge error, area within 0.06%, IoU 0.9869. The handset alone is 0.18 px. The residual is
+    #   the source's own drift off true circles, which the model deliberately does not reproduce.
+    #   Scale 0.28 gives a 78 x 104 px glyph reaching r = 63.5 px, matching both siblings exactly.
+    #   Ink 1,926 px, low as every outline mark in this pack is. Tested at 48 px: the handset reads and
+    #   the two signal arcs stay apart from it and from each other.
+    "ic_fritz_fon": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -256)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M193.1,258.11A7.51,7.51 0 0 1 198.48,259.19A7.51,7.51 0 0 1 201.59,263.75L210.88,306.09A11.84,11.84 0 0 1 210.49,312.81A11.84,11.84 0 0 1 206.44,318.2L197.75,324.4A7.87,7.87 0 0 0 193.89,327.6A7.87,7.87 0 0 0 194.43,332.89A146.18,146.18 0 0 0 267.82,403.82L278.27,389.1A10.91,10.91 0 0 1 283.28,385.47A10.91,10.91 0 0 1 289.43,385.08L332.01,394.75A7.77,7.77 0 0 1 336.93,397.12A7.77,7.77 0 0 1 338.16,402.71L333.52,430.55A12.69,12.69 0 0 1 328.53,438.55A12.69,12.69 0 0 1 319.54,441.11L298.96,439.36A171.78,171.78 0 0 1 204.42,390.91A171.78,171.78 0 0 1 156.51,296.08L154.84,275.55L156.08,271.53A13.33,13.33 0 0 1 160.12,265.4A13.33,13.33 0 0 1 166.76,262.3L193.1,258.11Z"/>
+        <path d="M263.33,235.79A118.05,118.05 0 0 1 323.24,267.89A118.05,118.05 0 0 1 355.53,327.69A9.58,9.58 0 0 1 352.51,336.78A9.58,9.58 0 0 1 343.13,338.71A9.58,9.58 0 0 1 336.77,331.55A98.9,98.9 0 0 0 309.72,281.45A98.9,98.9 0 0 0 259.53,254.56A9.58,9.58 0 0 1 252.36,248.22A9.58,9.58 0 0 1 254.26,238.84A9.58,9.58 0 0 1 263.33,235.79ZM257.87,280.47A73.26,73.26 0 0 1 291.62,299.6A73.26,73.26 0 0 1 310.87,333.3A9.58,9.58 0 0 1 308.29,342.52A9.58,9.58 0 0 1 299.01,344.89A9.58,9.58 0 0 1 292.32,338.05A54.11,54.11 0 0 0 278.1,313.17A54.11,54.11 0 0 0 253.17,299.03A9.58,9.58 0 0 1 246.31,292.36A9.58,9.58 0 0 1 248.66,283.07A9.58,9.58 0 0 1 257.87,280.47Z"/>
+    </g>""",
 }
 
 # Write SVGs out to directory.

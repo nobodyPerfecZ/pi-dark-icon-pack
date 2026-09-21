@@ -341,6 +341,7 @@
     <item drawable="ic_roboform" />
     <item drawable="ic_fritz_smart_home" />
     <item drawable="ic_fritz_wlan" />
+    <item drawable="ic_fritz_fon" />
     <item drawable="ic_myfritz" />
     <item drawable="ic_clever_tanken" />
     <item drawable="ic_spritpreise" />

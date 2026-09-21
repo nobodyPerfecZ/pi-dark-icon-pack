@@ -1500,6 +1500,8 @@
     <item component="ComponentInfo{com.siber.roboform/com.siber.roboform.StarterActivity}" drawable="ic_roboform" />
     <item component="ComponentInfo{de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity}" drawable="ic_fritz_smart_home" />
     <item component="ComponentInfo{de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity}" drawable="ic_fritz_wlan" />
+    <item component="ComponentInfo{de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity}" drawable="ic_fritz_fon" />
+    <item component="ComponentInfo{de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp}" drawable="ic_fritz_fon" />
     <item component="ComponentInfo{de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity}" drawable="ic_myfritz" />
     <item component="ComponentInfo{de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity}" drawable="ic_clever_tanken" />
     <item component="ComponentInfo{de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity}" drawable="ic_clever_tanken" />
