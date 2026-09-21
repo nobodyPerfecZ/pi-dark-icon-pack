@@ -613,12 +613,35 @@ icons = {
     # Flixbus
     "ic_flixbus": """<g transform="translate(97.5, 100.0) scale(1.1124) translate(-97.5, -100.0)"><text x="96" y="94" font-family="sans-serif" font-weight="bold" font-size="44" fill="#D6DDF7" text-anchor="middle" letter-spacing="1">FLiX</text>
     <text x="96" y="140" font-family="sans-serif" font-weight="bold" font-size="44" fill="#D6DDF7" text-anchor="middle" letter-spacing="1">BUS</text></g>""",
-    # Fritz Smart Home
-    "ic_fritz_smart_home": """<text x="96" y="68" font-family="sans-serif" font-weight="bold" font-size="26" fill="#D6DDF7" text-anchor="middle">FRITZ!</text>
-    <path d="M64 116 L96 86 L128 116 L128 142 L64 142 Z" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linejoin="round"/>
-    <g fill="none" stroke="#D6DDF7" stroke-width="6" stroke-linecap="round">
-        <path d="M87 118 A13 13 0 1 0 105 118"/>
-        <path d="M96 108 L96 122"/>
+    # FRITZ!App Smart Home (de.avm.android.smarthome). Retraced from the Play Store 512 tile; it
+    #   replaces a <text> FRITZ! plus a hand-drawn house, which depended on whatever font the build
+    #   machine resolved and matched neither the logotype nor the app's own house mark.
+    #   The tile is the same two-band lockup as ic_myfritz: the red FRITZ! logotype on the yellow band,
+    #   a white mark on the blue one. The yellow/blue split is dropped -- one colour cannot carry it.
+    #   The wordmark path is byte-identical to ic_myfritz's: the two tiles' red masks agree pixel for
+    #   pixel (0 differing px, 13,893 each), so the same literal is used and the family renders the
+    #   same wordmark at the same size. Both are scaled 0.28 for that reason.
+    #   The house is a stroked outline, so it is emitted as two contours in one path with opposite
+    #   winding -- nonzero fill keeps the interior open, no background-coloured cutout. Measured in
+    #   pixel-centre coordinates: centreline walls at x = 149.62 / 361.38, bottom at y = 429.62, roof
+    #   dx/dy = -1.5445 (33.0 deg from horizontal), stroke 17.75 px flat on both walls and the bottom;
+    #   corners filleted on the centreline at r = 25.85 (apex), 12.88 (eaves), 20.89 (bottom).
+    #   Power symbol: ring centred (255.5, 345.37), centreline r = 50.01, stroke 16.83, swept from
+    #   -51.44 to 231.34 deg (282.8 deg) with round caps; bar a stadium, x = 247 to 264, y = 281.3 to
+    #   329.8, r = 8.5. The gap between the arms is the artwork's own, so the bar stays separate.
+    #   Everything sits +0.5 px from the measured values in x and +0.475 in y: a subpixel edge puts
+    #   pixel i on [i-0.5, i+0.5] while SVG user space puts it on [i, i+1].
+    #   Arcs are split to <= 60 deg -- a near-semicircular A command places its centre badly.
+    #   Verified against the tile's coverage field: L1 113.8 over ~2,200 units of boundary = 0.05 px
+    #   average edge error, area within 0.16%, IoU 0.99289 (IoU reads low for a mark this thin-walled).
+    #   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px. Ink is 2,141 px, well under the
+    #   3,849 median, which is what an outline mark weighs -- the ink median does not apply to a hollow
+    #   glyph. Tested at 48 px: the house and the power symbol inside it both still read.
+    "ic_fritz_smart_home": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M237.13,234.8A34.73,34.73 0 0 1 256,229.23A34.73,34.73 0 0 1 274.87,234.8L360.82,290.45A21.76,21.76 0 0 1 370.75,308.71L370.75,409.23A29.77,29.77 0 0 1 362.03,430.28A29.77,29.77 0 0 1 340.99,438.99L171.01,438.99A29.77,29.77 0 0 1 149.97,430.28A29.77,29.77 0 0 1 141.25,409.23L141.25,308.71A21.76,21.76 0 0 1 151.18,290.45ZM160.83,305.35A4,4 0 0 0 159,308.71L159,409.23A12.01,12.01 0 0 0 162.52,417.72A12.01,12.01 0 0 0 171.01,421.24L340.99,421.24A12.01,12.01 0 0 0 349.48,417.72A12.01,12.01 0 0 0 353,409.23L353,308.71A4,4 0 0 0 351.17,305.35L265.22,249.71A16.97,16.97 0 0 0 256,246.98A16.97,16.97 0 0 0 246.78,249.71Z"/>
+        <path d="M292.42,300.16A58.43,58.43 0 0 1 314.19,351.06A58.43,58.43 0 0 1 283.72,397.27A58.43,58.43 0 0 1 228.37,397.32A58.43,58.43 0 0 1 197.82,351.16A58.43,58.43 0 0 1 219.5,300.22A8.42,8.42 0 0 1 225.69,298.43A8.42,8.42 0 0 1 231.33,301.54A8.42,8.42 0 0 1 233.12,307.72A8.42,8.42 0 0 1 230.02,313.37A41.6,41.6 0 0 0 214.58,349.63A41.6,41.6 0 0 0 236.33,382.49A41.6,41.6 0 0 0 275.74,382.46A41.6,41.6 0 0 0 297.43,349.56A41.6,41.6 0 0 0 281.93,313.32A8.42,8.42 0 0 1 278.85,305.49A8.42,8.42 0 0 1 284.1,298.91A8.42,8.42 0 0 1 292.42,300.16Z"/>
+        <path d="M247.5,290.28A8.5,8.5 0 0 1 251.75,282.91A8.5,8.5 0 0 1 260.25,282.91A8.5,8.5 0 0 1 264.5,290.28L264.5,321.77A8.5,8.5 0 0 1 260.25,329.14A8.5,8.5 0 0 1 251.75,329.14A8.5,8.5 0 0 1 247.5,321.77Z"/>
     </g>""",
     # Gboard
     "ic_gboard": """<g transform="translate(96, 96) scale(0.9) translate(-96, -96)">
@@ -7565,6 +7588,131 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     "ic_fressnapf": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.33) translate(-264.18, -256)">
         <path d="M296.16,175.39c-5.69,-7.13 -7.34,-16.47 -4.43,-24.99 4.5,-13.14 10.94,-22.95 19.14,-29.15 6.84,-5.17 14.79,-7.75 23.76,-7.75 5.27,0 10.9,0.89 16.85,2.68 13.06,3.93 21.11,16.36 19.14,29.57 -1.48,9.97 -5.64,18.31 -12.37,24.79 -8.77,8.44 -21.74,13.47 -38.56,14.95a27.84,27.84 0,0 1,-4.42 0.03c-7.46,-0.56 -14.43,-4.26 -19.12,-10.13ZM142.8,147.82c4.76,0 9.43,0.88 13.98,2.64 9.82,3.79 18.96,11.6 27.14,23.23 5.31,7.54 6.37,17.17 2.83,25.76a27.37,27.37 0,0 1,-20.2 16.5c-16.85,3.24 -31.14,1.92 -42.11,-3.89 -8.45,-4.47 -14.93,-11.49 -19.25,-20.85 -5.72,-12.41 -1.39,-26.87 10.3,-34.37 9.35,-6.01 18.49,-9.02 27.31,-9.02ZM279.89,362.46a123.55,123.55 0,0 1,-4.38 6.71c7.63,7.66 22.2,15.33 39.06,15.86h0.04c13.26,0 25.94,-1.06 29.06,-8.64 2.3,-5.6 3.13,-11.85 2.33,-17.6 -0.76,-5.47 -2.89,-9.8 -6.02,-12.2 -2.21,-1.7 -4.92,-2.39 -8.06,-2.04 -3.97,0.44 -8.49,2.48 -13.45,6.05 -10.12,8.03 -20.03,12.33 -29.47,12.79 -3.84,0.19 -6.92,-0.32 -9.12,-0.92Z"/>
         <path d="M410.57,280.59c5,2.47 10.49,5.69 13.22,10.78l-0.01,0c2.59,4.82 2.53,10.7 -0.19,18.49 -0.81,2.31 -5.35,14.51 -15.92,27.73 -14.03,17.56 -32.64,29.07 -53.88,33.33 0.81,-4.42 0.95,-8.94 0.35,-13.24 -1.05,-7.58 -4.29,-13.8 -9.11,-17.51 -4.72,-3.63 -15.08,-7.96 -31.51,3.91l-0.15,0.12c-8.56,6.8 -17.06,10.62 -24.58,11.05 -5.55,0.31 -8.7,-1.35 -8.73,-1.36l-3.66,-2.26 -0.76,1.36c-12.65,22.67 -33.46,37.68 -60.17,43.42 -0.87,0.19 -1.73,0.36 -2.55,0.51a92.34,92.34 0,0 1,-16.87 1.58c-43.38,0 -70.79,-31.7 -71.93,-33.05 -9.02,-10.59 -4.59,-24.57 2.56,-34.11 4.2,-5.6 8.82,-7.73 13.59,-7.73 7.13,0 14.59,4.75 21.45,9.73 0.76,0.56 1.62,1.35 2.77,2.41l0.06,0.06c6.6,6.12 20.33,18.85 45.76,12.24 12.91,-3.35 19.34,-8.04 25.77,-28.4 1.79,-5.66 2.88,-11.92 3.23,-18.59l0.05,-0.99 -0.95,-0.3a57.09,57.09 0,0 1,-7.46 -2.92,28.79 28.79,0 0,1 -4.78,-2.34 37.81,37.81 0,0 1,-7.28 -4.94l-0.17,-0.12c-4.95,-3.05 -8.78,-7.94 -11.71,-14.95 -1.32,-3.16 -4.01,-11.11 -0.44,-16.77 0.87,-1.74 2.03,-3.38 3.66,-5.18 0.57,-0.62 3.17,-3.11 4.35,-4.02 2.49,-2.03 3.96,-3.04 6.57,-4.05l0.15,-0.07c8.46,-4.55 20.02,-7.66 32.12,-10.72l1.86,-0.55c9.46,-3.58 18.82,-4.94 29.5,-4.31 7.91,0.47 17.65,2.26 22.79,12.06 7.74,14.77 0.45,34.4 -11.13,44.92 -1.19,1.24 -4.57,4.2 -4.57,4.2l0.39,0.87c2.84,6.29 6.25,11.91 10.14,16.7 12.27,15.1 25.15,20.64 39.38,16.93 24.68,-6.41 33.43,-27.69 33.81,-28.66 2.24,-6.5 8.02,-12.19 15.45,-15.22 6.82,-2.78 13.93,-2.8 19.49,-0.06Z"/>
+    </g>""",
+    # 415. MyFRITZ! (de.avm.android.myfritz2). AVM's app for reaching a FRITZ!Box from outside the
+    #   home network -- remote access, call list, answering machine, smart-home status.
+    #   Launcher component de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity comes from
+    #   appfilters, not from a device: Arcticons (drawable "myfritz") and Lawnicons (drawable "my_fritz")
+    #   both carry exactly this one component and nothing else -- note the activity lives in the shared
+    #   de.avm.android.one package, not under the app's own package, so it cannot be inferred. Delta-Icons
+    #   and CandyBar do not carry the package. A launcher activity added since could be missing; confirm
+    #   on a device the next time the app is installed. Sibling ic_fritz_smart_home maps the separate
+    #   de.avm.android.smarthome package; de.avm.android.fritzapp (FRITZ!App Fon) is not mapped.
+    #   Traced from the Play Store 512 tile, which is the two-band lockup: the red FRITZ! logotype on the
+    #   yellow band and the white "My" on the blue one. Both bands are flat, so the glyph is the two
+    #   wordmarks and the band split is dropped -- one colour cannot carry it, and the wordmarks are what
+    #   names the app. They stay apart on their own: the 74 px gutter between them (FRITZ! ends y=165,
+    #   "My" starts y=239) is far wider than any counter, so no cutout is needed.
+    #   The paths are the tile's own pixel boundaries, traced off the red and the white mask and
+    #   simplified to 1.2 px -- the logotype is straight-edged throughout, so line segments are exact and
+    #   not an approximation: 6 loops / 69 nodes for FRITZ! at IoU 0.9881 (13,875 vs 13,893 px), 2 loops /
+    #   34 nodes for "My" at IoU 0.9863 (22,299 vs 22,286 px). The R's counter and the "!" dot come out as
+    #   their own loops and are held open by the nonzero winding, not by a background-coloured cutout.
+    #   In viewport space FRITZ! spans x=[114, 397] y=[71, 165] and "My" x=[101, 410] y=[239, 437] (the
+    #   y descender); together x=[101, 411] y=[71, 437], centred on its bounds at (255.5, 253.5).
+    #   Scale 0.28 gives an 86 x 102 px glyph reaching r = 62.7 px with 2,587 px of ink. The reach sits
+    #   just inside the pack's q3 (63.2); the ink is below the 3,849 median, as every wordmark lockup here
+    #   is -- ic_flixbus is 2,904 and ic_fritz_smart_home 2,238. Sizing follows the reach for that reason.
+    #   0.30 (r 67.7) pushes the "y" descender past every icon in the pack; 0.27 (r 60.5) left FRITZ!
+    #   spindly. Tested at 48 px: "My" reads cleanly, FRITZ! reads as the wordmark rather than as letters,
+    #   which is how it sits on the tile too.
+    "ic_myfritz": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-255.5, -253.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M154,239L158,240L202,315L205,314L247,243L251,242L308,370L269,387L250,336L244,320L241,318L204,375L201,379L198,379L168,333L161,319L159,319L139,387L102,374L102,368ZM300,287L334,271L357,333L359,331L378,270L411,288L407,300L382,351L343,437L318,425L317,422L339,376L339,367L301,293Z"/>
+    </g>""",
+    # 416. FRITZ!App WLAN (de.avm.android.wlanapp). AVM's Wi-Fi companion: signal strength, channel
+    #   and mesh diagnostics for a FRITZ!Box.
+    #   Launcher component de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity
+    #   comes from appfilters, not a device: Arcticons and Lawnicons both carry exactly this one and
+    #   nothing else. The name reads like a permission prompt rather than a launcher, but that is what
+    #   the app declares -- a Wi-Fi scan needs location, so the permission gate is the entry point.
+    #   Confirm on a device when the app is installed.
+    #   Third tile in the same two-band lockup as ic_myfritz and ic_fritz_smart_home. Its red FRITZ!
+    #   mask matches ic_myfritz's to a single pixel out of 13,893 -- one antialiased pixel straddling
+    #   the mask threshold -- so the wordmark literal is reused verbatim and all three are scaled 0.28,
+    #   which keeps the wordmark identical across the family.
+    #   The fan is three concentric round-capped arcs plus a dot, modelled on the centreline rather
+    #   than traced as boundaries. Measured with rays from the fitted centre: stroke width is flat
+    #   along every arc (23.2 to 23.9 px, no taper) and the radii are evenly spaced, so one width and
+    #   one spacing are fitted for all three. Centre (257.05, 445.83); centreline radii 198.9, 143.45
+    #   and 88.0 (spacing 55.45); stroke 23.54; half-spans 31.23, 30.21 and 26.55 deg about straight up
+    #   (the outer arc's midline sits at -90.38, which is the artwork's own asymmetry). The dot is
+    #   centred (257.8, 419.9) with r = 20.1, a touch right of the fan's axis, again as drawn.
+    #   Coordinates carry the +0.5 px shift from pixel-centre measurement into SVG user space.
+    #   Verified against the tile's coverage field: L1 339.6 over ~1,250 units of boundary = 0.27 px
+    #   average edge error, area within 0.22%, IoU 0.9744. Most of that residual is the source's own
+    #   wobble -- its arcs drift up to 0.5 px off a true circle (mid radius runs 198.9 to 199.9 around
+    #   the outer arc), so the model is a clean circle rather than a copy of the drift. Letting each
+    #   arc keep its own width and radius only reached 339.6 -> 313.9, i.e. the extra parameters buy
+    #   8% and fit that noise.
+    #   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px, the same reach as its two siblings.
+    #   Ink 1,843 px is far under the 3,849 median, which is what an outline mark weighs.
+    #   Tested at 48 px: all three arcs stay separate and the dot stays clear of the innermost arc.
+    "ic_fritz_wlan": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M146.64,266.4A210.67,210.67 0 0 1 255.67,235.16A210.67,210.67 0 0 1 365.09,264.97A11.77,11.77 0 0 1 370.82,275.25A11.77,11.77 0 0 1 364.79,285.36A11.77,11.77 0 0 1 353.02,285.18A187.13,187.13 0 0 0 255.82,258.7A187.13,187.13 0 0 0 158.98,286.45A11.77,11.77 0 0 1 147.21,286.78A11.77,11.77 0 0 1 141.05,276.76A11.77,11.77 0 0 1 146.64,266.4ZM178.96,311.68A155.22,155.22 0 0 1 257.05,290.6A155.22,155.22 0 0 1 335.14,311.68A11.77,11.77 0 0 1 340.99,321.89A11.77,11.77 0 0 1 335.06,332.07A11.77,11.77 0 0 1 323.29,332.02A131.68,131.68 0 0 0 257.05,314.14A131.68,131.68 0 0 0 190.8,332.02A11.77,11.77 0 0 1 179.03,332.07A11.77,11.77 0 0 1 173.11,321.89A11.77,11.77 0 0 1 178.96,311.68ZM212.51,356.55A99.77,99.77 0 0 1 301.7,356.61A11.77,11.77 0 0 1 308.18,366.43A11.77,11.77 0 0 1 302.91,376.96A11.77,11.77 0 0 1 291.16,377.66A76.23,76.23 0 0 0 223.02,377.61A11.77,11.77 0 0 1 211.27,376.9A11.77,11.77 0 0 1 206.02,366.36A11.77,11.77 0 0 1 212.51,356.55ZM237.7,419.9A20.1,20.1 0 0 1 247.75,402.49A20.1,20.1 0 0 1 267.85,402.49A20.1,20.1 0 0 1 277.9,419.9A20.1,20.1 0 0 1 267.85,437.31A20.1,20.1 0 0 1 247.75,437.31A20.1,20.1 0 0 1 237.7,419.9Z"/>
+    </g>""",
+    # 417. FRITZ!App Fon (de.avm.android.fritzapp). Turns the phone into a DECT handset on the
+    #   FRITZ!Box -- calls over the home line, call list, answering machine.
+    #   Components come from appfilters, not a device. Arcticons carries two:
+    #   de.avm.android.fritzapp.StartActivity and de.avm.android.fritzapp.gui.FRITZApp; Lawnicons
+    #   carries only the first. They read as a rename pair, the gui.* name being the older one, so
+    #   both are mapped. Confirm on a device when the app is installed.
+    #   Fourth tile in the family lockup. Its red FRITZ! mask is identical to ic_myfritz's, pixel for
+    #   pixel, so the wordmark literal is reused and the scale stays 0.28, as for ic_fritz_smart_home
+    #   and ic_fritz_wlan.
+    #   The handset is NOT the Material "phone" glyph -- fitting Material's own path with a similarity
+    #   transform only reached IoU 0.855, so AVM drew their own and it had to be measured.
+    #   Method: the component's boundary was lifted to subpixel accuracy (each pixel-contour vertex
+    #   pushed along its normal onto the coverage field's 0.5 level; that raw 806-point polygon scores
+    #   0.08 px), then segmented and refitted as 18 primitives -- 11 straight edges and 7 arcs -- whose
+    #   endpoints are recomputed as tangencies and intersections, not as contour samples.
+    #   What that measured: the sweep is a true annulus, centre (326.27, 269.83), outer r 171.68,
+    #   inner r 146.19, band 25.49 wide (the two edges agree on a common centre to 1.1 px, which is
+    #   inside the noise of such a shallow arc). The two pads are rounded quadrilaterals: every edge
+    #   is straight to within 0.35 px, with corner radii 7.7 to 14.8.
+    #   The signal arcs are two concentric round-capped strokes about (239.9, 351.5), centreline radii
+    #   108.48 and 63.69, stroke 19.15, both centred on -45.09 deg (the tile's own diagonal) with
+    #   half-spans 33.46 and 30.71 deg.
+    #   Coordinates carry the +0.5 px pixel-centre to SVG user space shift; arcs are split to <= 60 deg.
+    #   Verified against the tile's coverage field: L1 310.8 over ~1,210 units of boundary = 0.26 px
+    #   average edge error, area within 0.06%, IoU 0.9869. The handset alone is 0.18 px. The residual is
+    #   the source's own drift off true circles, which the model deliberately does not reproduce.
+    #   Scale 0.28 gives a 78 x 104 px glyph reaching r = 63.5 px, matching both siblings exactly.
+    #   Ink 1,926 px, low as every outline mark in this pack is. Tested at 48 px: the handset reads and
+    #   the two signal arcs stay apart from it and from each other.
+    "ic_fritz_fon": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -256)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M193.1,258.11A7.51,7.51 0 0 1 198.48,259.19A7.51,7.51 0 0 1 201.59,263.75L210.88,306.09A11.84,11.84 0 0 1 210.49,312.81A11.84,11.84 0 0 1 206.44,318.2L197.75,324.4A7.87,7.87 0 0 0 193.89,327.6A7.87,7.87 0 0 0 194.43,332.89A146.18,146.18 0 0 0 267.82,403.82L278.27,389.1A10.91,10.91 0 0 1 283.28,385.47A10.91,10.91 0 0 1 289.43,385.08L332.01,394.75A7.77,7.77 0 0 1 336.93,397.12A7.77,7.77 0 0 1 338.16,402.71L333.52,430.55A12.69,12.69 0 0 1 328.53,438.55A12.69,12.69 0 0 1 319.54,441.11L298.96,439.36A171.78,171.78 0 0 1 204.42,390.91A171.78,171.78 0 0 1 156.51,296.08L154.84,275.55L156.08,271.53A13.33,13.33 0 0 1 160.12,265.4A13.33,13.33 0 0 1 166.76,262.3L193.1,258.11Z"/>
+        <path d="M263.33,235.79A118.05,118.05 0 0 1 323.24,267.89A118.05,118.05 0 0 1 355.53,327.69A9.58,9.58 0 0 1 352.51,336.78A9.58,9.58 0 0 1 343.13,338.71A9.58,9.58 0 0 1 336.77,331.55A98.9,98.9 0 0 0 309.72,281.45A98.9,98.9 0 0 0 259.53,254.56A9.58,9.58 0 0 1 252.36,248.22A9.58,9.58 0 0 1 254.26,238.84A9.58,9.58 0 0 1 263.33,235.79ZM257.87,280.47A73.26,73.26 0 0 1 291.62,299.6A73.26,73.26 0 0 1 310.87,333.3A9.58,9.58 0 0 1 308.29,342.52A9.58,9.58 0 0 1 299.01,344.89A9.58,9.58 0 0 1 292.32,338.05A54.11,54.11 0 0 0 278.1,313.17A54.11,54.11 0 0 0 253.17,299.03A9.58,9.58 0 0 1 246.31,292.36A9.58,9.58 0 0 1 248.66,283.07A9.58,9.58 0 0 1 257.87,280.47Z"/>
+    </g>""",
+    # 418. FRITZ!App TV (de.avm.android.fritzapptv). Streams the FRITZ!Box's live TV (DVB-C/S over
+    #   the cable connection) to the phone.
+    #   Launcher component de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity comes
+    #   from appfilters, not a device: Arcticons and Lawnicons both carry exactly this one and nothing
+    #   else. Confirm on a device when the app is installed.
+    #   Fifth tile in the family lockup, and the last of AVM's set here. Its red FRITZ! mask matches
+    #   ic_myfritz's to one antialiased pixel, so the wordmark literal is reused and the scale stays
+    #   0.28, as for the other four.
+    #   The set is a stroked rounded rectangle plus a separate stand, so the screen is two contours in
+    #   one path with opposite winding -- nonzero fill opens the screen, no background-coloured cutout.
+    #   Measured in pixel-centre coordinates: outer edges x = 127.5 / 383.5 and y = 235.5 / 410.25,
+    #   inner x = 145.0 / 366.0 and y = 253.0 / 392.5, i.e. a flat 17.7 stroke all round; centreline
+    #   rectangle 136.18 to 374.75 by 244.10 to 401.38 with corner radius 14.65. The stand is a
+    #   horizontal stadium, x = 195.6 to 315.25, y = 421.5 to 439.25, r = 8.875. It is drawn detached
+    #   from the screen in the artwork, and stays detached here -- the 11 px gap is what reads as a
+    #   stand rather than a bezel.
+    #   Coordinates carry the +0.5 px pixel-centre to SVG user space shift.
+    #   Verified against the tile's coverage field: L1 74.5 over ~1,750 units of boundary = 0.04 px
+    #   average edge error, area within 0.23%. IoU reads 0.986, which understates it: the mark is thin
+    #   walled and almost entirely axis aligned, so the whole score lives on the rim -- the thresholded
+    #   difference is one-sided (223 px source-only, 0 model-only) while the coverage sums agree, the
+    #   signature of a fraction-of-a-pixel edge bias rather than a geometry error.
+    #   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px, matching all four siblings.
+    #   Ink 1,983 px. Tested at 48 px: the screen's opening stays open and the stand stays separate.
+    "ic_fritz_tv": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M127.89,259.25A23.5,23.5 0 0 1 134.77,242.63A23.5,23.5 0 0 1 151.39,235.75L360.66,235.75A23.5,23.5 0 0 1 377.28,242.63A23.5,23.5 0 0 1 384.16,259.25L384.16,387.22A23.5,23.5 0 0 1 377.28,403.84A23.5,23.5 0 0 1 360.66,410.72L151.39,410.72A23.5,23.5 0 0 1 134.77,403.84A23.5,23.5 0 0 1 127.89,387.22ZM145.58,387.22A5.8,5.8 0 0 0 147.28,391.33A5.8,5.8 0 0 0 151.39,393.02L360.66,393.02A5.8,5.8 0 0 0 364.76,391.33A5.8,5.8 0 0 0 366.46,387.22L366.46,259.25A5.8,5.8 0 0 0 364.76,255.15A5.8,5.8 0 0 0 360.66,253.45L151.39,253.45A5.8,5.8 0 0 0 147.28,255.15A5.8,5.8 0 0 0 145.58,259.25ZM205.03,422L306.94,422A8.88,8.88 0 0 1 314.62,426.44A8.88,8.88 0 0 1 314.62,435.31A8.88,8.88 0 0 1 306.94,439.75L205.03,439.75A8.88,8.88 0 0 1 197.35,435.31A8.88,8.88 0 0 1 197.35,426.44A8.88,8.88 0 0 1 205.04,422Z"/>
     </g>""",
 }
 

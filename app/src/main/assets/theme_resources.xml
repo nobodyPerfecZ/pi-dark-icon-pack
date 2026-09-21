@@ -1496,6 +1496,11 @@
     <AppIcon name="de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity" image="ic_dpd" />
     <AppIcon name="com.siber.roboform/com.siber.roboform.StarterActivity" image="ic_roboform" />
     <AppIcon name="de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity" image="ic_fritz_smart_home" />
+    <AppIcon name="de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity" image="ic_fritz_wlan" />
+    <AppIcon name="de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity" image="ic_fritz_fon" />
+    <AppIcon name="de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp" image="ic_fritz_fon" />
+    <AppIcon name="de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity" image="ic_fritz_tv" />
+    <AppIcon name="de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity" image="ic_myfritz" />
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity" image="ic_clever_tanken" />
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise" />

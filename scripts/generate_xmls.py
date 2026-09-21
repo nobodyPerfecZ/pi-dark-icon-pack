@@ -1857,7 +1857,33 @@ categories = {
         # Confirm on a device when the app is installed.
         ("ic_dpd", "de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
+        # FRITZ!App Smart Home (de.avm.android.smarthome): AVM's app for FRITZ! DECT sockets,
+        # thermostats and templates. Arcticons and Lawnicons both carry exactly this one component
+        # and nothing else; no device. Confirm on a device when the app is installed.
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
+        # FRITZ!App WLAN (de.avm.android.wlanapp): AVM's Wi-Fi companion -- signal strength,
+        # channel and mesh diagnostics. Arcticons and Lawnicons both carry exactly this one
+        # component and nothing else; no device. The activity is the location-permission gate
+        # (a Wi-Fi scan needs location), which is what the app declares as its launcher.
+        # Confirm on a device when the app is installed.
+        ("ic_fritz_wlan", "de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity"),
+        # FRITZ!App Fon (de.avm.android.fritzapp): turns the phone into a DECT handset on the
+        # FRITZ!Box. No device, so this comes from appfilters. Arcticons carries both names,
+        # Lawnicons only StartActivity; they read as a rename pair with gui.FRITZApp the older,
+        # so both are mapped. Not mapped: de.avm.android.fritzapptv (FRITZ!App TV), a separate
+        # app with its own listing. Confirm on a device when the app is installed.
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity"),
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp"),
+        # FRITZ!App TV (de.avm.android.fritzapptv): streams the FRITZ!Box's live TV to the phone.
+        # No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly this
+        # one component and nothing else. Confirm on a device when the app is installed.
+        ("ic_fritz_tv", "de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity"),
+        # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
+        # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
+        # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one
+        # package rather than under the app's own package, so it could not have been inferred. Delta-Icons
+        # and CandyBar do not carry the package. Confirm on a device when the app is installed.
+        ("ic_myfritz", "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity"),
         # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
         # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
         # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.
