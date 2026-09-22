@@ -55,7 +55,7 @@
     <string name="group_app">App</string>
     <string name="group_project">Project</string>
     <string name="group_legal">Legal</string>
-    <string name="settings_faqs_desc">Applying the pack, missing icons, and what changed.</string>
+    <string name="settings_faqs_desc">Answers to common questions</string>
     <string name="settings_theme">Theme</string>
     <string name="theme_system">Follow system</string>
     <string name="theme_light">Light</string>
@@ -68,33 +68,37 @@
     <string name="icon_shape_square">Square</string>
     <string name="icon_shape_teardrop">Teardrop</string>
     <string name="settings_version">Version</string>
-    <string name="settings_about_desc">The pack, the author and the build you are on.</string>
+    <string name="settings_about_desc">About the app</string>
 
     <!-- ==== About ==== -->
     <string name="about_title">NobodyPerfecZ</string>
     <string name="about_desc">
         <![CDATA[
-            Maker of <b>nobodyPerfecZ Dark Icon Pack</b> &#8212; a minimal dark icon pack.
-            Every icon is generated as a vector by a script, so it stays crisp at any size.
-            Missing an icon? Send a request right from this app.
+            Hi, I’m <b>nobodyPerfecZ</b>! 👋<br/>
+            I am a passionate developer who loves spending my free time building clean, useful, and
+            intuitive tools.<br/><br/>
+            I believe the best software is built on collaboration and trust, which is why my philosophy
+            is simple: open-source and donation-supported over closed-source, paid subscriptions. I
+            design my tools to solve real problems, and I keep them free so anyone can use them.<br/><br/>
+            If my work has made your day a little easier, feel free to support the journey! ☕
         ]]>
     </string>
     <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack</string>
     <string name="about_github">GitHub</string>
-    <string name="about_github_desc">Source code, issues and releases</string>
+    <string name="about_github_desc">View the project on GitHub</string>
     <string name="about_rate">Rate and review</string>
     <string name="about_rate_desc">Leave a rating on Google Play</string>
     <string name="about_share">Share</string>
-    <string name="about_share_desc">Tell someone about the pack</string>
+    <string name="about_share_desc">Share the app with friends</string>
     <string name="about_changelog">Changelog</string>
     <string name="about_changelog_desc">What changed in this release</string>
-    <string name="about_licenses_desc">What this app is built on</string>
+    <string name="about_licenses_desc">About the licenses</string>
     <string name="about_privacy">Privacy</string>
-    <string name="about_privacy_desc">The app collects nothing — get in touch with any questions</string>
+    <string name="about_privacy_desc">Contact for privacy questions</string>
     <string name="privacy_policy_link" translatable="false">mailto:nobodyperfecz@outlook.de</string>
     <string name="rate_and_review_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="share_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
-    <string name="licenses_description">This app is built on the following open-source work.</string>
+    <string name="licenses_description">This app uses the following open-source projects.</string>
 
     <!-- ==== Shortcuts ==== -->
     <string name="shortcut_apply">Apply</string>
