@@ -91,6 +91,14 @@ fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded
                 }
             }
 
+            state.coverage?.let { coverage ->
+                StatTile(
+                    value = "${coverage.percent}%",
+                    description = stringResource(R.string.start_coverage),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+
             StatTile(
                 value = state.iconCount.toString(),
                 description = stringResource(R.string.start_icon_count),
@@ -98,11 +106,6 @@ fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded
             )
 
             state.coverage?.let { coverage ->
-                StatTile(
-                    value = "${coverage.percent}%",
-                    description = stringResource(R.string.start_coverage),
-                    modifier = Modifier.fillMaxWidth(),
-                )
                 StatTile(
                     value = coverage.missing.toString(),
                     description = stringResource(R.string.start_missing_apps),
