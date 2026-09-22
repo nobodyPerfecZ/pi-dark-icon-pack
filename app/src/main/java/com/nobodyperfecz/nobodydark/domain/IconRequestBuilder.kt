@@ -35,12 +35,14 @@ object IconRequestBuilder {
     fun issueUrl(context: Context, app: InstalledApp, activities: List<InstalledApp>): String {
         val base = context.getString(R.string.about_github_url) + "/issues/new"
         val title = context.getString(R.string.request_issue_title, app.label)
-        return build(base, title, app, activities)
+        val appName = context.getString(R.string.app_name)
+        return build(base, title, appName, app, activities)
     }
 
     private fun build(
         base: String,
         title: String,
+        appName: String,
         app: InstalledApp,
         activities: List<InstalledApp>,
     ): String =
@@ -49,11 +51,15 @@ object IconRequestBuilder {
             .appendQueryParameter("template", "icon_request.md")
             .appendQueryParameter("labels", "enhancement")
             .appendQueryParameter("title", title)
-            .appendQueryParameter("body", issueBody(app, activities))
+            .appendQueryParameter("body", issueBody(appName, app, activities))
             .build()
             .toString()
 
-    private fun issueBody(app: InstalledApp, activities: List<InstalledApp>): String = buildString {
+    private fun issueBody(
+        appName: String,
+        app: InstalledApp,
+        activities: List<InstalledApp>,
+    ): String = buildString {
         appendLine("## App")
         appendLine()
         appendLine("| Name | Package | Play Store |")
@@ -78,7 +84,7 @@ object IconRequestBuilder {
         appendLine()
         appendLine("## Notes")
         appendLine()
-        appendLine("-")
+        appendLine("- This request was auto-generated with the $appName app.")
         appendLine()
         // The body replaces the template's text wholesale, so the checklist has to be repeated
         // here or an app-filed issue would arrive without it. It arrives ticked: the app has
