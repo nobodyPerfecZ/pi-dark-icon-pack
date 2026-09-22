@@ -5,12 +5,18 @@ import androidx.lifecycle.viewModelScope
 import com.nobodyperfecz.nobodydark.data.IconPackRepository
 import com.nobodyperfecz.nobodydark.data.InstalledAppsRepository
 import com.nobodyperfecz.nobodydark.data.model.CoverageStats
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-data class HomeUiState(val iconCount: Int = 0, val coverage: CoverageStats? = null)
+data class HomeUiState(
+    val iconCount: Int = 0,
+    val coverage: CoverageStats? = null,
+    val refreshing: Boolean = false,
+)
 
 class HomeViewModel(
     private val iconPack: IconPackRepository,
@@ -20,11 +26,31 @@ class HomeViewModel(
     private val _state = MutableStateFlow(HomeUiState())
     val state: StateFlow<HomeUiState> = _state.asStateFlow()
 
+    private var coverageJob: Job? = null
+
     init {
         viewModelScope.launch {
-            _state.value = _state.value.copy(iconCount = iconPack.iconCount())
-            // Coverage needs the full appfilter plus a PackageManager query, so it lands second.
-            _state.value = _state.value.copy(coverage = installedApps.coverage())
+            val count = iconPack.iconCount()
+            _state.update { it.copy(iconCount = count) }
         }
+        // Coverage needs the full appfilter plus a PackageManager query, so it lands second.
+        refresh()
+    }
+
+    /**
+     * Recounts coverage against the apps installed right now. Called on every resume, so an app
+     * installed while the pack was in the background shows up without a restart; [showIndicator] is
+     * set only for a pull-to-refresh, so the resume reload stays silent.
+     */
+    fun refresh(showIndicator: Boolean = false) {
+        if (coverageJob?.isActive == true) return
+        if (showIndicator) _state.update { it.copy(refreshing = true) }
+        coverageJob =
+            viewModelScope.launch {
+                // Suspend first, then merge into the state as it is *now*: the icon count loads in
+                // parallel, and a copy taken before this suspends would write it back as 0.
+                val coverage = installedApps.coverage()
+                _state.update { it.copy(coverage = coverage, refreshing = false) }
+            }
     }
 }

@@ -1,25 +1,36 @@
 ---
 name: Icon request
-about: 🎨 Request one or more app icons to be added to the pack.
-title: "[ICON] <Brief summary of the request>"
+about: 🎨 Request an icon for one app — one issue per app.
+title: "[ICON] Add app icon '<App name>'"
 labels: enhancement
 assignees: ""
 ---
 
-## Description
+<!--
+  One app per issue. For a second app, file a second issue.
 
-> Which app(s) are missing an icon? One or two sentences.
+  The pack's Request screen fills this in for you: open the icon pack, go to Request,
+  pick the app and tap "Request icon". Filing by hand? Replace every <placeholder> below.
+-->
 
-## Apps
+## App
 
-> One `<item>` line per app, in the form the generator's `categories` table expects.
-> The pack's **Request** screen writes these for you: open the app, pick the unthemed apps
-> and tap *Request icons* — it opens this issue prefilled.
->
-> By hand, get the component from
+| | |
+| --- | --- |
+| **Name** | <App name, as shown on the home screen> |
+| **Package** | `<com.example.app>` |
+| **Play Store** | https://play.google.com/store/apps/details?id=<com.example.app> |
+
+> Icons are traced from the 512 tile on the Play Store listing. Not on Play? Link wherever
+> the app comes from (F-Droid, GitHub releases, the vendor's site).
+
+## Launcher activities
+
+> One `<item>` line per launcher activity of the app, in the form the generator's
+> `categories` table expects. Get them with
 > `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`.
-> The component is the part that matters: one app usually exposes several launcher activities,
-> and a missing one means the icon silently does not apply.
+> List every one: an app often exposes several, and a missing one means the icon silently does
+> not apply there.
 
 ```xml
 <!-- Signal -->
@@ -32,13 +43,10 @@ assignees: ""
 
 ## Notes
 
-> Any additional context, e.g. a link to the app's Play Store listing — icons are traced from
-> the 512 tile there.
+> Anything else, e.g. the app recently changed its icon, or it has a separate dark variant.
 
 ## Checklist
 
-> Please ensure the following before submitting your icon request:
-
-- [ ] I have searched the existing issues to make sure these icons haven't already been requested.
+- [ ] I have searched the existing issues and this app has not been requested yet.
 - [ ] I am using the latest version of the icon pack.
-- [ ] I have given a component name per app, not just a package name.
+- [ ] I have listed every launcher activity, not just the package name.
