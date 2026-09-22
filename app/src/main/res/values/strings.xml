@@ -15,12 +15,7 @@
 
     <!-- ==== Home ==== -->
     <string name="home_title">nobodyPerfecZ Dark Icon Pack</string>
-    <string name="home_description">
-        <![CDATA[
-            A script-generated <b>dark icon pack</b> &#8212; flat charcoal circles with soft periwinkle glyphs,
-            designed to keep your home screen calm and consistent.
-        ]]>
-    </string>
+    <string name="home_description">A sleek, dark icon pack for Android with a striking blue undertone.</string>
     <string name="start_icon_count">icons in the pack</string>
     <string name="start_coverage">of the apps on your device are covered</string>
     <string name="start_missing_apps">apps on your device are not covered yet</string>

@@ -18,12 +18,7 @@
     <string name="close">Schließen</string>
 
     <!-- ==== Start ==== -->
-    <string name="home_description">
-        <![CDATA[
-            Ein per Skript erzeugtes <b>dunkles Icon Pack</b> &#8212; flache anthrazitfarbene Kreise mit sanften
-            perlblauen Symbolen, damit dein Homescreen ruhig und einheitlich bleibt.
-        ]]>
-    </string>
+    <string name="home_description">Ein elegantes, dunkles Icon Pack für Android mit einem markanten blauen Unterton.</string>
     <string name="start_icon_count">Icons im Pack</string>
     <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
     <string name="start_missing_apps">deiner installierten Apps sind noch nicht abgedeckt</string>
