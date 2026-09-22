@@ -15,11 +15,9 @@ assignees: ""
 
 ## App
 
-| | |
-| --- | --- |
-| **Name** | <App name, as shown on the home screen> |
-| **Package** | `<com.example.app>` |
-| **Play Store** | https://play.google.com/store/apps/details?id=<com.example.app> |
+| Name | Package | Play Store |
+| --- | --- | --- |
+| <App name, as shown on the home screen> | `<com.example.app>` | [Listing](https://play.google.com/store/apps/details?id=<com.example.app>) |
 
 > Icons are traced from the 512 tile on the Play Store listing. Not on Play? Link wherever
 > the app comes from (F-Droid, GitHub releases, the vendor's site).

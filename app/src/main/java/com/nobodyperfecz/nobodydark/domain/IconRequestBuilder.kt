@@ -56,12 +56,13 @@ object IconRequestBuilder {
     private fun issueBody(app: InstalledApp, activities: List<InstalledApp>): String = buildString {
         appendLine("## App")
         appendLine()
-        appendLine("| | |")
-        appendLine("| --- | --- |")
+        appendLine("| Name | Package | Play Store |")
+        appendLine("| --- | --- | --- |")
         // A `|` in the label would end the table cell early.
-        appendLine("| **Name** | ${app.label.replace("|", "\\|")} |")
-        appendLine("| **Package** | `${app.packageName}` |")
-        appendLine("| **Play Store** | ${playStoreUrl(app)} |")
+        appendLine(
+            "| ${app.label.replace("|", "\\|")} | `${app.packageName}` | " +
+                "[Listing](${playStoreUrl(app)}) |"
+        )
         appendLine()
         appendLine("## Launcher activities")
         appendLine()
