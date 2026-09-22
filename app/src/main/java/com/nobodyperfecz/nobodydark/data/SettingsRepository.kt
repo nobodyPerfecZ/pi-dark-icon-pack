@@ -1,6 +1,8 @@
 package com.nobodyperfecz.nobodydark.data
 
+import android.app.UiModeManager
 import android.content.Context
+import android.os.Build
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.util.IconShape
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -21,7 +23,7 @@ enum class ThemeMode(val labelRes: Int) {
 }
 
 /** Two scalars in SharedPreferences — DataStore would be more machinery than this needs. */
-class SettingsRepository(context: Context) {
+class SettingsRepository(private val context: Context) {
 
     private val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
 
@@ -31,9 +33,33 @@ class SettingsRepository(context: Context) {
     private val _iconShape = MutableStateFlow(IconShape.fromName(prefs.getString(KEY_SHAPE, null)))
     val iconShape: StateFlow<IconShape> = _iconShape.asStateFlow()
 
+    init {
+        // Also catches up installs that picked their theme before the splash followed it.
+        syncSplashNightMode(_themeMode.value)
+    }
+
     fun setThemeMode(mode: ThemeMode) {
         prefs.edit().putString(KEY_THEME, mode.name).apply()
         _themeMode.value = mode
+        syncSplashNightMode(mode)
+    }
+
+    /**
+     * The splash is drawn before any app code runs, so it picks values/ or values-night/ by the
+     * *system* setting — Dark in the app on a light phone flashed a light splash first. On API 31+
+     * the app's own choice can be handed to the system, which persists it and uses it for the next
+     * splash. Older versions have no equivalent and keep following the system.
+     */
+    private fun syncSplashNightMode(mode: ThemeMode) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
+        val uiModeManager = context.getSystemService(UiModeManager::class.java) ?: return
+        uiModeManager.setApplicationNightMode(
+            when (mode) {
+                ThemeMode.SYSTEM -> UiModeManager.MODE_NIGHT_AUTO
+                ThemeMode.LIGHT -> UiModeManager.MODE_NIGHT_NO
+                ThemeMode.DARK -> UiModeManager.MODE_NIGHT_YES
+            }
+        )
     }
 
     fun setIconShape(shape: IconShape) {

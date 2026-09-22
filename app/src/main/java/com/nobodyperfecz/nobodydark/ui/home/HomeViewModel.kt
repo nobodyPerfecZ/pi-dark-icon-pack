@@ -16,7 +16,11 @@ data class HomeUiState(
     val iconCount: Int = 0,
     val coverage: CoverageStats? = null,
     val refreshing: Boolean = false,
-)
+) {
+    /** Both numbers are in — the splash screen waits for this on a cold start. */
+    val loaded: Boolean
+        get() = iconCount > 0 && coverage != null
+}
 
 class HomeViewModel(
     private val iconPack: IconPackRepository,

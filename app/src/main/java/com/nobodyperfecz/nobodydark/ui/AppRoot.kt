@@ -47,7 +47,7 @@ import com.nobodyperfecz.nobodydark.ui.settings.SettingsScreen
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AppRoot(startDestination: Destination = Destination.HOME) {
+fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -> Unit = {}) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val current =
@@ -123,7 +123,9 @@ fun AppRoot(startDestination: Destination = Destination.HOME) {
         }
 
         NavHost(navController = navController, startDestination = Destination.HOME.route) {
-            composable(Destination.HOME.route) { HomeScreen(viewModel(factory = factory), padding) }
+            composable(Destination.HOME.route) {
+                HomeScreen(viewModel(factory = factory), padding, onLoaded = onHomeLoaded)
+            }
             composable(Destination.ICONS.route) {
                 IconsScreen(viewModel(factory = factory), padding)
             }

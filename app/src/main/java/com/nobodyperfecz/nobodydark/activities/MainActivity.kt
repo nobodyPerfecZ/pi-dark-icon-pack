@@ -10,6 +10,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.core.splashscreen.SplashScreenViewProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.appContainer
 import com.nobodyperfecz.nobodydark.data.ThemeMode
@@ -28,13 +29,26 @@ class MainActivity : ComponentActivity() {
 
     private var startDestination by mutableStateOf(Destination.HOME)
 
+    /**
+     * Holds the splash until Home has its numbers, so the first frame is not a row of zeros. Read
+     * on every frame by the splash, written from the main thread only.
+     */
+    private var keepSplash = true
+
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen()
+        val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
         startDestination = shortcutDestination(intent)
         val settings = appContainer.settings
+
+        // A shortcut into another tab has nothing on Home to wait for; everything else waits, but
+        // never past the timeout — a slow PackageManager must not strand the user on the splash.
+        if (startDestination != Destination.HOME) keepSplash = false
+        window.decorView.postDelayed({ keepSplash = false }, SPLASH_TIMEOUT_MS)
+        splash.setKeepOnScreenCondition { keepSplash }
+        splash.setOnExitAnimationListener(::animateSplashExit)
 
         setContent {
             val themeMode by settings.themeMode.collectAsStateWithLifecycle()
@@ -44,7 +58,9 @@ class MainActivity : ComponentActivity() {
                     ThemeMode.LIGHT -> false
                     ThemeMode.DARK -> true
                 }
-            NobodyDarkTheme(darkTheme = dark) { AppRoot(startDestination = startDestination) }
+            NobodyDarkTheme(darkTheme = dark) {
+                AppRoot(startDestination = startDestination, onHomeLoaded = { keepSplash = false })
+            }
         }
     }
 
@@ -55,11 +71,34 @@ class MainActivity : ComponentActivity() {
         startDestination = shortcutDestination(intent)
     }
 
+    /** Shrinks the icon and fades the splash out, so Home is revealed rather than cut to. */
+    private fun animateSplashExit(provider: SplashScreenViewProvider) {
+        // The system can show the splash without an icon (e.g. a launch from a notification), and
+        // iconView throws then — fade the background alone.
+        runCatching { provider.iconView }
+            .getOrNull()
+            ?.animate()
+            ?.scaleX(SPLASH_EXIT_ICON_SCALE)
+            ?.scaleY(SPLASH_EXIT_ICON_SCALE)
+            ?.setDuration(SPLASH_EXIT_MS)
+            ?.start()
+        provider.view
+            .animate()
+            .alpha(0f)
+            .setDuration(SPLASH_EXIT_MS)
+            .withEndAction { provider.remove() }
+            .start()
+    }
+
     private fun shortcutDestination(intent: Intent?): Destination =
         Destination.fromShortcut(intent?.getStringExtra(EXTRA_DESTINATION)) ?: Destination.HOME
 
     private companion object {
         /** Set by the launcher shortcuts in res/xml/shortcuts.xml. */
         const val EXTRA_DESTINATION = "nd_destination"
+
+        const val SPLASH_TIMEOUT_MS = 1000L
+        const val SPLASH_EXIT_MS = 300L
+        const val SPLASH_EXIT_ICON_SCALE = 0.6f
     }
 }

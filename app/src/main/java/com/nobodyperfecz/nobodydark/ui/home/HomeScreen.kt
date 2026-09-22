@@ -16,6 +16,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -43,8 +44,9 @@ private val showcase =
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues) {
+fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded: () -> Unit = {}) {
     val state by viewModel.state.collectAsStateWithLifecycle()
+    LaunchedEffect(state.loaded) { if (state.loaded) onLoaded() }
 
     LifecycleResumeEffect(viewModel) {
         viewModel.refresh()
