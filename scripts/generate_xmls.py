@@ -198,9 +198,10 @@ categories = {
         # (Arcticons and Lawnicons: StartActivity activity-alias, plus targetActivity KhonshuAppMainUiActivity).
         ("ic_freeletics", "com.freeletics.lite/com.freeletics.activities.StartActivity"),
         ("ic_freeletics", "com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.gwh.home.saas.MainActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.tns.NativeScriptActivity"),
+        # GWH home: the app is built on immomio's white-label resident app, so the launcher
+        # activity sits in immomio's namespace. Observed on a device (SM-S931B, Android 16) via
+        # the app's own icon request (#344). The three earlier rows were guesses.
+        ("ic_gwh_home", "com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity"),
         ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity"),

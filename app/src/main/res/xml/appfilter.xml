@@ -162,9 +162,7 @@
     <item component="ComponentInfo{de.fitx.mobile/de.fitx.mobile.ui.MainActivity}" drawable="ic_fitx" />
     <item component="ComponentInfo{com.freeletics.lite/com.freeletics.activities.StartActivity}" drawable="ic_freeletics" />
     <item component="ComponentInfo{com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity}" drawable="ic_freeletics" />
-    <item component="ComponentInfo{com.gwh.home.saas/com.gwh.home.saas.MainActivity}" drawable="ic_gwh_home" />
-    <item component="ComponentInfo{com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity}" drawable="ic_gwh_home" />
-    <item component="ComponentInfo{com.gwh.home.saas/com.tns.NativeScriptActivity}" drawable="ic_gwh_home" />
+    <item component="ComponentInfo{com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity}" drawable="ic_gwh_home" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.MainActivity}" drawable="ic_aok" />

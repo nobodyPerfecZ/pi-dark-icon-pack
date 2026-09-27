@@ -159,9 +159,7 @@
     <AppIcon name="de.fitx.mobile/de.fitx.mobile.ui.MainActivity" image="ic_fitx" />
     <AppIcon name="com.freeletics.lite/com.freeletics.activities.StartActivity" image="ic_freeletics" />
     <AppIcon name="com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity" image="ic_freeletics" />
-    <AppIcon name="com.gwh.home.saas/com.gwh.home.saas.MainActivity" image="ic_gwh_home" />
-    <AppIcon name="com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity" image="ic_gwh_home" />
-    <AppIcon name="com.gwh.home.saas/com.tns.NativeScriptActivity" image="ic_gwh_home" />
+    <AppIcon name="com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity" image="ic_gwh_home" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity" image="ic_mi_fitness" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity" image="ic_mi_fitness" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
