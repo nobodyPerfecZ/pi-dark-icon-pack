@@ -1363,9 +1363,17 @@ categories = {
         # is installed.
         ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.MainActivity"),
         ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.Tutanota"),
-        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity"),
-        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
+        # Proton Mail: RoutingActivity observed on a device (SM-S931B, Android 16) via the app's
+        # own icon request (#346), and in Arcticons. The rest are older launchers from
+        # appfilters: MainActivity and both MailboxActivity paths from Arcticons,
+        # activities.SplashActivity from Arcticons and CandyBar. Deliberately not mapped:
+        # the RoutingWeather / RoutingNotes aliases, the app's disguise icons, which are meant
+        # to look like something else. The earlier feature.account.LauncherActivity and
+        # activities.mailbox.MailboxActivity rows appear in no appfilter and were guesses.
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.RoutingActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
         # Thunderbird (net.thunderbird.android): Mozilla's open-source email app, grown out of K-9 Mail.
         # Each component is observed from an official APK manifest, the only MAIN + LAUNCHER activity in
