@@ -1183,9 +1183,10 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="de.tutao.tutanota/de.tutao.tutanota.MainActivity" image="ic_tuta_mail" />
     <AppIcon name="de.tutao.tutanota/de.tutao.tutanota.Tutanota" image="ic_tuta_mail" />
-    <AppIcon name="ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity" image="ic_proton_mail" />
-    <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.RoutingActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.MainActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity" image="ic_proton_mail" />
+    <AppIcon name="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
     <AppIcon name="net.thunderbird.android/net.thunderbird.app.common.MainActivity" image="ic_thunderbird" />
     <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MainActivity" image="ic_thunderbird" />
