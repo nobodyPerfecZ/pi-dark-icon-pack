@@ -849,7 +849,10 @@ categories = {
         ("ic_onefootball", "de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity"),
         ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity"),
         ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity"),
-        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
+        # Apple TV: the launcher activity lives outside the package namespace. Observed on a
+        # device (SM-S931B, Android 16) via the app's own icon request (#341), and Arcticons
+        # carries the same component. The earlier `...appletv.MainActivity` was a guess.
+        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity"),
         # Shazam: not installed here and no device was reachable, so the components come
         # from published appfilters rather than `adb ... query-activities`. SplashActivity
         # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;
