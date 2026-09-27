@@ -732,6 +732,8 @@
     <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity}" drawable="ic_onefootball" />
     <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity}" drawable="ic_onefootball" />
     <item component="ComponentInfo{com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity}" drawable="ic_apple_tv" />
+    <item component="ComponentInfo{tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity}" drawable="ic_pluto_tv" />
+    <item component="ComponentInfo{tv.pluto.android/tv.pluto.android.EntryPoint}" drawable="ic_pluto_tv" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.Splash}" drawable="ic_shazam" />

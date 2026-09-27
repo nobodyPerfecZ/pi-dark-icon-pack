@@ -729,6 +729,8 @@
     <AppIcon name="de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity" image="ic_onefootball" />
     <AppIcon name="de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity" image="ic_onefootball" />
     <AppIcon name="com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity" image="ic_apple_tv" />
+    <AppIcon name="tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity" image="ic_pluto_tv" />
+    <AppIcon name="tv.pluto.android/tv.pluto.android.EntryPoint" image="ic_pluto_tv" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.SplashActivity" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.Splash" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.Splash" image="ic_shazam" />

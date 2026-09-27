@@ -854,6 +854,10 @@ categories = {
         # device (SM-S931B, Android 16) via the app's own icon request (#341), and Arcticons
         # carries the same component. The earlier `...appletv.MainActivity` was a guess.
         ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity"),
+        # Pluto TV: SplashActivity observed on a device (SM-S931B, Android 16) via the app's own
+        # icon request (#342). EntryPoint is the pre-Paramount launcher from Arcticons.
+        ("ic_pluto_tv", "tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity"),
+        ("ic_pluto_tv", "tv.pluto.android/tv.pluto.android.EntryPoint"),
         # Shazam: not installed here and no device was reachable, so the components come
         # from published appfilters rather than `adb ... query-activities`. SplashActivity
         # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;
