@@ -198,9 +198,10 @@ categories = {
         # (Arcticons and Lawnicons: StartActivity activity-alias, plus targetActivity KhonshuAppMainUiActivity).
         ("ic_freeletics", "com.freeletics.lite/com.freeletics.activities.StartActivity"),
         ("ic_freeletics", "com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.gwh.home.saas.MainActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.tns.NativeScriptActivity"),
+        # GWH home: the app is built on immomio's white-label resident app, so the launcher
+        # activity sits in immomio's namespace. Observed on a device (SM-S931B, Android 16) via
+        # the app's own icon request (#344). The three earlier rows were guesses.
+        ("ic_gwh_home", "com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity"),
         ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity"),
@@ -849,7 +850,14 @@ categories = {
         ("ic_onefootball", "de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity"),
         ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity"),
         ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity"),
-        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
+        # Apple TV: the launcher activity lives outside the package namespace. Observed on a
+        # device (SM-S931B, Android 16) via the app's own icon request (#341), and Arcticons
+        # carries the same component. The earlier `...appletv.MainActivity` was a guess.
+        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity"),
+        # Pluto TV: SplashActivity observed on a device (SM-S931B, Android 16) via the app's own
+        # icon request (#342). EntryPoint is the pre-Paramount launcher from Arcticons.
+        ("ic_pluto_tv", "tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity"),
+        ("ic_pluto_tv", "tv.pluto.android/tv.pluto.android.EntryPoint"),
         # Shazam: not installed here and no device was reachable, so the components come
         # from published appfilters rather than `adb ... query-activities`. SplashActivity
         # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;

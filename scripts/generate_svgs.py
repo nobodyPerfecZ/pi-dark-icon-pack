@@ -696,13 +696,27 @@ icons = {
     "ic_google_sheets": """<g transform="translate(95.5, 95.5) scale(0.8462) translate(-95.5, -95.5)"><g transform="translate(37.00, 37.00) scale(4.917)" fill="#D6DDF7">
         <path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/>
     </g></g>""",
-    # Gwh Home
-    "ic_gwh_home": """<rect x="46" y="46" width="100" height="100" rx="4" fill="none" stroke="#D6DDF7" stroke-width="7"/>
-    <rect x="116" y="58" width="20" height="20" fill="#D6DDF7"/>
-    <g fill="none" stroke="#D6DDF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M84 106 C84 103 73 102 71 110 C69 119 73 128 81 128 C85 128 87 125 87 120 L81 120"/>
-        <path d="M90 107 L94 128 L98 114 L102 128 L106 107"/>
-        <path d="M110 107 L110 128 M124 107 L124 128 M110 117 L124 117"/>
+    # GWH home (com.gwh.home.saas). Traced off the Play 512 tile: a square outline frame, a
+    #   solid square in its top-right corner, and the "GWH" wordmark, all white on a teal
+    #   gradient. Coverage field = min(R,G,B) against a locally estimated background, because
+    #   the tile's yellow-green glow lifts the background's min channel as high as 128.
+    #   Measured (SVG coords): frame outer 102-409.5, inner 109.13-402.38 (a 7.13 wall, the
+    #   same on all four sides); corner square 312.5-369.5 x 142-199 (57 x 57); H stems
+    #   315.5-329.87 and 354.87-369.5, cap height 292.75-359.38, crossbar 319.38-330.25.
+    #   The G and W were traced from the coverage contour (subpixel-lifted, Douglas-Peucker
+    #   at 0.35 px). Whole glyph against the tile: coverage L1 166 over ~3,900 units of edge
+    #   (0.04 px average edge error), area 19,515 vs 19,585, IoU 0.991 (thresholding bias on
+    #   the many axis-aligned edges, not a shape error - the diff is clean).
+    #   Scale 0.33, centred on the frame (255.75): the frame's half-width lands at 50.7 in the
+    #   192 tile, next to Kaufland's square outline (50), corner reach 71.8. The frame wall
+    #   comes out at 2.4 px - thin, but it still reads at 48 px.
+    "ic_gwh_home": """<g transform="translate(96, 96) scale(0.33) translate(-255.75, -255.75)" fill="#D6DDF7">
+        <!-- frame (inner ring wound the other way, so nonzero fill leaves it open) -->
+        <path d="M 102 102 H 409.5 V 409.5 H 102 Z M 109.13 109.13 V 402.38 H 402.38 V 109.13 Z"/>
+        <path d="M 312.5 142 H 369.5 V 199 H 312.5 Z"/>
+        <path d="M 165.04 291.46 L 170 291 L 177.97 291.29 L 182.89 292.33 L 189.80 295.27 L 193.71 298.29 L 196.74 302.18 L 198.74 307.05 L 199.27 312.19 L 198.22 313.30 L 184.94 313.08 L 184.33 312.54 L 183.83 309.08 L 181.69 305.31 L 178.92 303.15 L 175.99 302.03 L 171 301.50 L 166.02 302.11 L 161.20 304.27 L 156.38 309.27 L 154.10 314.03 L 153.03 318.01 L 152.24 323.02 L 152.23 329.98 L 153.20 335.93 L 155.14 340.90 L 157.16 343.89 L 160.15 346.78 L 164.04 348.87 L 167.06 349.71 L 179 349.97 L 183.79 348.85 L 183.81 335.19 L 171.32 334.68 L 171.30 324.30 L 172.96 323.93 L 197.94 324.09 L 198.50 324.50 L 198.50 355.75 L 197.52 357.52 L 188.98 359.81 L 180.98 360.77 L 169.02 360.83 L 161.04 359.80 L 154.11 357.67 L 147.34 353.53 L 143.43 349.40 L 140.14 343.95 L 138.36 338.88 L 137.38 333.97 L 137 325 L 138.13 316.04 L 141.08 308.04 L 145.10 302.07 L 150.21 297.29 L 158.05 293.15 Z"/>
+        <path d="M 212.17 293.17 L 224.96 293.07 L 226.23 293.77 L 235.22 336.96 L 236.14 340.86 L 236.73 341.18 L 249.30 293.42 L 263.96 293.07 L 265.66 293.47 L 276.25 338.85 L 277.15 340.56 L 277.77 340.30 L 287.87 293.87 L 289.04 293.07 L 300.83 293.17 L 301.38 293.75 L 300.75 297.03 L 284.58 359.41 L 270.15 359.70 L 269.31 359.57 L 268.50 358.50 L 257.81 313.08 L 256.78 310.66 L 256.26 310.77 L 243.65 359.51 L 229.15 359.70 L 227.80 359.28 L 227.29 358.71 L 212.23 297.03 L 211.62 293.75 Z"/>
+        <path d="M 315.5 292.75 H 329.87 V 319.38 H 354.87 V 292.75 H 369.5 V 359.38 H 354.87 V 330.25 H 329.87 V 359.38 H 315.5 Z"/>
     </g>""",
     # Kaufland
     "ic_kaufland": """<g transform="translate(95.5, 95.5) scale(0.9252) translate(-95.5, -95.5)"><g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
@@ -7713,6 +7727,35 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     "ic_fritz_tv": """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255.5)">
         <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
         <path d="M127.89,259.25A23.5,23.5 0 0 1 134.77,242.63A23.5,23.5 0 0 1 151.39,235.75L360.66,235.75A23.5,23.5 0 0 1 377.28,242.63A23.5,23.5 0 0 1 384.16,259.25L384.16,387.22A23.5,23.5 0 0 1 377.28,403.84A23.5,23.5 0 0 1 360.66,410.72L151.39,410.72A23.5,23.5 0 0 1 134.77,403.84A23.5,23.5 0 0 1 127.89,387.22ZM145.58,387.22A5.8,5.8 0 0 0 147.28,391.33A5.8,5.8 0 0 0 151.39,393.02L360.66,393.02A5.8,5.8 0 0 0 364.76,391.33A5.8,5.8 0 0 0 366.46,387.22L366.46,259.25A5.8,5.8 0 0 0 364.76,255.15A5.8,5.8 0 0 0 360.66,253.45L151.39,253.45A5.8,5.8 0 0 0 147.28,255.15A5.8,5.8 0 0 0 145.58,259.25ZM205.03,422L306.94,422A8.88,8.88 0 0 1 314.62,426.44A8.88,8.88 0 0 1 314.62,435.31A8.88,8.88 0 0 1 306.94,439.75L205.03,439.75A8.88,8.88 0 0 1 197.35,435.31A8.88,8.88 0 0 1 197.35,426.44A8.88,8.88 0 0 1 205.04,422Z"/>
+    </g>""",
+    # 419. Pluto TV (tv.pluto.android). Traced off the Play 512 tile: a black disc with the
+    #   "pluto" wordmark knocked out of it in the tile's yellow, and "tv" in black beside it.
+    #   In one colour the disc is glyph ink and the letters are background-colour cutouts; the
+    #   "o" breaks through the disc's right edge, and the cutout simply runs on past the rim,
+    #   where it is invisible against the tile - as the yellow letter is in the original.
+    #   Coverage field = (255 - R) / (255 - 13), R being the one channel that separates black
+    #   from yellow (255, 242, 0). Disc fitted by coverage L1 on its rim, with the letters
+    #   masked out: centre (234.92, 256.49), r 149.76. A plain contour fit had put the centre
+    #   1.2 px left, pulled by the "o" - the diff showed a rim on the right side only.
+    #   Letters and "tv" traced from the coverage contour (subpixel-lifted, Douglas-Peucker at
+    #   0.3 px); counters are opposite-wound holes. Whole glyph against the tile: area 60,955
+    #   vs 60,963, coverage L1 326 (~0.12 px average edge error), IoU 0.996.
+    #   Placed on the centre of the smallest circle enclosing disc and "tv", (288.52, 243.61),
+    #   so the "tv" does not push the mark off-centre. Scale 0.31: the disc comes out at
+    #   r 46.4 (ic_chrome's reference disc is 49.7) and the "tv" corner reaches r 63.5.
+    #   Components: SplashActivity was observed on a device (SM-S931B, Android 16) via the
+    #   app's own icon request (#342) - the app now runs on Paramount's shared codebase.
+    #   EntryPoint is the pre-Paramount launcher, carried by Arcticons, kept for older installs.
+    "ic_pluto_tv": """<g transform="translate(96, 96) scale(0.31) translate(-288.52, -243.61)">
+        <circle cx="234.92" cy="256.49" r="149.76" fill="#D6DDF7"/>
+        <!-- "pluto" cutouts, counters as opposite-wound holes -->
+        <path fill="#313133" d="M 199.9 206.67 L 201.98 206.04 L 202.63 206.37 L 202.7 207.2 L 202.61 288.72 L 201.68 289.55 L 200.81 289.61 L 184.3 289.58 L 183.6 289.4 L 183.12 287.94 L 183.16 214.08 L 183.42 213.3 L 186.08 212.11 Z
+            M 310.83 206.51 L 312.9 206.1 L 313.22 206.85 L 313.35 222.65 L 315 223 L 328 223 L 329.5 223.64 L 329.28 240.2 L 327.88 240.83 L 314.92 240.83 L 313.33 241.33 L 313.22 242.16 L 313.25 262.98 L 314.02 266.99 L 316.09 269.91 L 318.01 270.99 L 321.05 271.73 L 328.12 271.84 L 329.5 272.64 L 329.5 288.25 L 328.58 289.58 L 320.04 289.59 L 312.05 288.77 L 306.16 286.67 L 300.49 282.51 L 298.25 279.82 L 296.12 275.96 L 294.16 268.99 L 293.78 241.22 L 292.08 240.83 L 283.12 240.83 L 282.31 240.69 L 282.01 239.99 L 282.19 223.19 L 293.75 222.75 L 294.32 213.16 Z
+            M 136.09 222.44 L 144 221.8 L 148.98 222.17 L 152.94 223.18 L 160.88 227.17 L 164.77 230.32 L 167.53 233.34 L 171.83 240.08 L 174.81 249.02 L 175.36 256 L 174.91 262.99 L 172.93 269.98 L 168.71 277.79 L 164.99 281.99 L 158.82 286.75 L 151.89 289.67 L 143.99 290.88 L 140.02 290.78 L 135.03 289.92 L 129.15 287.7 L 124.49 284.49 L 124 286 L 123.8 306.8 L 105.12 306.88 L 104.62 306.27 L 104.79 229.9 L 105.26 229.19 L 119.8 223.59 L 120.77 224.23 L 122.37 228.39 L 123.02 228.93 L 124 228.71 L 129.04 225.07 L 133.08 223.23 Z
+            M 139 240.31 L 135.03 241.1 L 132.17 242.34 L 129.32 244.32 L 127.43 246.31 L 125.15 250.05 L 124.2 253.04 L 124.11 258.98 L 126.41 264.79 L 129.08 267.89 L 131.26 269.64 L 137.01 271.93 L 143.97 271.83 L 148.85 269.79 L 151.65 267.65 L 153.86 264.9 L 155.98 260 L 156.34 255.97 L 155.9 252.02 L 153.65 247.25 L 149.77 243.32 L 145.91 241.28 L 141.96 240.39 Z
+            M 362.06 222.32 L 372.01 221.89 L 381.07 223.51 L 381.03 221.95 L 382 222 L 382 223 L 383 223 L 383 226 L 384 226 L 384 231 L 385 231 L 385 238 L 386 238 L 386 246 L 385 246 L 385 247 L 384 247 L 384 248 L 383 248.52 L 379.7 244.3 L 376.85 242.3 L 373.98 241.07 L 369 240.27 L 364.03 241.08 L 360.05 243.07 L 356.47 246.34 L 354.21 250.07 L 353.06 255 L 353.44 259.91 L 354.4 262.8 L 356.21 265.85 L 360.25 269.65 L 365.05 271.77 L 371.99 271.95 L 375.87 270.74 L 379.93 267.9 L 383 263.99 L 384 264 L 384 265 L 385 265 L 385 266 L 386 266 L 386 275 L 385 275 L 385 282 L 384 282 L 384 287 L 383 287 L 383 290 L 381.27 289.79 L 381.03 291.05 L 381.01 289.1 L 380 289.02 L 371.98 290.79 L 365.03 290.67 L 357.07 288.79 L 351.08 285.89 L 345.3 281.58 L 340.3 275.78 L 337.11 269.96 L 335.13 263.96 L 334.24 256 L 335.06 249.01 L 337.31 242.1 L 339.34 238.24 L 343.19 233.14 L 348.33 228.46 L 356.04 224.13 Z
+            M 272.55 223.75 L 273.69 223.31 L 274.11 224.95 L 273.87 263.99 L 271.6 271.87 L 269.6 275.71 L 266.7 279.78 L 262.76 283.66 L 255.96 287.91 L 250.93 289.8 L 244.98 290.82 L 239.03 290.7 L 231.09 288.73 L 225.22 285.69 L 221.26 282.63 L 218.44 279.69 L 215.13 274.91 L 213.19 270.94 L 211.36 263.97 L 211.03 233.01 L 211.44 231.31 L 229.82 224.18 L 230.22 225.9 L 230.25 259.98 L 231.29 264.86 L 233.2 267.86 L 237.05 270.91 L 240.01 271.95 L 244.99 271.97 L 248.79 270.57 L 250.95 268.93 L 253.88 264.94 L 254.79 261.96 L 255.11 231.06 L 256.17 230.17 Z"/>
+        <path fill="#D6DDF7" d="M 417.75 182.76 L 419.84 182.16 L 420.16 182.89 L 420.17 193.92 L 420.57 195.43 L 446.15 195.7 L 446.96 196.09 L 459.26 227.74 L 460 228.33 L 460.84 227.84 L 473.32 195.44 L 487.64 195.36 L 485.81 200.9 L 465.97 247.93 L 465.1 248.3 L 455.9 248.3 L 454.07 247.87 L 437.64 208.51 L 436.13 207.62 L 421.81 207.62 L 420.27 208.27 L 420.17 209.12 L 420.19 228.96 L 421.19 232.86 L 423.12 234.83 L 425.11 235.66 L 434.83 236.17 L 434.89 247.89 L 434.22 248.3 L 426 248.3 L 420.03 247.85 L 414.24 245.52 L 410.19 241.87 L 408.36 238.82 L 406.99 234 L 406.57 208.43 L 405.19 207.62 L 397.59 207.41 L 397.11 205.94 L 397.11 197.08 L 397.24 196.24 L 397.86 195.81 L 405.72 195.61 L 406.55 194.68 L 406.65 187.82 L 407.14 187.07 Z"/>
     </g>""",
 }
 
