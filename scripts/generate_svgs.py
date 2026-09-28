@@ -216,8 +216,43 @@ icons = {
     "ic_paypal": """<g transform="translate(95.5, 95.5) scale(0.7557) translate(-95.5, -95.5)"><g transform="translate(30, 30) scale(5.5)" fill="#D6DDF7">
         <path d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z"/>
     </g></g>""",
-    # 52. Ebay
-    "ic_ebay": """<g transform="translate(96.0, 95.5) scale(0.7734) translate(-96.0, -95.5)"><text x="96" y="111" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">ebay</text></g>""",
+    # 52. eBay (com.ebay.mobile), retraced for #348. The old glyph was an Arial "ebay" set as
+    #   <text>; the real mark is eBay's own wordmark, four letters in four colours that overlap
+    #   one another. Traced off the Play 512 tile (white ground). Each pixel was unmixed into
+    #   per-letter coverage by least squares over the four inks - red (229, 50, 56), blue
+    #   (0, 100, 210), yellow (245, 175, 2), green (134, 184, 23) - trying each ink alone and
+    #   each pair, so a pixel on a letter-letter edge splits between the two. Each letter from
+    #   its own 0.5 contour, Douglas-Peucker'd at 0.35 px: e 72 nodes / IoU 0.991, b 70 / 0.992,
+    #   a 76 / 0.982, y 16 / 0.995; areas all within 1.1%.
+    #   Monochrome: in one colour the overlaps would fuse the word into a blob. The tile's own
+    #   stacking is kept - "b" lies over "e", "a" over both "b" and "y" - and each upper letter's
+    #   outline is laid down first as a 14-unit background-colour band, which opens a ~2.4 px
+    #   gap at 192 and still reads at 48.
+    #   Ink bbox x 69-445, y 178-330 (aspect 2.47), placed on its centre (257, 254). Scale 0.34
+    #   puts the furthest point at r 64.7 against a median of 63.4 for the pack's icons of
+    #   aspect 2.2-2.8. The ink comes out lighter than their median (2,066 vs 2,586) because
+    #   these letters are thin; matching it would push the reach to 72.
+    "ic_ebay": """<g transform="translate(96, 96) scale(0.34) translate(-257, -254)">
+        <!-- "e" -->
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M125.5 300.6 L 118.5 301.1 L 109.5 300.8 L 98.5 298.8 L 90.5 295.8 L 85.5 292.9 L 79.1 287.5 L 75.1 282.5 L 71.3 274.5 L 68.9 264.5 L 68.6 254.5 L 70.0 243.5 L 72.2 236.5 L 75.4 230.5 L 80.5 224.1 L 86.5 219.3 L 94.5 215.3 L 102.5 213.0 L 109.5 212.0 L 116.5 211.7 L 125.5 212.1 L 135.5 214.1 L 143.5 217.5 L 150.5 222.3 L 156.8 229.5 L 160.0 235.5 L 161.9 241.5 L 163.6 250.5 L 163.7 260.5 L 162.5 261.2 L 88.4 261.5 L 88.2 264.5 L 89.4 269.5 L 91.0 273.5 L 94.2 278.5 L 97.5 281.8 L 101.5 284.6 L 109.5 287.7 L 114.5 288.2 L 122.5 288.0 L 130.5 285.7 L 136.6 281.5 L 139.2 278.5 L 141.3 274.5 L 142.5 273.7 L 159.5 273.7 L 161.0 274.5 L 159.9 278.5 L 156.9 284.5 L 153.6 288.5 L 149.5 292.1 L 143.5 295.7 L 138.5 297.8 L 130.5 299.9 Z
+            M143.8 247.5 L 142.7 241.5 L 141.6 238.5 L 138.8 233.5 L 136.5 231.1 L 132.5 228.2 L 128.5 226.2 L 124.5 225.1 L 118.5 224.4 L 108.5 225.2 L 102.5 227.2 L 97.5 230.4 L 94.4 233.5 L 92.2 236.5 L 89.9 241.5 L 88.4 247.5 L 89.5 248.5 L 142.5 248.4 Z"/>
+        <path fill="#313133" stroke="#313133" stroke-width="14" stroke-linejoin="round" d="
+            M223.5 300.7 L 211.5 300.9 L 200.5 298.6 L 195.5 296.7 L 191.5 294.4 L 182.5 287.4 L 181.4 297.5 L 180.5 297.9 L 164.5 297.9 L 163.2 297.5 L 163.7 278.5 L 163.7 179.5 L 164.5 178.4 L 181.5 178.3 L 182.6 179.5 L 182.5 224.5 L 183.5 224.8 L 188.0 220.5 L 192.5 217.5 L 199.5 214.3 L 210.5 212.0 L 223.5 212.1 L 232.5 214.1 L 237.5 216.2 L 243.3 219.5 L 247.5 222.8 L 252.0 227.5 L 254.9 231.5 L 257.6 236.5 L 260.8 246.5 L 261.6 258.5 L 259.7 270.5 L 256.4 278.5 L 251.8 285.5 L 247.5 289.9 L 243.5 293.1 L 234.5 297.9 L 228.5 299.8 Z"/>
+        <!-- "b" -->
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M223.5 300.7 L 211.5 300.9 L 200.5 298.6 L 195.5 296.7 L 191.5 294.4 L 182.5 287.4 L 181.4 297.5 L 180.5 297.9 L 164.5 297.9 L 163.2 297.5 L 163.7 278.5 L 163.7 179.5 L 164.5 178.4 L 181.5 178.3 L 182.6 179.5 L 182.5 224.5 L 183.5 224.8 L 188.0 220.5 L 192.5 217.5 L 199.5 214.3 L 210.5 212.0 L 223.5 212.1 L 232.5 214.1 L 237.5 216.2 L 243.3 219.5 L 247.5 222.8 L 252.0 227.5 L 254.9 231.5 L 257.6 236.5 L 260.8 246.5 L 261.6 258.5 L 259.7 270.5 L 256.4 278.5 L 251.8 285.5 L 247.5 289.9 L 243.5 293.1 L 234.5 297.9 L 228.5 299.8 Z
+            M218.1 287.5 L 224.5 285.6 L 230.5 282.0 L 234.1 278.5 L 237.6 273.5 L 240.7 265.5 L 241.5 259.5 L 241.6 254.5 L 240.7 247.5 L 238.8 241.5 L 236.6 237.5 L 232.6 232.5 L 228.5 229.3 L 222.5 226.3 L 218.5 225.2 L 213.5 224.8 L 206.5 225.1 L 199.5 227.2 L 195.5 229.4 L 190.5 233.8 L 187.1 238.5 L 185.1 242.5 L 183.2 249.5 L 182.5 256.5 L 183.2 263.5 L 184.8 269.5 L 187.2 274.5 L 190.5 278.9 L 195.5 283.2 L 199.6 285.5 L 206.5 287.6 L 213.5 288.0 Z"/>
+        <!-- "y" -->
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M386.5 329.7 L 366.3 329.5 L 366.3 328.5 L 382.5 297.5 L 339.0 215.5 L 340.5 214.9 L 359.5 214.8 L 361.2 215.5 L 392.5 278.1 L 393.5 278.6 L 425.0 215.5 L 426.5 214.9 L 444.5 214.9 L 445.2 215.5 L 439.7 226.5 L 387.7 328.5 Z"/>
+        <path fill="#313133" stroke="#313133" stroke-width="14" stroke-linejoin="round" d="
+            M304.5 300.6 L 293.5 301.0 L 283.5 299.9 L 276.5 297.7 L 268.5 293.0 L 263.4 287.5 L 260.2 280.5 L 259.7 271.5 L 261.1 264.5 L 263.5 260.0 L 266.5 256.4 L 271.5 252.8 L 279.5 249.3 L 288.5 247.3 L 298.5 246.2 L 329.5 245.7 L 330.3 244.5 L 330.2 240.5 L 328.0 233.5 L 324.7 229.5 L 321.5 227.3 L 315.5 225.1 L 308.5 224.4 L 298.5 225.1 L 292.5 227.4 L 288.5 230.8 L 286.5 233.9 L 285.8 236.5 L 284.5 237.1 L 266.5 237.0 L 265.9 236.5 L 266.3 233.5 L 269.2 226.5 L 272.4 222.5 L 277.5 218.4 L 284.5 215.1 L 292.5 213.0 L 303.5 211.8 L 315.5 211.9 L 323.5 213.2 L 330.5 215.2 L 338.5 219.6 L 343.6 224.5 L 347.8 232.5 L 349.3 241.5 L 349.7 297.5 L 348.5 297.9 L 333.5 297.9 L 332.5 297.5 L 331.5 287.1 L 330.5 287.5 L 324.5 293.1 L 319.1 296.5 L 313.5 298.8 Z"/>
+        <!-- "a" -->
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M304.5 300.6 L 293.5 301.0 L 283.5 299.9 L 276.5 297.7 L 268.5 293.0 L 263.4 287.5 L 260.2 280.5 L 259.7 271.5 L 261.1 264.5 L 263.5 260.0 L 266.5 256.4 L 271.5 252.8 L 279.5 249.3 L 288.5 247.3 L 298.5 246.2 L 329.5 245.7 L 330.3 244.5 L 330.2 240.5 L 328.0 233.5 L 324.7 229.5 L 321.5 227.3 L 315.5 225.1 L 308.5 224.4 L 298.5 225.1 L 292.5 227.4 L 288.5 230.8 L 286.5 233.9 L 285.8 236.5 L 284.5 237.1 L 266.5 237.0 L 265.9 236.5 L 266.3 233.5 L 269.2 226.5 L 272.4 222.5 L 277.5 218.4 L 284.5 215.1 L 292.5 213.0 L 303.5 211.8 L 315.5 211.9 L 323.5 213.2 L 330.5 215.2 L 338.5 219.6 L 343.6 224.5 L 347.8 232.5 L 349.3 241.5 L 349.7 297.5 L 348.5 297.9 L 333.5 297.9 L 332.5 297.5 L 331.5 287.1 L 330.5 287.5 L 324.5 293.1 L 319.1 296.5 L 313.5 298.8 Z
+            M304.9 288.5 L 310.5 287.5 L 316.3 285.5 L 320.5 282.9 L 324.9 278.5 L 327.9 273.5 L 329.2 269.5 L 330.3 262.5 L 330.3 259.5 L 329.7 258.5 L 311.5 258.5 L 297.5 259.3 L 288.5 261.4 L 285.5 262.9 L 282.2 265.5 L 280.0 269.5 L 279.6 274.5 L 280.9 279.5 L 283.5 283.1 L 286.5 285.5 L 291.5 287.7 L 297.5 288.7 Z"/>
+    </g>""",
     # 54. Authenticator
     "ic_authenticator": """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="10" fill="none"/>
     <path d="M 96 48 L 96 64 M 96 128 L 96 144 M 48 96 L 64 96 M 128 96 L 144 96" stroke="#D6DDF7" stroke-width="10" stroke-linecap="round"/>
@@ -298,8 +333,26 @@ icons = {
             <text x="150" y="156" font-family="sans-serif" font-weight="bold" font-size="16" fill="#313133" text-anchor="middle">PRO</text>
         </g>
     </g>""",
-    # 64. Dott
-    "ic_dott": """<g transform="translate(96.0, 94.0) scale(0.839) translate(-96.0, -94.0)"><text x="96" y="116" font-family="sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">dott</text></g>""",
+    # 64. Dott (com.ridedott.rider), retraced for #350. The old glyph was a generic sans-serif
+    #   "dott" set as <text>; the real mark is Dott's own rounded wordmark. Traced off the Play
+    #   512 tile: white ink on blue (0, 168, 233), coverage field = R / 255. Four letters plus
+    #   the counters of the "d" and "o", taken from the 0.5 contour of the coverage field and
+    #   Douglas-Peucker'd at 0.35 px: 189 nodes. Against the tile: area 17,113 vs 17,138,
+    #   coverage L1 303, IoU 0.994.
+    #   Ink bbox x 97-414, y 203-309 (aspect 3.0), placed on its centre (255.5, 256).
+    #   Scale 0.36: furthest corner at r 59.5, ink 2,218 px. For the pack's icons of aspect
+    #   2.5-3.6 the medians are r 61.9 / ink 1,737, but those are mostly light wordmarks;
+    #   these letters are heavy, so matching the reach (0.375) runs the ink 40% over. 0.36
+    #   splits it, sitting with the heavy wordmarks of that aspect (ic_kfc, ic_wow).
+    "ic_dott": """<g transform="translate(96, 96) scale(0.36) translate(-255.5, -256)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M144.5 308.6 L 136.5 308.6 L 125.5 306.0 L 115.7 300.5 L 109.7 295.5 L 106.5 291.9 L 101.4 283.5 L 98.4 274.5 L 97.5 264.5 L 99.3 253.5 L 103.3 244.5 L 107.5 238.8 L 115.5 231.2 L 121.5 227.4 L 130.5 224.1 L 135.5 223.1 L 140.5 222.9 L 148.5 223.3 L 157.5 226.1 L 158.0 225.5 L 158.0 205.5 L 159.5 203.4 L 181.5 203.2 L 183.1 204.5 L 183.7 207.5 L 183.7 265.5 L 182.8 273.5 L 181.7 278.5 L 177.1 288.5 L 169.5 297.6 L 163.5 302.0 L 156.5 305.8 L 150.5 307.6 Z
+            M348.5 307.9 L 327.5 308.1 L 322.5 307.3 L 317.5 305.9 L 311.5 303.0 L 306.9 299.5 L 303.3 295.5 L 300.4 290.5 L 298.3 284.5 L 297.3 278.5 L 296.7 269.5 L 296.7 206.5 L 297.2 204.5 L 298.5 203.4 L 319.5 203.1 L 321.5 203.5 L 322.8 206.5 L 322.9 221.5 L 323.5 222.5 L 339.5 222.6 L 341.5 223.1 L 342.6 224.5 L 342.7 243.5 L 341.8 245.5 L 339.5 246.2 L 323.2 246.5 L 322.8 247.5 L 322.9 271.5 L 323.3 275.5 L 324.2 278.5 L 327.5 282.5 L 331.5 284.0 L 337.5 284.7 L 347.5 284.8 L 349.5 285.8 L 350.1 287.5 L 350.1 305.5 L 349.5 307.3 Z
+            M413.5 307.6 L 411.5 308.1 L 392.5 308.1 L 386.5 307.3 L 382.5 306.1 L 377.5 304.0 L 372.5 300.7 L 368.3 296.5 L 365.5 292.3 L 362.4 283.5 L 361.1 273.5 L 360.9 207.5 L 361.4 204.5 L 362.5 203.5 L 364.5 203.1 L 385.5 203.4 L 386.9 205.5 L 387.0 221.5 L 387.5 222.5 L 403.5 222.5 L 405.5 223.0 L 406.5 223.8 L 406.8 243.5 L 406.1 245.5 L 404.5 246.2 L 387.3 246.5 L 387.1 271.5 L 388.2 277.5 L 390.5 281.4 L 392.5 282.9 L 394.5 283.8 L 400.5 284.7 L 411.5 284.8 L 413.6 285.5 L 414.3 287.5 L 414.3 305.5 Z
+            M243.5 308.6 L 237.5 308.6 L 227.5 306.8 L 219.5 303.3 L 213.5 299.2 L 206.8 292.5 L 202.5 286.3 L 199.2 278.5 L 197.4 269.5 L 197.3 261.5 L 199.3 252.5 L 202.3 245.5 L 206.1 239.5 L 212.8 232.5 L 218.5 228.4 L 224.5 225.5 L 232.5 223.1 L 240.5 222.5 L 249.5 223.3 L 258.5 226.4 L 266.5 231.3 L 272.1 236.5 L 276.7 242.5 L 280.7 250.5 L 282.8 258.5 L 283.5 265.5 L 282.6 274.5 L 279.6 283.5 L 275.6 290.5 L 268.5 298.1 L 261.5 303.1 L 253.5 306.7 Z
+            M145.6 285.5 L 150.5 283.6 L 153.5 281.6 L 158.6 275.5 L 160.9 269.5 L 160.8 261.5 L 157.9 254.5 L 155.5 251.4 L 152.5 249.0 L 149.5 247.1 L 146.5 246.1 L 142.5 245.2 L 138.5 245.3 L 132.5 247.0 L 130.5 248.1 L 127.5 250.0 L 124.3 253.5 L 121.0 260.5 L 120.4 264.5 L 121.0 270.5 L 122.4 274.5 L 124.2 277.5 L 129.5 282.8 L 136.5 285.7 L 141.5 286.0 Z
+            M245.2 285.5 L 251.5 282.8 L 256.9 277.5 L 260.0 271.5 L 260.8 267.5 L 260.6 263.5 L 259.8 259.5 L 258.0 255.5 L 253.5 250.0 L 248.5 246.9 L 246.5 246.2 L 242.5 245.3 L 238.5 245.2 L 232.5 246.8 L 228.5 249.0 L 223.1 254.5 L 220.2 261.5 L 220.1 268.5 L 221.1 272.5 L 223.1 276.5 L 225.3 279.5 L 228.8 282.5 L 230.5 283.6 L 236.5 285.8 L 240.5 286.1 Z"/>
+    </g>""",
     # 67. SoundCloud
     "ic_soundcloud": """<g transform="translate(98.5, 94.0) scale(0.9083) translate(-98.5, -94.0)"><rect x="44" y="96" width="6" height="24" rx="3" fill="#D6DDF7"/>
     <rect x="54" y="88" width="6" height="32" rx="3" fill="#D6DDF7"/>
@@ -915,8 +968,37 @@ icons = {
     "ic_sparkasse": """<g transform="translate(95.5, 95.5) scale(0.9083) translate(-95.5, -95.5)"><g transform="translate(41.00, 41.00) scale(4.583)" fill="#D6DDF7">
         <path d="M7.0602 12.3061v1.8455h14.175v6.7773c.0296 1.6615-1.4064 3.1066-3.0705 3.0705H5.8352c-1.6582.0306-3.1011-1.4121-3.0705-3.0705v-1.225H16.908v-1.8455H2.7648v-6.7773c-.0307-1.6579 1.4123-3.1012 3.0704-3.0704h12.3295c1.6641-.0363 3.1 1.4095 3.0705 3.0705v1.225H7.0602zm4.9241-6.1486c1.7003 0 3.0787-1.3784 3.0787-3.0787S13.6847 0 11.9843 0 8.9055 1.3784 8.9055 3.0788s1.3785 3.0787 3.0788 3.0787z"/>
     </g></g>""",
-    # Spritpreise
-    "ic_spritpreise": """<g transform="translate(3, -5) translate(92.5, 100.5) scale(1.1124) translate(-92.5, -100.5)"><rect x="56" y="56" width="48" height="84" rx="7" fill="#D6DDF7"/>
+    # Spritpreise - günstig Tanken (com.braffdev.fuelprice), retraced for #349. The old glyph
+    #   was a generic fuel pump; the app's mark is a fuel nozzle - an orange handle with a
+    #   window cut through its grip, on a brown hose that runs out of the bottom of the tile.
+    #   Traced off the Play 512 tile, dropping the long shadow. Ink coverage from B,
+    #   (229 - B) / (229 - 48); the hose's share of it from R, since the nozzle (222, 89, 46)
+    #   and the hose (93, 64, 55) differ mainly there. Both from their 0.5 contours,
+    #   Douglas-Peucker'd at 0.35 px. Nozzle: 48 nodes, area 27,602 vs 27,606, coverage L1 87,
+    #   IoU 0.997. Hose: 26 nodes, IoU 0.997; its last row is carried 200 px straight down
+    #   (it leaves the tile near-vertical, x 355-398) and clipped at the disc, so it runs off
+    #   the rim the way it runs off the tile.
+    #   Monochrome: the hose tucks under the nozzle, so in one colour they would merge. The
+    #   nozzle's outline is laid down first as a 12-unit background-colour band, which holds
+    #   the hose ~2 px off it at 192.
+    #   Nozzle bbox x 120-389, y 110-403, centred on (254.5, 256.5). Scale 0.32 puts the spout
+    #   tip - the furthest point, since the mark is a diagonal - at r 61.0.
+    "ic_spritpreise": """<defs><clipPath id="spritpreiseClip"><circle cx="96" cy="96" r="84"/></clipPath></defs>
+    <g clip-path="url(#spritpreiseClip)"><g transform="translate(96, 96) scale(0.32) translate(-254.5, -256.5)">
+        <path fill="#D6DDF7" d="
+            M397.5 711.9 L 356.5 712.0 L 355.3 711.5 L 355.3 511.5 L 356.9 497.5 L 358.7 471.5 L 358.7 451.5 L 356.8 434.5 L 352.8 418.5 L 347.9 405.5 L 339.3 388.5 L 339.1 386.5 L 339.9 384.5 L 341.5 383.0 L 372.5 364.2 L 374.5 363.6 L 377.5 364.2 L 378.9 365.5 L 385.6 379.5 L 391.8 396.5 L 396.7 417.5 L 398.8 432.5 L 399.8 446.5 L 399.9 469.5 L 398.0 511.5 L 398.0 711.5 Z"/>
+        <path fill="#313133" stroke="#313133" stroke-width="12" stroke-linejoin="round" d="
+            M314.5 402.5 L 273.5 401.9 L 270.5 399.9 L 191.1 275.5 L 190.0 272.5 L 190.2 270.5 L 191.1 268.5 L 221.9 218.5 L 185.9 166.5 L 184.5 165.4 L 124.5 148.8 L 121.5 147.7 L 120.4 146.5 L 120.2 143.5 L 129.3 112.5 L 131.5 110.1 L 134.5 110.2 L 216.5 133.3 L 219.9 136.5 L 250.3 180.5 L 252.8 183.5 L 297.5 199.1 L 300.1 200.5 L 304.9 206.5 L 388.8 323.5 L 389.3 326.5 L 388.8 333.5 L 386.2 352.5 L 385.8 359.5 L 385.0 361.5 L 379.5 365.0 L 378.5 365.0 L 375.5 363.6 L 372.5 364.2 L 341.5 383.0 L 339.3 385.5 L 339.0 388.5 L 338.5 389.0 L 316.5 401.9 Z"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M314.5 402.5 L 273.5 401.9 L 270.5 399.9 L 191.1 275.5 L 190.0 272.5 L 190.2 270.5 L 191.1 268.5 L 221.9 218.5 L 185.9 166.5 L 184.5 165.4 L 124.5 148.8 L 121.5 147.7 L 120.4 146.5 L 120.2 143.5 L 129.3 112.5 L 131.5 110.1 L 134.5 110.2 L 216.5 133.3 L 219.9 136.5 L 250.3 180.5 L 252.8 183.5 L 297.5 199.1 L 300.1 200.5 L 304.9 206.5 L 388.8 323.5 L 389.3 326.5 L 388.8 333.5 L 386.2 352.5 L 385.8 359.5 L 385.0 361.5 L 379.5 365.0 L 378.5 365.0 L 375.5 363.6 L 372.5 364.2 L 341.5 383.0 L 339.3 385.5 L 339.0 388.5 L 338.5 389.0 L 316.5 401.9 Z
+            M275.0 362.5 L 315.7 354.5 L 314.8 352.5 L 235.8 238.5 L 234.5 238.1 L 215.2 270.5 L 213.3 274.5 L 271.2 362.5 L 272.5 363.0 Z"/>
+    </g></g>""",
+    # Spritpreise Deutschland (tech.pertiller.spritpreise.de). Split off ic_spritpreise in #349,
+    #   which is now com.braffdev.fuelprice's nozzle - a different app that only shares the
+    #   name. This keeps the generic fuel pump both apps used to share: NOT a trace. The app's
+    #   own artwork is a teal pump and nozzle over a white map of Germany, with a € drop and a
+    #   German flag disc; retrace it from its Play 512 tile when it comes up.
+    "ic_spritpreise_deutschland": """<g transform="translate(3, -5) translate(92.5, 100.5) scale(1.1124) translate(-92.5, -100.5)"><rect x="56" y="56" width="48" height="84" rx="7" fill="#D6DDF7"/>
     <rect x="64" y="68" width="32" height="22" rx="3" fill="#313133"/>
     <rect x="48" y="138" width="64" height="8" rx="3" fill="#D6DDF7"/>
     <g fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
@@ -1059,8 +1141,28 @@ icons = {
        d="m 28.932668,205.82483 v 26.05485 0.002 h 25.626483 v -6.16902 H 36.835507 v -4.19444 h 17.723644 v -5.69357 H 36.835507 v -4.12432 h 17.723644 v -5.87508 z m 38.548997,6.16823 h 3.895725 c 5.619486,0 9.267031,1.97062 9.267031,6.71301 0,5.21785 -3.028156,6.89875 -9.267031,7.0059 h -3.895725 z m -7.57211,-6.16823 V 231.881 H 72.83789 c 9.603052,0 15.490561,-4.60005 15.490561,-13.13736 0,-8.0645 -5.79808,-12.91881 -15.490561,-12.91881 z m 81.444575,0 -9.80123,11.24771 v -11.24771 h -7.90707 V 231.881 h 7.90707 v -5.55678 l 4.12856,-3.75761 7.05035,9.31439 h 9.63666 l -11.42736,-14.57299 10.74976,-11.48185 h -10.33674 z m 26.74646,6.2865 h 0.89403 l 3.24564,8.65056 h -7.17073 z m -5.65599,-6.2865 -8.71882,26.05617 h 7.84701 l 1.59412,-4.67254 h 11.01989 l 1.41711,4.67254 h 7.77478 l -8.81512,-26.05617 z m -69.831487,0 V 231.881 h 25.624897 v -6.05896 h -17.72205 v -4.3045 h 17.72205 v -5.69357 h -17.72205 v -4.12433 l 17.5969,0.099 v -5.9862 z M 28.932668,40.055701 V 190.87561 H 178.20159 V 150.20783 H 74.119797 V 134.83871 H 178.20159 V 95.133218 H 74.119797 V 81.043098 H 178.20159 V 40.055701 Z"
        id="path150"
        style="fill:#313133;stroke-width:0.264583" /></g></g></g>""",
-    # Bolt (white "Bolt" wordmark, matching the app icon)
-    "ic_bolt": """<g transform="translate(97.5, 94.5) scale(0.9252) translate(-97.5, -94.5)"><text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">Bolt</text></g>""",
+    # Bolt (ee.mtakso.client), retraced for #351. The old glyph was an Arial "Bolt" set as
+    #   <text>; the real mark is Bolt's own geometric wordmark, with the dot of the "o" hung
+    #   below the baseline. Traced off the Play 512 tile: white ink on green (42, 156, 100),
+    #   coverage field = (R - 42) / (255 - 42). Five components - B, o, l, t, dot - plus the
+    #   three counters (two in the B, one in the o), taken from the 0.5 contour of the coverage
+    #   field and Douglas-Peucker'd at 0.35 px: 181 nodes. Against the tile: area 36,817 vs
+    #   36,900, coverage L1 180 (~0.07 px average edge error), IoU 0.993.
+    #   Ink bbox x 76-435, y 177-387 (aspect 1.71); placed on its centre (255.5, 282) so the
+    #   hanging dot does not push the mark off-centre. Scale 0.30 puts the furthest corner at
+    #   r 61.6 and the ink at 3,313 px, against medians of 62.0 / 3,249 for the pack's icons of
+    #   aspect 1.5-2.0 - reach and ink agree, so nothing is traded off.
+    "ic_bolt": """<g transform="translate(96, 96) scale(0.30) translate(-255.5, -282)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M 147.5 334.6 L 77.5 334.9 L 76.4 334.5 L 76.5 177.3 L 136.5 176.9 L 146.5 178.3 L 156.5 182.2 L 165.5 188.1 L 171.9 194.5 L 176.8 201.5 L 178.8 205.5 L 181.6 213.5 L 182.6 218.5 L 183.0 229.5 L 180.9 240.5 L 176.0 251.5 L 181.8 258.5 L 184.8 263.5 L 188.7 273.5 L 189.9 279.5 L 190.3 285.5 L 190.0 292.5 L 188.8 298.5 L 186.8 304.5 L 183.9 310.5 L 179.0 317.5 L 173.5 323.0 L 168.5 326.8 L 163.5 329.8 L 155.5 332.9 Z
+            M 363.5 335.1 L 328.5 335.1 L 327.2 334.5 L 327.2 185.5 L 330.5 184.1 L 363.5 177.1 L 364.5 177.5 L 364.5 178.5 L 364.5 334.5 Z
+            M 419.5 336.7 L 408.5 336.0 L 402.5 334.6 L 395.5 331.5 L 390.5 328.0 L 386.3 323.5 L 382.2 316.5 L 380.2 310.5 L 379.1 302.5 L 379.3 203.5 L 415.5 195.8 L 416.2 196.5 L 416.2 223.5 L 417.5 224.0 L 433.5 224.0 L 434.9 224.5 L 434.9 260.5 L 433.5 261.1 L 417.5 261.1 L 416.2 261.5 L 416.2 262.5 L 416.2 290.5 L 417.0 297.5 L 419.5 302.5 L 422.5 304.9 L 426.5 305.8 L 433.5 305.0 L 434.5 305.0 L 434.9 305.5 L 434.9 331.5 L 431.5 333.8 L 425.5 335.7 Z
+            M 138.5 236.5 L 141.5 234.9 L 143.8 232.5 L 145.9 227.5 L 145.8 223.5 L 144.8 220.5 L 141.5 216.5 L 136.5 214.2 L 114.5 214.1 L 113.8 214.5 L 113.7 236.5 L 114.5 237.2 L 134.5 237.2 Z
+            M 262.5 336.6 L 254.5 336.6 L 243.5 334.8 L 237.5 332.8 L 229.5 328.9 L 223.0 324.5 L 218.5 320.5 L 213.5 315.0 L 208.5 307.5 L 205.2 300.5 L 203.1 294.5 L 201.2 283.5 L 201.2 274.5 L 203.2 263.5 L 207.1 253.5 L 213.5 243.5 L 220.5 236.1 L 230.5 229.0 L 241.5 224.3 L 251.5 222.1 L 266.5 222.2 L 275.5 224.2 L 286.5 229.0 L 293.4 233.5 L 302.0 241.5 L 307.8 249.5 L 313.0 260.5 L 315.7 272.5 L 315.8 285.5 L 313.8 295.5 L 311.7 301.5 L 308.7 307.5 L 304.0 314.5 L 296.4 322.5 L 287.5 329.0 L 276.5 333.9 L 268.5 335.9 Z
+            M 262.0 297.5 L 264.5 296.9 L 268.5 295.0 L 271.7 292.5 L 274.8 288.5 L 276.8 283.5 L 276.8 275.5 L 276.0 272.5 L 273.8 268.5 L 269.5 264.1 L 263.5 261.2 L 258.5 260.7 L 254.5 261.0 L 248.6 263.5 L 244.0 267.5 L 242.1 270.5 L 240.2 275.5 L 240.2 282.5 L 243.0 289.5 L 245.5 292.5 L 248.5 294.9 L 252.5 296.9 L 256.5 297.8 Z
+            M 144.2 297.5 L 146.5 296.8 L 149.6 294.5 L 151.9 291.5 L 153.0 288.5 L 152.9 283.5 L 151.8 280.5 L 147.5 276.1 L 145.5 275.1 L 141.5 274.5 L 114.5 274.5 L 113.7 275.5 L 113.8 297.5 L 114.5 297.9 L 141.5 297.9 Z
+            M 262.5 386.8 L 254.5 386.8 L 249.5 384.9 L 244.3 380.5 L 242.2 377.5 L 240.3 372.5 L 240.2 365.5 L 242.3 359.5 L 244.5 356.5 L 248.5 353.0 L 251.5 351.4 L 255.5 350.2 L 262.5 350.4 L 265.5 351.3 L 269.5 353.5 L 271.9 355.5 L 274.8 359.5 L 276.8 364.5 L 276.8 372.5 L 274.9 377.5 L 270.5 382.9 L 267.5 384.9 Z"/>
+    </g>""",
     # Uber (white "Uber" wordmark, matching the app icon)
     "ic_uber": """<g transform="translate(97.5, 94.5) scale(0.8049) translate(-97.5, -94.5)"><text x="96" y="116" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="60" fill="#D6DDF7" text-anchor="middle">Uber</text></g>""",
     # EasyPark (traced lowercase "e" brand mark)
