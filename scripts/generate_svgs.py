@@ -298,8 +298,26 @@ icons = {
             <text x="150" y="156" font-family="sans-serif" font-weight="bold" font-size="16" fill="#313133" text-anchor="middle">PRO</text>
         </g>
     </g>""",
-    # 64. Dott
-    "ic_dott": """<g transform="translate(96.0, 94.0) scale(0.839) translate(-96.0, -94.0)"><text x="96" y="116" font-family="sans-serif" font-weight="bold" font-size="58" fill="#D6DDF7" text-anchor="middle">dott</text></g>""",
+    # 64. Dott (com.ridedott.rider), retraced for #350. The old glyph was a generic sans-serif
+    #   "dott" set as <text>; the real mark is Dott's own rounded wordmark. Traced off the Play
+    #   512 tile: white ink on blue (0, 168, 233), coverage field = R / 255. Four letters plus
+    #   the counters of the "d" and "o", taken from the 0.5 contour of the coverage field and
+    #   Douglas-Peucker'd at 0.35 px: 189 nodes. Against the tile: area 17,113 vs 17,138,
+    #   coverage L1 303, IoU 0.994.
+    #   Ink bbox x 97-414, y 203-309 (aspect 3.0), placed on its centre (255.5, 256).
+    #   Scale 0.36: furthest corner at r 59.5, ink 2,218 px. For the pack's icons of aspect
+    #   2.5-3.6 the medians are r 61.9 / ink 1,737, but those are mostly light wordmarks;
+    #   these letters are heavy, so matching the reach (0.375) runs the ink 40% over. 0.36
+    #   splits it, sitting with the heavy wordmarks of that aspect (ic_kfc, ic_wow).
+    "ic_dott": """<g transform="translate(96, 96) scale(0.36) translate(-255.5, -256)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M144.5 308.6 L 136.5 308.6 L 125.5 306.0 L 115.7 300.5 L 109.7 295.5 L 106.5 291.9 L 101.4 283.5 L 98.4 274.5 L 97.5 264.5 L 99.3 253.5 L 103.3 244.5 L 107.5 238.8 L 115.5 231.2 L 121.5 227.4 L 130.5 224.1 L 135.5 223.1 L 140.5 222.9 L 148.5 223.3 L 157.5 226.1 L 158.0 225.5 L 158.0 205.5 L 159.5 203.4 L 181.5 203.2 L 183.1 204.5 L 183.7 207.5 L 183.7 265.5 L 182.8 273.5 L 181.7 278.5 L 177.1 288.5 L 169.5 297.6 L 163.5 302.0 L 156.5 305.8 L 150.5 307.6 Z
+            M348.5 307.9 L 327.5 308.1 L 322.5 307.3 L 317.5 305.9 L 311.5 303.0 L 306.9 299.5 L 303.3 295.5 L 300.4 290.5 L 298.3 284.5 L 297.3 278.5 L 296.7 269.5 L 296.7 206.5 L 297.2 204.5 L 298.5 203.4 L 319.5 203.1 L 321.5 203.5 L 322.8 206.5 L 322.9 221.5 L 323.5 222.5 L 339.5 222.6 L 341.5 223.1 L 342.6 224.5 L 342.7 243.5 L 341.8 245.5 L 339.5 246.2 L 323.2 246.5 L 322.8 247.5 L 322.9 271.5 L 323.3 275.5 L 324.2 278.5 L 327.5 282.5 L 331.5 284.0 L 337.5 284.7 L 347.5 284.8 L 349.5 285.8 L 350.1 287.5 L 350.1 305.5 L 349.5 307.3 Z
+            M413.5 307.6 L 411.5 308.1 L 392.5 308.1 L 386.5 307.3 L 382.5 306.1 L 377.5 304.0 L 372.5 300.7 L 368.3 296.5 L 365.5 292.3 L 362.4 283.5 L 361.1 273.5 L 360.9 207.5 L 361.4 204.5 L 362.5 203.5 L 364.5 203.1 L 385.5 203.4 L 386.9 205.5 L 387.0 221.5 L 387.5 222.5 L 403.5 222.5 L 405.5 223.0 L 406.5 223.8 L 406.8 243.5 L 406.1 245.5 L 404.5 246.2 L 387.3 246.5 L 387.1 271.5 L 388.2 277.5 L 390.5 281.4 L 392.5 282.9 L 394.5 283.8 L 400.5 284.7 L 411.5 284.8 L 413.6 285.5 L 414.3 287.5 L 414.3 305.5 Z
+            M243.5 308.6 L 237.5 308.6 L 227.5 306.8 L 219.5 303.3 L 213.5 299.2 L 206.8 292.5 L 202.5 286.3 L 199.2 278.5 L 197.4 269.5 L 197.3 261.5 L 199.3 252.5 L 202.3 245.5 L 206.1 239.5 L 212.8 232.5 L 218.5 228.4 L 224.5 225.5 L 232.5 223.1 L 240.5 222.5 L 249.5 223.3 L 258.5 226.4 L 266.5 231.3 L 272.1 236.5 L 276.7 242.5 L 280.7 250.5 L 282.8 258.5 L 283.5 265.5 L 282.6 274.5 L 279.6 283.5 L 275.6 290.5 L 268.5 298.1 L 261.5 303.1 L 253.5 306.7 Z
+            M145.6 285.5 L 150.5 283.6 L 153.5 281.6 L 158.6 275.5 L 160.9 269.5 L 160.8 261.5 L 157.9 254.5 L 155.5 251.4 L 152.5 249.0 L 149.5 247.1 L 146.5 246.1 L 142.5 245.2 L 138.5 245.3 L 132.5 247.0 L 130.5 248.1 L 127.5 250.0 L 124.3 253.5 L 121.0 260.5 L 120.4 264.5 L 121.0 270.5 L 122.4 274.5 L 124.2 277.5 L 129.5 282.8 L 136.5 285.7 L 141.5 286.0 Z
+            M245.2 285.5 L 251.5 282.8 L 256.9 277.5 L 260.0 271.5 L 260.8 267.5 L 260.6 263.5 L 259.8 259.5 L 258.0 255.5 L 253.5 250.0 L 248.5 246.9 L 246.5 246.2 L 242.5 245.3 L 238.5 245.2 L 232.5 246.8 L 228.5 249.0 L 223.1 254.5 L 220.2 261.5 L 220.1 268.5 L 221.1 272.5 L 223.1 276.5 L 225.3 279.5 L 228.8 282.5 L 230.5 283.6 L 236.5 285.8 L 240.5 286.1 Z"/>
+    </g>""",
     # 67. SoundCloud
     "ic_soundcloud": """<g transform="translate(98.5, 94.0) scale(0.9083) translate(-98.5, -94.0)"><rect x="44" y="96" width="6" height="24" rx="3" fill="#D6DDF7"/>
     <rect x="54" y="88" width="6" height="32" rx="3" fill="#D6DDF7"/>
