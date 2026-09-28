@@ -10,6 +10,7 @@
         <item>I applied the pack, but some apps still have their old icon.</item>
         <item>Can I get an icon for an app that is missing?</item>
         <item>An icon changed after an update. Why?</item>
+        <item>An icon does not match the app\'s current logo.</item>
         <item>Does the pack work on my launcher?</item>
     </string-array>
 
@@ -18,6 +19,7 @@
         <item>That app is not in the pack yet. The Home tab shows how many of your apps are covered, and the Request tab lets you ask for the missing ones.</item>
         <item>Yes. Open the Request tab, tick the apps you want and send the request. It arrives as a small archive with each app\'s current icon and the entry needed to add it.</item>
         <item>Icons are traced from an app\'s current artwork. When a brand redesigns its logo, the icon is retraced to match.</item>
+        <item>Open the Icons tab, tap the icon and choose Request change. It opens a prefilled GitHub issue — describe what differs and submit it, and the icon is retraced from the app\'s current artwork.</item>
         <item>Any launcher that supports third-party icon packs will work — Nova, Lawnchair, Niagara, Apex, Action, Smart and many more. Some stock launchers, including the Pixel and Nothing launchers, do not support icon packs at all.</item>
     </string-array>
 

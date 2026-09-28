@@ -28,6 +28,7 @@
     <!-- ==== Icons ==== -->
     <string name="icons_search_hint">Icons suchen</string>
     <string name="icons_no_results">Keine Icons passen zu dieser Suche.</string>
+    <string name="icons_request_change">Änderung anfragen</string>
 
     <!-- ==== Anwenden ==== -->
     <string name="apply_description">Wähle deinen Launcher, um das Icon Pack anzuwenden. Bei Launchern, die als installiert markiert sind, genügt meist ein Tippen.</string>

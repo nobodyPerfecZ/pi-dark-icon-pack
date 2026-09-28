@@ -26,6 +26,9 @@
     <!-- ==== Icons ==== -->
     <string name="icons_search_hint">Search icons</string>
     <string name="icons_no_results">No icons match that search.</string>
+    <string name="icons_request_change">Request change</string>
+    <!-- Mirrors the title in .github/ISSUE_TEMPLATE/icon_change.md. -->
+    <string name="icon_change_issue_title" translatable="false">[ICON] Change app icon \'%1$s\'</string>
 
     <!-- ==== Apply ==== -->
     <string name="apply_description">Pick your launcher to apply the icon pack. Launchers marked as installed can usually be switched over with a single tap.</string>

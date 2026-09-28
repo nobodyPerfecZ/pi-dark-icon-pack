@@ -43,8 +43,8 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │       │   ├── data/              # IconPackRepository (parses the generated XMLs),
 │       │   │                      #   InstalledAppsRepository (coverage + missing apps),
 │       │   │                      #   SettingsRepository, LauncherCatalog
-│       │   ├── domain/            # IconRequestBuilder (the prefilled GitHub issue URL),
-│       │   │                       #   LauncherApplier
+│       │   ├── domain/            # IconRequestBuilder / IconChangeRequestBuilder (the
+│       │   │                       #   prefilled GitHub issue URLs), LauncherApplier
 │       │   └── util/              # drawable-by-name lookup, HTML text, icon mask shapes
 │       └── res/
 │           ├── xml/            # appfilter/drawable/theme_resources GENERATED; shortcuts,
@@ -84,9 +84,11 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │   ├── images/                 # README logo + preview
 │   └── fonts/                  # Space Grotesk licence
 ├── .github/
-│   ├── ISSUE_TEMPLATE/         # bug / feature / icon_request / chore / question .md
-│   │                           #   + config.yml. icon_request.md is what the app's Request
-│   │                           #   screen prefills (whole `body`) — headings are a contract
+│   ├── ISSUE_TEMPLATE/         # bug / feature / icon_request / icon_change / chore /
+│   │                           #   question .md + config.yml. icon_request.md is what the
+│   │                           #   Request screen prefills, icon_change.md what the Icons
+│   │                           #   preview's "Request change" prefills (whole `body`) —
+│   │                           #   headings are a contract
 │   └── workflows/              # build.yml, lint.yml
 ├── build.gradle                # Spotless config + shared SDK levels (ext block)
 ├── settings.gradle
@@ -125,6 +127,7 @@ Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`
 - [Bug report](.github/ISSUE_TEMPLATE/bug.md)
 - [Feature request](.github/ISSUE_TEMPLATE/feature.md) 
 - [Icon request](.github/ISSUE_TEMPLATE/icon_request.md) 
+- [Icon change](.github/ISSUE_TEMPLATE/icon_change.md)
 - [Chore](.github/ISSUE_TEMPLATE/chore.md)
 - [Question](.github/ISSUE_TEMPLATE/question.md)
 - [Icon request](.github/ISSUE_TEMPLATE/icon_request.md)
@@ -176,6 +179,8 @@ Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`
   browser takes it from there. Keep those headings in step with
   `.github/ISSUE_TEMPLATE/icon_request.md`, and keep the `<item>` lines in the exact shape
   `generate_xmls.py` expects — pasteability into `categories` is the whole point of the format.
+  Change requests for an existing icon work the same way: `IconChangeRequestBuilder` mirrors
+  `.github/ISSUE_TEMPLATE/icon_change.md` and lists the packages the drawable themes.
 - **Apply screen:** `data/LauncherCatalog.kt` holds one entry per launcher. Only add a
   `DIRECT_INTENT` entry whose apply intent you have verified on a device — a wrong action string
   fails silently and reads as a broken pack. Unverified launchers belong in `MANUAL`.

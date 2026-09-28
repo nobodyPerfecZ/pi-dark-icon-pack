@@ -24,11 +24,21 @@ import com.nobodyperfecz.nobodydark.ui.theme.IconTileCharcoal
 import com.nobodyperfecz.nobodydark.util.IconShape
 
 @Composable
-fun IconPreviewDialog(icon: IconItem, shape: IconShape, onDismiss: () -> Unit) {
+fun IconPreviewDialog(
+    icon: IconItem,
+    shape: IconShape,
+    onRequestChange: () -> Unit,
+    onDismiss: () -> Unit,
+) {
     AlertDialog(
         onDismissRequest = onDismiss,
         confirmButton = {
             TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) }
+        },
+        dismissButton = {
+            TextButton(onClick = onRequestChange) {
+                Text(stringResource(R.string.icons_request_change))
+            }
         },
         title = { Text(icon.displayName) },
         text = {

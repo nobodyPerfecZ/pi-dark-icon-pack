@@ -58,7 +58,9 @@ fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -
     val factory = remember {
         viewModelFactory {
             initializer { HomeViewModel(container.iconPack, container.installedApps) }
-            initializer { IconsViewModel(container.iconPack, container.settings) }
+            initializer {
+                IconsViewModel(container.appContext, container.iconPack, container.settings)
+            }
         }
     }
 
