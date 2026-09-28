@@ -98,8 +98,11 @@ object IconRequestBuilder {
         appendLine("- [X] I have listed every launcher activity, not just the package name.")
     }
 
-    private fun playStoreUrl(app: InstalledApp): String =
-        "https://play.google.com/store/apps/details?id=${app.packageName}"
+    private fun playStoreUrl(app: InstalledApp): String = playStoreUrl(app.packageName)
+
+    /** Shared with [IconChangeRequestBuilder], so both kinds of request link apps the same way. */
+    internal fun playStoreUrl(packageName: String): String =
+        "https://play.google.com/store/apps/details?id=$packageName"
 
     private fun appfilterFragment(activities: List<InstalledApp>): String = buildString {
         for (app in activities) {
@@ -111,7 +114,7 @@ object IconRequestBuilder {
         }
     }
 
-    private fun deviceInfo(): String = buildString {
+    internal fun deviceInfo(): String = buildString {
         appendLine("Manufacturer : ${Build.MANUFACTURER}")
         appendLine("Model : ${Build.MODEL}")
         appendLine("Android Version : ${Build.VERSION.RELEASE} (SDK ${Build.VERSION.SDK_INT})")
