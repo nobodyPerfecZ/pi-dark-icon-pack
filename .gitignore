@@ -42,8 +42,10 @@ captures/
 .idea/tasks.xml
 .idea/libraries
 
-# Keystore files
+# Keystore files and their passwords (see keystore.properties.example)
 *.jks
+*.keystore
+keystore.properties
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild

@@ -92,6 +92,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │   │                           #   headings are a contract
 │   └── workflows/              # build.yml, lint.yml
 ├── build.gradle                # Spotless config + shared SDK levels (ext block)
+├── keystore.properties.example # Template for the untracked release-signing config
 ├── settings.gradle
 ├── gradle.properties
 ├── README.md
@@ -102,6 +103,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 ## Commands
 
 - **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease` (what CI builds)
+- **Signed release:** copy `keystore.properties.example` to `keystore.properties` (untracked) and fill it in, or export `SIGNING_STORE_FILE` / `SIGNING_STORE_PASSWORD` / `SIGNING_KEY_ALIAS` / `SIGNING_KEY_PASSWORD`. Without either, `assembleRelease` emits `*-release-unsigned.apk` — that is what CI builds, and it does not install. Verify with `apksigner verify --print-certs <apk>`.
 - **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
 - **Python lint:** `ruff check scripts` · **Format:** `ruff format scripts`
 - **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
@@ -200,7 +202,9 @@ Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`
   and why its scale was chosen. This is the only record of the trace; it is what makes a later
   retrace possible.
 - **Secrets:** the app has no licence checker, billing, or network access of any kind.
-  `local.properties` is untracked and stays that way.
+  `local.properties`, `keystore.properties` and the keystore itself (`*.jks`, `*.keystore`) are
+  untracked and stay that way. Sign every release with the SAME key — an APK signed with a
+  different one cannot update an existing install.
 
 ## Icon Style Guide
 

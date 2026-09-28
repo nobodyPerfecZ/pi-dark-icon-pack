@@ -3,6 +3,18 @@ plugins {
     id 'org.jetbrains.kotlin.plugin.compose'
 }
 
+// Release signing. The keystore and its passwords never enter the repo: they come from an
+// untracked keystore.properties at the project root or, for CI, from environment variables.
+// Without either, the release build is left unsigned, so CI keeps building on forks and PRs
+// that have no access to the key.
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('keystore.properties')
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+def signingValue = { String key, String env -> keystoreProperties.getProperty(key) ?: System.getenv(env) }
+def releaseStoreFile = signingValue('storeFile', 'SIGNING_STORE_FILE')
+
 android {
     compileSdk = rootProject.ext.CompileSdk
 
@@ -32,8 +44,22 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 
+    signingConfigs {
+        release {
+            if (releaseStoreFile) {
+                storeFile = rootProject.file(releaseStoreFile)
+                storePassword = signingValue('storePassword', 'SIGNING_STORE_PASSWORD')
+                keyAlias = signingValue('keyAlias', 'SIGNING_KEY_ALIAS')
+                keyPassword = signingValue('keyPassword', 'SIGNING_KEY_PASSWORD')
+            }
+        }
+    }
+
     buildTypes {
         release {
+            if (releaseStoreFile) {
+                signingConfig = signingConfigs.release
+            }
             debuggable false
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
