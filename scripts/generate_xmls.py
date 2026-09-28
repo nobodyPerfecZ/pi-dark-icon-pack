@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 import os
 
+from banner import print_banner
+
+print_banner(
+    "~ DARK ICON PACK",
+    subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
+)
+
 script_dir = os.path.dirname(os.path.abspath(__file__))
 xml_dir = os.path.abspath(
     os.path.join(script_dir, "..", "app", "src", "main", "res", "xml")
