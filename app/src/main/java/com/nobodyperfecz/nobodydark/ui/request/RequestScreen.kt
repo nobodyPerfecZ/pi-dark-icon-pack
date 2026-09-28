@@ -1,7 +1,11 @@
 package com.nobodyperfecz.nobodydark.ui.request
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.Image as ComposeImage
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -14,128 +18,163 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Checkbox
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
-import com.nobodyperfecz.nobodydark.util.startSafely
+import com.nobodyperfecz.nobodydark.util.openUrl
 import com.nobodyperfecz.nobodydark.util.toImageBitmap
+import kotlinx.coroutines.launch
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val pm = context.packageManager
+    val snackbarHostState = remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    val failedMessage = stringResource(R.string.request_send_failed)
+
+    LifecycleResumeEffect(viewModel) {
+        viewModel.refresh()
+        onPauseOrDispose {}
+    }
 
     Box(modifier = Modifier.fillMaxSize().padding(contentPadding)) {
-        when {
-            state.loading -> CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
-            state.apps.isEmpty() ->
-                Text(
-                    text = stringResource(R.string.request_all_covered),
-                    style = MaterialTheme.typography.bodyLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.align(Alignment.Center).padding(32.dp),
-                )
-            else ->
-                LazyColumn(
-                    contentPadding =
-                        PaddingValues(start = 8.dp, end = 8.dp, top = 8.dp, bottom = 96.dp)
-                ) {
-                    item {
-                        Row(
-                            modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Text(
-                                text =
-                                    stringResource(
-                                        R.string.request_selected,
-                                        state.selected.size,
-                                        state.apps.size,
-                                    ),
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                            TextButton(onClick = viewModel::toggleAll) {
-                                Text(stringResource(R.string.request_select_all))
-                            }
-                        }
-                    }
-                    items(state.apps, key = { it.component }) { app ->
-                        val icon =
-                            remember(app.component) {
-                                runCatching {
-                                        pm.getApplicationIcon(app.packageName).toImageBitmap(96)
-                                    }
-                                    .getOrNull()
-                            }
-                        Row(
-                            modifier =
-                                Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Checkbox(
-                                checked = app.component in state.selected,
-                                onCheckedChange = { viewModel.toggle(app) },
-                            )
-                            if (icon != null) {
-                                ComposeImage(
-                                    bitmap = icon,
-                                    contentDescription = null,
-                                    modifier = Modifier.size(40.dp),
-                                )
-                                Spacer(Modifier.width(12.dp))
-                            }
-                            Column {
-                                Text(
-                                    text = app.label,
-                                    style = MaterialTheme.typography.bodyLarge,
-                                    color = MaterialTheme.colorScheme.onSurface,
-                                )
-                                Text(
-                                    text = app.packageName,
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                )
-                            }
-                        }
-                    }
-                }
-        }
-
-        if (state.selected.isNotEmpty()) {
-            ExtendedFloatingActionButton(
-                onClick = {
-                    viewModel.buildRequest { intent ->
-                        context.startSafely(
-                            android.content.Intent.createChooser(
-                                intent,
-                                context.getString(R.string.request_send),
-                            )
+        PullToRefreshBox(
+            isRefreshing = state.refreshing,
+            onRefresh = { viewModel.refresh(showIndicator = true) },
+            modifier = Modifier.fillMaxSize(),
+        ) {
+            when {
+                state.loading ->
+                    CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
+                state.apps.isEmpty() ->
+                    // Scrollable only so the pull-to-refresh gesture has something to pull on —
+                    // this is exactly the state a user refreshes from after installing an app.
+                    Box(
+                        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text(
+                            text = stringResource(R.string.request_all_covered),
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(32.dp),
                         )
                     }
-                },
-                modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
-            ) {
-                Text(
-                    if (state.building) stringResource(R.string.request_building)
-                    else stringResource(R.string.request_send)
-                )
+                else ->
+                    LazyColumn(
+                        contentPadding =
+                            PaddingValues(start = 8.dp, end = 8.dp, top = 8.dp, bottom = 96.dp)
+                    ) {
+                        items(state.apps, key = { it.component }) { app ->
+                            val icon =
+                                remember(app.component) {
+                                    runCatching {
+                                            pm.getApplicationIcon(app.packageName).toImageBitmap(96)
+                                        }
+                                        .getOrNull()
+                                }
+                            Row(
+                                modifier =
+                                    Modifier.fillMaxWidth()
+                                        .selectable(
+                                            selected = app.component == state.selected,
+                                            onClick = { viewModel.toggle(app) },
+                                            role = Role.RadioButton,
+                                        )
+                                        .padding(horizontal = 8.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                // The row handles the click, so the button only mirrors state.
+                                RadioButton(
+                                    selected = app.component == state.selected,
+                                    onClick = null,
+                                )
+                                Spacer(Modifier.width(12.dp))
+                                if (icon != null) {
+                                    ComposeImage(
+                                        bitmap = icon,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(40.dp),
+                                    )
+                                    Spacer(Modifier.width(12.dp))
+                                }
+                                Column {
+                                    Text(
+                                        text = app.label,
+                                        style = MaterialTheme.typography.bodyLarge,
+                                        color = MaterialTheme.colorScheme.onSurface,
+                                    )
+                                    Text(
+                                        text = app.packageName,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    )
+                                }
+                            }
+                        }
+                    }
             }
         }
+
+        // Kept mounted so the button grows and fades rather than popping in on the first tick.
+        AnimatedVisibility(
+            visible = state.selected != null,
+            enter = scaleIn(initialScale = 0.8f) + fadeIn(),
+            exit = scaleOut(targetScale = 0.8f) + fadeOut(),
+            modifier = Modifier.align(Alignment.BottomEnd).padding(20.dp),
+        ) {
+            ExtendedFloatingActionButton(
+                onClick = {
+                    val url = viewModel.issueUrl()
+                    if (url != null && context.openUrl(url)) {
+                        viewModel.onRequestSent()
+                    } else {
+                        scope.launch { snackbarHostState.showSnackbar(failedMessage) }
+                    }
+                },
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_about_github),
+                    contentDescription = null,
+                    modifier = Modifier.size(20.dp),
+                )
+                Spacer(Modifier.width(12.dp))
+                Text(stringResource(R.string.request_send))
+            }
+        }
+
+        SnackbarHost(
+            hostState = snackbarHostState,
+            modifier = Modifier.align(Alignment.BottomCenter).padding(16.dp),
+        )
     }
 }

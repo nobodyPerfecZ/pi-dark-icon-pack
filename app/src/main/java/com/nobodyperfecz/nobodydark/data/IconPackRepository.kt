@@ -24,7 +24,7 @@ class IconPackRepository(private val context: Context) {
 
     private val mutex = Mutex()
     private var categoriesCache: List<IconCategory>? = null
-    private var componentsCache: Set<String>? = null
+    private var componentsCache: Map<String, String>? = null
 
     suspend fun categories(): List<IconCategory> =
         mutex.withLock {
@@ -35,7 +35,13 @@ class IconPackRepository(private val context: Context) {
     suspend fun iconCount(): Int = categories().sumOf { it.icons.size }
 
     /** Every `package/activity` the pack themes. */
-    suspend fun themedComponents(): Set<String> =
+    suspend fun themedComponents(): Set<String> = componentDrawables().keys
+
+    /** Every `package/activity` that [drawableName] is mapped to, in appfilter order. */
+    suspend fun componentsFor(drawableName: String): List<String> =
+        componentDrawables().filterValues { it == drawableName }.keys.toList()
+
+    private suspend fun componentDrawables(): Map<String, String> =
         mutex.withLock {
             componentsCache
                 ?: withContext(Dispatchers.IO) { parseAppfilterXml() }.also { componentsCache = it }
@@ -73,18 +79,24 @@ class IconPackRepository(private val context: Context) {
         return categories.filter { it.icons.isNotEmpty() }
     }
 
-    private fun parseAppfilterXml(): Set<String> {
-        // Entries look like: component="ComponentInfo{package/activity}"
-        val components = mutableSetOf<String>()
+    /** `package/activity` -> drawable name, in file order. */
+    private fun parseAppfilterXml(): Map<String, String> {
+        // Entries look like: component="ComponentInfo{package/activity}" drawable="ic_foo"
+        val components = linkedMapOf<String, String>()
         readXml(R.xml.appfilter, Unit) { parser ->
             var event = parser.eventType
             while (event != XmlPullParser.END_DOCUMENT) {
                 if (event == XmlPullParser.START_TAG && parser.name == "item") {
                     val component = parser.getAttributeValue(null, "component")
+                    val drawable = parser.getAttributeValue(null, "drawable")
                     if (
-                        component != null && component.startsWith(PREFIX) && component.endsWith("}")
+                        component != null &&
+                            drawable != null &&
+                            component.startsWith(PREFIX) &&
+                            component.endsWith("}")
                     ) {
-                        components += component.substring(PREFIX.length, component.length - 1)
+                        components[component.substring(PREFIX.length, component.length - 1)] =
+                            drawable
                     }
                 }
                 event = parser.next()

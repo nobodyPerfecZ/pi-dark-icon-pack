@@ -18,12 +18,7 @@
     <string name="close">Schließen</string>
 
     <!-- ==== Start ==== -->
-    <string name="home_description">
-        <![CDATA[
-            Ein per Skript erzeugtes <b>dunkles Icon Pack</b> &#8212; flache anthrazitfarbene Kreise mit sanften
-            perlblauen Symbolen, damit dein Homescreen ruhig und einheitlich bleibt.
-        ]]>
-    </string>
+    <string name="home_description">Ein elegantes, dunkles Icon Pack für Android mit einem markanten blauen Unterton.</string>
     <string name="start_icon_count">Icons im Pack</string>
     <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
     <string name="start_missing_apps">deiner installierten Apps sind noch nicht abgedeckt</string>
@@ -33,6 +28,7 @@
     <!-- ==== Icons ==== -->
     <string name="icons_search_hint">Icons suchen</string>
     <string name="icons_no_results">Keine Icons passen zu dieser Suche.</string>
+    <string name="icons_request_change">Änderung anfragen</string>
 
     <!-- ==== Anwenden ==== -->
     <string name="apply_description">Wähle deinen Launcher, um das Icon Pack anzuwenden. Bei Launchern, die als installiert markiert sind, genügt meist ein Tippen.</string>
@@ -50,11 +46,8 @@
     <string name="apply_manual_unsupported">Dieser Launcher unterstützt keine Icon Packs von Drittanbietern. Nutze einen Launcher, der das kann — Nova, Lawnchair oder Niagara funktionieren alle.</string>
 
     <!-- ==== Icon-Anfrage ==== -->
-    <string name="request_email_subject">Icon-Anfrage - %1$s</string>
-    <string name="request_select_all">Alle auswählen</string>
-    <string name="request_selected">%1$d von %2$d ausgewählt</string>
-    <string name="request_send">Anfrage senden</string>
-    <string name="request_building">Wird erstellt…</string>
+    <string name="request_send">Icon anfragen</string>
+    <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>
     <string name="request_all_covered">Jede App auf deinem Gerät hat bereits ein Icon. Es gibt nichts anzufragen.</string>
 
     <!-- ==== Einstellungen ==== -->
@@ -63,9 +56,9 @@
     <string name="group_app">App</string>
     <string name="group_project">Projekt</string>
     <string name="group_legal">Rechtliches</string>
-    <string name="settings_faqs_desc">Pack anwenden, fehlende Icons und was sich geändert hat.</string>
+    <string name="settings_faqs_desc">Antworten auf häufige Fragen</string>
     <string name="settings_theme">Design</string>
-    <string name="theme_system">Systemeinstellung folgen</string>
+    <string name="theme_system">Systemeinstellung</string>
     <string name="theme_light">Hell</string>
     <string name="theme_dark">Dunkel</string>
     <string name="settings_icon_shape">Icon-Form</string>
@@ -76,28 +69,34 @@
     <string name="icon_shape_square">Quadrat</string>
     <string name="icon_shape_teardrop">Tropfen</string>
     <string name="settings_version">Version</string>
-    <string name="settings_about_desc">Das Pack, der Autor und der installierte Stand.</string>
+    <string name="settings_about_desc">Infos zur App</string>
 
     <!-- ==== Über ==== -->
     <string name="about_desc">
         <![CDATA[
-            Macher von <b>nobodyPerfecZ Dark Icon Pack</b> &#8212; einem minimalistischen dunklen Icon Pack.
-            Jedes Icon wird per Skript als Vektor erzeugt und bleibt dadurch in jeder Größe gestochen scharf.
-            Fehlt ein Icon? Sende direkt aus dieser App eine Anfrage.
+            Hi, ich bin <b>nobodyPerfecZ</b>! 👋<br/>
+            Ich bin ein leidenschaftlicher Entwickler und baue in meiner Freizeit am liebsten klare,
+            nützliche und intuitive Tools.<br/><br/>
+            Ich glaube, dass die beste Software auf Zusammenarbeit und Vertrauen aufbaut. Deshalb ist
+            meine Philosophie einfach: Open Source und Spenden statt Closed Source und bezahlter Abos.
+            Meine Tools sollen echte Probleme lösen, und ich halte sie kostenlos, damit jeder sie nutzen
+            kann.<br/><br/>
+            Wenn dir meine Arbeit den Tag ein bisschen leichter gemacht hat, freue ich mich über deine
+            Unterstützung! ☕
         ]]>
     </string>
     <string name="about_github">GitHub</string>
-    <string name="about_github_desc">Quellcode, Issues und Releases</string>
+    <string name="about_github_desc">Projekt auf GitHub ansehen</string>
     <string name="about_rate">Bewerten</string>
     <string name="about_rate_desc">Hinterlasse eine Bewertung bei Google Play</string>
     <string name="about_share">Teilen</string>
-    <string name="about_share_desc">Erzähl jemandem von dem Pack</string>
+    <string name="about_share_desc">Die App mit Freunden teilen</string>
     <string name="about_changelog">Änderungsverlauf</string>
     <string name="about_changelog_desc">Was sich in dieser Version geändert hat</string>
-    <string name="about_licenses_desc">Worauf diese App aufbaut</string>
+    <string name="about_licenses_desc">Infos zu den Lizenzen</string>
     <string name="about_privacy">Datenschutz</string>
-    <string name="about_privacy_desc">Die App sammelt nichts — melde dich bei Fragen einfach</string>
-    <string name="licenses_description">Diese App baut auf der folgenden Open-Source-Arbeit auf.</string>
+    <string name="about_privacy_desc">Kontakt bei Datenschutzfragen</string>
+    <string name="licenses_description">Diese App nutzt die folgenden Open-Source-Projekte.</string>
 
     <!-- ==== Verknüpfungen ==== -->
     <string name="shortcut_apply">Anwenden</string>

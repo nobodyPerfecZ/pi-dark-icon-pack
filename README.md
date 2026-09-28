@@ -14,7 +14,7 @@
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-278-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-385-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">
@@ -30,8 +30,9 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 
 ## Features ✨
 
-- **278 hand-drawn icons**, with new ones added by request
-- **Icon requests from inside the app** — missing an icon? Send a request in a few taps
+- **308 hand-drawn icons**, with new ones added by request
+- **Icon requests from inside the app** — missing an icon? Pick the apps and the app opens a
+  prefilled GitHub issue for you
 - **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
 - **Dark and light** theming, plus an icon-shape preview
 - **English and German** localization
@@ -55,7 +56,8 @@ The APK lands in `app/build/outputs/apk/debug/`.
 1. Install the APK on your device
 2. Open your launcher's settings and select **nobodyPerfecZ Dark** as the icon pack —
    or open the app and apply it directly from the **Apply** section
-3. Missing an icon? Open the app and send an **icon request** in a few taps
+3. Missing an icon? Open the app, pick the apps under **Request**, and it opens a prefilled
+   [icon request issue](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues/new?template=icon_request.md) for you
 
 ## Icon Workflow 🎨
 

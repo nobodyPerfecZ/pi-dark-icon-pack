@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 import os
 
+from banner import print_banner
+
+print_banner(
+    "~ DARK ICON PACK",
+    subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
+)
+
 script_dir = os.path.dirname(os.path.abspath(__file__))
 xml_dir = os.path.abspath(
     os.path.join(script_dir, "..", "app", "src", "main", "res", "xml")
@@ -143,6 +150,31 @@ categories = {
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity"),
+        # HolidayCheck (com.holidaycheck): Hotel reviews and package-holiday booking.
+        # No icon pack carries HolidayCheck (Arcticons, Delta-Icons, Lawnicons all miss it) and no
+        # device was reachable, so the component comes from the decompiled APK manifest in a
+        # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of 54 activities exactly
+        # one carries MAIN + LAUNCHER, no aliases. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_holidaycheck", "com.holidaycheck/com.holidaycheck.splash.SplashActivity"),
+        # trivago (com.trivago): Hotel price comparison.
+        # ft.main.frontend.MainActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 50 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases; all three packs carry it too. ft.splash.frontend.SplashActivity no longer exists in
+        # that build at all -- the app dropped its splash activity -- so it is the older name, carried
+        # by Arcticons and Lawnicons, and is mapped for older builds. Confirm on a device.
+        ("ic_trivago", "com.trivago/com.trivago.ft.main.frontend.MainActivity"),
+        ("ic_trivago", "com.trivago/com.trivago.ft.splash.frontend.SplashActivity"),
+        # Ryanair (com.ryanair.cheapflights): Airline booking and boarding passes.
+        # ui.SplashScreenActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 122 activities it is the only one with MAIN + LAUNCHER, no aliases;
+        # all three packs carry it too. The second entry, whose class string equals the package, parses
+        # as class "cheapflights" in package "com.ryanair" -- legal but unusual, absent from that build,
+        # and carried only by Arcticons and Lawnicons. It is either a genuine legacy launcher or a
+        # malformed icon request; mapped anyway, since a component that does not exist costs nothing
+        # while omitting a real one loses the icon silently. Left out: the Play archived-app stub.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_ryanair", "com.ryanair.cheapflights/com.ryanair.cheapflights.ui.SplashScreenActivity"),
+        ("ic_ryanair", "com.ryanair.cheapflights/com.ryanair.cheapflights"),
         ("ic_airbnb", "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivity"),
         ("ic_booking", "com.booking/com.booking.CityListActivity-Launcher"),
@@ -152,6 +184,12 @@ categories = {
         ("ic_booking", "com.booking/com.booking.startup.HomeActivityDefaultIcon"),
         ("ic_booking", "com.booking/com.booking.startup.HomeActivityMonochromeIcon"),
         ("ic_booking", "com.booking/com.booking.MainActivity"),
+        # Omio (com.goeuro.rosie): Travel booking platform for trains, buses, flights & ferries.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.goeuro.rosie.app.TopLevelActivity; legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity).
+        # Confirm on a device the next time Omio is installed.
+        ("ic_omio", "com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity"),
+        ("ic_omio", "com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.app.screen.MainActivity"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.HomeActivity_"),
         ("ic_chefkoch", "de.pixelhouse/de.pixelhouse.chefkoch.app.HomeActivity"),
@@ -162,9 +200,15 @@ categories = {
         ("ic_fitx", "de.fitx.mobile/de.fitx.mobile.MainActivity"),
         ("ic_fitx", "de.fitx.mobile/io.noexcuse.android.MainActivity"),
         ("ic_fitx", "de.fitx.mobile/de.fitx.mobile.ui.MainActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.gwh.home.saas.MainActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.google.androidbrowserhelper.trusted.LauncherActivity"),
-        ("ic_gwh_home", "com.gwh.home.saas/com.tns.NativeScriptActivity"),
+        # Freeletics (com.freeletics.lite): AI-powered fitness workouts & bodyweight training.
+        # Launcher components observed from official APK manifest and maintained appfilters
+        # (Arcticons and Lawnicons: StartActivity activity-alias, plus targetActivity KhonshuAppMainUiActivity).
+        ("ic_freeletics", "com.freeletics.lite/com.freeletics.activities.StartActivity"),
+        ("ic_freeletics", "com.freeletics.lite/com.freeletics.feature.appmain.KhonshuAppMainUiActivity"),
+        # GWH home: the app is built on immomio's white-label resident app, so the launcher
+        # activity sits in immomio's namespace. Observed on a device (SM-S931B, Android 16) via
+        # the app's own icon request (#344). The three earlier rows were guesses.
+        ("ic_gwh_home", "com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity"),
         ("ic_mi_fitness", "com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity"),
         ("ic_aok", "de.aoksystems.amg/de.aoksystems.amg.MainActivity"),
@@ -206,13 +250,96 @@ categories = {
         ("ic_lufthansa", "de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity"),
         ("ic_tk", "de.tk.tkapp/de.tk.tkapp.start.StartActivity"),
         ("ic_tk", "de.tk.tkapp/de.tk.tkapp.StartActivity"),
+        # Meine Barmer: not installed here and no device was reachable, so the component
+        # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
+        # Confirm on a device the next time Meine Barmer is installed.
+        ("ic_barmer", "de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity"),
+        # DAK App: component observed directly from the official APK's AndroidManifest.xml
+        ("ic_dak", "de.dak.dak_app/de.dak.startup.StartUpActivity"),
+        # DocMorris: MainActivity observed directly from the official APK's AndroidManifest.xml;
+        # SplashActivity mapped as alias in case custom launchers look for it.
+        ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.MainActivity"),
+        ("ic_docmorris", "de.docmorris.pharmacyapp/de.comventure.commerce.SplashActivity"),
+        # gesund.de: component observed directly from the official APK's AndroidManifest.xml
+        ("ic_gesund_de", "de.gesund.app/de.gesund.app.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.main.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.ui.flows.launch.LaunchActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.MainActivity"),
         ("ic_hellofresh", "com.hellofresh.androidapp/com.hellofresh.androidapp.SplashActivity"),
         ("ic_e_rezept", "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity"),
+        # Strava: not installed here and no device was reachable, so the components come
+        # from published appfilters. SplashActivity is corroborated by Arcticons, snow and
+        # frost. The seven below it are alternate-icon aliases -- Strava ships an in-app
+        # icon picker and each choice is its own activity-alias carrying MAIN/LAUNCHER, so
+        # the launcher resolves whichever one the user has enabled. All seven are mapped;
+        # without them the pack fails silently for anyone who changed their Strava icon.
+        # Same shape as the ic_blitzer_de_pro SplashActivityAlias entries in Tools. Only
+        # Arcticons lists the aliases, so they are single-source. The Play archived-app
+        # stub is left out. Confirm on a device the next time Strava is installed.
+        ("ic_strava", "com.strava/com.strava.SplashActivity"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityBlackIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityCyclingIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityGravelIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityLocalLegendIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRoadIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityRunningIcon"),
+        ("ic_strava", "com.strava/com.strava.SplashActivityTealIcon"),
+        # bergfex: Wandern & Tracking (com.bergfex.tour): Hiking and outdoor-tour planner and tracker.
+        # app.screen.main.MainActivity is observed from the official APK manifest (4.54.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Issue #333's screen.main.MainActivity (TapTrap, Dec 2024 build) has
+        # moved under .app. and no longer exists, so it is left out. Confirm on a device.
+        ("ic_bergfex_tour", "com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity"),
+        # Nike Run Club (com.nike.plusgps): GPS running tracker, audio guided runs & training plans.
+        # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.nike.plusgps.SplashActivity). Confirm on a device the next time Nike Run Club is installed.
+        ("ic_nike_run_club", "com.nike.plusgps/com.nike.plusgps.SplashActivity"),
+        # adidas Running (com.runtastic.android): GPS running & fitness tracker (formerly Runtastic).
+        # Launcher components observed from maintained appfilters (Arcticons, Lawnicons, MaterialOS:
+        # StartActivity and activities alias, plus legacy pro2 package alias). Confirm on a device the next time installed.
+        ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities.StartActivity"),
+        ("ic_adidas_running", "com.runtastic.android/com.runtastic.android.activities"),
+        ("ic_adidas_running", "com.runtastic.android.pro2/com.runtastic.android.activities.StartActivity"),
+        # komoot (de.komoot.android): Cycling, hiking, and outdoor route planner & navigation.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # RootActivity, alternate icon aliases RootActivityDefault/Classic/Inverted, and CardList/Inspiration activities).
+        # Confirm on a device the next time komoot is installed.
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityDefault"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityClassic"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.RootActivityInverted"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.app.CardListActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.app.InspirationActivity"),
+        ("ic_komoot", "de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity"),
+        # Uber Eats (com.ubercab.eats): Food-delivery marketplace.
+        # core.activity.LauncherActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 146 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases. app.feature.launch.LauncherActivity is the other name for the same screen, carried by
+        # Arcticons, Delta-Icons and Lawnicons, so it is mapped too. Left out: the Play archived-app
+        # stub, on the ic_sketchbook/ic_waze precedent, and com.postmates.android, which Delta-Icons
+        # lists against the same class -- Postmates is a separate Uber-owned brand with its own logo.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity"),
+        ("ic_uber_eats", "com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity"),
+        # Wolt (com.wolt.android): Food and retail delivery marketplace.
+        # activities.LauncherActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 84 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # activities.MainActivity still exists in that build but no longer declares a launcher filter;
+        # Arcticons, Delta-Icons and Lawnicons all carry it, so it is mapped for older builds.
+        # Not mapped: com.wolt.courierapp (Wolt Courier Partner), a separate app for couriers rather
+        # than a variant of this one. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_wolt", "com.wolt.android/com.wolt.android.activities.LauncherActivity"),
+        ("ic_wolt", "com.wolt.android/com.wolt.android.activities.MainActivity"),
+        # FC Bayern München (de.fcbayern.android): Official app of the German football club.
+        # FlavorSplashActivity is observed from the official APK manifest (5.11.1): the only activity with
+        # MAIN + LAUNCHER (plus LEANBACK_LAUNCHER), no aliases; matches Arcticons (issue #324). Confirm on a
+        # device the next time the app is installed.
+        ("ic_fc_bayern", "de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity"),
     ],
     "Education": [
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.mainactivity.screens.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.core.presentation.MainActivity"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.en.BabbelAppStartPage"),
+        ("ic_babbel", "com.babbel.mobile.android.en/com.babbel.mobile.android.SplashScreen"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.IntentHandler"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.DeckPicker"),
         ("ic_ankidroid", "com.ichi2.anki/com.ichi2.anki.StudyOptions"),
@@ -303,6 +430,15 @@ categories = {
         ("ic_programming_hub", "com.freeit.java/com.freeit.java.onboarding.ActivityStart"),
         ("ic_studysmarter", "com.studysmarter/com.studysmarter.MainActivity"),
         ("ic_studysmarter", "com.studysmarter/com.studysmarter.ui.MainActivity"),
+        # Moodle (com.moodle.moodlemobile): Open-source learning management system & course portal.
+        # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+        # MainActivity and Moodle launcher alias). Confirm on a device the next time Moodle is installed.
+        ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity"),
+        ("ic_moodle", "com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle"),
+        # simpleclub (com.simpleclub.android): Learning platform for German school & vocational training.
+        # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
+        # com.simpleclub.android.Activity). Confirm on a device the next time simpleclub is installed.
+        ("ic_simpleclub", "com.simpleclub.android/com.simpleclub.android.Activity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
@@ -524,6 +660,27 @@ categories = {
         ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.MainActivity"),
         ("ic_threads", "com.instagram.barcelona/com.instagram.barcelona.LauncherActivity"),
         ("ic_threads", "com.instagram.barcelona/com.instagram.mainactivity.MainActivity"),
+        # Mastodon (org.joinmastodon.android): Decentralized, open-source social network on the fediverse.
+        # Launcher component observed from the upstream AndroidManifest.xml and the Arcticons appfilter:
+        # MainActivity is the only activity carrying android.intent.category.LAUNCHER.
+        ("ic_mastodon", "org.joinmastodon.android/org.joinmastodon.android.MainActivity"),
+        # Bluesky (xyz.blueskyweb.app): Decentralized social network built on the AT Protocol.
+        # No upstream manifest to read (Expo project, android/ is generated and not committed), so
+        # the component comes from published appfilters: Arcticons, Delta-Icons and Lawnicons each
+        # carry exactly this one. Arcticons also lists com.google.android.archive.ReactivateActivity,
+        # the Play archived-app stub, left out on the ic_sketchbook/ic_waze precedent.
+        ("ic_bluesky", "xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity"),
+        # nebenan.de (de.nebenan.app): German neighbourhood social network.
+        # Not installed here, so the component comes from published appfilters; Arcticons, Delta-Icons,
+        # Lawnicons and snow each carry exactly this one and nothing else, so it is corroborated four ways.
+        ("ic_nebenan", "de.nebenan.app/de.nebenan.app.ui.main.LaunchActivity"),
+        # Jodel (com.tellm.android.app): Hyperlocal, anonymous community app.
+        # Not installed here, so the components come from published appfilters; Arcticons and Delta-Icons
+        # carry the same three and nothing else. The app has moved its launcher class twice and still
+        # exposes both older aliases, so all three are needed - dropping one silently loses the icon.
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.features.onboarding.activity.LauncherActivity"),
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.view.LauncherActivity"),
+        ("ic_jodel", "com.tellm.android.app/com.jodelapp.jodelandroidv3.view.Launcher"),
     ],
     "Messaging": [
         ("ic_whatsapp", "com.whatsapp/com.whatsapp.Main"),
@@ -591,6 +748,8 @@ categories = {
         ("ic_spotify", "com.spotify.music/com.spotify.music.ToastActivity"),
         ("ic_spotify", "com.spotify.music/com.spotify.music.main.MainScreenActivity"),
         ("ic_youtube_music", "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity"),
+        ("ic_apple_music", "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity"),
+        ("ic_apple_music", "com.apple.android.music/com.google.android.archive.ReactivateActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity"),
         ("ic_netflix", "com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewTabletActivity"),
@@ -613,6 +772,11 @@ categories = {
         ("ic_soundcloud", "com.soundcloud.android/com.soundcloud.android.main.LauncherActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity"),
         ("ic_ard_mediathek", "de.swr.avp.ard/de.swr.avp.ard.MainActivity"),
+        # ARD Sounds (de.ard.audiothek): ARD's podcast and radio app, formerly ARD Audiothek.
+        # MainActivity is observed from the official APK manifest (4.6.1, already "ARD Sounds"): the only
+        # activity with MAIN + LAUNCHER, no aliases; matches Arcticons and snow (issue #331). Confirm on a
+        # device the next time the app is installed.
+        ("ic_ard_sounds", "de.ard.audiothek/de.ard.audiothek.MainActivity"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityPortraitMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile"),
         ("ic_arte", "tv.arte.plus7/tv.arte.plus7.leanback.MainActivity"),
@@ -642,6 +806,11 @@ categories = {
         ("ic_zdf", "com.zdf.android.mediathek/com.zdf.android.mediathek.handheld.MainActivity"),
         ("ic_3sat", "com.mediathek_3sat.android/com.mediathek_3sat.android.MainActivity"),
         ("ic_magentatv", "de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity"),
+        ("ic_wow", "de.sky.online/com.nowtv.startup.StartupActivity"),
+        ("ic_wow", "de.sky.online/com.peacocktv.legacy.monolith.main.MainActivity"),
+        ("ic_rtl_plus", "de.rtli.tvnow/de.rtli.everest.activity.SplashActivity"),
+        ("ic_rtl_plus", "de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity"),
+        ("ic_rtl_plus", "de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.joyn.mobile.app.splash.SplashActivity"),
         ("ic_joyn", "de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity"),
@@ -678,7 +847,74 @@ categories = {
         ("ic_dazn", "com.dazn/com.dazn.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.app.MainActivity"),
         ("ic_dazn", "com.dazn/com.dazn.home.view.HomeActivity"),
-        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity"),
+        # Bundesliga: not installed here and no device was reachable, so the component
+        # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
+        # Confirm on a device the next time Bundesliga is installed.
+        ("ic_bundesliga", "com.bundesliga/com.bundesliga.MainActivity"),
+        # OneFootball: not installed here and no device was reachable, so the components
+        # come from published appfilters (Arcticons, Lawnicons, Delta) rather than
+        # `adb ... query-activities`. Confirm on a device the next time OneFootball is installed.
+        ("ic_onefootball", "de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity"),
+        ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity"),
+        ("ic_onefootball", "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity"),
+        # Apple TV: the launcher activity lives outside the package namespace. Observed on a
+        # device (SM-S931B, Android 16) via the app's own icon request (#341), and Arcticons
+        # carries the same component. The earlier `...appletv.MainActivity` was a guess.
+        ("ic_apple_tv", "com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity"),
+        # Pluto TV: SplashActivity observed on a device (SM-S931B, Android 16) via the app's own
+        # icon request (#342). EntryPoint is the pre-Paramount launcher from Arcticons.
+        ("ic_pluto_tv", "tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity"),
+        ("ic_pluto_tv", "tv.pluto.android/tv.pluto.android.EntryPoint"),
+        # Shazam: not installed here and no device was reachable, so the components come
+        # from published appfilters rather than `adb ... query-activities`. SplashActivity
+        # is the current one and is carried by Arcticons, CandyBar, snow and frost alike;
+        # the three legacy aliases below are in Arcticons and CandyBar. Left out:
+        # com.shazam.android.activities.MainActivity (Arcticons only, uncorroborated),
+        # vn.adflex.sdk.AdFlexSDKActivity (Arcticons only, a third-party ad SDK activity
+        # and plainly a bad submission), and com.google.android.archive.ReactivateActivity,
+        # the Play archived-app stub, on the ic_sketchbook precedent in Tools. The separate
+        # packages com.shazam.encore.android, com.shazam.android.lite and com.shazam.motoid
+        # are discontinued apps and are deliberately not mapped here. Confirm on a device
+        # the next time Shazam is installed.
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.SplashActivity"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.activities.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Splash"),
+        ("ic_shazam", "com.shazam.android/com.shazam.android.Home"),
+        # Deezer: not installed here and no device was reachable, so the components come
+        # from published appfilters. LauncherActivity is corroborated by Arcticons, snow
+        # and frost. The ten themed aliases are Arcticons-only and mapped anyway, on the
+        # ic_strava / ic_blitzer_de_pro precedent -- they are an in-app icon picker, and
+        # whichever one the user enabled is what the launcher resolves. DZMidlet and
+        # dz.ApplicationScreens are legacy names, distinctive enough not to be invented.
+        # Left out: com.jojoy.delegate.JojoyInstallerActivity (Jojoy is a modded-APK store,
+        # so that entry came off a repackaged build), the obfuscated RIzkE listed beside
+        # it, and the Play archived-app stub. Confirm on a device when Deezer is installed.
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines"),
+        ("ic_deezer", "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite"),
+        ("ic_deezer", "deezer.android.app/deezer.android.app.DZMidlet"),
+        ("ic_deezer", "deezer.android.app/dz.ApplicationScreens"),
+        # radio.de: not installed here, so the components come from published appfilters. Arcticons and
+        # Delta-Icons carry NO component in common for the free package -- Arcticons has ui.AppActivity,
+        # Delta-Icons has activity.LaunchActivity and activity.StartupActivity -- which reads as a
+        # launcher rename recorded at different times. All three are mapped so every build resolves.
+        # The prime package is the paid PRIME build, same mark with a magenta ring, identical once
+        # monochrome, on the ic_keepassdx free/pro/libre precedent; its three are in both packs.
+        # Left out: at.radio.android, which is radio.at, a sibling brand rather than a variant.
+        ("ic_radio_de", "de.radio.android/de.radio.android.ui.AppActivity"),
+        ("ic_radio_de", "de.radio.android/de.radio.android.activity.LaunchActivity"),
+        ("ic_radio_de", "de.radio.android/de.radio.android.activity.StartupActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.ui.AppActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.AppActivity"),
+        ("ic_radio_de", "de.radio.android.prime/de.radio.android.activity.SplashActivity"),
     ],
     "News": [
         ("ic_sueddeutsche", "de.sueddeutsche/de.sueddeutsche.LauncherActivity"),
@@ -742,6 +978,15 @@ categories = {
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AppSolidPurpleDark"),
         ("ic_firefox", "org.mozilla.firefox/org.mozilla.firefox.AppSolidRed"),
         ("ic_brave", "com.brave.browser/com.google.android.apps.chrome.Main"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main1"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main2"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main3"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main4"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main5"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main6"),
+        ("ic_edge", "com.microsoft.emmx/com.microsoft.ruby.Main7"),
+        ("ic_edge", "com.microsoft.emmx/com.google.android.apps.chrome.Main"),
         ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"),
         ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivityManager"),
         ("ic_samsung_internet", "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserLauncherActivity"),
@@ -765,6 +1010,24 @@ categories = {
         ("ic_ecosia", "com.ecosia.android/com.ecosia.android.MainActivity"),
         ("ic_ecosia", "com.ecosia.android/com.ecosia.android.Main"),
         ("ic_ecosia", "com.ecosia.android/org.chromium.chrome.browser.ChromeTabbedActivity"),
+        # Tor Browser (org.torproject.torbrowser): Privacy-focused web browser based on Mozilla Firefox.
+        # Launcher components observed from maintained appfilters (Arcticons and snow):
+        # org.torproject.torbrowser.App, plus alpha and nightly variants.
+        ("ic_tor_browser", "org.torproject.torbrowser/org.torproject.torbrowser.App"),
+        ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.App"),
+        ("ic_tor_browser", "org.torproject.torbrowser_alpha/org.torproject.torbrowser_alpha.AppSolidDark"),
+        ("ic_tor_browser", "org.torproject.torbrowser_nightly/org.torproject.torbrowser_nightly.App"),
+        # Vivaldi Browser (com.vivaldi.browser): Fast, privacy-focused browser with built-in ad blocker.
+        # Launcher components observed from maintained appfilters (Arcticons and snow):
+        # com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,
+        # IconAlt19, IconAlt20, plus Vivaldi Snapshot (com.vivaldi.browser.snapshot).
+        ("ic_vivaldi", "com.vivaldi.browser/com.google.android.apps.chrome.Main"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt0"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt17"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt19"),
+        ("ic_vivaldi", "com.vivaldi.browser/com.vivaldi.browser.IconAlt20"),
+        ("ic_vivaldi", "com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main"),
+        ("ic_vivaldi", "com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0"),
     ],
     "System": [
         ("ic_settings", "com.android.settings/com.android.settings.Settings"),
@@ -1022,6 +1285,14 @@ categories = {
         ("ic_elstersecure", "de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity"),
         ("ic_elstersecure", "de.elster.elstersecure.app/de.elster.elstersecure.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
+        # WarnWetter: MainActivity observed directly from the official APK's AndroidManifest.xml;
+        # legacy aliases corroborated by Arcticons.
+        ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.base.MainActivity"),
+        ("ic_warnwetter", "de.dwd.warnapp/com.min.n.MainActivity"),
+        ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.MainActivity"),
+        # KATWARN: component observed directly from the official APK's AndroidManifest.xml;
+        # corroborated by Arcticons.
+        ("ic_katwarn", "de.combirisk.katwarn/de.combirisk.katwarn.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity"),
         ("ic_nina", "de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity"),
@@ -1048,17 +1319,77 @@ categories = {
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity"),
         ("ic_outlook", "com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity"),
         ("ic_teams", "com.microsoft.teams/com.microsoft.skype.teams.Launcher"),
+        ("ic_zoom", "us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"),
+        ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
+        # Adobe Acrobat Reader: not installed here and no device was reachable, so the
+        # component comes from published appfilters -- but it is the best-attested one in
+        # this batch, carried identically by Arcticons, MaterialOS, snow and frost. It is
+        # also the only one: no alternate-icon aliases and no legacy names. The Play
+        # archived-app stub is left out. Confirm on a device when Acrobat is installed.
+        ("ic_adobe_acrobat", "com.adobe.reader/com.adobe.reader.AdobeReader"),
+        ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
+        ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
+        ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
+        ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity"),
+        ("ic_onedrive", "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity"),
+        ("ic_onedrive", "com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity"),
+        ("ic_excel", "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity"),
+        ("ic_excel", "com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity"),
+        ("ic_word", "com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity"),
+        ("ic_word", "com.microsoft.office.word/com.microsoft.office.word.WordActivity"),
         ("ic_notion", "notion.id/notion.local.id.MainActivity"),
         ("ic_notion", "notion.id/notion.id.MainActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.LauncherActivity"),
         ("ic_goodnotes", "com.goodnotes.android.app/com.goodnotes.android.app.MainActivity"),
+        # Todoist (com.todoist): To-do list, task manager and calendar app.
+        # Main activity and custom theme aliases observed from maintained appfilters (Arcticons, snow):
+        # com.todoist/com.todoist.activity.HomeActivity, HomeActivityDefault, HomeActivityTodoist, etc.
+        ("ic_todoist", "com.todoist/com.todoist.activity.HomeActivity"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityDefault"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityTodoist"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityDark"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityBlack"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityNoir"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityNeutral"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityGraphite"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityMoonstone"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityBlueberry"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityClover"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityKale"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityRaspberry"),
+        ("ic_todoist", "com.todoist/com.todoist.alias.HomeActivityTangerine"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity"),
         ("ic_indeed", "com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity"),
-        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.feature.account.LauncherActivity"),
-        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.mailbox.MailboxActivity"),
+        # Tuta Mail: not installed here and no device was reachable, so the components come
+        # from published appfilters; Arcticons and Lawnicons carry the same two and
+        # Delta-Icons only the first. The package and BOTH activities still say "tutanota",
+        # from before the app was renamed to Tuta -- not a typo, and de.tutao.tutanota.Tutanota
+        # is the legacy launcher alias from that era. Not mapped: de.tutao.calendar (Tuta
+        # Calendar), a separate app with its own icon. Confirm on a device the next time it
+        # is installed.
+        ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.MainActivity"),
+        ("ic_tuta_mail", "de.tutao.tutanota/de.tutao.tutanota.Tutanota"),
+        # Proton Mail: RoutingActivity observed on a device (SM-S931B, Android 16) via the app's
+        # own icon request (#346), and in Arcticons. The rest are older launchers from
+        # appfilters: MainActivity and both MailboxActivity paths from Arcticons,
+        # activities.SplashActivity from Arcticons and CandyBar. Deliberately not mapped:
+        # the RoutingWeather / RoutingNotes aliases, the app's disguise icons, which are meant
+        # to look like something else. The earlier feature.account.LauncherActivity and
+        # activities.mailbox.MailboxActivity rows appear in no appfilter and were guesses.
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.RoutingActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.MainActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity"),
+        ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
+        # Thunderbird (net.thunderbird.android): Mozilla's open-source email app, grown out of K-9 Mail.
+        # Each component is observed from an official APK manifest, the only MAIN + LAUNCHER activity in
+        # its build: app.common.MainActivity in 23.0 (current), com.fsck.k9.activity.MainActivity in 16.1,
+        # com.fsck.k9.activity.MessageList in 10.0. All match Arcticons (issue #325). Not mapped: the beta
+        # and K-9 Mail, separate packages. Confirm on a device the next time Thunderbird is installed.
+        ("ic_thunderbird", "net.thunderbird.android/net.thunderbird.app.common.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MainActivity"),
+        ("ic_thunderbird", "net.thunderbird.android/com.fsck.k9.activity.MessageList"),
         ("ic_xing", "com.xing.android/com.xing.android.armstrong.mainpage.implementation.presentation.ui.MainActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.core.navigation.StartActivity"),
         ("ic_xing", "com.xing.android/com.xing.android.activities.StartActivity"),
@@ -1076,6 +1407,17 @@ categories = {
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.splash.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.feature.splash.presentation.view.SCSplashActivity"),
         ("ic_stepstone", "com.stepstone.borowf01/com.stepstone.base.presentation.splash.view.SCSplashActivity"),
+        # Nextcloud: not installed here and no device was reachable, so the components come
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry the same
+        # two and no others. Neither activity package is a typo:
+        # com.owncloud.android.ui.activity.FileDisplayActivity because Nextcloud is an
+        # ownCloud fork, and com.nmc.android.ui.LauncherActivity from the code it shares with
+        # Telekom's MagentaCLOUD white-label. Not mapped: com.nextcloud.android.beta
+        # (Nextcloud dev), and the third-party ecosystem apps -- Deck, Cookbook, News,
+        # Passwords and the rest -- which are separate apps by other authors with their own
+        # icons. Confirm on a device the next time it is installed.
+        ("ic_nextcloud", "com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity"),
+        ("ic_nextcloud", "com.nextcloud.client/com.nmc.android.ui.LauncherActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DbxMainActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"),
     ],
@@ -1147,8 +1489,71 @@ categories = {
         ("ic_bitpanda", "io.bitpanda.app/io.bitpanda.app.MainActivity"),
         ("ic_finanztip", "de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity"),
         ("ic_wero", "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity"),
+        # Revolut: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, snow and frost all carry exactly this one
+        # and nothing else -- no alternate-icon aliases, no legacy names. Not mapped:
+        # com.revolut.business and com.revolut.junior, separate apps with their own icons.
+        # The Play archived-app stub is left out (Arcticons maps a com.revolut.junior stub
+        # to its parent drawable, which looks like an error there; different package
+        # either way). Confirm on a device the next time Revolut is installed.
+        ("ic_revolut", "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity"),
+        # Verivox: not installed here, no device was reachable, and -- unlike every other
+        # entry above -- NO published appfilter carries it. Arcticons, Lawnicons,
+        # Delta-Icons, CandyBar, MaterialOS, snow and frost were all fetched and grepped and
+        # none has a Verivox entry, so neither the two-pack cross-check nor the appfilter
+        # fallback could be met. This component comes from a public Appium test config
+        # (clarabez/appium, receitas/python/verivox/conftest.py), where it is the
+        # `appActivity` used to launch the app on a real device -- observed rather than
+        # guessed, but a single old source, so a launcher activity added since is very
+        # likely missing. The package still says "contractmanager" from the app's origin as
+        # a contract manager, before it became the general comparison portal it is now.
+        # Treat this mapping as provisional and confirm on a device the next time Verivox
+        # is installed.
+        ("ic_verivox", "de.verivox.contractmanager/de.verivox.contractmanager.MainActivity"),
+        # VR SecureGo plus: not installed here and no device was reachable, so the component
+        # comes from published appfilters; Arcticons and Lawnicons carry exactly this one and
+        # nothing else for the package, the latter naming it "VR SecureGo plus". The activity
+        # class has NO "vr" in it -- every SecureGo white-label shares
+        # de.fiduciagad.securego.MainActivity (de.fiduciagad.securego.wl, de.bbbank.securego,
+        # de.sparda.securego, de.renaultbankdirekt.securego) -- so the package qualifier is
+        # what makes this mapping specific; do not shorten it. Not mapped: those white-labels,
+        # separate apps under their own banks' branding, and
+        # de.fiducia.smartphone.android.securego.vr, the retired predecessor "VR SecureGo".
+        # Note this is a THIRD fiducia package alongside the ic_vr_banking rows above.
+        # Confirm on a device the next time it is installed.
+        ("ic_vr_securego_plus", "de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity"),
+        # HVB Mobile Banking: not installed here and no device was reachable, so the
+        # component comes from published appfilters; Arcticons and Lawnicons carry exactly
+        # this one and nothing else, the latter naming it "HVB". The package still says
+        # "apptan", from the app's origin as HVB's appTAN authorisation app before it became
+        # the full banking app -- not a typo. Both packs point it at their generic UniCredit
+        # drawable, which is right: the tile carries the UniCredit group mark rather than an
+        # HVB-specific one. Not mapped: the group's other national apps (com.unicredit,
+        # com.bankaustria.android.olb, the hr.asseco.android.jimba.mUCI.* family,
+        # eu.unicredit.internet.buddybank) -- separate apps, and ic_hvb_mobile_banking would
+        # fit them if they are ever wanted. Confirm on a device the next time it is
+        # installed.
+        ("ic_hvb_mobile_banking", "eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity"),
+        # Postbank: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+        # this one and nothing else. The activity sits under com.db.dbmobile -- Deutsche
+        # Bank's shared mobile shell, which Postbank runs on since the merger -- and
+        # de.postbank.bestsign exposes the SAME class name, so the package qualifier is what
+        # makes this mapping specific; do not shorten it. Not mapped: de.postbank.bestsign
+        # (BestSign), de.postbank.finanzassistent (Finanzassistent) and com.postbank.wallet,
+        # separate apps with their own icons, and the bg.postbank.* packages, which are the
+        # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
+        ("ic_postbank", "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity"),
+        # Finanzguru (de.dwins.financeguru): German personal-finance app for accounts and contracts.
+        # MainActivity is observed from the official APK manifest (2.155.8): the only activity with MAIN +
+        # LAUNCHER, no aliases. Arcticons' SplashActivity is absent from that build and left out, as is its
+        # malformed package-only entry (issue #329). Confirm on a device.
+        ("ic_finanzguru", "de.dwins.financeguru/de.dwins.financeguru.MainActivity"),
     ],
     "Shopping": [
+        ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
+        ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
+        ("ic_medimops", "de.momox.medimops/de.medimops.ui.main.MainActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),
@@ -1182,6 +1587,21 @@ categories = {
         ("ic_vinted", "fr.vinted/com.vinted.feature.shell.MDActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity"),
         ("ic_lidl_plus", "com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher"),
+        # ALDI Nord (de.aldiNord.android): Official app of the German discount supermarket chain.
+        # applobby.AppLobbyActivity is observed from the official APK manifest (5.13.0): the only activity
+        # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
+        # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
+        ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
+        # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
+        # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
+        # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
+        # matches Arcticons and TapTrap (issue #334). Confirm on a device.
+        ("ic_tchibo", "de.tchibo.app/de.tchibo.beta.MainActivity"),
+        # Fressnapf (com.fressnapf.mobileapp): App of the European pet-supplies retailer (Maxi Zoo abroad).
+        # app.ui.main.MainActivity is observed from the official APK manifest (2026.9.0): the only activity
+        # with MAIN + LAUNCHER, no aliases; matches Arcticons (filed as maxi_zoo) and TapTrap (issue #335).
+        # One icon for both brands. Confirm on a device.
+        ("ic_fressnapf", "com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.media.markt.MainActivity"),
         ("ic_mediamarkt", "com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity"),
         ("ic_mydealz", "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity"),
@@ -1246,6 +1666,11 @@ categories = {
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.SplashScreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.splash.LegacySplashscreenActivity"),
         ("ic_immobilienscout24", "de.is24.android/de.is24.mobile.android.ui.Splash"),
+        # immowelt (de.immowelt.android.immobiliensuche): German property portal.
+        # com.avivgroup.seeker.common.MainActivity is observed from the official APK manifest (11.51.0): the
+        # only activity with MAIN + LAUNCHER, no aliases. Arcticons' iw.search.launch.LaunchActivity is
+        # absent from that build and left out (issue #328). Confirm on a device.
+        ("ic_immowelt", "de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity"),
         ("ic_ikea", "com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity"),
@@ -1284,14 +1709,139 @@ categories = {
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.navigation.homev2.HomeActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.MainActivity"),
         ("ic_kaufda", "com.bonial.kaufda/com.bonial.kaufda.ui.MainActivity"),
+        # DeutschlandCard: not installed here and no device was reachable, so the component
+        # comes from published appfilters. Single-sourced from Arcticons - the app is
+        # German-only and CandyBar, snow, frost and MaterialOS carry no entry for it, so the
+        # usual two-pack cross-check was not possible. No aliases or legacy names found.
+        # Confirm on a device the next time DeutschlandCard is installed.
+        ("ic_deutschlandcard", "de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity"),
+        # Shop Apotheke: not installed here and no device was reachable, so the components
+        # come from published appfilters. These are per-locale splash aliases: the DE and IT
+        # ones are corroborated by Arcticons and Lawnicons, the unsuffixed one is
+        # Arcticons-only. All three are mapped because the country aliases are switched by
+        # the install's locale and a launcher can report any of them. CandyBar, snow, frost,
+        # MaterialOS, Whicons and Kaisericons have no entry. Note the operator now trades as
+        # Redcare Pharmacy, which is why Arcticons files it under "shop_apotheke_redcare".
+        # Confirm on a device the next time Shop Apotheke is installed.
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityDE"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT"),
+        ("ic_shop_apotheke", "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity"),
+        # Notino: not installed here and no device was reachable, so the components come from
+        # published appfilters (Arcticons). Maps both LauncherActivity and CoreActivity.
+        # Confirm on a device the next time Notino is installed.
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity"),
+        ("ic_notino", "com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity"),
+        # marktguru (com.marktguru.mg2.de): Retail leaflets, brochures, deals & cashback app.
+        # Launcher components observed directly from the official APK's AndroidManifest.xml:
+        # LauncherAliasDefault and LauncherAliasAlternative point to MainActivity.
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasDefault"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative"),
+        ("ic_marktguru", "com.marktguru.mg2.de/com.marktguru.app.ui.MainActivity"),
+        # Bring! (ch.publisheria.bring): Grocery shopping list & recipe companion app.
+        # Launcher component observed directly from the official APK's AndroidManifest.xml
+        # (corroborated by Arcticons).
+        ("ic_bring", "ch.publisheria.bring/ch.publisheria.bring.activities.BringMainActivity"),
+        # rebuy (de.rebuy.android): Recommerce marketplace for used electronics and media.
+        # Launcher components observed directly from official APK AndroidManifest.xml:
+        # de.rebuy.android.app.activities.MainActivity (modern build) and legacy alias
+        # rebuyapp.android.MainActivity.
+        ("ic_rebuy", "de.rebuy.android/de.rebuy.android.app.activities.MainActivity"),
+        ("ic_rebuy", "de.rebuy.android/rebuyapp.android.MainActivity"),
+        # Aurora Store (org.shopage.demo): Boutique clothing store demo app featuring the
+        # "Aurora Since 2019" wordmark lockup.
+        # Launcher components observed directly from official APK AndroidManifest.xml:
+        # com.shopage.app.MainActivity and fallback alias org.shopage.demo.MainActivity.
+        ("ic_aurora_store", "org.shopage.demo/com.shopage.app.MainActivity"),
+        ("ic_aurora_store", "org.shopage.demo/org.shopage.demo.MainActivity"),
+        # flaconi (de.flaconi.shop): German beauty and fragrance online shop.
+        # No icon pack carries flaconi (Arcticons, Delta-Icons, Lawnicons, snow all miss it) and no
+        # device was reachable, so the component comes from a dump of the decompiled APK manifest in a
+        # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of the 15 activities it
+        # lists, exactly one carries MAIN + LAUNCHER and there are no aliases. That is the manifest
+        # itself, but from the 2024-12-18 build -- confirm on a device when the app is installed.
+        ("ic_flaconi", "de.flaconi.shop/de.flaconi.shop.MainActivity"),
+        # SHEIN (com.zzkko): Global fast-fashion online shop.
+        # com.shein.welcome.WelcomeActivity is observed from the real APK manifest (beerphilipp/taptrap
+        # dump, results 2025-05-20): of 254 activities it is the only one with MAIN + LAUNCHER, no
+        # aliases. The other three are older names for the same welcome screen, attested by Arcticons,
+        # Delta-Icons and Lawnicons -- the class migrated com.zzkko.bussiness.login.ui ->
+        # com.zzkko.bussiness.welcome -> com.shein.user_service.welcome -> com.shein.welcome -- so all
+        # four are mapped and older builds still resolve. Left out: the Play archived-app stub, on the
+        # ic_sketchbook/ic_waze precedent. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_shein", "com.zzkko/com.shein.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.shein.user_service.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity"),
+        ("ic_shein", "com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity"),
+        # Knuspr (de.knuspr.app): German grocery-delivery shop, the Rohlik group's German brand.
+        # No icon pack carries Knuspr and no device was reachable, so the component comes from the
+        # decompiled APK manifest in a security-research dataset (beerphilipp/taptrap, results
+        # 2025-05-20): of 22 activities exactly one carries MAIN + LAUNCHER, no aliases. The class is
+        # cz.rohlik.*, NOT de.knuspr.* -- Knuspr ships the Czech Rohlik group's app -- which is exactly
+        # why components are never inferred from the package name. APK was the 2024-12-18 build;
+        # confirm on a device. Not mapped: the sibling brands rohlik.cz, Gurkerl.at and Kifli.hu, which
+        # are separate packages with their own logos.
+        ("ic_knuspr", "de.knuspr.app/cz.rohlik.app.ui.RohlikActivity"),
+        # Flink (com.pickery.app): German grocery-delivery shop.
+        # LauncherSplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 99 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # The plain SplashActivity is the older name, carried by Arcticons, and is mapped so older
+        # builds still resolve. DeepLinkSplashActivity handles deep links and is not a launcher entry.
+        # The classes are com.flink.consumer.*, not com.pickery.* -- Pickery is the company behind the
+        # Flink brand. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity"),
+        ("ic_flink", "com.pickery.app/com.flink.consumer.feature.splash.SplashActivity"),
+        # AutoScout24 (com.autoscout24): Online marketplace for buying and selling cars.
+        # splash.ui.StartUpActivity is observed from the official APK manifest (26.36.9): of 60
+        # activities it is the only one with MAIN + LAUNCHER, no aliases. Arcticons' splash.StartUpActivity
+        # and splash.SplashScreenActivity are absent from that build and left out (issue #327). Confirm on
+        # a device the next time AutoScout24 is installed.
+        ("ic_autoscout24", "com.autoscout24/com.autoscout24.splash.ui.StartUpActivity"),
+        # Thalia (eu.thalia.app): App from the German bookseller Thalia.
+        # ui.MainActivity is observed from the official APK manifest (7.15.1): the only activity with
+        # MAIN + LAUNCHER, no aliases. Arcticons' ui.appstart.BootActivity is absent from that build and
+        # left out (issue #320). eu.thalia.consumer.app is a separate app with its own drawable, below.
+        # Confirm on a device the next time Thalia is installed.
+        ("ic_thalia", "eu.thalia.app/eu.thalia.app.ui.MainActivity"),
+        # Thalia – Lesen & Hören (eu.thalia.consumer.app): Thalia's eBook and audiobook reading app.
+        # com.musketeer.host.MainActivity is observed from the official APK manifest (2.1.1_android): the
+        # only activity with MAIN + LAUNCHER, no aliases; matches Arcticons (issue #321). Confirm on a
+        # device the next time the app is installed.
+        ("ic_thalia_lesen_hoeren", "eu.thalia.consumer.app/com.musketeer.host.MainActivity"),
+        # Osiander – Bücher & mehr (eu.thalia.osi): App from the German bookseller Osiander.
+        # eu.thalia.app.ui.appstart.BootActivity is observed from the official APK manifest (7.14.0): the
+        # only activity with MAIN + LAUNCHER, no aliases; no icon pack carries the app (issue #322). It is a
+        # rebranded Thalia build, whose 7.15.1 moved LAUNCHER to ui.MainActivity -- not mapped here until
+        # observed. Confirm on a device the next time Osiander is installed.
+        ("ic_osiander", "eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity"),
+        # Storytel (grit.storytel.app): Audiobook and e-book subscription app.
+        # MainActivity is observed from the official phone APK manifest (26.35): the only activity with
+        # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
+        # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
+        ("ic_storytel", "grit.storytel.app/grit.storytel.app.MainActivity"),
     ],
     "Tools": [
+        ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
+        ("ic_1password", "com.agilebits.onepassword/com.agilebits.onepassword.activity.LoginActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity"),
         ("ic_deepl", "com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity"),
         ("ic_google_authenticator", "com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity"),
+        # Aegis Authenticator (com.beemdevelopment.aegis): Free, secure, open-source 2FA authenticator.
+        # Main activity observed directly from upstream AndroidManifest.xml and corroborated by Arcticons & snow.
+        ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity"),
+        ("ic_aegis", "com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity"),
+        ("ic_aegis", "com.beemdevelopment.aegis.debug/com.beemdevelopment.aegis.ui.MainActivity"),
+        # KeePassDX Passkey-Tresor (com.kunzisoft.keepass.free): Open-source password & passkey manager.
+        # Main activity observed directly from upstream AndroidManifest.xml and corroborated by Arcticons & snow.
+        ("ic_keepassdx", "com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.pro/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FileSelectActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FilePickerStylishActivity"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.KeePass"),
+        ("ic_keepassdx", "com.kunzisoft.keepass.libre/com.kunzisoft.keepass.password.PasswordActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.main.MainActivity"),
         ("ic_github", "com.github.android/com.github.android.activities.SplashScreenActivity"),
@@ -1303,10 +1853,75 @@ categories = {
         ("ic_post_dhl", "de.dhl.paket/de.dhl.packet.MigrationScreenActivity"),
         ("ic_post_dhl", "de.dhl.paket/de.its_berlin.dhlpaket.base.MainActivity"),
         ("ic_post_dhl", "de.dhl.paket/de.its_berlin.dhlpaket.ui.MainActivity"),
+        # UPS (com.ups.mobile.android): Parcel shipping and tracking.
+        # No taptrap manifest dump exists for this package (404), so unlike the other recent additions
+        # the components come from published appfilters only. Arcticons, Delta-Icons and Lawnicons all
+        # carry MainActivity and crc6466778ac8e5630834.SplashActivity; Arcticons and Lawnicons also
+        # carry beta.MainActivity. The crc64... class is a Xamarin/MAUI build-generated name, stable
+        # only while UPS keeps that managed type where it is -- re-observe it on a device first if the
+        # icon ever stops applying. Confirm on a device when the app is installed.
+        ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.MainActivity"),
+        ("ic_ups", "com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity"),
+        ("ic_ups", "com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity"),
+        # GLS Pakete (com.gls.glsappde.consumer): German parcel shipping and tracking.
+        # SINGLE-SOURCED and the least-corroborated entry here: no taptrap manifest dump (404), no
+        # device, no Sourcegraph hit, and only Arcticons carries this package -- Delta-Icons and
+        # Lawnicons do not. Both of its entries are mapped; they read as a rename pair, the
+        # package-prefixed name being the older style. Re-observe on a device at the first chance.
+        # Not mapped, all separate apps rather than variants: com.gls.glsone.hybridapp (GLS ONE
+        # business app), com.glsitaly.glstracking (Italy), com.gls.loyalty.hu, com.gls.loyalty.ro.
+        ("ic_gls", "com.gls.glsappde.consumer/de.gls.features.main.MainActivity"),
+        ("ic_gls", "com.gls.glsappde.consumer/com.gls.glsappde.consumer.MainActivity"),
+        # DPD (de.dpd.mobile): German parcel shipping and tracking.
+        # No taptrap manifest dump (404), no device, no Sourcegraph hit, so this comes from appfilters.
+        # Arcticons and Lawnicons both carry exactly this one component and nothing else. Arcticons
+        # files it under the drawable "graphene_apps", which is a mislabel on their side -- the
+        # component string is identical in both packs, so the sources do not actually disagree.
+        # Confirm on a device when the app is installed.
+        ("ic_dpd", "de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity"),
         ("ic_roboform", "com.siber.roboform/com.siber.roboform.StarterActivity"),
+        # FRITZ!App Smart Home (de.avm.android.smarthome): AVM's app for FRITZ! DECT sockets,
+        # thermostats and templates. Arcticons and Lawnicons both carry exactly this one component
+        # and nothing else; no device. Confirm on a device when the app is installed.
         ("ic_fritz_smart_home", "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity"),
-        ("ic_spritpreise", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
+        # FRITZ!App WLAN (de.avm.android.wlanapp): AVM's Wi-Fi companion -- signal strength,
+        # channel and mesh diagnostics. Arcticons and Lawnicons both carry exactly this one
+        # component and nothing else; no device. The activity is the location-permission gate
+        # (a Wi-Fi scan needs location), which is what the app declares as its launcher.
+        # Confirm on a device when the app is installed.
+        ("ic_fritz_wlan", "de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity"),
+        # FRITZ!App Fon (de.avm.android.fritzapp): turns the phone into a DECT handset on the
+        # FRITZ!Box. No device, so this comes from appfilters. Arcticons carries both names,
+        # Lawnicons only StartActivity; they read as a rename pair with gui.FRITZApp the older,
+        # so both are mapped. Not mapped: de.avm.android.fritzapptv (FRITZ!App TV), a separate
+        # app with its own listing. Confirm on a device when the app is installed.
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity"),
+        ("ic_fritz_fon", "de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp"),
+        # FRITZ!App TV (de.avm.android.fritzapptv): streams the FRITZ!Box's live TV to the phone.
+        # No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly this
+        # one component and nothing else. Confirm on a device when the app is installed.
+        ("ic_fritz_tv", "de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity"),
+        # MyFRITZ! (de.avm.android.myfritz2): AVM's app for reaching a FRITZ!Box from outside the home
+        # network. No device, so this comes from appfilters: Arcticons and Lawnicons both carry exactly
+        # this one component and nothing else. The activity sits in AVM's shared de.avm.android.one
+        # package rather than under the app's own package, so it could not have been inferred. Delta-Icons
+        # and CandyBar do not carry the package. Confirm on a device when the app is installed.
+        ("ic_myfritz", "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity"),
+        # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
+        # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+        # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.
+        # CleverTankenActivity is the older launcher name -- it still exists in that build but no longer
+        # declares a launcher filter -- and Arcticons and Delta-Icons both carry it, so it is mapped for
+        # older builds. APK was the 2024-12-18 build; confirm on a device.
+        ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity"),
+        ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
+        ("ic_spritpreise_deutschland", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
+        # Volkswagen (com.volkswagen.weconnect): The carmaker's connected-vehicle app, formerly We Connect.
+        # SingleActivity is observed from the official APK manifest (4.3.2): the only activity with MAIN +
+        # LAUNCHER, no aliases; matches Arcticons (issue #326). Confirm on a device the next time the app
+        # is installed.
+        ("ic_volkswagen", "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.serviceworld.ui.MainActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
@@ -1316,6 +1931,39 @@ categories = {
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias5"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/net.graphmasters.blitzerde.activity.splash.SplashActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.plus.activity.SplashScreen"),
+        # TIER (com.tier.app): E-scooter and e-moped sharing.
+        # com.tier.legacy.ui.splash.SplashActivity is observed from the real APK manifest
+        # (beerphilipp/taptrap dump, results 2025-05-20): of 101 activities it is the only one with
+        # MAIN + LAUNCHER, no aliases. Note it is the "legacy" package that is current -- the
+        # newer-looking com.tier.mytier.ui.splash.SplashActivity also exists but declares no launcher
+        # filter, so guessing by name would have picked the wrong one. The other two are older names
+        # carried by Arcticons and Delta-Icons; app.LaunchActivity looks malformed but is an absolute
+        # class in a top-level "app" package and is attested twice, so it is recorded as observed.
+        # Left out: the Play archived-app stub, on the ic_sketchbook/ic_waze precedent.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_tier", "com.tier.app/com.tier.legacy.ui.splash.SplashActivity"),
+        ("ic_tier", "com.tier.app/com.tier.app.ui.splash.SplashActivity"),
+        ("ic_tier", "com.tier.app/app.LaunchActivity"),
+        # nextbike (de.nextbike): Bike-sharing.
+        # Unusual case -- the APK manifest and the appfilters each hold one name the other does not, and
+        # both are mapped. The taptrap dump (results 2025-05-20) shows MapActivity as the only one of 58
+        # activities with MAIN + LAUNCHER, no aliases. All three packs carry that one AND
+        # app.tier.MainActivity, which is absent from that 2024-12-18 build -- so it reads as the NEWER
+        # name: TIER acquired nextbike and app.tier.* is TIER's shared codebase (compare ic_tier's
+        # app.LaunchActivity in the same top-level "app" package, which this independently corroborates).
+        # Appfilters ahead of the manifest here, the reverse of the usual. Confirm on a device.
+        ("ic_nextbike", "de.nextbike/net.nextbike.v3.presentation.ui.main.view.MapActivity"),
+        ("ic_nextbike", "de.nextbike/app.tier.MainActivity"),
+        # BlaBlaCar (com.comuto): Long-distance carpooling and bus marketplace.
+        # proxy.ProxyActivity is observed from the real APK manifest (beerphilipp/taptrap dump, results
+        # 2025-05-20): of 274 activities it is the only one with MAIN + LAUNCHER, no aliases. All three
+        # packs carry it plus two older names, SplashActivity and v3.activity.ProxyActivity, neither of
+        # which survives in that build; both are mapped for older builds. Not mapped:
+        # com.blablalines (BlaBlaCar Daily), a separate commuting app with its own listing.
+        # APK was the 2024-12-18 build; confirm on a device.
+        ("ic_blablacar", "com.comuto/com.comuto.proxy.ProxyActivity"),
+        ("ic_blablacar", "com.comuto/com.comuto.v3.activity.ProxyActivity"),
+        ("ic_blablacar", "com.comuto/com.comuto.SplashActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.MainActivity"),
         ("ic_dott", "com.ridedott.rider/com.ridedott.rider.ui.MainActivity"),
         ("ic_bolt", "ee.mtakso.client/ee.mtakso.client.newbase.RideHailingMapActivity"),
@@ -1324,6 +1972,10 @@ categories = {
         ("ic_uber", "com.ubercab/com.ubercab.UBUberActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.activities.MapActivity"),
         ("ic_uber", "com.ubercab/com.ubercab.UberActivity"),
+        # Freenow: RouterActivity observed directly from the official APK's AndroidManifest.xml;
+        # StartupActivity is the legacy launcher component corroborated by Arcticons.
+        ("ic_freenow", "taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity"),
+        ("ic_freenow", "taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity"),
         ("ic_easypark", "net.easypark.android/net.easypark.android.mvp.splash.SplashActivity"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.app.Launcher"),
         ("ic_amazon_alexa", "com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity"),
@@ -1341,12 +1993,27 @@ categories = {
         ("ic_perplexity", "ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity"),
         ("ic_smartthings", "com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity"),
+        # Roborock (com.roborock.smart): Companion app for Roborock robot vacuums and mops.
+        # refactor.ui.splash.SplashActivity is observed from the official APK manifest (4.74.04): the only
+        # activity with MAIN + LAUNCHER, no aliases. Arcticons' older activity.SplashActivity is absent from
+        # that build and left out (issue #330). Confirm on a device.
+        ("ic_roborock", "com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity"),
         ("ic_samsung_creative_studio", "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity"),
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
         ("ic_proton_pass", "proton.android.pass/proton.android.pass.ui.MainActivity"),
+        # congstar: not installed here and no device was reachable, so the component comes
+        # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+        # this one and nothing else. The activity is de.congstar.meincongstar.ui.login
+        # .LoginActivity, and congstar's white-labels run the SAME class from their own
+        # packages -- de.congstar.ja (ja! mobil) and de.congstar.penny (Penny Mobil) both
+        # appear in the packs with it -- so the package qualifier is what makes this mapping
+        # specific; do not shorten it. Not mapped: those two, and de.congstar.fraenk
+        # (fraenk), which is a separate brand with its own icon. Confirm on a device the next
+        # time it is installed.
+        ("ic_congstar", "de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity"),
         ("ic_mein_o2", "canvasm.myo2/canvasm.myo2.SplashActivity"),
         ("ic_mein_o2", "canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity"),
         ("ic_aldi_talk", "de.eplus.mappecc.client.android.alditalk/de.eplus.mappecc.client.android.feature.splashscreen.SplashActivity"),
@@ -1410,6 +2077,78 @@ categories = {
         # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
         # which is left out because the pack maps no other app's archive stub.
         ("ic_sketchbook", "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook"),
+        # Waze: not installed here and no device was reachable, so the component comes
+        # from published appfilters rather than `adb ... query-activities`. Arcticons,
+        # snow and frost each carry exactly com.waze.FreeMapAppActivity and nothing else,
+        # so it is corroborated three ways. Arcticons additionally lists
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub, left
+        # out on the ic_sketchbook precedent above. A launcher activity added since could
+        # be missing; confirm on the device the next time Waze is installed.
+        ("ic_waze", "com.waze/com.waze.FreeMapAppActivity"),
+        # BVG Fahrinfo: not installed here and no device was reachable, so the component
+        # comes from published appfilters, corroborated by Arcticons and Delta-Icons; it is
+        # the only one. HafasApp is the HAFAS journey-planner SDK's activity and 14 other
+        # packages expose the same class name (DB Navigator, VBB, CFL ...), so the package
+        # qualifier is what makes this mapping specific - do not shorten it. Not mapped:
+        # com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG Tickets), separate BVG
+        # apps with their own icons. Confirm on a device the next time it is installed.
+        ("ic_bvg_fahrinfo", "de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp"),
+        # MVGO: not installed here and no device was reachable, so the component comes from
+        # published appfilters, corroborated by Arcticons and Lawnicons; it is the only one.
+        # The package still says "more" (the app was MVG more before the MVGO rebrand) and
+        # the activity sits under de.swm (Stadtwerke Muenchen) - neither half matches the
+        # app's current name and neither is a typo. Not mapped: de.swm.mvgfahrinfo.muenchen
+        # (MVG Fahrinfo) and de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG
+        # apps with their own icons, and com.cubic.rmvgo (RMVgo), a different operator.
+        # Confirm on a device the next time MVGO is installed.
+        ("ic_mvgo", "de.mvg.more/de.swm.mvgo.main.MainActivity"),
+        # hvv switch: not installed here and no device was reachable, so the components
+        # come from published appfilters, corroborated by Arcticons and Lawnicons, which
+        # carry the same two and no others. Not mapped:
+        # de.eos.uptrade.android.fahrinfo.hamburg, the separate HVV timetable app - the
+        # Hamburg sibling of the de.eos.uptrade...berlin entry above, same vendor, so it
+        # will want its own icon. Confirm on a device the next time it is installed.
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity"),
+        ("ic_hvv_switch", "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity"),
+        # Canva: not installed here and no device was reachable. Arcticons is the ONLY
+        # source - CandyBar, MaterialOS, snow and frost carry no Canva at all - so the
+        # two-pack cross-check in AGENTS.md cannot be met; this follows the ic_sketchbook
+        # precedent of a single-source Arcticons entry. com.canva.editor.samsung is the
+        # Samsung-preload package of the same app, mapped here too on the ic_phone /
+        # ic_contacts_system / ic_recorder precedent for OEM variants. Left out:
+        # cn.canva.editor (the Chinese edition, a separate app) and
+        # com.google.android.archive.ReactivateActivity, the Play archived-app stub.
+        # Confirm on a device the next time Canva is installed.
+        ("ic_canva", "com.canva.editor/com.canva.app.editor.splash.SplashActivity"),
+        ("ic_canva", "com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity"),
+        # Bitwarden: not installed here and no device was reachable, so the components
+        # come from published appfilters. MainActivity and the md5b95ad... SplashActivity
+        # are each corroborated by Arcticons, snow and frost; the md5fb78b... one is
+        # Arcticons-only. The md5-prefixed names are Xamarin/Mono generated activity names
+        # from before the app's Kotlin rewrite, and installs old enough still expose them,
+        # so all three are mapped. Not mapped: com.x8bit.bitwarden.beta and
+        # com.bitwarden.authenticator, which are separate apps with their own icons.
+        # Confirm on a device the next time Bitwarden is installed.
+        ("ic_bitwarden", "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity"),
+        ("ic_bitwarden", "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity"),
+        # wetter.com: not installed here and no device was reachable, so the components
+        # come from published appfilters. Arcticons and Delta-Icons carry the same two and
+        # no others - Delta under the drawable name "wetter_com", which also confirms the
+        # app identity. The bare EntryActivity is the legacy name and .entry.EntryActivity
+        # the package-refactored one; both are still exposed, so both are mapped. CandyBar,
+        # snow, frost, MaterialOS and Whicons have no entry. Confirm on a device the next
+        # time wetter.com is installed.
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.EntryActivity"),
+        ("ic_wetter_com", "com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity"),
+        # Termux (com.termux): Terminal emulator and Linux environment for Android.
+        # Launcher components observed directly from official GitHub repository
+        # AndroidManifest.xml (termux/termux-app) and corroborated by Arcticons:
+        # com.termux.app.TermuxActivity and relative alias .app.TermuxActivity, plus
+        # com.termux.app.TermuxFailsafeActivity.
+        ("ic_termux", "com.termux/com.termux.app.TermuxActivity"),
+        ("ic_termux", "com.termux/.app.TermuxActivity"),
+        ("ic_termux", "com.termux/com.termux.app.TermuxFailsafeActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),
@@ -1434,6 +2173,14 @@ categories = {
 
 # Drawable-only icons (shown in the icon list, no app component mapping)
 drawable_only = {
+    # com.momoxfashion appears in no published appfilter (Arcticons, CandyBar, MaterialOS, snow,
+    # frost) and is not installed here, so its launcher activity has never been observed and none
+    # is guessed. Picker-only until then; move it into "Shopping" once the component has been
+    # verified with `adb ... query-activities`.
+    "Shopping": [
+        "ic_momox_fashion",
+        "ic_momox_shop",
+    ],
     "Ordner": [
         "ic_folder_bildung",
         "ic_folder_chatbots",

@@ -3,6 +3,12 @@ import glob
 import os
 import sys
 
+from banner import print_banner
+
+print_banner(
+    "~ DARK ICON PACK", subtitle="convert_icons.py - icons/svg/ -> drawable-nodpi/"
+)
+
 try:
     import cairosvg
 except ImportError:

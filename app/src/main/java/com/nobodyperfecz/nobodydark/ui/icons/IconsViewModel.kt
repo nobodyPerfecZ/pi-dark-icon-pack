@@ -1,10 +1,13 @@
 package com.nobodyperfecz.nobodydark.ui.icons
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.nobodyperfecz.nobodydark.data.IconPackRepository
 import com.nobodyperfecz.nobodydark.data.SettingsRepository
 import com.nobodyperfecz.nobodydark.data.model.IconCategory
+import com.nobodyperfecz.nobodydark.data.model.IconItem
+import com.nobodyperfecz.nobodydark.domain.IconChangeRequestBuilder
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -13,7 +16,11 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-class IconsViewModel(iconPack: IconPackRepository, settings: SettingsRepository) : ViewModel() {
+class IconsViewModel(
+    private val context: Context,
+    private val iconPack: IconPackRepository,
+    settings: SettingsRepository,
+) : ViewModel() {
 
     private val allCategories = MutableStateFlow<List<IconCategory>>(emptyList())
 
@@ -49,4 +56,8 @@ class IconsViewModel(iconPack: IconPackRepository, settings: SettingsRepository)
     fun onQueryChange(value: String) {
         _query.value = value
     }
+
+    /** The URL of a GitHub issue asking for [icon] to be retraced, with every app it themes. */
+    suspend fun changeRequestUrl(icon: IconItem): String =
+        IconChangeRequestBuilder.issueUrl(context, icon, iconPack.componentsFor(icon.drawableName))
 }
