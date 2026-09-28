@@ -933,8 +933,37 @@ icons = {
     "ic_sparkasse": """<g transform="translate(95.5, 95.5) scale(0.9083) translate(-95.5, -95.5)"><g transform="translate(41.00, 41.00) scale(4.583)" fill="#D6DDF7">
         <path d="M7.0602 12.3061v1.8455h14.175v6.7773c.0296 1.6615-1.4064 3.1066-3.0705 3.0705H5.8352c-1.6582.0306-3.1011-1.4121-3.0705-3.0705v-1.225H16.908v-1.8455H2.7648v-6.7773c-.0307-1.6579 1.4123-3.1012 3.0704-3.0704h12.3295c1.6641-.0363 3.1 1.4095 3.0705 3.0705v1.225H7.0602zm4.9241-6.1486c1.7003 0 3.0787-1.3784 3.0787-3.0787S13.6847 0 11.9843 0 8.9055 1.3784 8.9055 3.0788s1.3785 3.0787 3.0788 3.0787z"/>
     </g></g>""",
-    # Spritpreise
-    "ic_spritpreise": """<g transform="translate(3, -5) translate(92.5, 100.5) scale(1.1124) translate(-92.5, -100.5)"><rect x="56" y="56" width="48" height="84" rx="7" fill="#D6DDF7"/>
+    # Spritpreise - günstig Tanken (com.braffdev.fuelprice), retraced for #349. The old glyph
+    #   was a generic fuel pump; the app's mark is a fuel nozzle - an orange handle with a
+    #   window cut through its grip, on a brown hose that runs out of the bottom of the tile.
+    #   Traced off the Play 512 tile, dropping the long shadow. Ink coverage from B,
+    #   (229 - B) / (229 - 48); the hose's share of it from R, since the nozzle (222, 89, 46)
+    #   and the hose (93, 64, 55) differ mainly there. Both from their 0.5 contours,
+    #   Douglas-Peucker'd at 0.35 px. Nozzle: 48 nodes, area 27,602 vs 27,606, coverage L1 87,
+    #   IoU 0.997. Hose: 26 nodes, IoU 0.997; its last row is carried 200 px straight down
+    #   (it leaves the tile near-vertical, x 355-398) and clipped at the disc, so it runs off
+    #   the rim the way it runs off the tile.
+    #   Monochrome: the hose tucks under the nozzle, so in one colour they would merge. The
+    #   nozzle's outline is laid down first as a 12-unit background-colour band, which holds
+    #   the hose ~2 px off it at 192.
+    #   Nozzle bbox x 120-389, y 110-403, centred on (254.5, 256.5). Scale 0.32 puts the spout
+    #   tip - the furthest point, since the mark is a diagonal - at r 61.0.
+    "ic_spritpreise": """<defs><clipPath id="spritpreiseClip"><circle cx="96" cy="96" r="84"/></clipPath></defs>
+    <g clip-path="url(#spritpreiseClip)"><g transform="translate(96, 96) scale(0.32) translate(-254.5, -256.5)">
+        <path fill="#D6DDF7" d="
+            M397.5 711.9 L 356.5 712.0 L 355.3 711.5 L 355.3 511.5 L 356.9 497.5 L 358.7 471.5 L 358.7 451.5 L 356.8 434.5 L 352.8 418.5 L 347.9 405.5 L 339.3 388.5 L 339.1 386.5 L 339.9 384.5 L 341.5 383.0 L 372.5 364.2 L 374.5 363.6 L 377.5 364.2 L 378.9 365.5 L 385.6 379.5 L 391.8 396.5 L 396.7 417.5 L 398.8 432.5 L 399.8 446.5 L 399.9 469.5 L 398.0 511.5 L 398.0 711.5 Z"/>
+        <path fill="#313133" stroke="#313133" stroke-width="12" stroke-linejoin="round" d="
+            M314.5 402.5 L 273.5 401.9 L 270.5 399.9 L 191.1 275.5 L 190.0 272.5 L 190.2 270.5 L 191.1 268.5 L 221.9 218.5 L 185.9 166.5 L 184.5 165.4 L 124.5 148.8 L 121.5 147.7 L 120.4 146.5 L 120.2 143.5 L 129.3 112.5 L 131.5 110.1 L 134.5 110.2 L 216.5 133.3 L 219.9 136.5 L 250.3 180.5 L 252.8 183.5 L 297.5 199.1 L 300.1 200.5 L 304.9 206.5 L 388.8 323.5 L 389.3 326.5 L 388.8 333.5 L 386.2 352.5 L 385.8 359.5 L 385.0 361.5 L 379.5 365.0 L 378.5 365.0 L 375.5 363.6 L 372.5 364.2 L 341.5 383.0 L 339.3 385.5 L 339.0 388.5 L 338.5 389.0 L 316.5 401.9 Z"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M314.5 402.5 L 273.5 401.9 L 270.5 399.9 L 191.1 275.5 L 190.0 272.5 L 190.2 270.5 L 191.1 268.5 L 221.9 218.5 L 185.9 166.5 L 184.5 165.4 L 124.5 148.8 L 121.5 147.7 L 120.4 146.5 L 120.2 143.5 L 129.3 112.5 L 131.5 110.1 L 134.5 110.2 L 216.5 133.3 L 219.9 136.5 L 250.3 180.5 L 252.8 183.5 L 297.5 199.1 L 300.1 200.5 L 304.9 206.5 L 388.8 323.5 L 389.3 326.5 L 388.8 333.5 L 386.2 352.5 L 385.8 359.5 L 385.0 361.5 L 379.5 365.0 L 378.5 365.0 L 375.5 363.6 L 372.5 364.2 L 341.5 383.0 L 339.3 385.5 L 339.0 388.5 L 338.5 389.0 L 316.5 401.9 Z
+            M275.0 362.5 L 315.7 354.5 L 314.8 352.5 L 235.8 238.5 L 234.5 238.1 L 215.2 270.5 L 213.3 274.5 L 271.2 362.5 L 272.5 363.0 Z"/>
+    </g></g>""",
+    # Spritpreise Deutschland (tech.pertiller.spritpreise.de). Split off ic_spritpreise in #349,
+    #   which is now com.braffdev.fuelprice's nozzle - a different app that only shares the
+    #   name. This keeps the generic fuel pump both apps used to share: NOT a trace. The app's
+    #   own artwork is a teal pump and nozzle over a white map of Germany, with a € drop and a
+    #   German flag disc; retrace it from its Play 512 tile when it comes up.
+    "ic_spritpreise_deutschland": """<g transform="translate(3, -5) translate(92.5, 100.5) scale(1.1124) translate(-92.5, -100.5)"><rect x="56" y="56" width="48" height="84" rx="7" fill="#D6DDF7"/>
     <rect x="64" y="68" width="32" height="22" rx="3" fill="#313133"/>
     <rect x="48" y="138" width="64" height="8" rx="3" fill="#D6DDF7"/>
     <g fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
