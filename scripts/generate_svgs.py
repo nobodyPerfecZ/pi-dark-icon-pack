@@ -2,6 +2,10 @@
 import os
 import sys
 
+from banner import print_banner
+
+print_banner("~ DARK ICON PACK", subtitle="generate_svgs.py - glyphs -> icons/svg/")
+
 script_dir = os.path.dirname(os.path.abspath(__file__))
 svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
 os.makedirs(svg_dir, exist_ok=True)
