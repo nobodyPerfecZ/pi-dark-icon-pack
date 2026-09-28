@@ -17,20 +17,20 @@
     <string-array name="faq_answers">
         <item>Open the Apply tab and pick your launcher. If it is listed as installed, one tap is usually enough; otherwise the app shows you where the setting lives.</item>
         <item>That app is not in the pack yet. The Home tab shows how many of your apps are covered, and the Request tab lets you ask for the missing ones.</item>
-        <item>Yes. Open the Request tab, tick the apps you want and send the request. It arrives as a small archive with each app\'s current icon and the entry needed to add it.</item>
+        <item>Yes. Open the Request tab, pick the app and tap Request icon. It opens as a prefilled GitHub issue in your browser, with the entries needed to add the icon — review it and submit.</item>
         <item>Icons are traced from an app\'s current artwork. When a brand redesigns its logo, the icon is retraced to match.</item>
         <item>Open the Icons tab, tap the icon and choose Request change. It opens a prefilled GitHub issue — describe what differs and submit it, and the icon is retraced from the app\'s current artwork.</item>
         <item>Any launcher that supports third-party icon packs will work — Nova, Lawnchair, Niagara, Apex, Action, Smart and many more. Some stock launchers, including the Pixel and Nothing launchers, do not support icon packs at all.</item>
     </string-array>
 
     <string-array name="changelog">
-        <item>1.0.3</item>
-        <item>• New dashboard: the app is now its own Kotlin and Compose interface instead of CandyBar.</item>
-        <item>• Settings regrouped — Appearance, Help, Project and Legal, each row with its own icon.</item>
-        <item>• About now carries the version and this changelog.</item>
-        <item>• 31 new app icons — 278 in the pack.</item>
-        <item>• Icon fixes, among them Corporate Benefits, BahnBonus and Samsung One UI.</item>
-        <item>• Apply: launcher icons added, Niagara Launcher corrected.</item>
+        <item>1.0.4</item>
+        <item>• Icon requests now open a prefilled GitHub issue instead of an email.</item>
+        <item>• An icon looks off? Tap it in Icons and choose Request change.</item>
+        <item>• Splash screen and home screen texts reworked.</item>
+        <item>• 107 new app icons — 385 in the pack.</item>
+        <item>• Icon fixes, among them Bolt, Dott, eBay, Spritpreise and FRITZ!App Smart Home.</item>
+        <item>• Launcher fixes for Apple TV, Proton Mail and GWH.</item>
     </string-array>
 
 </resources>
