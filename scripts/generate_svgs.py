@@ -195,10 +195,28 @@ icons = {
     <rect x="119" y="64" width="10" height="64" rx="5" fill="#D6DDF7"/>
     <rect x="131" y="76" width="10" height="40" rx="5" fill="#D6DDF7"/>
     <rect x="143" y="85" width="10" height="22" rx="5" fill="#D6DDF7"/>""",
-    # 45. Outlook
-    "ic_outlook": """<g transform="translate(95.5, 95.5) scale(0.9252) translate(-95.5, -95.5)"><g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
-        <path d="M7.88 12.04q0 .45-.11.87-.1.41-.33.74-.22.33-.58.52-.37.2-.87.2t-.85-.2q-.35-.21-.57-.55-.22-.33-.33-.75-.1-.42-.1-.86t.1-.87q.1-.43.34-.76.22-.34.59-.54.36-.2.87-.2t.86.2q.35.21.57.55.22.34.31.77.1.43.1.88zM24 12v9.38q0 .46-.33.8-.33.32-.8.32H7.13q-.46 0-.8-.33-.32-.33-.32-.8V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h6.5V2.55q0-.44.3-.75.3-.3.75-.3h12.9q.44 0 .75.3.3.3.3.75V10.85l1.24.72h.01q.1.07.18.18.07.12.07.25zm-6-8.25v3h3v-3zm0 4.5v3h3v-3zm0 4.5v1.83l3.05-1.83zm-5.25-9v3h3.75v-3zm0 4.5v3h3.75v-3zm0 4.5v2.03l2.41 1.5 1.34-.8v-2.73zM9 3.75V6h2l.13.01.12.04v-2.3zM5.98 15.98q.9 0 1.6-.3.7-.32 1.19-.86.48-.55.73-1.28.25-.74.25-1.61 0-.83-.25-1.55-.24-.71-.71-1.24t-1.15-.83q-.68-.3-1.55-.3-.92 0-1.64.3-.71.3-1.2.85-.5.54-.75 1.3-.25.74-.25 1.63 0 .85.26 1.56.26.72.74 1.23.48.52 1.17.81.69.3 1.56.3zM7.5 21h12.39L12 16.08V17q0 .41-.3.7-.29.3-.7.3H7.5zm15-.13v-7.24l-5.9 3.54Z"/>
-    </g></g>""",
+    # 45. Outlook (com.microsoft.office.outlook). Retraced for #411: the entry was the simple-icons
+    #   "O + calendar grid" logo, which Microsoft has retired -- the app icon is now an open envelope
+    #   with two sheets fanned inside it, and the old glyph no longer looked like it at all.
+    #   Traced off the Play 512 tile (blues on white). Outline: a rounded pentagon, symmetric about
+    #   x 255.5 -- sides x 81.4 and 429.5, base y 429.6, roof edges at +-32.9 deg meeting in the apex;
+    #   fillets r 57.2 (apex), 49 (shoulders), 59 (base). That model scores IoU 0.9976 on the tile.
+    #   Inside, four colour boundaries (Sobel ridge, line fits to 0.6..1.0 px): the front flap's edge
+    #   at +32.3 deg from the left shoulder, rolling over (r 39.7) into the base; the two sheet edges
+    #   and the pocket's edge, parallel at -32.3 deg, the sheets ending in an r 26 cap against the
+    #   roof. (A free circle fit on those caps read r 22..23; the centre's distance to BOTH tangent
+    #   lines is 26 -- short-arc fits wander, the tangency does not.)
+    #   Monochrome: the tile tells its five faces apart by blue alone, so the whole envelope is ink
+    #   and the four boundaries are drawn as background-colour seams, 22 units (6 px at 192). The
+    #   seams stop their end arcs 35 deg short of tangency and run straight out through the outline:
+    #   ending tangent to it left a nick in the silhouette.
+    #   Scale 0.28: the base corners are the furthest ink, 222 units out -> r 62, the pack's band;
+    #   an angular block, so not pushed further. Tested at 48 px: seams hold at 1.5 px, the envelope
+    #   and the fanned sheets still read.
+    "ic_outlook": """<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
+    <path fill="#D6DDF7" d="M224.44,90.25A57.20,57.20 0 0 1 255.53,81.06A57.20,57.20 0 0 1 286.61,90.25L407.17,168.30A49.00,49.00 0 0 1 429.54,209.43L429.54,370.61A59.00,59.00 0 0 1 412.26,412.33A59.00,59.00 0 0 1 370.54,429.61L140.43,429.61A59.00,59.00 0 0 1 98.71,412.33A59.00,59.00 0 0 1 81.43,370.61L81.43,209.49A49.00,49.00 0 0 1 103.80,168.35Z"/>
+    <path fill="none" stroke="#313133" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" d="M60.29,200.92L306.52,356.34A39.70,39.70 0 0 1 325.01,388.96A39.70,39.70 0 0 1 308.10,422.43L271.23,448.24 M122.61,240.26L288.42,135.36A26.00,26.00 0 0 0 299.27,121.34A26.00,26.00 0 0 0 298.61,103.62L281.70,61.92 M189.65,282.57L354.61,178.21A26.00,26.00 0 0 0 365.46,164.19A26.00,26.00 0 0 0 364.80,146.47L347.88,104.77 M255.65,324.23L450.67,200.85"/>
+    </g>""",
     # 46. Teams (com.microsoft.teams). Retraced for #379: the entry was a sketch drawn from
     #   memory -- a tile and ONE person -- with no measurements.
     #   Traced off the Play 512 tile, purples on white: a rounded square tile (x 73..258,
@@ -1651,23 +1669,22 @@ icons = {
     # face with a rounded "O", a flat-stemmed "B" and a flare-serifed "I";
     # traced from the Play Store icon)
     "ic_obi": """<path fill-rule="evenodd" fill="#D6DDF7" d="M 43.4 110.6 C 38.6 110.1 36.3 109.3 34.4 107.4 C 31.8 104.9 31.0 102.1 31.0 95.8 C 31.0 90.0 31.7 87.5 34.1 84.9 C 36.8 82.0 38.9 81.5 50.2 81.3 C 64.9 81.1 68.1 81.7 71.4 85.9 C 73.2 88.3 73.6 90.1 73.7 95.8 C 73.7 101.8 73.3 103.5 71.4 106.0 C 68.4 110.0 65.1 110.8 52.0 110.7 C 47.8 110.7 43.9 110.6 43.4 110.6 Z M 77.5 108.0 L 77.5 105.7 L 80.8 104.3 L 84.1 102.9 L 84.1 96.0 L 84.1 89.1 L 80.9 87.8 L 77.8 86.5 L 77.8 84.2 L 77.8 81.8 L 97.6 81.8 C 109.5 81.8 117.8 81.9 118.5 82.1 C 119.9 82.5 121.7 84.0 122.4 85.5 C 123.2 87.0 123.2 90.2 122.4 91.7 C 121.8 93.0 119.8 94.9 118.8 95.2 C 118.2 95.4 118.3 95.5 119.6 96.1 C 122.3 97.4 123.6 99.6 123.6 102.9 C 123.6 105.4 123.2 106.6 121.8 108.0 C 119.7 110.2 121.2 110.0 98.2 110.1 L 77.5 110.2 L 77.5 108.0 Z M 127.5 108.3 L 127.5 106.3 L 130.9 104.9 C 136.2 102.7 135.7 103.7 135.7 96.0 C 135.7 88.3 136.2 89.3 131.2 87.2 L 128.1 86.0 L 128.1 83.9 L 128.1 81.8 L 144.3 81.8 L 160.4 81.8 L 160.4 83.9 L 160.4 86.0 L 156.8 87.5 L 153.1 89.1 L 153.2 96.1 L 153.3 103.0 L 157.2 104.7 L 161.0 106.3 L 161.0 108.3 L 161.0 110.2 L 144.3 110.2 L 127.5 110.2 L 127.5 108.3 Z M 54.8 104.6 C 56.1 103.6 56.3 102.5 56.3 96.2 C 56.3 89.9 56.1 88.5 54.9 87.6 C 53.7 86.6 50.6 86.7 49.5 87.7 L 48.6 88.4 L 48.6 95.1 C 48.5 98.8 48.5 102.3 48.6 102.9 C 48.9 104.3 50.3 105.0 52.4 105.0 C 53.5 105.0 54.3 104.9 54.8 104.6 Z M 107.2 103.8 C 107.6 103.3 107.8 102.7 107.7 101.5 C 107.7 99.0 107.5 98.9 102.8 98.8 L 98.9 98.7 L 98.9 101.6 L 98.9 104.4 L 102.7 104.4 C 106.3 104.4 106.7 104.4 107.2 103.8 Z M 106.7 92.5 C 108.0 91.4 107.7 88.1 106.2 87.5 C 105.8 87.4 104.0 87.3 102.2 87.3 L 98.9 87.3 L 98.9 90.1 C 98.9 91.6 99.0 93.0 99.1 93.1 C 99.2 93.2 100.8 93.3 102.7 93.2 C 105.4 93.1 106.2 93.0 106.7 92.5 Z"/>""",
-    # HORNBACH (the brand herringbone: four "/" planks across the top-left that
-    # turn 90 degrees into four "\\" planks along the centre diagonal - traced
-    # from the Play Store icon, orange planks mapped to the light tone)
-    "ic_hornbach": """<defs>
-        <clipPath id="circleClip"><circle cx="96" cy="96" r="50"/></clipPath>
-    </defs>
-    <g clip-path="url(#circleClip)">
-    <g fill="#D6DDF7" transform="translate(96, 96) scale(0.5952) translate(-96, -96)">
-        <path d="M 60.38 0 L 0 60.38 L 0 86.25 L 86.25 0 Z"/>
-        <path d="M 99.75 0 L 0 99.75 L 0 125.62 L 125.62 0 Z"/>
-        <path d="M 139.12 0 L 0 139.12 L 0 165 L 165 0 Z"/>
-        <path d="M 192 0 L 178.5 0 L 0 178.5 L 0 192 L 12.38 192 L 192 12.38 Z"/>
-        <path d="M 84 133.88 L 71.06 146.81 L 116.25 192 L 142.12 192 Z"/>
-        <path d="M 103.69 114.19 L 90.75 127.12 L 155.62 192 L 181.5 192 Z"/>
-        <path d="M 192 189 L 192 163.12 L 123.38 94.5 L 110.44 107.44 Z"/>
-        <path d="M 192 149.62 L 192 123.75 L 143.06 74.81 L 130.12 87.75 Z"/>
-    </g></g>""",
+    # HORNBACH (de.hornbach). Redrawn for #412. The herringbone -- four "/" planks that turn 90
+    #   degrees into four "\\" planks -- used to sit in a small r 50 disc in the middle of the tile,
+    #   on an older 192-unit trace with only half a plank at the corner. The app icon is the pattern
+    #   run edge to edge with no border, so the pack's own r 84 circle now stands in for the tile,
+    #   as ic_spritpreise and ic_clever_tanken do: the tile's inscribed circle (r 255.5 about its
+    #   centre) maps onto the canvas circle, scale 84 / 255.5 = 0.3288, and the planks are clipped
+    #   at the rim. The tile's four corners fall outside and are lost.
+    #   Measured off the Play 512 tile (orange planks on magenta, orange mapped to the light tone):
+    #   the design is regular -- planks 70 wide along the axes (49.5 across), pitch 105. "/" planks
+    #   span x+y = 160.5 + 105k .. +70 (k = 0..3; the fourth runs the full diagonal through the
+    #   centre); "\\" planks span x-y = -202.5 + 105k .. +70 and start on x+y = 581, one gap past the
+    #   fourth "/" plank. Coverage L1 against the tile 1,335 px over ~6,000 units of edge = 0.2 px.
+    #   The polygons run past the tile (y to 560) so the clip, not the path, makes the rim.
+    #   Tested at 48 px: planks 4 px, gaps 2 px, the turn in the weave still reads.
+    "ic_hornbach": """<defs><clipPath id="hornbachClip"><circle cx="96" cy="96" r="84"/></clipPath></defs>
+    <g clip-path="url(#hornbachClip)"><path fill="#D6DDF7" transform="translate(96, 96) scale(0.3288) translate(-255.5, -255.5)" d="M160.5,0 L230.5,0 L0,230.5 L0,160.5Z M265.5,0 L335.5,0 L0,335.5 L0,265.5Z M370.5,0 L440.5,0 L0,440.5 L0,370.5Z M475.5,0 L545.5,0 L0,545.5 L0,475.5Z M189.25,391.75 L224.25,356.75 L427.5,560 L357.5,560Z M241.75,339.25 L276.75,304.25 L532.5,560 L462.5,560Z M294.25,286.75 L329.25,251.75 L637.5,560 L567.5,560Z M346.75,234.25 L381.75,199.25 L742.5,560 L672.5,560Z"/></g>""",
     # toom Baumarkt (the app's mark is a two-panel gable/roof shape: a
     # steep-shouldered left panel and a mirrored right panel, split by a
     # narrow diagonal gap; traced from the Play Store icon)
@@ -3690,8 +3707,8 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   colour boundary INSIDE one disc, so in monochrome it can only be a stroke, and a stroke
     #   floating across the glyph looks like damage rather than a division - at 48 px it read as a
     #   scratch. The seam is dropped here. What survives is what carries the brand: a disc with a
-    #   rounded-square letter badge on its lower left, which is also how the sibling ic_outlook is
-    #   built (badge filled in glyph colour, letter knocked out, held off its background by a gap).
+    #   rounded-square letter badge on its lower left, which is also how the sibling ic_outlook was
+    #   built until #411 (badge filled in glyph colour, letter knocked out, held off its background by a gap).
     #   Geometry measured off the tile. Because the artwork is a gradient on white, edges are taken
     #   at the half-value between the LOCAL fill and the ground rather than at a fixed threshold -
     #   the disc's upper right is pale enough that a fixed cut bites ~1.2 units inside the true
@@ -3748,7 +3765,7 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   them as strokes, and a stroke floating across the glyph reads as damage rather than as a
     #   division - here the S-curve left a bracket-shaped notch on the right edge at 48 px. The
     #   seams are dropped. What survives is the page plus the badge, which is what carries the
-    #   brand, and it matches ic_powerpoint and ic_outlook: badge filled in glyph colour, letter
+    #   brand, and it matches ic_powerpoint: badge filled in glyph colour, letter
     #   knocked out, held off its background by a gap.
     #   Geometry measured off the tile, edges taken at the half-value between the LOCAL fill and
     #   the ground rather than at a fixed threshold - the page's upper right is pale peach and a
