@@ -7714,26 +7714,36 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   activity with MAIN + LAUNCHER, no activity-aliases — the rename added none. Matches Arcticons and
     #   snow (issue #331). Separate from ic_ard_mediathek (de.swr.avp.ard).
     #   The current ARD Sounds mark, not the retired Audiothek logo: a white "S" in front of two overlapping
-    #   gradient stadium shapes. Gradients and overlaps cannot be carried in one colour, so the pack uses
-    #   the designers' own one-colour cut instead of inventing one.
-    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_sounds_monochrome.xml, the
-    #   adaptive icon's monochrome layer, dumped with aapt2 — three nonzero paths in a 108 viewport (under a
-    #   0.66 scale group that is dropped; the paths are used in their own coordinates): the "S", and a left
-    #   and a right crescent, each held off the "S" by a clear gap.
-    #   Checked against the Play Store 512 tile: the outer silhouette agrees at IoU 0.9648 (row-filled
-    #   outlines at 5.95 px/unit). That score only covers the outline, because the tile's "S" is near-white
-    #   on a white ground and cannot be masked; the "S" position was checked visually in the diff.
-    #   In path space the mark spans x=[21.00, 87.00], y=[31.75, 76.50] (66.0 x 44.8, wide) and is centred on
-    #   its bounds (54.000, 54.123).
-    #   Scale 1.6 gives a 106 x 72 px glyph, reach r = 52.7 px, ink 4,457 px. A wide and dense
-    #   mark splits the two medians — reach under (57.8), ink over (~3,760) — so it is sized between them,
-    #   in the family of wide dense marks such as ic_zdf (114 x 66, r 58.1, ink 3,710). 1.5 (r 49.2, ink
-    #   3,918) read small beside ic_ard_mediathek; 1.7 (r 56.0, ink 5,033) too heavy.
-    #   Tested at 48 px: the "S" and both crescents stay separate; the gaps are ~1 px but hold.
-    "ic_ard_sounds": """<g fill="#D6DDF7" transform="translate(96, 96) scale(1.6) translate(-54.000, -54.123)">
-        <path d="M78.47,36.77C80.25,38.03 81.85,39.58 83.26,41.41C85.75,44.66 87,48.82 87,53.88C87,59.07 85.78,63.33 83.35,66.66C80.92,69.99 77.85,72.41 74.13,73.92C70.41,75.42 66.53,76.25 62.5,76.25L63.23,76.19C71.64,76.05 78.46,69.03 78.46,60.46L78.44,36.75"/>
-        <path d="M30.94,35.76C24.96,39.72 21,46.53 21,54.23C21,66.38 30.89,76.22 42.94,76.22C43.42,76.22 45.53,76.24 46,76.24C46.99,76.24 50.16,76.25 50.68,76.25C50.71,76.25 50.73,76.25 50.75,76.25C44.35,76.24 39.45,74.7 36.06,71.45C32.66,68.18 30.96,63.72 30.96,58.07V35.75"/>
-        <path d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
+    #   gradient stadium shapes that together form one pill.
+    #   Redrawn for #395 (2026-10-03). The entry used all three paths of the app's own monochrome launcher
+    #   layer (res/drawable/ic_launcher_sounds_monochrome.xml, dumped with aapt2, 108 viewport): the "S"
+    #   and a left and a right crescent. The S agrees with the Play tile, but the crescents are thin
+    #   slivers along the pill's rim -- overlaid on the tile, most of the coloured area between rim and S
+    #   was dark gap, so the glyph read as "(S)" and not as the solid pill of the real icon.
+    #   Now: the S is still the designers' own path, but the pill is traced off the Play 512 tile.
+    #   - Pill: the tile's coloured area (x 60..452, y 125..387), coverage (255 - min channel) / 130, which
+    #     takes the pill's colours (min 174 or lower) as ink and the white-to-lilac S (min 205 or higher)
+    #     as ground; contour at the 0.5 level, eps 0.4 px. The S reaches the pill's top and bottom edge,
+    #     so this comes out as two pieces, left and right, each including one of the S's bays: 2 rings,
+    #     164 nodes, IoU 0.9935.
+    #   - S: path 3 of the monochrome layer, mapped into tile space by translate(-61.8, -63.3) scale(5.9).
+    #     Its bbox there is x 158..363, y 124..388 against the tile's S at x 157..364, y 125..387.
+    #   Monochrome: pill and S are both ink -- the S is the light shape in the source and stays light --
+    #   and are held apart by a #313133 band laid along the S's outline before the S is filled: stroke
+    #   24 tile units, 12 showing, 3.8 px at 192. NOT the first attempt at #395, which made the pill ink
+    #   and the S a dark hole; Dennis rejected that.
+    #   Scale 0.32, centred on the pill's bbox (256.0, 255.9): 125 x 84, furthest point at r 63. A solid
+    #   pill carries about twice the pack's median ink; it is sized on reach, mid-band.
+    "ic_ard_sounds": """<g transform="translate(96, 96) scale(0.32) translate(-256.0, -255.9)">
+        <!-- pill: the tile's coloured area, left and right of the S -->
+        <path fill="#D6DDF7" d="
+            M 233.5 386.8 L 187.5 386.6 L 169.5 385.0 L 159.5 383.0 L 146.5 379.0 L 128.5 371.0 L 118.5 364.9 L 106.5 356.0 L 90.1 339.5 L 81.1 327.5 L 75.1 317.5 L 69.0 304.5 L 65.1 293.5 L 62.1 281.5 L 60.1 267.5 L 60.1 244.5 L 62.1 230.5 L 65.1 218.5 L 69.0 207.5 L 75.2 194.5 L 81.2 184.5 L 90.1 172.5 L 98.4 163.5 L 107.5 155.1 L 119.5 146.2 L 131.5 139.2 L 140.5 135.0 L 154.5 130.1 L 167.5 127.0 L 185.5 125.0 L 228.5 125.0 L 230.4 125.5 L 227.5 127.0 L 220.5 128.1 L 211.5 131.0 L 197.5 137.2 L 185.5 145.1 L 178.5 151.5 L 173.1 157.5 L 168.3 164.5 L 165.0 170.5 L 160.2 183.5 L 158.1 193.5 L 157.2 210.5 L 159.3 225.5 L 162.3 234.5 L 165.3 240.5 L 174.2 253.5 L 180.2 260.5 L 187.5 266.8 L 200.5 274.8 L 216.5 281.7 L 232.5 286.7 L 249.5 290.8 L 259.5 292.4 L 261.1 293.5 L 261.1 309.5 L 260.5 310.7 L 246.5 309.8 L 230.5 307.0 L 210.5 301.0 L 191.5 292.0 L 179.5 284.0 L 172.5 278.1 L 165.5 270.9 L 164.4 270.5 L 165.4 349.5 L 171.5 355.6 L 172.5 355.8 L 176.5 359.6 L 177.5 359.7 L 183.5 364.6 L 184.5 364.7 L 186.5 366.6 L 187.5 366.6 L 191.5 369.6 L 192.5 369.6 L 201.1 374.5 L 206.5 376.7 L 207.5 377.6 L 211.5 378.7 L 212.5 379.6 L 214.5 379.8 L 215.5 380.7 L 220.5 381.8 L 221.5 382.7 L 227.5 383.8 L 228.5 384.6 L 233.5 385.1 L 234.5 386.5 Z
+            M 300.5 386.5 L 284.8 386.5 L 285.5 385.5 L 297.5 382.6 L 310.5 377.7 L 326.5 368.9 L 334.5 363.0 L 342.6 355.5 L 347.9 349.5 L 354.7 339.5 L 357.9 333.5 L 361.1 325.5 L 363.8 311.5 L 363.9 296.5 L 361.8 281.5 L 357.8 269.5 L 352.6 260.5 L 344.5 251.2 L 335.5 244.1 L 320.5 235.2 L 301.5 226.1 L 279.5 218.2 L 261.5 213.6 L 261.0 212.5 L 261.0 196.5 L 261.5 195.9 L 264.5 196.2 L 278.5 199.2 L 292.5 203.2 L 306.5 208.2 L 327.5 218.2 L 341.5 227.1 L 348.5 232.9 L 349.5 233.0 L 349.6 158.5 L 347.5 156.1 L 339.5 150.1 L 321.5 139.2 L 308.5 133.2 L 287.8 126.5 L 289.5 126.0 L 312.5 125.8 L 327.5 126.2 L 337.5 127.0 L 355.5 131.1 L 365.5 134.3 L 380.5 140.2 L 390.5 145.2 L 401.5 152.2 L 411.5 160.1 L 423.0 171.5 L 429.0 178.5 L 436.0 188.5 L 440.8 197.5 L 445.0 207.5 L 449.0 221.5 L 450.9 232.5 L 452.0 243.5 L 452.0 264.5 L 450.9 276.5 L 449.0 287.5 L 445.8 299.5 L 442.9 307.5 L 436.0 321.5 L 430.0 330.5 L 421.0 341.5 L 412.5 349.9 L 401.5 358.8 L 390.5 365.9 L 380.5 371.0 L 368.5 375.8 L 352.5 380.8 L 339.5 383.8 L 326.5 386.0 Z"/>
+        <!-- S: background band first, then the fill -->
+        <g transform="translate(-61.8, -63.3) scale(5.9)">
+            <path fill="none" stroke="#313133" stroke-width="4.07" stroke-linejoin="round" d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
+            <path fill="#D6DDF7" d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
+        </g>
     </g>""",
     # 411. ALDI Nord (de.aldiNord.android). Official app of the German discount supermarket chain.
     #   Launcher component de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity observed from the
