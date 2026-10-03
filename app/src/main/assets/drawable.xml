@@ -74,6 +74,8 @@
     <item drawable="ic_studysmarter" />
     <item drawable="ic_moodle" />
     <item drawable="ic_simpleclub" />
+    <item drawable="ic_untis_mobile" />
+    <item drawable="ic_anton" />
 
     <category title="AI" />
     <item drawable="ic_claude" />
@@ -83,6 +85,7 @@
     <item drawable="ic_notebooklm" />
     <item drawable="ic_grok" />
     <item drawable="ic_lumo" />
+    <item drawable="ic_suno" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />
@@ -108,6 +111,7 @@
     <item drawable="ic_whatsapp_business" />
     <item drawable="ic_telegram" />
     <item drawable="ic_signal" />
+    <item drawable="ic_messenger" />
     <item drawable="ic_threema" />
 
     <category title="Media" />
@@ -197,6 +201,7 @@
     <item drawable="ic_meinmagenta" />
     <item drawable="ic_elstersecure" />
     <item drawable="ic_ausweisapp" />
+    <item drawable="ic_ba_mobil" />
     <item drawable="ic_warnwetter" />
     <item drawable="ic_katwarn" />
     <item drawable="ic_nina" />
@@ -271,6 +276,7 @@
     <item drawable="ic_medimops" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
+    <item drawable="ic_freecash" />
     <item drawable="ic_klarna" />
     <item drawable="ic_ebay" />
     <item drawable="ic_expert" />
@@ -298,6 +304,8 @@
     <item drawable="ic_hm" />
     <item drawable="ic_decathlon" />
     <item drawable="ic_sparkasse" />
+    <item drawable="ic_mobiles_bezahlen" />
+    <item drawable="ic_ticketplus" />
     <item drawable="ic_s_pushtan" />
     <item drawable="ic_too_good_to_go" />
     <item drawable="ic_bison" />
@@ -313,6 +321,10 @@
     <item drawable="ic_toom" />
     <item drawable="ic_about_you" />
     <item drawable="ic_payback" />
+    <item drawable="ic_couponbirds" />
+    <item drawable="ic_takko_friends" />
+    <item drawable="ic_adler" />
+    <item drawable="ic_shop" />
     <item drawable="ic_mobile_de" />
     <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />
@@ -359,6 +371,7 @@
     <item drawable="ic_clever_tanken" />
     <item drawable="ic_spritpreise_deutschland" />
     <item drawable="ic_spritpreise" />
+    <item drawable="ic_benzinpreis_blitz" />
     <item drawable="ic_volkswagen" />
     <item drawable="ic_sim_de" />
     <item drawable="ic_blitzer_de_pro" />
@@ -380,6 +393,11 @@
     <item drawable="ic_phone_clone" />
     <item drawable="ic_proton_pass" />
     <item drawable="ic_proton_authenticator" />
+    <item drawable="ic_authenticator" />
+    <item drawable="ic_nect_wallet" />
+    <item drawable="ic_postident" />
+    <item drawable="ic_qr_scanner" />
+    <item drawable="ic_qr_barcode_scanner" />
     <item drawable="ic_congstar" />
     <item drawable="ic_mein_o2" />
     <item drawable="ic_aldi_talk" />

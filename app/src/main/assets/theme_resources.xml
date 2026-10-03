@@ -335,6 +335,11 @@
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity" image="ic_moodle" />
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle" image="ic_moodle" />
     <AppIcon name="com.simpleclub.android/com.simpleclub.android.Activity" image="ic_simpleclub" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.ui.activities.launcher.LauncherActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.activities.launcher.LauncherActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.activities.PreLoadDataActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.grupet.web.app.gui.android.activities.TimetableActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.solocode.anton/com.solocode.anton.MainActivity" image="ic_anton" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
@@ -347,6 +352,7 @@
     <AppIcon name="ai.x.grok/ai.x.grok.MainActivity" image="ic_grok" />
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
     <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
+    <AppIcon name="com.suno.android/com.suno.android.MainActivity" image="ic_suno" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
@@ -616,6 +622,8 @@
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="ic_signal" />
+    <AppIcon name="com.facebook.orca/com.facebook.orca.auth.StartScreenActivity" image="ic_messenger" />
+    <AppIcon name="com.facebook.orca/com.facebook.orca.MainActivity" image="ic_messenger" />
     <AppIcon name="ch.threema.app/ch.threema.app.activities.MainActivity" image="ic_threema" />
     <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
@@ -1122,6 +1130,7 @@
     <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
+    <AppIcon name="de.arbeitsagentur.bka/de.arbeitsagentur.bka.landing.LandingActivity" image="ic_ba_mobil" />
     <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.base.MainActivity" image="ic_warnwetter" />
     <AppIcon name="de.dwd.warnapp/com.min.n.MainActivity" image="ic_warnwetter" />
     <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.MainActivity" image="ic_warnwetter" />
@@ -1311,6 +1320,7 @@
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity" image="ic_paypal" />
+    <AppIcon name="com.freecash.app2/com.freecash.MainActivity" image="ic_freecash" />
     <AppIcon name="com.myklarnamobile/com.klarna.MainActivity" image="ic_klarna" />
     <AppIcon name="com.myklarnamobile/com.klarna.LaunchActivity" image="ic_klarna" />
     <AppIcon name="com.myklarnamobile/com.klarna.SplashActivity" image="ic_klarna" />
@@ -1369,6 +1379,7 @@
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity" image="ic_edeka" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.FragmentActivity" image="ic_netto_plus" />
+    <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity" image="ic_temu" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity" image="ic_otto" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
@@ -1387,6 +1398,9 @@
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_fd05d76a69e57bac37b561311ae14d12a659ff4ae5076870418ef6d6c5888fb3" image="ic_sparkasse" />
+    <AppIcon name="com.s_payment.mobiles_bezahlen/com.s_payment.mobiles_bezahlen.launcher_baa083a7a092f38e8deb2bc73613cf9c91197cf30cc045df4157288cc7937a73" image="ic_mobiles_bezahlen" />
+    <AppIcon name="com.s_payment.mobiles_bezahlen/com.gieseckedevrient.convego.ui.MainActivity" image="ic_mobiles_bezahlen" />
+    <AppIcon name="digital.cuisine.ticketplus/digital.cuisine.ticketplus.MainActivity" image="ic_ticketplus" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.spushtan.SPushTan" image="ic_s_pushtan" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.SPushTan" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.login.SplashActivity" image="ic_too_good_to_go" />
@@ -1423,6 +1437,12 @@
     <AppIcon name="de.payback.client.android/de.payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/de.payback.core.ui.MainActivity" image="ic_payback" />
+    <AppIcon name="de.payback.client.android/de.payback.app.ui.main.MainActivity" image="ic_payback" />
+    <AppIcon name="com.couponbirds.dealsandcoupons/com.couponbirds.dealsandcoupons.SplashActivity" image="ic_couponbirds" />
+    <AppIcon name="com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity" image="ic_takko_friends" />
+    <AppIcon name="com.point4more.android.adl.user.prod/com.point4more.android.adl.user.test.MainActivity" image="ic_adler" />
+    <AppIcon name="com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity" image="ic_shop" />
+    <AppIcon name="com.shopify.arrive/com.shopify.arrive.MainActivity" image="ic_shop" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />
@@ -1518,6 +1538,7 @@
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise_deutschland" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
+    <AppIcon name="de.mwwebwork.benzinpreisblitz/de.mwwebwork.benzinpreisblitz.MainActivity" image="ic_benzinpreis_blitz" />
     <AppIcon name="com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity" image="ic_volkswagen" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
@@ -1572,6 +1593,17 @@
     <AppIcon name="proton.android.pass/proton.android.pass.ui.MainActivity" image="ic_proton_pass" />
     <AppIcon name="proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
     <AppIcon name="proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
+    <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity" image="ic_authenticator" />
+    <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.MainActivity" image="ic_authenticator" />
+    <AppIcon name="com.nect.app.prod/com.nect.dashboard.ui.MainActivity" image="ic_nect_wallet" />
+    <AppIcon name="com.nect.app.prod/com.nect.app.MainActivity" image="ic_nect_wallet" />
+    <AppIcon name="de.deutschepost.postident/de.post.ident.MainActivity" image="ic_postident" />
+    <AppIcon name="de.deutschepost.postident/de.post.ident.ui.WelcomeActivity" image="ic_postident" />
+    <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity" image="ic_qr_barcode_scanner" />
+    <AppIcon name="com.gamma.scan/com.gamma.scan.SplashActivity" image="ic_qr_barcode_scanner" />
     <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />
