@@ -482,6 +482,17 @@ categories = {
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity"),
+        # Facebook's alternate-icon launcher aliases, from Arcticons' appfilter -- not confirmed
+        # on a device. A launcher reports the alias, so each needs its own row.
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.blue_fb"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.dreamy_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.fab_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.fierce_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.katana"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.loved_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.quiet_cool"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic"),
         ("ic_x", "com.twitter.android/com.twitter.app.main.MainActivity"),
         ("ic_x", "com.twitter.android/com.twitter.android.LoginActivity"),
         ("ic_x", "com.twitter.android/com.twitter.android.MainActivity"),
@@ -1487,6 +1498,14 @@ categories = {
         ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.ui.MainActivity"),
         ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.SplashActivity"),
         ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiduciagad.banking.vr.MainActivity"),
+        # VR Banking moved package (#393): de.fiducia.smartphone.android.banking.vr is gone from
+        # Play (404) and the live app is de.fiduciagad.banking.vr, which the rows above never
+        # reached. These three are from Arcticons' appfilter -- the app is not installed here,
+        # so not confirmed on a device: the new package's activity and hashed launcher alias,
+        # and the old package's hashed alias.
+        ("ic_vr_banking", "de.fiduciagad.banking.vr/de.fiduciagad.banking.screens.navigation.NavigationActivity"),
+        ("ic_vr_banking", "de.fiduciagad.banking.vr/de.fiduciagad.banking.vr.launcher_29fc222b0bc82b2baf49d2304c981d830ece84f640dcf1d647e5706aeb35b2b3"),
+        ("ic_vr_banking", "de.fiducia.smartphone.android.banking.vr/de.fiducia.smartphone.android.banking.vr.launcher_c99b8623bf88d047ce6c7714002e8da0bfba680414df6903ecfa544d74367ec5"),
         ("ic_comdirect", "de.comdirect.app/de.comdirect.app.MainActivity"),
         ("ic_comdirect", "de.comdirect.app/de.comdirect.app.ui.MainActivity"),
         ("ic_comdirect", "de.comdirect.app/de.comdirect.app.SplashActivity"),
