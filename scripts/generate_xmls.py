@@ -463,6 +463,9 @@ categories = {
         # Lumo: observed on a device (SM-S931B, Android 16) via query-activities and the
         # app's own icon request (#368).
         ("ic_lumo", "me.proton.android.lumo/me.proton.android.lumo.MainActivity"),
+        # Suno: from the app's own icon request (#408, SM-S931B, Android 16); Arcticons
+        # carries the same one and nothing else.
+        ("ic_suno", "com.suno.android/com.suno.android.MainActivity"),
     ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
@@ -1697,6 +1700,14 @@ categories = {
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d"),
         ("ic_sparkasse", "com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_fd05d76a69e57bac37b561311ae14d12a659ff4ae5076870418ef6d6c5888fb3"),
+        # Mobiles Bezahlen: the hashed launcher alias from the app's own icon request (#405,
+        # SM-S931B, Android 16); convego.ui.MainActivity from Arcticons -- not confirmed on a
+        # device.
+        ("ic_mobiles_bezahlen", "com.s_payment.mobiles_bezahlen/com.s_payment.mobiles_bezahlen.launcher_baa083a7a092f38e8deb2bc73613cf9c91197cf30cc045df4157288cc7937a73"),
+        ("ic_mobiles_bezahlen", "com.s_payment.mobiles_bezahlen/com.gieseckedevrient.convego.ui.MainActivity"),
+        # TicketPlus+: from the app's own icon request (#403, SM-S931B, Android 16). Arcticons
+        # does not carry the app, so a second launcher activity could be missing.
+        ("ic_ticketplus", "digital.cuisine.ticketplus/digital.cuisine.ticketplus.MainActivity"),
         ("ic_s_pushtan", "com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.spushtan.SPushTan"),
         ("ic_s_pushtan", "com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.SPushTan"),
         ("ic_too_good_to_go", "com.app.tgtg/com.app.tgtg.activities.login.SplashActivity"),
@@ -1747,6 +1758,10 @@ categories = {
         # activity really is in com.takko.mobile.test. No published appfilter carries the app,
         # so a second launcher activity could be missing.
         ("ic_takko_friends", "com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity"),
+        # ADLER: from the app's own icon request (#406, SM-S931B, Android 16) -- the activity
+        # really is in ...adl.user.test. No published appfilter carries the app, so a second
+        # launcher activity could be missing.
+        ("ic_adler", "com.point4more.android.adl.user.prod/com.point4more.android.adl.user.test.MainActivity"),
         # Shop (Shopify): shopnativeandroid.MainActivity from the app's own icon request (#384,
         # SM-S931B, Android 16); arrive.MainActivity is the older name, from Arcticons -- not
         # confirmed on a device.
@@ -1980,6 +1995,9 @@ categories = {
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
         ("ic_spritpreise_deutschland", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
+        # Benzinpreis-Blitz: from the app's own icon request (#404, SM-S931B, Android 16);
+        # Arcticons carries the same one and nothing else.
+        ("ic_benzinpreis_blitz", "de.mwwebwork.benzinpreisblitz/de.mwwebwork.benzinpreisblitz.MainActivity"),
         # Volkswagen (com.volkswagen.weconnect): The carmaker's connected-vehicle app, formerly We Connect.
         # SingleActivity is observed from the official APK manifest (4.3.2): the only activity with MAIN +
         # LAUNCHER, no aliases; matches Arcticons (issue #326). Confirm on a device the next time the app
@@ -2090,6 +2108,11 @@ categories = {
         ("ic_qr_scanner", "com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity"),
         ("ic_qr_scanner", "com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity"),
         ("ic_qr_scanner", "com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity"),
+        # QR & Barcode Scanner (Gamma Play): BarcodeCaptureActivity from the app's own icon
+        # request (#407, SM-S931B, Android 16); SplashActivity from Arcticons -- not confirmed
+        # on a device.
+        ("ic_qr_barcode_scanner", "com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity"),
+        ("ic_qr_barcode_scanner", "com.gamma.scan/com.gamma.scan.SplashActivity"),
         # congstar: not installed here and no device was reachable, so the component comes
         # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
         # this one and nothing else. The activity is de.congstar.meincongstar.ui.login

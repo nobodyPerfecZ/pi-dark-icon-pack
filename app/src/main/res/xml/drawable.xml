@@ -85,6 +85,7 @@
     <item drawable="ic_notebooklm" />
     <item drawable="ic_grok" />
     <item drawable="ic_lumo" />
+    <item drawable="ic_suno" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />
@@ -303,6 +304,8 @@
     <item drawable="ic_hm" />
     <item drawable="ic_decathlon" />
     <item drawable="ic_sparkasse" />
+    <item drawable="ic_mobiles_bezahlen" />
+    <item drawable="ic_ticketplus" />
     <item drawable="ic_s_pushtan" />
     <item drawable="ic_too_good_to_go" />
     <item drawable="ic_bison" />
@@ -320,6 +323,7 @@
     <item drawable="ic_payback" />
     <item drawable="ic_couponbirds" />
     <item drawable="ic_takko_friends" />
+    <item drawable="ic_adler" />
     <item drawable="ic_shop" />
     <item drawable="ic_mobile_de" />
     <item drawable="ic_mueller" />
@@ -367,6 +371,7 @@
     <item drawable="ic_clever_tanken" />
     <item drawable="ic_spritpreise_deutschland" />
     <item drawable="ic_spritpreise" />
+    <item drawable="ic_benzinpreis_blitz" />
     <item drawable="ic_volkswagen" />
     <item drawable="ic_sim_de" />
     <item drawable="ic_blitzer_de_pro" />
@@ -392,6 +397,7 @@
     <item drawable="ic_nect_wallet" />
     <item drawable="ic_postident" />
     <item drawable="ic_qr_scanner" />
+    <item drawable="ic_qr_barcode_scanner" />
     <item drawable="ic_congstar" />
     <item drawable="ic_mein_o2" />
     <item drawable="ic_aldi_talk" />

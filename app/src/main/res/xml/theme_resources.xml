@@ -352,6 +352,7 @@
     <AppIcon name="ai.x.grok/ai.x.grok.MainActivity" image="ic_grok" />
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
     <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
+    <AppIcon name="com.suno.android/com.suno.android.MainActivity" image="ic_suno" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
@@ -1397,6 +1398,9 @@
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.SFinanzstatus" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_d2e0d35b0d2e12e29c6ccf966a5435faae9646169ae568656ab4a71cdfe6399d" image="ic_sparkasse" />
     <AppIcon name="com.starfinanz.smob.android.sfinanzstatus/com.starfinanz.smob.android.sfinanzstatus.launcher_fd05d76a69e57bac37b561311ae14d12a659ff4ae5076870418ef6d6c5888fb3" image="ic_sparkasse" />
+    <AppIcon name="com.s_payment.mobiles_bezahlen/com.s_payment.mobiles_bezahlen.launcher_baa083a7a092f38e8deb2bc73613cf9c91197cf30cc045df4157288cc7937a73" image="ic_mobiles_bezahlen" />
+    <AppIcon name="com.s_payment.mobiles_bezahlen/com.gieseckedevrient.convego.ui.MainActivity" image="ic_mobiles_bezahlen" />
+    <AppIcon name="digital.cuisine.ticketplus/digital.cuisine.ticketplus.MainActivity" image="ic_ticketplus" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.spushtan.SPushTan" image="ic_s_pushtan" />
     <AppIcon name="com.starfinanz.mobile.android.pushtan/com.starfinanz.mobile.android.pushtan.SPushTan" image="ic_s_pushtan" />
     <AppIcon name="com.app.tgtg/com.app.tgtg.activities.login.SplashActivity" image="ic_too_good_to_go" />
@@ -1436,6 +1440,7 @@
     <AppIcon name="de.payback.client.android/de.payback.app.ui.main.MainActivity" image="ic_payback" />
     <AppIcon name="com.couponbirds.dealsandcoupons/com.couponbirds.dealsandcoupons.SplashActivity" image="ic_couponbirds" />
     <AppIcon name="com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity" image="ic_takko_friends" />
+    <AppIcon name="com.point4more.android.adl.user.prod/com.point4more.android.adl.user.test.MainActivity" image="ic_adler" />
     <AppIcon name="com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity" image="ic_shop" />
     <AppIcon name="com.shopify.arrive/com.shopify.arrive.MainActivity" image="ic_shop" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
@@ -1533,6 +1538,7 @@
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise_deutschland" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
+    <AppIcon name="de.mwwebwork.benzinpreisblitz/de.mwwebwork.benzinpreisblitz.MainActivity" image="ic_benzinpreis_blitz" />
     <AppIcon name="com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity" image="ic_volkswagen" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
@@ -1596,6 +1602,8 @@
     <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity" image="ic_qr_scanner" />
     <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity" image="ic_qr_scanner" />
     <AppIcon name="com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.gamma.scan/com.gamma.barcodeapp.ui.BarcodeCaptureActivity" image="ic_qr_barcode_scanner" />
+    <AppIcon name="com.gamma.scan/com.gamma.scan.SplashActivity" image="ic_qr_barcode_scanner" />
     <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />
