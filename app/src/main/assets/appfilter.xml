@@ -1191,6 +1191,9 @@
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity}" drawable="ic_proton_mail" />
     <item component="ComponentInfo{ch.protonmail.android/ch.protonmail.android.activities.SplashActivity}" drawable="ic_proton_mail" />
+    <item component="ComponentInfo{me.proton.android.drive/me.proton.android.drive.ui.MainActivity}" drawable="ic_proton_drive" />
+    <item component="ComponentInfo{me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity}" drawable="ic_proton_calendar" />
+    <item component="ComponentInfo{me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity}" drawable="ic_proton_calendar" />
     <item component="ComponentInfo{net.thunderbird.android/net.thunderbird.app.common.MainActivity}" drawable="ic_thunderbird" />
     <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MainActivity}" drawable="ic_thunderbird" />
     <item component="ComponentInfo{net.thunderbird.android/com.fsck.k9.activity.MessageList}" drawable="ic_thunderbird" />
@@ -1561,6 +1564,8 @@
     <item component="ComponentInfo{com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity}" drawable="ic_samsung_smart_tutor" />
     <item component="ComponentInfo{com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="ic_phone_clone" />
     <item component="ComponentInfo{proton.android.pass/proton.android.pass.ui.MainActivity}" drawable="ic_proton_pass" />
+    <item component="ComponentInfo{proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity}" drawable="ic_proton_authenticator" />
+    <item component="ComponentInfo{proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity}" drawable="ic_proton_authenticator" />
     <item component="ComponentInfo{de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity}" drawable="ic_congstar" />
     <item component="ComponentInfo{canvasm.myo2/canvasm.myo2.SplashActivity}" drawable="ic_mein_o2" />
     <item component="ComponentInfo{canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity}" drawable="ic_mein_o2" />

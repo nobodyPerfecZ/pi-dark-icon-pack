@@ -1188,6 +1188,9 @@
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity" image="ic_proton_mail" />
     <AppIcon name="ch.protonmail.android/ch.protonmail.android.activities.SplashActivity" image="ic_proton_mail" />
+    <AppIcon name="me.proton.android.drive/me.proton.android.drive.ui.MainActivity" image="ic_proton_drive" />
+    <AppIcon name="me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity" image="ic_proton_calendar" />
+    <AppIcon name="me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity" image="ic_proton_calendar" />
     <AppIcon name="net.thunderbird.android/net.thunderbird.app.common.MainActivity" image="ic_thunderbird" />
     <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MainActivity" image="ic_thunderbird" />
     <AppIcon name="net.thunderbird.android/com.fsck.k9.activity.MessageList" image="ic_thunderbird" />
@@ -1558,6 +1561,8 @@
     <AppIcon name="com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity" image="ic_samsung_smart_tutor" />
     <AppIcon name="com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity" image="ic_phone_clone" />
     <AppIcon name="proton.android.pass/proton.android.pass.ui.MainActivity" image="ic_proton_pass" />
+    <AppIcon name="proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
+    <AppIcon name="proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
     <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />
