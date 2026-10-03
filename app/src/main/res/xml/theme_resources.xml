@@ -1678,6 +1678,8 @@
     <AppIcon name="com.termux/com.termux.app.TermuxActivity" image="ic_termux" />
     <AppIcon name="com.termux/.app.TermuxActivity" image="ic_termux" />
     <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="ic_termux" />
+    <AppIcon name="de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity" image="ic_miele" />
+    <AppIcon name="de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity" image="ic_miele_scout" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

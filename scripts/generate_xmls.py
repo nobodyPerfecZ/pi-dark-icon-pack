@@ -2277,6 +2277,11 @@ categories = {
         ("ic_termux", "com.termux/com.termux.app.TermuxActivity"),
         ("ic_termux", "com.termux/.app.TermuxActivity"),
         ("ic_termux", "com.termux/com.termux.app.TermuxFailsafeActivity"),
+        # Miele (de.miele.infocontrol, #414) and Miele Scout (de.miele.ScoutRX2, #415).
+        # Components observed on the device (SM-S931B, 2026-10-03) with query-activities:
+        # each app exposes exactly one launcher activity.
+        ("ic_miele", "de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity"),
+        ("ic_miele_scout", "de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

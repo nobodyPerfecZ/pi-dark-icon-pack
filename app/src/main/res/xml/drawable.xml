@@ -420,6 +420,8 @@
     <item drawable="ic_bitwarden" />
     <item drawable="ic_wetter_com" />
     <item drawable="ic_termux" />
+    <item drawable="ic_miele" />
+    <item drawable="ic_miele_scout" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
