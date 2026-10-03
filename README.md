@@ -44,7 +44,6 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
   square, square, teardrop)
 - **App shortcuts** — long-press the app icon to jump straight to Apply or Request
 - **English and German** localization
-- **No permissions, no network access, no ads** — the app never goes online
 - Supports Android 7.0 (API 24) and up
 
 ## Installation ⚙️
