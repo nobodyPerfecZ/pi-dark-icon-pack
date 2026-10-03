@@ -624,6 +624,8 @@
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather}" drawable="ic_signal" />
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite}" drawable="ic_signal" />
     <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow}" drawable="ic_signal" />
+    <item component="ComponentInfo{com.facebook.orca/com.facebook.orca.auth.StartScreenActivity}" drawable="ic_messenger" />
+    <item component="ComponentInfo{com.facebook.orca/com.facebook.orca.MainActivity}" drawable="ic_messenger" />
     <item component="ComponentInfo{ch.threema.app/ch.threema.app.activities.MainActivity}" drawable="ic_threema" />
     <item component="ComponentInfo{ch.threema.app/ch.threema.app.activities.HomeActivity}" drawable="ic_threema" />
 
@@ -1130,6 +1132,7 @@
     <item component="ComponentInfo{de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.MainActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity}" drawable="ic_ausweisapp" />
+    <item component="ComponentInfo{de.arbeitsagentur.bka/de.arbeitsagentur.bka.landing.LandingActivity}" drawable="ic_ba_mobil" />
     <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.base.MainActivity}" drawable="ic_warnwetter" />
     <item component="ComponentInfo{de.dwd.warnapp/com.min.n.MainActivity}" drawable="ic_warnwetter" />
     <item component="ComponentInfo{de.dwd.warnapp/de.dwd.warnapp.MainActivity}" drawable="ic_warnwetter" />
@@ -1319,6 +1322,7 @@
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity}" drawable="ic_paypal" />
+    <item component="ComponentInfo{com.freecash.app2/com.freecash.MainActivity}" drawable="ic_freecash" />
     <item component="ComponentInfo{com.myklarnamobile/com.klarna.MainActivity}" drawable="ic_klarna" />
     <item component="ComponentInfo{com.myklarnamobile/com.klarna.LaunchActivity}" drawable="ic_klarna" />
     <item component="ComponentInfo{com.myklarnamobile/com.klarna.SplashActivity}" drawable="ic_klarna" />
@@ -1590,6 +1594,11 @@
     <item component="ComponentInfo{com.azure.authenticator/com.azure.authenticator.ui.MainActivity}" drawable="ic_authenticator" />
     <item component="ComponentInfo{com.nect.app.prod/com.nect.dashboard.ui.MainActivity}" drawable="ic_nect_wallet" />
     <item component="ComponentInfo{com.nect.app.prod/com.nect.app.MainActivity}" drawable="ic_nect_wallet" />
+    <item component="ComponentInfo{de.deutschepost.postident/de.post.ident.MainActivity}" drawable="ic_postident" />
+    <item component="ComponentInfo{de.deutschepost.postident/de.post.ident.ui.WelcomeActivity}" drawable="ic_postident" />
+    <item component="ComponentInfo{com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity}" drawable="ic_qr_scanner" />
+    <item component="ComponentInfo{com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity}" drawable="ic_qr_scanner" />
+    <item component="ComponentInfo{com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity}" drawable="ic_qr_scanner" />
     <item component="ComponentInfo{de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity}" drawable="ic_congstar" />
     <item component="ComponentInfo{canvasm.myo2/canvasm.myo2.SplashActivity}" drawable="ic_mein_o2" />
     <item component="ComponentInfo{canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity}" drawable="ic_mein_o2" />

@@ -621,6 +621,8 @@
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite" image="ic_signal" />
     <AppIcon name="org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow" image="ic_signal" />
+    <AppIcon name="com.facebook.orca/com.facebook.orca.auth.StartScreenActivity" image="ic_messenger" />
+    <AppIcon name="com.facebook.orca/com.facebook.orca.MainActivity" image="ic_messenger" />
     <AppIcon name="ch.threema.app/ch.threema.app.activities.MainActivity" image="ic_threema" />
     <AppIcon name="ch.threema.app/ch.threema.app.activities.HomeActivity" image="ic_threema" />
 
@@ -1127,6 +1129,7 @@
     <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
+    <AppIcon name="de.arbeitsagentur.bka/de.arbeitsagentur.bka.landing.LandingActivity" image="ic_ba_mobil" />
     <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.base.MainActivity" image="ic_warnwetter" />
     <AppIcon name="de.dwd.warnapp/com.min.n.MainActivity" image="ic_warnwetter" />
     <AppIcon name="de.dwd.warnapp/de.dwd.warnapp.MainActivity" image="ic_warnwetter" />
@@ -1316,6 +1319,7 @@
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity" image="ic_paypal" />
+    <AppIcon name="com.freecash.app2/com.freecash.MainActivity" image="ic_freecash" />
     <AppIcon name="com.myklarnamobile/com.klarna.MainActivity" image="ic_klarna" />
     <AppIcon name="com.myklarnamobile/com.klarna.LaunchActivity" image="ic_klarna" />
     <AppIcon name="com.myklarnamobile/com.klarna.SplashActivity" image="ic_klarna" />
@@ -1587,6 +1591,11 @@
     <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.MainActivity" image="ic_authenticator" />
     <AppIcon name="com.nect.app.prod/com.nect.dashboard.ui.MainActivity" image="ic_nect_wallet" />
     <AppIcon name="com.nect.app.prod/com.nect.app.MainActivity" image="ic_nect_wallet" />
+    <AppIcon name="de.deutschepost.postident/de.post.ident.MainActivity" image="ic_postident" />
+    <AppIcon name="de.deutschepost.postident/de.post.ident.ui.WelcomeActivity" image="ic_postident" />
+    <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity" image="ic_qr_scanner" />
+    <AppIcon name="com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity" image="ic_qr_scanner" />
     <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />

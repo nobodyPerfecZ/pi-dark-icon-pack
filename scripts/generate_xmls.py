@@ -747,6 +747,10 @@ categories = {
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather"),
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite"),
         ("ic_signal", "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow"),
+        # Messenger (Meta): auth.StartScreenActivity from the app's own icon request (#401,
+        # SM-S931B, Android 16); MainActivity from Arcticons -- not confirmed on a device.
+        ("ic_messenger", "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"),
+        ("ic_messenger", "com.facebook.orca/com.facebook.orca.MainActivity"),
         ("ic_threema", "ch.threema.app/ch.threema.app.activities.MainActivity"),
         ("ic_threema", "ch.threema.app/ch.threema.app.activities.HomeActivity"),
     ],
@@ -1302,6 +1306,9 @@ categories = {
         ("ic_elstersecure", "de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity"),
         ("ic_elstersecure", "de.elster.elstersecure.app/de.elster.elstersecure.MainActivity"),
         ("ic_ausweisapp", "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity"),
+        # BA-mobil: from the app's own icon request (#402, SM-S931B, Android 16); Arcticons
+        # carries the same one and nothing else.
+        ("ic_ba_mobil", "de.arbeitsagentur.bka/de.arbeitsagentur.bka.landing.LandingActivity"),
         # WarnWetter: MainActivity observed directly from the official APK's AndroidManifest.xml;
         # legacy aliases corroborated by Arcticons.
         ("ic_warnwetter", "de.dwd.warnapp/de.dwd.warnapp.base.MainActivity"),
@@ -1596,6 +1603,9 @@ categories = {
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity"),
+        # Freecash: from the app's own icon request (#396, SM-S931B, Android 16). Arcticons
+        # does not carry the app, so a second launcher activity could be missing.
+        ("ic_freecash", "com.freecash.app2/com.freecash.MainActivity"),
         ("ic_klarna", "com.myklarnamobile/com.klarna.MainActivity"),
         ("ic_klarna", "com.myklarnamobile/com.klarna.LaunchActivity"),
         ("ic_klarna", "com.myklarnamobile/com.klarna.SplashActivity"),
@@ -2071,6 +2081,15 @@ categories = {
         # confirmed on a device.
         ("ic_nect_wallet", "com.nect.app.prod/com.nect.dashboard.ui.MainActivity"),
         ("ic_nect_wallet", "com.nect.app.prod/com.nect.app.MainActivity"),
+        # Postident: de.post.ident.MainActivity from the app's own icon request (#400,
+        # SM-S931B, Android 16); ui.WelcomeActivity from Arcticons -- not confirmed on a device.
+        ("ic_postident", "de.deutschepost.postident/de.post.ident.MainActivity"),
+        ("ic_postident", "de.deutschepost.postident/de.post.ident.ui.WelcomeActivity"),
+        # QR-Scanner (TeaCapps): ui.main.MainActivity from the app's own icon request (#391,
+        # SM-S931B, Android 16); the other two from Arcticons -- not confirmed on a device.
+        ("ic_qr_scanner", "com.teacapps.barcodescanner/net.qrbot.ui.main.MainActivity"),
+        ("ic_qr_scanner", "com.teacapps.barcodescanner/net.qrbot.ui.scan.ScanActivity"),
+        ("ic_qr_scanner", "com.teacapps.barcodescanner/com.google.android.archive.ReactivateActivity"),
         # congstar: not installed here and no device was reachable, so the component comes
         # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
         # this one and nothing else. The activity is de.congstar.meincongstar.ui.login

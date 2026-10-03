@@ -110,6 +110,7 @@
     <item drawable="ic_whatsapp_business" />
     <item drawable="ic_telegram" />
     <item drawable="ic_signal" />
+    <item drawable="ic_messenger" />
     <item drawable="ic_threema" />
 
     <category title="Media" />
@@ -199,6 +200,7 @@
     <item drawable="ic_meinmagenta" />
     <item drawable="ic_elstersecure" />
     <item drawable="ic_ausweisapp" />
+    <item drawable="ic_ba_mobil" />
     <item drawable="ic_warnwetter" />
     <item drawable="ic_katwarn" />
     <item drawable="ic_nina" />
@@ -273,6 +275,7 @@
     <item drawable="ic_medimops" />
     <item drawable="ic_amazon" />
     <item drawable="ic_paypal" />
+    <item drawable="ic_freecash" />
     <item drawable="ic_klarna" />
     <item drawable="ic_ebay" />
     <item drawable="ic_expert" />
@@ -387,6 +390,8 @@
     <item drawable="ic_proton_authenticator" />
     <item drawable="ic_authenticator" />
     <item drawable="ic_nect_wallet" />
+    <item drawable="ic_postident" />
+    <item drawable="ic_qr_scanner" />
     <item drawable="ic_congstar" />
     <item drawable="ic_mein_o2" />
     <item drawable="ic_aldi_talk" />
