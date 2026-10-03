@@ -1382,6 +1382,13 @@ categories = {
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.mailbox.presentation.ui.MailboxActivity"),
         ("ic_proton_mail", "ch.protonmail.android/ch.protonmail.android.activities.SplashActivity"),
+        # Proton Drive: observed on a device (SM-S931B, Android 16) via query-activities and
+        # the app's own icon request (#364); Arcticons carries the same single component.
+        ("ic_proton_drive", "me.proton.android.drive/me.proton.android.drive.ui.MainActivity"),
+        # Proton Calendar: presentation.main.MainActivity observed on a device (SM-S931B,
+        # Android 16, #363). presentation.MainActivity is the older launcher, from Arcticons.
+        ("ic_proton_calendar", "me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity"),
+        ("ic_proton_calendar", "me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity"),
         # Thunderbird (net.thunderbird.android): Mozilla's open-source email app, grown out of K-9 Mail.
         # Each component is observed from an official APK manifest, the only MAIN + LAUNCHER activity in
         # its build: app.common.MainActivity in 23.0 (current), com.fsck.k9.activity.MainActivity in 16.1,
@@ -2004,6 +2011,11 @@ categories = {
         ("ic_samsung_smart_tutor", "com.rsupport.rs.activity.rsupport.aas2/com.rsupport.rs.activity.edit.IntroActivity"),
         ("ic_phone_clone", "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"),
         ("ic_proton_pass", "proton.android.pass/proton.android.pass.ui.MainActivity"),
+        # Proton Authenticator: observed on a device (SM-S931B, Android 16, #362). The
+        # .fdroid package is the F-Droid build of the same app, from Arcticons -- not
+        # confirmed on a device.
+        ("ic_proton_authenticator", "proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity"),
+        ("ic_proton_authenticator", "proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity"),
         # congstar: not installed here and no device was reachable, so the component comes
         # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
         # this one and nothing else. The activity is de.congstar.meincongstar.ui.login
