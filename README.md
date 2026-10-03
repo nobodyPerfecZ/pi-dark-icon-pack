@@ -30,13 +30,21 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 
 ## Features ✨
 
-- **308 hand-drawn icons**, with new ones added by request
+- **390+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
+- **Searchable icon browser** — every icon sorted into 15 categories (Google, AI, Social, Finance,
+  Tools, …), with a full-size preview
+- **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
+  instructions for Lawnchair, Microsoft Launcher, One UI Home and others
 - **Icon requests from inside the app** — missing an icon? Pick the apps and the app opens a
   prefilled GitHub issue for you
-- **Coverage stat on the start page** — shows what percentage of the apps on your device are themed
-- **Dark and light** theming, plus an icon-shape preview
+- **Change requests** — not happy with an icon? Its preview opens a prefilled issue for a redraw
+- **Device stats on the start page** — what percentage of your apps are themed, and how many are
+  still missing
+- **Light, dark or follow-system** theming, plus an icon-shape preview (circle, squircle, rounded
+  square, square, teardrop)
+- **App shortcuts** — long-press the app icon to jump straight to Apply or Request
 - **English and German** localization
-- Works with all major launchers (Nova, Lawnchair, Niagara, Smart Launcher, and more)
+- **No permissions, no network access, no ads** — the app never goes online
 - Supports Android 7.0 (API 24) and up
 
 ## Installation ⚙️
