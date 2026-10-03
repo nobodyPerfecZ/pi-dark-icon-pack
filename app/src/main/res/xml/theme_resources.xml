@@ -335,6 +335,11 @@
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity" image="ic_moodle" />
     <AppIcon name="com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle" image="ic_moodle" />
     <AppIcon name="com.simpleclub.android/com.simpleclub.android.Activity" image="ic_simpleclub" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.ui.activities.launcher.LauncherActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.activities.launcher.LauncherActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.untis.mobile.activities.PreLoadDataActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.grupet.web.app/com.grupet.web.app.gui.android.activities.TimetableActivity" image="ic_untis_mobile" />
+    <AppIcon name="com.solocode.anton/com.solocode.anton.MainActivity" image="ic_anton" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
@@ -1425,6 +1430,10 @@
     <AppIcon name="de.payback.client.android/payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/de.payback.core.ui.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/de.payback.app.ui.main.MainActivity" image="ic_payback" />
+    <AppIcon name="com.couponbirds.dealsandcoupons/com.couponbirds.dealsandcoupons.SplashActivity" image="ic_couponbirds" />
+    <AppIcon name="com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity" image="ic_takko_friends" />
+    <AppIcon name="com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity" image="ic_shop" />
+    <AppIcon name="com.shopify.arrive/com.shopify.arrive.MainActivity" image="ic_shop" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />

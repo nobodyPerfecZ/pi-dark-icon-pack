@@ -74,6 +74,8 @@
     <item drawable="ic_studysmarter" />
     <item drawable="ic_moodle" />
     <item drawable="ic_simpleclub" />
+    <item drawable="ic_untis_mobile" />
+    <item drawable="ic_anton" />
 
     <category title="AI" />
     <item drawable="ic_claude" />
@@ -313,6 +315,9 @@
     <item drawable="ic_toom" />
     <item drawable="ic_about_you" />
     <item drawable="ic_payback" />
+    <item drawable="ic_couponbirds" />
+    <item drawable="ic_takko_friends" />
+    <item drawable="ic_shop" />
     <item drawable="ic_mobile_de" />
     <item drawable="ic_mueller" />
     <item drawable="ic_douglas" />

@@ -338,6 +338,11 @@
     <item component="ComponentInfo{com.moodle.moodlemobile/com.moodle.moodlemobile.MainActivity}" drawable="ic_moodle" />
     <item component="ComponentInfo{com.moodle.moodlemobile/com.moodle.moodlemobile.Moodle}" drawable="ic_moodle" />
     <item component="ComponentInfo{com.simpleclub.android/com.simpleclub.android.Activity}" drawable="ic_simpleclub" />
+    <item component="ComponentInfo{com.grupet.web.app/com.untis.mobile.ui.activities.launcher.LauncherActivity}" drawable="ic_untis_mobile" />
+    <item component="ComponentInfo{com.grupet.web.app/com.untis.mobile.activities.launcher.LauncherActivity}" drawable="ic_untis_mobile" />
+    <item component="ComponentInfo{com.grupet.web.app/com.untis.mobile.activities.PreLoadDataActivity}" drawable="ic_untis_mobile" />
+    <item component="ComponentInfo{com.grupet.web.app/com.grupet.web.app.gui.android.activities.TimetableActivity}" drawable="ic_untis_mobile" />
+    <item component="ComponentInfo{com.solocode.anton/com.solocode.anton.MainActivity}" drawable="ic_anton" />
 
     <!-- AI -->
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />
@@ -1428,6 +1433,10 @@
     <item component="ComponentInfo{de.payback.client.android/payback.client.android.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/de.payback.core.ui.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/de.payback.app.ui.main.MainActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{com.couponbirds.dealsandcoupons/com.couponbirds.dealsandcoupons.SplashActivity}" drawable="ic_couponbirds" />
+    <item component="ComponentInfo{com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity}" drawable="ic_takko_friends" />
+    <item component="ComponentInfo{com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity}" drawable="ic_shop" />
+    <item component="ComponentInfo{com.shopify.arrive/com.shopify.arrive.MainActivity}" drawable="ic_shop" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.SplashActivity}" drawable="ic_mobile_de" />

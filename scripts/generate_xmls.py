@@ -439,6 +439,16 @@ categories = {
         # Launcher component observed from maintained appfilters (Arcticons and Lawnicons:
         # com.simpleclub.android.Activity). Confirm on a device the next time simpleclub is installed.
         ("ic_simpleclub", "com.simpleclub.android/com.simpleclub.android.Activity"),
+        # Untis Mobile: ui.activities.launcher.LauncherActivity from the app's own icon request
+        # (#390, SM-S931B, Android 16). The other three are older names from Arcticons -- not
+        # confirmed on a device.
+        ("ic_untis_mobile", "com.grupet.web.app/com.untis.mobile.ui.activities.launcher.LauncherActivity"),
+        ("ic_untis_mobile", "com.grupet.web.app/com.untis.mobile.activities.launcher.LauncherActivity"),
+        ("ic_untis_mobile", "com.grupet.web.app/com.untis.mobile.activities.PreLoadDataActivity"),
+        ("ic_untis_mobile", "com.grupet.web.app/com.grupet.web.app.gui.android.activities.TimetableActivity"),
+        # ANTON: from the app's own icon request (#385, SM-S931B, Android 16); Arcticons
+        # carries the same one and nothing else.
+        ("ic_anton", "com.solocode.anton/com.solocode.anton.MainActivity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
@@ -1720,6 +1730,18 @@ categories = {
         # PAYBACK: the current launcher activity, from the app's own icon request (#381,
         # SM-S931B, Android 16); the only one Arcticons carries. The four above are older names.
         ("ic_payback", "de.payback.client.android/de.payback.app.ui.main.MainActivity"),
+        # CouponBirds: from the app's own icon request (#389, SM-S931B, Android 16). No
+        # published appfilter carries the app, so a second launcher activity could be missing.
+        ("ic_couponbirds", "com.couponbirds.dealsandcoupons/com.couponbirds.dealsandcoupons.SplashActivity"),
+        # Takko Friends: from the app's own icon request (#386, SM-S931B, Android 16) -- the
+        # activity really is in com.takko.mobile.test. No published appfilter carries the app,
+        # so a second launcher activity could be missing.
+        ("ic_takko_friends", "com.point4more.ios.tak.user.prod/com.takko.mobile.test.MainActivity"),
+        # Shop (Shopify): shopnativeandroid.MainActivity from the app's own icon request (#384,
+        # SM-S931B, Android 16); arrive.MainActivity is the older name, from Arcticons -- not
+        # confirmed on a device.
+        ("ic_shop", "com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity"),
+        ("ic_shop", "com.shopify.arrive/com.shopify.arrive.MainActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.SplashActivity"),
