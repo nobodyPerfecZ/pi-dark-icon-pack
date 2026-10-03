@@ -2151,23 +2151,25 @@ icons = {
     # VR Banking (de.fiduciagad.banking.vr). Redrawn for #393: the entry was the white "VR"
     #   ligature alone, lifted out of the brand block and cut flat where the block ends.
     #   Without the block and the bar it does not read as the Volksbanken logo.
-    #   Traced off the Play 512 tile, which is the logo full-bleed: the blue block (0, 102,
-    #   179; y 0..395) with the white VR ligature knocked out of it (x 14..499, top y 140),
-    #   a white stripe (y 396..424), and the orange bar (224, 95, 12; y 425..512). The V's
-    #   foot runs on down through stripe and bar to the tile's bottom edge, splitting the
-    #   bar in two. Coverage taken on the minimum channel, which reads blue and orange as
-    #   ink and white as ground; contour at the 0.5 level, eps 0.4 px: 3 rings (block, two
-    #   bar halves), 83 nodes, IoU 0.9984.
-    #   Monochrome: block and bar are both ink, white is ground -- so the ligature, the
-    #   stripe and the V's foot are all the background showing through, as in the source.
-    #   Scale 0.166, centred (256.0, 256.0): a full square 85 on a side, corners at r 60.
-    #   A square slab carries more ink than the pack's median, so it sits at the bottom of
-    #   the 58-66 band, as ic_amazon does.
-    "ic_vr_banking": """<g transform="translate(96, 96) scale(0.166) translate(-256.0, -256.0)">
+    #   The logo is drawn in the SAME format as ic_vr_securego_plus -- the three rings below
+    #   are that entry's block and bar halves, byte for byte, without its padlock row -- so
+    #   the two siblings wear one logo: the blue block (y 0..235) with the white VR ligature
+    #   knocked out, a white stripe (y 236..256), and the orange bar (y 257..318) split in
+    #   two by the V's foot (x 204..305). See that entry for how it was traced (Play 512
+    #   tile of de.fiduciagad.securego.vr, minimum channel, 0.5 level, eps 0.4 px).
+    #   NOT this app's own tile: VR Banking's tile is the same logo full-bleed and square
+    #   (block to y 395, bar y 425..512). A first redraw traced that and came out as a
+    #   square slab; Dennis asked for the SecureGo format instead (2026-10-03).
+    #   Monochrome: block and bar are ink, white is ground, so the ligature, the stripe and
+    #   the V's foot are the background showing through.
+    #   Scale 0.2, centred on the bbox (256.0, 159.1): 102 x 64, corners at r 60. It is
+    #   larger than the same logo inside ic_vr_securego_plus (0.174), which has to leave
+    #   room for the padlock row.
+    "ic_vr_banking": """<g transform="translate(96, 96) scale(0.2) translate(-256.0, -159.1)">
         <path fill="#D6DDF7" d="
-            M 511.5 395.2 L 350.5 395.2 L 349.7 394.5 L 376.1 256.5 L 379.2 241.5 L 381.2 235.5 L 383.1 232.5 L 385.5 230.3 L 388.5 228.3 L 393.5 227.2 L 397.5 228.0 L 399.5 229.0 L 401.9 231.5 L 403.5 234.5 L 404.5 240.5 L 404.0 245.5 L 399.2 274.5 L 398.3 283.5 L 400.1 290.5 L 402.5 294.1 L 406.5 297.9 L 413.5 301.9 L 419.5 303.7 L 425.5 304.9 L 436.5 305.0 L 446.5 302.7 L 452.5 299.8 L 456.5 297.0 L 460.9 292.5 L 462.9 289.5 L 465.7 282.5 L 486.7 196.5 L 499.8 140.5 L 499.5 139.7 L 414.5 139.5 L 375.5 141.4 L 357.5 144.2 L 343.5 148.2 L 336.5 151.1 L 329.5 155.2 L 321.1 162.5 L 314.1 171.5 L 309.1 180.5 L 303.2 195.5 L 298.2 212.5 L 293.2 232.5 L 256.8 394.5 L 255.5 395.2 L 254.0 394.5 L 253.1 391.5 L 195.7 140.5 L 194.5 139.5 L 116.5 139.5 L 15.5 139.5 L 14.5 139.6 L 14.2 140.5 L 35.5 228.3 L 117.5 228.5 L 118.8 229.5 L 156.0 394.5 L 154.5 395.2 L 0.5 395.2 L 0.0 394.5 L 0.0 0.5 L 0.5 0.0 L 511.5 0.0 L 512.0 0.5 L 512.0 394.5 Z
-            M 183.5 511.8 L 0.5 512.0 L 0.0 511.5 L 0.0 426.5 L 0.5 426.0 L 163.5 426.0 L 164.7 427.5 Z
-            M 511.5 511.1 L 326.5 511.0 L 326.3 509.5 L 342.5 426.0 L 343.5 425.2 L 511.5 425.2 L 512.0 426.5 L 512.0 510.5 Z"/>
+            M 511.5 235.5 L 323.5 235.5 L 322.7 234.5 L 339.1 148.5 L 343.2 128.5 L 345.2 121.5 L 349.5 116.9 L 353.5 115.9 L 356.5 116.1 L 358.5 117.2 L 360.9 120.5 L 361.7 126.5 L 357.3 155.5 L 358.5 160.5 L 362.5 165.7 L 370.5 169.8 L 375.5 170.9 L 380.5 171.2 L 385.5 170.9 L 390.5 169.7 L 395.5 167.5 L 399.5 164.8 L 403.8 159.5 L 405.6 154.5 L 423.8 79.5 L 429.9 53.5 L 429.5 53.1 L 356.5 53.2 L 334.5 55.2 L 324.5 57.2 L 313.5 61.1 L 305.5 66.2 L 302.1 69.5 L 297.2 75.5 L 294.4 80.5 L 290.2 90.5 L 286.2 103.5 L 256.8 232.5 L 255.5 235.5 L 254.5 235.3 L 254.0 234.5 L 253.2 231.5 L 212.3 53.5 L 211.5 53.0 L 145.5 53.0 L 83.5 53.0 L 82.9 53.5 L 97.3 114.5 L 98.5 116.5 L 156.5 116.8 L 157.5 117.5 L 183.9 233.5 L 183.5 235.5 L 0.5 235.5 L 0.0 234.5 L 0.0 0.5 L 0.5 0.0 L 511.5 0.0 L 512.0 0.5 L 512.0 234.5 Z
+            M 203.5 319.0 L 0.5 319.0 L 0.0 318.5 L 0.0 258.5 L 0.5 257.5 L 189.5 257.5 L 190.6 259.5 L 191.8 264.5 L 203.8 317.5 Z
+            M 511.5 318.5 L 306.5 318.5 L 305.9 317.5 L 317.3 257.5 L 318.5 257.0 L 511.5 257.0 L 512.0 257.5 L 512.0 317.5 Z"/>
     </g>""",
     # HelloFresh (the app's mark is not a leaf or any food symbol -- it is the
     # two-line "HELLO / FRESH" wordmark, charcoal on lime, set in the brand's
