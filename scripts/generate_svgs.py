@@ -1683,8 +1683,14 @@ icons = {
     #   fourth "/" plank. Coverage L1 against the tile 1,335 px over ~6,000 units of edge = 0.2 px.
     #   The polygons run past the tile (y to 560) so the clip, not the path, makes the rim.
     #   Tested at 48 px: planks 4 px, gaps 2 px, the turn in the weave still reads.
-    "ic_hornbach": """<defs><clipPath id="hornbachClip"><circle cx="96" cy="96" r="84"/></clipPath></defs>
-    <g clip-path="url(#hornbachClip)"><path fill="#D6DDF7" transform="translate(96, 96) scale(0.3288) translate(-255.5, -255.5)" d="M160.5,0 L230.5,0 L0,230.5 L0,160.5Z M265.5,0 L335.5,0 L0,335.5 L0,265.5Z M370.5,0 L440.5,0 L0,440.5 L0,370.5Z M475.5,0 L545.5,0 L0,545.5 L0,475.5Z M189.25,391.75 L224.25,356.75 L427.5,560 L357.5,560Z M241.75,339.25 L276.75,304.25 L532.5,560 L462.5,560Z M294.25,286.75 L329.25,251.75 L637.5,560 L567.5,560Z M346.75,234.25 L381.75,199.25 L742.5,560 L672.5,560Z"/></g>""",
+    #   Shrunk the same day on Dennis's review ("a bit smaller"): rim to rim the pattern was the
+    #   heaviest glyph in the pack. The clip is now r 66 -- the outer end of the pack's reach band,
+    #   between the rejected r 50 disc and the full r 84 -- and the scale follows it, 66 / 255.5 =
+    #   0.2583, so the SAME part of the tile shows, just smaller, with an 18 px dark margin. The
+    #   0.3288 / r 84 figures above describe the first #412 placement. At 48 px: planks 3.2 px,
+    #   gaps 1.6 px.
+    "ic_hornbach": """<defs><clipPath id="hornbachClip"><circle cx="96" cy="96" r="66"/></clipPath></defs>
+    <g clip-path="url(#hornbachClip)"><path fill="#D6DDF7" transform="translate(96, 96) scale(0.2583) translate(-255.5, -255.5)" d="M160.5,0 L230.5,0 L0,230.5 L0,160.5Z M265.5,0 L335.5,0 L0,335.5 L0,265.5Z M370.5,0 L440.5,0 L0,440.5 L0,370.5Z M475.5,0 L545.5,0 L0,545.5 L0,475.5Z M189.25,391.75 L224.25,356.75 L427.5,560 L357.5,560Z M241.75,339.25 L276.75,304.25 L532.5,560 L462.5,560Z M294.25,286.75 L329.25,251.75 L637.5,560 L567.5,560Z M346.75,234.25 L381.75,199.25 L742.5,560 L672.5,560Z"/></g>""",
     # toom Baumarkt (the app's mark is a two-panel gable/roof shape: a
     # steep-shouldered left panel and a mirrored right panel, split by a
     # narrow diagonal gap; traced from the Play Store icon)
