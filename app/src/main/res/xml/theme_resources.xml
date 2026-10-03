@@ -346,6 +346,7 @@
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev" image="ic_notebooklm" />
     <AppIcon name="ai.x.grok/ai.x.grok.MainActivity" image="ic_grok" />
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
+    <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />
@@ -1149,6 +1150,7 @@
     <AppIcon name="com.microsoft.teams/com.microsoft.skype.teams.Launcher" image="ic_teams" />
     <AppIcon name="us.zoom.videomeetings/com.zipow.videobox.LauncherActivity" image="ic_zoom" />
     <AppIcon name="us.zoom.videomeetings/com.google.android.archive.ReactivateActivity" image="ic_zoom" />
+    <AppIcon name="proton.android.meet/proton.android.meet.activity.MainActivity" image="ic_proton_meet" />
     <AppIcon name="com.adobe.reader/com.adobe.reader.AdobeReader" image="ic_adobe_acrobat" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity" image="ic_powerpoint" />
     <AppIcon name="com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity" image="ic_powerpoint" />
@@ -1290,6 +1292,9 @@
     <AppIcon name="eu.unicreditgroup.hvbapptan/eu.unicreditgroup.hvbapptan.MainActivity" image="ic_hvb_mobile_banking" />
     <AppIcon name="de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity" image="ic_postbank" />
     <AppIcon name="de.dwins.financeguru/de.dwins.financeguru.MainActivity" image="ic_finanzguru" />
+    <AppIcon name="com.kraken.invest.app/com.kraken.invest.app.MainActivity" image="ic_kraken" />
+    <AppIcon name="com.kraken.trade/com.kraken.trade.MainActivity" image="ic_kraken_pro" />
+    <AppIcon name="me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity" image="ic_proton_wallet" />
 
     <!-- Shopping -->
     <AppIcon name="de.momox/de.momox.inbound.ui.MainActivity" image="ic_momox" />

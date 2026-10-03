@@ -450,6 +450,9 @@ categories = {
         ("ic_notebooklm", "com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev"),
         ("ic_grok", "ai.x.grok/ai.x.grok.MainActivity"),
         ("ic_grok", "ai.x.grok/ai.x.grok.main.GrokActivity"),
+        # Lumo: observed on a device (SM-S931B, Android 16) via query-activities and the
+        # app's own icon request (#368).
+        ("ic_lumo", "me.proton.android.lumo/me.proton.android.lumo.MainActivity"),
     ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
@@ -1321,6 +1324,9 @@ categories = {
         ("ic_teams", "com.microsoft.teams/com.microsoft.skype.teams.Launcher"),
         ("ic_zoom", "us.zoom.videomeetings/com.zipow.videobox.LauncherActivity"),
         ("ic_zoom", "us.zoom.videomeetings/com.google.android.archive.ReactivateActivity"),
+        # Proton Meet: observed on a device (SM-S931B, Android 16) via query-activities and
+        # the app's own icon request (#369).
+        ("ic_proton_meet", "proton.android.meet/proton.android.meet.activity.MainActivity"),
         # Adobe Acrobat Reader: not installed here and no device was reachable, so the
         # component comes from published appfilters -- but it is the best-attested one in
         # this batch, carried identically by Arcticons, MaterialOS, snow and frost. It is
@@ -1556,6 +1562,14 @@ categories = {
         # LAUNCHER, no aliases. Arcticons' SplashActivity is absent from that build and left out, as is its
         # malformed package-only entry (issue #329). Confirm on a device.
         ("ic_finanzguru", "de.dwins.financeguru/de.dwins.financeguru.MainActivity"),
+        # Kraken and Kraken Pro: both observed on a device (SM-S931B, Android 16) via
+        # query-activities and the app's own icon requests (#366, #367). The two tiles carry
+        # the same mark on different purples, so Kraken Pro gets the brand's Pro lockup.
+        ("ic_kraken", "com.kraken.invest.app/com.kraken.invest.app.MainActivity"),
+        ("ic_kraken_pro", "com.kraken.trade/com.kraken.trade.MainActivity"),
+        # Proton Wallet: observed on a device (SM-S931B, Android 16) via query-activities and
+        # the app's own icon request (#370).
+        ("ic_proton_wallet", "me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity"),
     ],
     "Shopping": [
         ("ic_momox", "de.momox/de.momox.inbound.ui.MainActivity"),
