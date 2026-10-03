@@ -89,6 +89,9 @@
     <item drawable="ic_facebook" />
     <item drawable="ic_x" />
     <item drawable="ic_tiktok" />
+    <item drawable="ic_tiktok_lite" />
+    <item drawable="ic_tiktok_pro" />
+    <item drawable="ic_tiktok_studio" />
     <item drawable="ic_snapchat" />
     <item drawable="ic_reddit" />
     <item drawable="ic_linkedin" />
@@ -179,6 +182,7 @@
     <item drawable="ic_samsung_camera" />
     <item drawable="ic_samsung_calculator" />
     <item drawable="ic_contacts_system" />
+    <item drawable="ic_joom" />
     <item drawable="ic_aliexpress" />
     <item drawable="ic_alibaba" />
     <item drawable="ic_benefits" />
