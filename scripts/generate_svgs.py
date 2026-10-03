@@ -7122,7 +7122,22 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   opens the "@" counter, its inner spiral and the nozzle's eye.
     #   Tested at 48 px: the "@" spiral closes up into a dot but the overall silhouette — ring, sweeping
     #   tail, nozzle head — still reads; the same limit ic_check24 hits, not a scale fault.
-    "ic_clever_tanken": """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.28) translate(-206.25, -260.75)" d="M84.5,393.3C67.3,392.4 55.2,390.1 49.3,386.8C47,385.6 37,369.4 37.5,367.8C37.8,367 41.3,372.8 41.3,374C41.3,374.4 41.6,374.6 42,374.4C42.3,374.1 41.9,372.6 41,370.8C40.1,369.1 38.8,365.7 38,363.4C37.1,361 36,358 35.5,356.7C34.9,355.4 33.6,352.1 32.6,349.3C31.6,346.6 29.8,341.9 28.7,339C27.5,336.1 25.9,331.7 25.2,329.3C24.4,326.9 23.4,324.5 22.9,323.9C22.4,323.4 22,322.3 22,321.6C22,320.9 21.7,320 21.4,319.6C21.1,319.3 20.3,317.5 19.8,315.7C19.2,313.8 18.3,311.1 17.7,309.7L16.6,307L17,311.7C17.6,317.6 17.2,317.2 15.4,309.7C11.2,292.5 9.9,281.9 11.4,277.4C31.7,218.1 115.6,190.3 169.4,225C217.3,255.9 207.6,339 154.9,350C129.1,355.3 75.4,352.1 64.9,344.5C43.9,329.4 52.4,279.4 78.3,265.9C88.4,260.6 98.4,259.8 126.2,261.7C140.1,262.6 144.8,262.7 149.3,262.2C156.1,261.3 155.4,260.9 154.2,265.3C146.8,293.4 140,324 140,329.5C140,331.7 149.7,330.8 155.6,328C177.2,317.8 182.4,277.1 165.1,254.1C140.4,221.3 71.2,227.6 45.3,265C25.7,293.4 27.4,341.1 48.6,358.4C60.4,368.2 76.5,371.6 110,371.6C170.2,371.6 191.5,362.5 208,329.8C214.4,317.1 215.6,312.6 219.3,289.3C226.2,245.8 236.5,219.2 250.4,209.2L253.4,207L253.6,201.3C253.9,195.1 255.5,189.9 258.2,186.7C259.6,185 285.7,164.4 300,153.5L303.7,150.8L307.3,152C316.6,155.2 323.9,153 340.3,142C350.3,135.3 355.3,132.8 363.7,130.2C373.9,127.1 400.1,127.8 402.3,131.3C402.7,131.9 400.3,151.9 399.8,152.4C399.7,152.5 397.2,152.2 394.4,151.7C377.7,148.5 363.4,152.4 346,164.9C336.3,171.8 335.5,173.2 337.7,179.8C340.3,187.2 340.7,199 338.8,205.9C330.7,234.4 289.2,252.1 268.6,235.9C264.5,232.7 264.5,232.7 258.7,241.3C249.8,254.8 244.8,271.1 241,299.7C233.9,353.4 208,384.5 163.9,392.4C156.8,393.7 102.7,394.3 84.5,393.3ZM100.6,329.9C112.7,323.9 121.9,296.3 115.9,284C110.3,272.6 95,277 87.7,292.2C75.2,318.3 82.3,339.1 100.6,329.9ZM16.1,304.2C15.5,303.2 15.4,303.2 15.4,305C15.3,306.4 15.5,306.7 16.1,306.2C16.6,305.7 16.6,305.1 16.1,304.2ZM298.6,216.9C307,214.9 312.6,210.1 314.9,203C316.2,199.1 316.4,191.3 315.2,191.3C313.8,191.4 284.1,215.6 284,216.8C283.9,218.2 293.2,218.3 298.6,216.9Z"/>""",
+    #   Redrawn for #397. Everything above describes the EMBLEM trace, which is unchanged and still
+    #   the path below. What changed is how it is used: it used to be the whole glyph, in ink, centred
+    #   on itself -- the white ribbon without the badge it sits on, which did not look like the app
+    #   icon. Now the badge is drawn: the tile's dark-blue disc is the ink and the emblem is a #313133
+    #   cutout in it, counters closed by evenodd so the "@" keeps its eye.
+    #   Disc measured off the tile's alpha: circle fit on the upper half (a drop shadow hangs under the
+    #   lower half and drags a full fit 3.5 px down) gives centre (255.6, 252.2), r 248.1.
+    #   The emblem is off-centre on the disc and its lower-left tail (x 10.5 at y ~390) runs out past
+    #   the rim, where the disc's edge is at x ~49; as a cutout that part simply ends at the rim.
+    #   Scale 0.205, centred on the disc: a solid disc, so it is sized on the disc -- r 50.9, as
+    #   ic_chrome's 49.7 -- rather than on the reach band. The scale notes above (0.28, r 65) are
+    #   about the old emblem-only glyph.
+    "ic_clever_tanken": """<g transform="translate(96, 96) scale(0.205) translate(-255.6, -252.2)">
+        <circle cx="255.6" cy="252.2" r="248.1" fill="#D6DDF7"/>
+        <path fill="#313133" fill-rule="evenodd" d="M84.5,393.3C67.3,392.4 55.2,390.1 49.3,386.8C47,385.6 37,369.4 37.5,367.8C37.8,367 41.3,372.8 41.3,374C41.3,374.4 41.6,374.6 42,374.4C42.3,374.1 41.9,372.6 41,370.8C40.1,369.1 38.8,365.7 38,363.4C37.1,361 36,358 35.5,356.7C34.9,355.4 33.6,352.1 32.6,349.3C31.6,346.6 29.8,341.9 28.7,339C27.5,336.1 25.9,331.7 25.2,329.3C24.4,326.9 23.4,324.5 22.9,323.9C22.4,323.4 22,322.3 22,321.6C22,320.9 21.7,320 21.4,319.6C21.1,319.3 20.3,317.5 19.8,315.7C19.2,313.8 18.3,311.1 17.7,309.7L16.6,307L17,311.7C17.6,317.6 17.2,317.2 15.4,309.7C11.2,292.5 9.9,281.9 11.4,277.4C31.7,218.1 115.6,190.3 169.4,225C217.3,255.9 207.6,339 154.9,350C129.1,355.3 75.4,352.1 64.9,344.5C43.9,329.4 52.4,279.4 78.3,265.9C88.4,260.6 98.4,259.8 126.2,261.7C140.1,262.6 144.8,262.7 149.3,262.2C156.1,261.3 155.4,260.9 154.2,265.3C146.8,293.4 140,324 140,329.5C140,331.7 149.7,330.8 155.6,328C177.2,317.8 182.4,277.1 165.1,254.1C140.4,221.3 71.2,227.6 45.3,265C25.7,293.4 27.4,341.1 48.6,358.4C60.4,368.2 76.5,371.6 110,371.6C170.2,371.6 191.5,362.5 208,329.8C214.4,317.1 215.6,312.6 219.3,289.3C226.2,245.8 236.5,219.2 250.4,209.2L253.4,207L253.6,201.3C253.9,195.1 255.5,189.9 258.2,186.7C259.6,185 285.7,164.4 300,153.5L303.7,150.8L307.3,152C316.6,155.2 323.9,153 340.3,142C350.3,135.3 355.3,132.8 363.7,130.2C373.9,127.1 400.1,127.8 402.3,131.3C402.7,131.9 400.3,151.9 399.8,152.4C399.7,152.5 397.2,152.2 394.4,151.7C377.7,148.5 363.4,152.4 346,164.9C336.3,171.8 335.5,173.2 337.7,179.8C340.3,187.2 340.7,199 338.8,205.9C330.7,234.4 289.2,252.1 268.6,235.9C264.5,232.7 264.5,232.7 258.7,241.3C249.8,254.8 244.8,271.1 241,299.7C233.9,353.4 208,384.5 163.9,392.4C156.8,393.7 102.7,394.3 84.5,393.3ZM100.6,329.9C112.7,323.9 121.9,296.3 115.9,284C110.3,272.6 95,277 87.7,292.2C75.2,318.3 82.3,339.1 100.6,329.9ZM16.1,304.2C15.5,303.2 15.4,303.2 15.4,305C15.3,306.4 15.5,306.7 16.1,306.2C16.6,305.7 16.6,305.1 16.1,304.2ZM298.6,216.9C307,214.9 312.6,210.1 314.9,203C316.2,199.1 316.4,191.3 315.2,191.3C313.8,191.4 284.1,215.6 284,216.8C283.9,218.2 293.2,218.3 298.6,216.9Z"/>
+    </g>""",
     # 393. TIER (com.tier.app). E-scooter and e-moped sharing.
     #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
     #   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.tier.app.json). Of its 101
@@ -7696,27 +7711,23 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   AndroidManifest.xml (4.6.1, versionCode 42365, apkpure XAPK, already labelled "ARD Sounds"): the only
     #   activity with MAIN + LAUNCHER, no activity-aliases — the rename added none. Matches Arcticons and
     #   snow (issue #331). Separate from ic_ard_mediathek (de.swr.avp.ard).
-    #   The current ARD Sounds mark, not the retired Audiothek logo: a white "S" in front of two overlapping
-    #   gradient stadium shapes. Gradients and overlaps cannot be carried in one colour, so the pack uses
-    #   the designers' own one-colour cut instead of inventing one.
-    #   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_sounds_monochrome.xml, the
-    #   adaptive icon's monochrome layer, dumped with aapt2 — three nonzero paths in a 108 viewport (under a
-    #   0.66 scale group that is dropped; the paths are used in their own coordinates): the "S", and a left
-    #   and a right crescent, each held off the "S" by a clear gap.
-    #   Checked against the Play Store 512 tile: the outer silhouette agrees at IoU 0.9648 (row-filled
-    #   outlines at 5.95 px/unit). That score only covers the outline, because the tile's "S" is near-white
-    #   on a white ground and cannot be masked; the "S" position was checked visually in the diff.
-    #   In path space the mark spans x=[21.00, 87.00], y=[31.75, 76.50] (66.0 x 44.8, wide) and is centred on
-    #   its bounds (54.000, 54.123).
-    #   Scale 1.6 gives a 106 x 72 px glyph, reach r = 52.7 px, ink 4,457 px. A wide and dense
-    #   mark splits the two medians — reach under (57.8), ink over (~3,760) — so it is sized between them,
-    #   in the family of wide dense marks such as ic_zdf (114 x 66, r 58.1, ink 3,710). 1.5 (r 49.2, ink
-    #   3,918) read small beside ic_ard_mediathek; 1.7 (r 56.0, ink 5,033) too heavy.
-    #   Tested at 48 px: the "S" and both crescents stay separate; the gaps are ~1 px but hold.
-    "ic_ard_sounds": """<g fill="#D6DDF7" transform="translate(96, 96) scale(1.6) translate(-54.000, -54.123)">
-        <path d="M78.47,36.77C80.25,38.03 81.85,39.58 83.26,41.41C85.75,44.66 87,48.82 87,53.88C87,59.07 85.78,63.33 83.35,66.66C80.92,69.99 77.85,72.41 74.13,73.92C70.41,75.42 66.53,76.25 62.5,76.25L63.23,76.19C71.64,76.05 78.46,69.03 78.46,60.46L78.44,36.75"/>
-        <path d="M30.94,35.76C24.96,39.72 21,46.53 21,54.23C21,66.38 30.89,76.22 42.94,76.22C43.42,76.22 45.53,76.24 46,76.24C46.99,76.24 50.16,76.25 50.68,76.25C50.71,76.25 50.73,76.25 50.75,76.25C44.35,76.24 39.45,74.7 36.06,71.45C32.66,68.18 30.96,63.72 30.96,58.07V35.75"/>
-        <path d="M38.48,56.39C44.59,63.43 54.72,63.36 54.72,63.36V60.34C54.72,60.34 44.87,59.01 40.99,54.72C39.04,52.5 37.25,50.13 37.25,45.86C37.25,37.01 44.1,31.58 54.8,31.75C61.43,31.86 66.74,35.14 69.6,37.56L69.61,50.36C64.68,45.99 57.02,44.24 54.72,43.94L54.72,46.98C54.72,46.98 60.93,48.06 66.96,51.94C67.97,52.6 68.91,53.38 69.67,54.32C71.34,56.39 72,58.98 72,62.1C72,70.58 63.65,76.5 54.33,76.5C47.98,76.5 42.25,73.58 38.48,69.91V56.39Z"/>
+    #   Redrawn for #395. The entry used the app's own monochrome launcher layer (an "S" as ink between
+    #   two thin crescents). That is the designers' one-colour cut, but it inverts the picture: on the
+    #   real icon the S is the LIGHT shape and the pill around it is the colour, and side by side with
+    #   the store icon the old glyph did not look like it.
+    #   Traced off the Play 512 tile: two overlapping gradient stadiums forming one pill (x 60..452,
+    #   y 125..387) with a near-white "S" in front that runs from the pill's top edge to its bottom edge.
+    #   Coverage is the minimum channel, (255 - min) / 130: the pill's colours fall to 174 or lower (ink),
+    #   the S is white shading to lilac (209, 205, 255), min 205 or higher (ground). Contour at the 0.5
+    #   level, eps 0.4 px: 2 rings, 164 nodes, IoU 0.9935.
+    #   Monochrome: the pill is the ink and the S is the background showing through it. Because the S
+    #   reaches both edges it cuts the pill into exactly two pieces, left and right, each carrying one
+    #   of the S's bays; nothing else is needed to hold them apart.
+    #   Scale 0.306, centred on the bbox (256.0, 255.9): 120 x 80, furthest point at r 60.
+    "ic_ard_sounds": """<g transform="translate(96, 96) scale(0.306) translate(-256.0, -255.9)">
+        <path fill="#D6DDF7" d="
+            M 233.5 386.8 L 187.5 386.6 L 169.5 385.0 L 159.5 383.0 L 146.5 379.0 L 128.5 371.0 L 118.5 364.9 L 106.5 356.0 L 90.1 339.5 L 81.1 327.5 L 75.1 317.5 L 69.0 304.5 L 65.1 293.5 L 62.1 281.5 L 60.1 267.5 L 60.1 244.5 L 62.1 230.5 L 65.1 218.5 L 69.0 207.5 L 75.2 194.5 L 81.2 184.5 L 90.1 172.5 L 98.4 163.5 L 107.5 155.1 L 119.5 146.2 L 131.5 139.2 L 140.5 135.0 L 154.5 130.1 L 167.5 127.0 L 185.5 125.0 L 228.5 125.0 L 230.4 125.5 L 227.5 127.0 L 220.5 128.1 L 211.5 131.0 L 197.5 137.2 L 185.5 145.1 L 178.5 151.5 L 173.1 157.5 L 168.3 164.5 L 165.0 170.5 L 160.2 183.5 L 158.1 193.5 L 157.2 210.5 L 159.3 225.5 L 162.3 234.5 L 165.3 240.5 L 174.2 253.5 L 180.2 260.5 L 187.5 266.8 L 200.5 274.8 L 216.5 281.7 L 232.5 286.7 L 249.5 290.8 L 259.5 292.4 L 261.1 293.5 L 261.1 309.5 L 260.5 310.7 L 246.5 309.8 L 230.5 307.0 L 210.5 301.0 L 191.5 292.0 L 179.5 284.0 L 172.5 278.1 L 165.5 270.9 L 164.4 270.5 L 165.4 349.5 L 171.5 355.6 L 172.5 355.8 L 176.5 359.6 L 177.5 359.7 L 183.5 364.6 L 184.5 364.7 L 186.5 366.6 L 187.5 366.6 L 191.5 369.6 L 192.5 369.6 L 201.1 374.5 L 206.5 376.7 L 207.5 377.6 L 211.5 378.7 L 212.5 379.6 L 214.5 379.8 L 215.5 380.7 L 220.5 381.8 L 221.5 382.7 L 227.5 383.8 L 228.5 384.6 L 233.5 385.1 L 234.5 386.5 Z
+            M 300.5 386.5 L 284.8 386.5 L 285.5 385.5 L 297.5 382.6 L 310.5 377.7 L 326.5 368.9 L 334.5 363.0 L 342.6 355.5 L 347.9 349.5 L 354.7 339.5 L 357.9 333.5 L 361.1 325.5 L 363.8 311.5 L 363.9 296.5 L 361.8 281.5 L 357.8 269.5 L 352.6 260.5 L 344.5 251.2 L 335.5 244.1 L 320.5 235.2 L 301.5 226.1 L 279.5 218.2 L 261.5 213.6 L 261.0 212.5 L 261.0 196.5 L 261.5 195.9 L 264.5 196.2 L 278.5 199.2 L 292.5 203.2 L 306.5 208.2 L 327.5 218.2 L 341.5 227.1 L 348.5 232.9 L 349.5 233.0 L 349.6 158.5 L 347.5 156.1 L 339.5 150.1 L 321.5 139.2 L 308.5 133.2 L 287.8 126.5 L 289.5 126.0 L 312.5 125.8 L 327.5 126.2 L 337.5 127.0 L 355.5 131.1 L 365.5 134.3 L 380.5 140.2 L 390.5 145.2 L 401.5 152.2 L 411.5 160.1 L 423.0 171.5 L 429.0 178.5 L 436.0 188.5 L 440.8 197.5 L 445.0 207.5 L 449.0 221.5 L 450.9 232.5 L 452.0 243.5 L 452.0 264.5 L 450.9 276.5 L 449.0 287.5 L 445.8 299.5 L 442.9 307.5 L 436.0 321.5 L 430.0 330.5 L 421.0 341.5 L 412.5 349.9 L 401.5 358.8 L 390.5 365.9 L 380.5 371.0 L 368.5 375.8 L 352.5 380.8 L 339.5 383.8 L 326.5 386.0 Z"/>
     </g>""",
     # 411. ALDI Nord (de.aldiNord.android). Official app of the German discount supermarket chain.
     #   Launcher component de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity observed from the
