@@ -2148,24 +2148,26 @@ icons = {
         <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
         <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
     </g>""",
-    # VR Banking (the official Volksbanken Raiffeisenbanken mark: a white "VR"
-    # ligature knocked out of the brand block -- a broad V whose right stroke
-    # sweeps up into the shoulder of an "r" and curls back down as its hook.
-    # Traced off the brand's own vector artwork rather than the raster tile, so
-    # the curves are the real ones; the coordinates below are that outline
-    # mapped onto the app's 512 tile, where the mark spans x=14..499 and
-    # y=140..397.5. Both strokes stop flat on y=397.5: in the logo the V is cut
-    # off by the bottom of the blue block and continues into the orange bar
-    # below it, so the mark has no closed point of its own -- the flat bottom
-    # is the logo's, not a crop. The two strokes are separate closed subpaths
-    # that meet at the V's vertex, exactly as in the source artwork. S=0.222
-    # puts the mark at 108x57, i.e. r=61 from the tile centre -- in family with
-    # the other bank marks it sits beside (ING 61, N26 60, Deutsche Bank 64);
-    # sizing it like the pack's wide wordmarks instead made it the largest icon
-    # in the Finance group by a clear margin.)
-    "ic_vr_banking": """<g transform="translate(96, 96) scale(0.222) translate(-256.5, -268.8)">
-        <path fill="#D6DDF7" d="M 14 140 L 195 140 L 253.6 397.5 L 155.8 397.5 L 118.2 229.8 L 35.2 229.7 Z
-        M 256.1 397.5 L 293 226.9 C 311.7 157.7 318.7 140 423.6 140 L 499 140 C 499 140 483.7 209 464.8 284 C 457.6 312.5 394.6 309.2 397.8 282.5 C 398.1 279.7 401.1 259.6 403.4 245.3 C 406.8 224.7 383 222.2 378.7 242.5 C 375.6 257.1 361.8 329.5 348.8 397.5 Z"/>
+    # VR Banking (de.fiduciagad.banking.vr). Redrawn for #393: the entry was the white "VR"
+    #   ligature alone, lifted out of the brand block and cut flat where the block ends.
+    #   Without the block and the bar it does not read as the Volksbanken logo.
+    #   Traced off the Play 512 tile, which is the logo full-bleed: the blue block (0, 102,
+    #   179; y 0..395) with the white VR ligature knocked out of it (x 14..499, top y 140),
+    #   a white stripe (y 396..424), and the orange bar (224, 95, 12; y 425..512). The V's
+    #   foot runs on down through stripe and bar to the tile's bottom edge, splitting the
+    #   bar in two. Coverage taken on the minimum channel, which reads blue and orange as
+    #   ink and white as ground; contour at the 0.5 level, eps 0.4 px: 3 rings (block, two
+    #   bar halves), 83 nodes, IoU 0.9984.
+    #   Monochrome: block and bar are both ink, white is ground -- so the ligature, the
+    #   stripe and the V's foot are all the background showing through, as in the source.
+    #   Scale 0.166, centred (256.0, 256.0): a full square 85 on a side, corners at r 60.
+    #   A square slab carries more ink than the pack's median, so it sits at the bottom of
+    #   the 58-66 band, as ic_amazon does.
+    "ic_vr_banking": """<g transform="translate(96, 96) scale(0.166) translate(-256.0, -256.0)">
+        <path fill="#D6DDF7" d="
+            M 511.5 395.2 L 350.5 395.2 L 349.7 394.5 L 376.1 256.5 L 379.2 241.5 L 381.2 235.5 L 383.1 232.5 L 385.5 230.3 L 388.5 228.3 L 393.5 227.2 L 397.5 228.0 L 399.5 229.0 L 401.9 231.5 L 403.5 234.5 L 404.5 240.5 L 404.0 245.5 L 399.2 274.5 L 398.3 283.5 L 400.1 290.5 L 402.5 294.1 L 406.5 297.9 L 413.5 301.9 L 419.5 303.7 L 425.5 304.9 L 436.5 305.0 L 446.5 302.7 L 452.5 299.8 L 456.5 297.0 L 460.9 292.5 L 462.9 289.5 L 465.7 282.5 L 486.7 196.5 L 499.8 140.5 L 499.5 139.7 L 414.5 139.5 L 375.5 141.4 L 357.5 144.2 L 343.5 148.2 L 336.5 151.1 L 329.5 155.2 L 321.1 162.5 L 314.1 171.5 L 309.1 180.5 L 303.2 195.5 L 298.2 212.5 L 293.2 232.5 L 256.8 394.5 L 255.5 395.2 L 254.0 394.5 L 253.1 391.5 L 195.7 140.5 L 194.5 139.5 L 116.5 139.5 L 15.5 139.5 L 14.5 139.6 L 14.2 140.5 L 35.5 228.3 L 117.5 228.5 L 118.8 229.5 L 156.0 394.5 L 154.5 395.2 L 0.5 395.2 L 0.0 394.5 L 0.0 0.5 L 0.5 0.0 L 511.5 0.0 L 512.0 0.5 L 512.0 394.5 Z
+            M 183.5 511.8 L 0.5 512.0 L 0.0 511.5 L 0.0 426.5 L 0.5 426.0 L 163.5 426.0 L 164.7 427.5 Z
+            M 511.5 511.1 L 326.5 511.0 L 326.3 509.5 L 342.5 426.0 L 343.5 425.2 L 511.5 425.2 L 512.0 426.5 L 512.0 510.5 Z"/>
     </g>""",
     # HelloFresh (the app's mark is not a leaf or any food symbol -- it is the
     # two-line "HELLO / FRESH" wordmark, charcoal on lime, set in the brand's
@@ -5608,131 +5610,56 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               C 291.67 107.45 306.83 115.23 313.75 126.50
               C 321.22 138.66 316.64 147.85 312.43 159.80 Z"/>
     </g>""",
-    # 345. VR SecureGo plus (de.fiduciagad.securego.vr). The tile is a LOCKUP of three marks,
-    #   not one: the VR ligature on its blue block, the orange bar, and the "SecureGo plus"
-    #   wordmark with its padlock. Only one of them can survive at 192, and it is the padlock.
-    #   The VR ligature is already ic_vr_banking, and reusing it would leave two different
-    #   apps with the same picture in the launcher, which is the one failure a pack cannot
-    #   recover from; the wordmark is not this pack's standard. The padlock is the SecureGo
-    #   mark proper, and taking it follows the WISO family above, where each sibling wears
-    #   its own tile's distinguishing mark rather than the shared brand block.
-    #   Traced off the App Store's 1024 artwork rather than the Play 512 tile, and the reason
-    #   is worth recording: the padlock is a SMALL element of this tile, only 67 x 98 px on
-    #   the 512 raster, which is not enough to fit arcs to. Apple serves the same lockup at
-    #   1024, where it is 131 x 190, and the two agree - aspect 0.684 against 0.693, inside
-    #   the +/-1 px the 67-px-wide Play rendering allows. The App Store master is drawn about
-    #   3% smaller relative to its tile, which does not matter here because the glyph is
-    #   rescaled to the pack's own reach and ink targets anyway.
-    #   Two flat colours, #0066B3 on #FFFFFF, so the RED channel is the coverage axis:
-    #   (255 - R) / 255, no gradient to model. The padlock is 15,898 px in three parts -
-    #   shackle 3,546, body 12,352, and the keyhole, a 1,108 px hole in the body.
-    #   The mark is mirror-symmetric about x = 131.85 to 2% (residual 311 px of 15,898, which
-    #   is antialias noise), so it is measured on a symmetrised coverage image, fitted on the
-    #   right half only, and emitted with the control points mirrored - exactly symmetric by
-    #   construction rather than by luck. That is also why the IoU below is quoted twice.
-    #   The shackle is NOT a circular arch, which was the first guess and the wrong one. A
-    #   circle fit leaves rms 0.63 and max 1.05 px on the outer edge, and sweeping radius
-    #   against angle shows it running 51.6 to 53.9 with minima at 0, 90 and 180 degrees and
-    #   maxima near 30 and 150 - a four-lobe signature, i.e. a slightly SQUARED arch, not a
-    #   semicircle. So it is fitted as Beziers like the body.
-    #   The shackle's legs are cut off along a line 16.0 degrees from horizontal that parallels
-    #   the body's top edge (straight to within 0.54 px), leaving a white gap of a constant
-    #   7.06 units all the way across. That gap is the whole reason the two read as separate
-    #   pieces, and it is the tightest thing in the glyph - see the 48 px note below.
-    #   The body has NO corner anywhere: the sharpest turn over a 10-px window is 28.5 degrees,
-    #   and the local curvature radius sweeps continuously from 14 to 190 rather than settling
-    #   on any arc - an organic shield, not an arc construction. Its tightest bend is the top
-    #   shoulder, r about 14-19 near (152, 108) in crop coordinates.
-    #   The keyhole is the one part that IS primitives, and cleanly so: a circle of r 14.077
-    #   centred (91.85, 141.132), max dev 0.149 and rms 0.059; a stem whose edges are straight
-    #   at 11.036 degrees from vertical (rms 0.050, max 0.10); a flat bottom at y 176.198; and
-    #   bottom corners of r 3.114 (max dev 0.159). The stem meets the circle at y 152.277,
-    #   which the fitted line and circle predict to within 0.2 px of the measured junction. It
-    #   is emitted as arcs and lines, not Beziers, because that is what it is.
-    #   The fit is 16 cubics per half - 7 body, 5 shackle outer, 2 leg cut, 2 shackle inner -
-    #   at 0.20 / 0.25 px tolerance, by Schneider fitting with Newton reparameterisation.
-    #   Coordinates are the App Store 1024 frame, plus the usual 0.5 px for the pixel-centre
-    #   to pixel-corner convention. IoU is 0.99586 against the symmetrised source (25
-    #   model-only against 41 source-only px) and 0.99036 against the raw one - the gap
-    #   between those two figures IS the source's own asymmetry, removed on purpose.
-    #   Measured bbox x 66.95..197.86, y 733.00..922.70 - 130.91 x 189.70, aspect 0.690. The
-    #   x-centre is the symmetry axis 132.35 (the bbox centre lands at 132.41; the 0.06 is
-    #   contour noise and the axis is the better number), the y-centre 827.85.
-    #   Furthest points are the top of the shackle and the tip of the body, BOTH at r 94.85 -
-    #   the mark is exactly as tall above its centre as below - and both on curves.
-    #   Density is 0.640, so the dense band: of the 32 icons at 0.60-0.68 the median reach is
-    #   57.28 and the median ink 5409. As with ic_verivox the two cannot both be met - reach
-    #   wants scale 0.6039 and ink wants 0.5832 - and 0.5940 splits them at reach 55.77
-    #   (-2.6%) and ink 5465 (+1.0%), which a contact sheet against ic_bitwarden and
-    #   ic_sketchbook confirms.
-    #   At 48 px the numbers are: keyhole circle 4.18 px, stem 2.56 px at its narrowest, and
-    #   the shackle-to-body gap 1.05 px. That gap CLOSES at 48 - checked, not assumed - so the
-    #   shackle and body merge into one silhouette there. It still reads as a padlock, because
-    #   the arch and the keyhole both survive, and widening the gap would mean falsifying the
-    #   proportion this trace measured most carefully. Left faithful, as ic_hvv_switch's
-    #   0.99 px stroke was.
+    # 345. VR SecureGo plus (de.fiduciagad.securego.vr). Redrawn for #399: the entry was the
+    #   tile's small padlock alone, blown up to fill the icon. It was a careful trace, but
+    #   the padlock is a minor element of the tile and on its own reads as a generic lock
+    #   app, not as this one.
+    #   Traced off the Play 512 tile, as the whole lockup: the blue block (0, 102, 179;
+    #   y 0..235) with the white VR ligature knocked out, a white stripe (y 236..256), the
+    #   orange bar (255, 102, 0; y 257..318) split in two by the V's foot (x 204..305), and
+    #   on the white lower part the blue padlock (shackle x 41..94, y 366..398; body
+    #   x 34..101, y 397..463, with its keyhole) left of the "SecureGo plus" wordmark
+    #   (x 132..473, y 393..445). Coverage taken on the minimum channel, which reads blue
+    #   and orange as ink and white as ground. Letters traced, not set as <text>; contour at
+    #   the 0.5 level, eps 0.4 px, counters closed by evenodd: 22 rings, 487 nodes,
+    #   IoU 0.9965.
+    #   Monochrome: block, bar, padlock and letters are ink; white is ground, so the
+    #   ligature is the background showing through the block.
+    #   Scale 0.174, centred on the bbox (256.0, 232.1): 89 x 81, furthest point -- the
+    #   block's top corners -- at r 60. The wordmark is 7 px tall at 192 and a line at 48,
+    #   where block, bar and padlock carry the icon. It shares the block with ic_vr_banking
+    #   by design -- the two apps' own icons do -- and differs by the shorter block and the
+    #   padlock row beneath it.
     #   Components: Arcticons and Lawnicons both carry
     #   de.fiduciagad.securego.vr/de.fiduciagad.securego.MainActivity and nothing else for
-    #   this package, Lawnicons naming it "VR SecureGo plus". Note the activity class is
-    #   de.fiduciagad.securego.MainActivity with NO "vr" in it - every SecureGo white-label
-    #   shares that class (de.fiduciagad.securego.wl, de.bbbank.securego, de.sparda.securego,
-    #   de.renaultbankdirekt.securego all use it), so the PACKAGE qualifier is what makes this
-    #   mapping specific; do not shorten it. Not mapped: those white-labels, which are separate
-    #   apps under their own banks' branding, and de.fiducia.smartphone.android.securego.vr -
-    #   the retired predecessor "VR SecureGo", which Lawnicons carries with a
-    #   SecureGoSplashScreenActivity and a launcher_<hash> alias. Confirm on a device the next
-    #   time the app is installed.
-    "ic_vr_securego_plus": """<g transform="translate(96, 96) scale(0.5940) translate(-132.35, -827.85)">
-        <!-- the shackle: a slightly squared arch, its legs cut off parallel to the body's
-             top edge, leaving the 7.06-unit white gap that separates the two pieces -->
-        <path fill="#D6DDF7" d="
-              M 132.35 733.00
-              C 148.49 733.00 163.27 739.31 173.91 751.50
-              C 178.00 756.18 181.28 761.36 182.68 767.50
-              C 184.34 774.75 184.41 786.92 184.28 794.50
-              C 184.27 794.83 184.38 795.20 184.24 795.50
-              C 184.10 795.77 183.50 795.73 183.50 796.04
-              C 175.85 793.91 168.07 792.09 160.50 789.68
-              C 159.85 789.47 159.33 788.68 158.77 788.50
-              C 158.54 784.26 158.56 779.70 157.81 775.50
-              C 155.61 763.02 144.16 756.70 132.35 756.70
-              C 120.54 756.70 109.09 763.02 106.89 775.50
-              C 106.14 779.70 106.16 784.26 105.93 788.50
-              C 105.37 788.68 104.85 789.47 104.20 789.68
-              C 96.63 792.09 88.85 793.91 81.20 796.04
-              C 81.20 795.73 80.60 795.77 80.46 795.50
-              C 80.32 795.20 80.43 794.83 80.42 794.50
-              C 80.29 786.92 80.36 774.75 82.02 767.50
-              C 83.42 761.36 86.70 756.18 90.79 751.50
-              C 101.43 739.31 116.21 733.00 132.35 733.00 Z"/>
-        <!-- the body: a shield with no corner anywhere, its curvature sweeping r 14 to 190 -->
-        <path fill="#D6DDF7" d="
-              M 132.35 792.83
-              C 139.11 792.83 145.84 793.08 152.50 794.22
-              C 160.32 795.55 188.14 802.67 192.79 808.50
-              C 196.22 812.80 196.56 821.18 197.03 826.50
-              C 197.67 833.79 198.29 841.18 197.69 848.50
-              C 197.10 855.74 194.97 862.80 192.29 869.50
-              C 184.56 888.89 173.99 902.15 156.34 913.50
-              C 149.14 918.13 141.21 922.70 132.35 922.70
-              C 123.49 922.70 115.56 918.13 108.36 913.50
-              C 90.71 902.15 80.14 888.89 72.41 869.50
-              C 69.73 862.80 67.60 855.74 67.01 848.50
-              C 66.41 841.18 67.03 833.79 67.67 826.50
-              C 68.14 821.18 68.48 812.80 71.91 808.50
-              C 76.56 802.67 104.38 795.55 112.20 794.22
-              C 118.86 793.08 125.59 792.83 132.35 792.83 Z"/>
-        <!-- the keyhole, cut out in the background colour: circle + tapered stem, all measured
-             primitives rather than fitted curves -->
-        <path fill="#313133" d="
-              M 132.35 827.56
-              A 14.077 14.077 0 0 1 140.95 852.78
-              L 144.89 872.99
-              A 3.114 3.114 0 0 1 141.83 876.70
-              L 122.87 876.70
-              A 3.114 3.114 0 0 1 119.81 872.99
-              L 123.75 852.78
-              A 14.077 14.077 0 0 1 132.35 827.56 Z"/>
+    #   this package. The activity class has NO "vr" in it - every SecureGo white-label
+    #   shares it (de.fiduciagad.securego.wl, de.bbbank.securego, de.sparda.securego,
+    #   de.renaultbankdirekt.securego), so the PACKAGE qualifier is what makes this mapping
+    #   specific; do not shorten it. Confirm on a device the next time the app is installed.
+    "ic_vr_securego_plus": """<g transform="translate(96, 96) scale(0.174) translate(-256.0, -232.1)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M 511.5 235.5 L 323.5 235.5 L 322.7 234.5 L 339.1 148.5 L 343.2 128.5 L 345.2 121.5 L 349.5 116.9 L 353.5 115.9 L 356.5 116.1 L 358.5 117.2 L 360.9 120.5 L 361.7 126.5 L 357.3 155.5 L 358.5 160.5 L 362.5 165.7 L 370.5 169.8 L 375.5 170.9 L 380.5 171.2 L 385.5 170.9 L 390.5 169.7 L 395.5 167.5 L 399.5 164.8 L 403.8 159.5 L 405.6 154.5 L 423.8 79.5 L 429.9 53.5 L 429.5 53.1 L 356.5 53.2 L 334.5 55.2 L 324.5 57.2 L 313.5 61.1 L 305.5 66.2 L 302.1 69.5 L 297.2 75.5 L 294.4 80.5 L 290.2 90.5 L 286.2 103.5 L 256.8 232.5 L 255.5 235.5 L 254.5 235.3 L 254.0 234.5 L 253.2 231.5 L 212.3 53.5 L 211.5 53.0 L 145.5 53.0 L 83.5 53.0 L 82.9 53.5 L 97.3 114.5 L 98.5 116.5 L 156.5 116.8 L 157.5 117.5 L 183.9 233.5 L 183.5 235.5 L 0.5 235.5 L 0.0 234.5 L 0.0 0.5 L 0.5 0.0 L 511.5 0.0 L 512.0 0.5 L 512.0 234.5 Z
+            M 203.5 319.0 L 0.5 319.0 L 0.0 318.5 L 0.0 258.5 L 0.5 257.5 L 189.5 257.5 L 190.6 259.5 L 191.8 264.5 L 203.8 317.5 Z
+            M 511.5 318.5 L 306.5 318.5 L 305.9 317.5 L 317.3 257.5 L 318.5 257.0 L 511.5 257.0 L 512.0 257.5 L 512.0 317.5 Z
+            M 94.5 398.5 L 82.5 395.0 L 82.0 394.5 L 80.9 386.5 L 78.7 382.5 L 74.5 379.5 L 69.5 378.0 L 65.5 378.2 L 62.5 379.2 L 57.5 382.7 L 55.2 386.5 L 54.2 394.5 L 53.5 395.1 L 41.5 398.3 L 41.2 389.5 L 42.1 383.5 L 43.2 380.5 L 46.7 375.5 L 51.5 371.1 L 56.5 368.3 L 62.5 366.4 L 67.5 365.8 L 76.5 367.1 L 83.5 370.1 L 86.5 372.3 L 91.8 378.5 L 93.9 382.5 L 94.9 386.5 L 95.2 396.5 Z
+            M 71.5 463.5 L 68.5 464.2 L 65.5 463.8 L 55.5 458.9 L 46.5 451.2 L 40.0 442.5 L 36.2 433.5 L 35.0 428.5 L 34.4 420.5 L 35.1 410.5 L 36.1 406.5 L 37.5 404.4 L 39.5 403.2 L 54.5 398.1 L 68.5 396.8 L 82.5 398.2 L 94.5 402.1 L 98.5 404.1 L 99.9 405.5 L 101.8 414.5 L 101.8 425.5 L 99.9 434.5 L 96.9 441.5 L 91.5 449.5 L 87.5 453.7 L 79.5 459.8 Z
+            M 74.2 439.5 L 74.8 438.5 L 72.8 427.5 L 75.0 423.5 L 74.8 419.5 L 73.5 417.4 L 70.5 415.4 L 66.5 415.2 L 62.9 417.5 L 61.3 420.5 L 61.5 423.5 L 63.8 427.5 L 62.1 435.5 L 62.1 439.5 L 64.5 440.2 L 72.5 440.2 Z
+            M 146.5 434.7 L 139.5 434.7 L 134.5 433.7 L 133.2 432.5 L 134.5 426.1 L 139.5 428.0 L 144.5 428.1 L 147.5 426.8 L 149.0 424.5 L 148.9 422.5 L 147.3 420.5 L 137.5 415.9 L 135.8 414.5 L 133.4 411.5 L 132.3 408.5 L 133.2 402.5 L 135.1 399.5 L 140.5 396.2 L 143.5 395.9 L 152.5 396.2 L 154.9 397.5 L 154.5 403.1 L 153.5 403.4 L 147.5 402.0 L 144.5 402.2 L 142.5 403.0 L 141.1 404.5 L 140.9 407.5 L 143.5 410.1 L 151.5 413.4 L 154.3 415.5 L 156.6 418.5 L 157.5 423.5 L 156.8 427.5 L 154.5 430.8 L 150.5 433.7 Z
+            M 178.5 434.6 L 171.5 434.8 L 167.5 433.6 L 164.5 431.8 L 162.2 429.5 L 160.2 425.5 L 159.8 419.5 L 160.2 415.5 L 161.2 412.5 L 164.6 408.5 L 168.5 406.2 L 173.5 405.3 L 178.5 406.2 L 180.5 407.2 L 183.8 410.5 L 185.7 414.5 L 186.1 420.5 L 185.5 422.9 L 168.5 422.9 L 167.6 423.5 L 169.5 426.9 L 173.5 428.7 L 176.5 428.8 L 180.5 427.9 L 183.5 426.2 L 184.0 426.5 L 184.1 432.5 Z
+            M 178.9 416.5 L 177.5 413.0 L 173.5 410.9 L 169.7 412.5 L 168.0 414.5 L 167.4 416.5 L 168.5 417.2 L 177.5 417.2 Z
+            M 206.5 434.6 L 200.5 434.7 L 196.5 433.6 L 192.1 430.5 L 189.2 425.5 L 188.3 420.5 L 189.2 414.5 L 191.5 410.6 L 193.5 408.6 L 197.5 406.4 L 203.5 405.4 L 208.8 406.5 L 208.5 412.6 L 205.5 411.9 L 201.5 412.1 L 198.1 414.5 L 197.0 416.5 L 196.8 418.5 L 197.0 423.5 L 199.5 427.0 L 201.5 428.1 L 203.5 428.2 L 209.5 427.5 L 209.8 433.5 Z
+            M 225.5 434.7 L 221.5 434.8 L 218.5 433.9 L 216.5 432.8 L 214.1 429.5 L 213.1 425.5 L 213.0 406.5 L 213.5 406.0 L 220.7 406.5 L 221.0 424.5 L 221.9 426.5 L 223.5 428.0 L 225.5 428.2 L 228.5 427.7 L 231.1 424.5 L 231.8 420.5 L 231.9 406.5 L 232.5 406.0 L 239.5 406.4 L 239.9 433.5 L 238.5 434.2 L 233.5 434.2 L 232.3 433.5 L 231.5 431.4 L 228.5 433.6 Z
+            M 252.5 434.1 L 246.5 434.2 L 245.1 433.5 L 245.1 406.5 L 251.5 406.1 L 252.6 406.5 L 252.6 408.5 L 253.5 409.1 L 256.5 406.3 L 261.5 405.9 L 262.1 406.5 L 262.1 412.5 L 257.5 413.0 L 255.5 414.1 L 253.2 418.5 L 252.9 433.5 Z
+            M 281.5 434.8 L 275.5 434.8 L 271.5 433.8 L 268.5 431.9 L 266.1 429.5 L 264.1 425.5 L 263.3 420.5 L 264.2 414.5 L 266.2 410.5 L 268.5 408.2 L 271.5 406.4 L 277.5 405.3 L 282.5 406.3 L 285.7 408.5 L 288.7 412.5 L 289.7 416.5 L 289.5 422.8 L 272.5 422.9 L 271.1 423.5 L 273.5 427.0 L 277.5 428.8 L 283.5 428.1 L 287.5 426.1 L 287.9 426.5 L 287.9 432.5 L 285.5 433.8 Z
+            M 282.5 416.5 L 281.5 413.4 L 277.5 411.0 L 273.5 412.3 L 272.3 413.5 L 271.0 416.5 L 272.5 417.2 L 281.5 417.2 Z
+            M 317.5 434.7 L 308.5 434.7 L 302.5 432.8 L 297.5 429.4 L 295.1 426.5 L 293.3 422.5 L 292.4 417.5 L 292.3 413.5 L 293.3 408.5 L 295.2 404.5 L 300.5 399.2 L 306.5 396.4 L 315.5 395.8 L 320.5 396.2 L 324.1 397.5 L 323.5 404.2 L 319.5 402.9 L 313.5 402.2 L 308.5 403.1 L 306.5 404.0 L 303.5 406.8 L 301.1 412.5 L 301.2 418.5 L 302.2 421.5 L 304.2 424.5 L 307.5 427.0 L 312.5 428.1 L 317.8 427.5 L 318.1 419.5 L 317.5 418.8 L 310.5 418.7 L 310.5 412.5 L 324.5 412.2 L 325.5 413.0 L 325.5 432.3 L 322.5 433.8 Z
+            M 347.5 434.6 L 341.5 434.7 L 336.5 432.7 L 333.0 429.5 L 330.4 424.5 L 330.1 416.5 L 331.1 413.5 L 334.5 408.9 L 339.5 406.1 L 344.5 405.3 L 350.5 406.4 L 354.0 408.5 L 356.5 411.1 L 358.6 415.5 L 358.9 423.5 L 357.6 427.5 L 355.5 430.3 L 352.5 432.8 Z
+            M 346.1 428.5 L 347.5 428.1 L 350.0 425.5 L 351.1 419.5 L 350.2 415.5 L 349.1 413.5 L 347.5 412.1 L 344.5 411.2 L 341.5 412.0 L 339.2 414.5 L 338.0 417.5 L 337.9 420.5 L 339.1 425.5 L 340.5 427.2 L 343.5 428.8 Z
+            M 384.5 445.9 L 378.5 445.9 L 377.8 444.5 L 377.5 406.5 L 384.5 406.1 L 385.5 409.2 L 389.5 406.3 L 393.5 405.3 L 398.5 406.3 L 401.7 408.5 L 404.7 413.5 L 405.7 419.5 L 404.7 426.5 L 401.5 431.8 L 398.5 433.9 L 395.5 434.9 L 391.5 434.7 L 388.5 433.7 L 386.5 432.1 L 385.8 432.5 L 385.6 444.5 Z
+            M 394.4 427.5 L 396.9 424.5 L 397.3 419.5 L 396.9 415.5 L 393.5 412.1 L 390.5 412.0 L 387.5 414.0 L 386.0 416.5 L 386.0 424.5 L 387.5 426.7 L 389.5 428.1 L 392.5 428.2 Z
+            M 417.5 433.7 L 416.5 434.2 L 410.5 434.2 L 409.8 433.5 L 409.8 394.5 L 410.5 393.1 L 416.5 393.2 L 417.6 394.5 Z
+            M 435.5 434.5 L 430.5 434.7 L 427.6 433.5 L 425.1 431.5 L 423.5 428.5 L 422.8 423.5 L 422.8 406.5 L 423.5 406.0 L 429.5 406.0 L 430.2 406.5 L 430.2 419.5 L 431.1 425.5 L 433.5 428.0 L 435.5 428.2 L 438.4 427.5 L 440.9 424.5 L 441.4 406.5 L 448.5 406.1 L 449.1 406.5 L 449.7 433.5 L 448.5 434.2 L 442.5 434.0 L 441.5 431.1 L 439.5 432.8 Z
+            M 464.5 434.7 L 458.5 434.7 L 454.5 433.8 L 453.5 432.9 L 453.4 430.5 L 453.9 427.5 L 454.5 427.1 L 456.5 428.0 L 461.5 428.8 L 464.5 427.9 L 465.4 426.5 L 464.5 424.3 L 458.5 421.9 L 455.1 419.5 L 453.3 416.5 L 453.1 414.5 L 453.5 411.9 L 455.6 408.5 L 459.5 406.2 L 464.5 405.3 L 471.5 406.3 L 472.0 407.5 L 471.9 411.5 L 471.5 412.1 L 465.5 411.3 L 462.5 411.9 L 460.9 413.5 L 460.9 414.5 L 462.5 416.0 L 470.5 419.2 L 472.5 421.5 L 473.6 425.5 L 472.5 429.5 L 471.0 431.5 L 468.4 433.5 Z"/>
     </g>""",
     # 346. HVB Mobile Banking (eu.unicreditgroup.hvbapptan). The tile carries the UniCredit
     #   group mark, not an HVB-specific one - HVB is UniCredit's German bank and uses the
