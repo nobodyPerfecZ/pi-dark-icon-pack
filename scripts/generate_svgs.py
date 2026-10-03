@@ -7125,9 +7125,11 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Rescaled for #397 (2026-10-03). The emblem trace above is unchanged; what changed is its
     #   placement. Centred on itself at 0.28 it floated in the middle of the tile with a wide dark
     #   margin, which is not how the app icon looks: there the emblem fills the round badge and its
-    #   tail runs out past the badge's rim. So the pack's own r 84 circle now stands in for the badge,
-    #   as ic_spritpreise does for its hose: the emblem is placed exactly where it sits on the badge
-    #   and clipped at the rim.
+    #   left edge reaches the badge's rim. So the pack's own r 84 circle now stands in for the badge,
+    #   as ic_spritpreise does for its hose: the emblem is placed exactly where it sits on the badge.
+    #   The clip at the rim is a safeguard only -- measured, 0 px of the emblem lie outside the badge.
+    #   Checked by resampling the rendered glyph back into tile space: its ink lands on the tile's
+    #   emblem at IoU 0.9876 (bbox x 11..401, y 128..393 against the source's x 10..402, y 128..393).
     #   Badge measured off the tile's alpha: circle fit on the upper half (a drop shadow hangs under
     #   the lower half and drags a full fit 3.5 px down) gives centre (255.6, 252.2), r 248.1.
     #   Scale 84 / 248.1 = 0.3386 about that centre maps the badge onto the canvas circle. The emblem
