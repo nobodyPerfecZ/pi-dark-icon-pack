@@ -682,6 +682,7 @@
     <AppIcon name="com.audible.application/com.audible.application.MainLauncher" image="ic_audible" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
+    <AppIcon name="com.amazon.storm.lightning.client.aosp/com.amazon.storm.lightning.client.aosp.MainActivity" image="ic_fire_tv" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity" image="ic_steam" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity" image="ic_steam" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity" image="ic_steam" />
@@ -1239,6 +1240,7 @@
     <AppIcon name="com.nextcloud.client/com.nmc.android.ui.LauncherActivity" image="ic_nextcloud" />
     <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DbxMainActivity" image="ic_dropbox" />
     <AppIcon name="com.dropbox.android/com.dropbox.android.activity.DropboxBrowser" image="ic_dropbox" />
+    <AppIcon name="com.amazon.atozm/com.amazon.atozm.MainActivity" image="ic_amazon_a_to_z" />
 
     <!-- Finance -->
     <AppIcon name="capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity" image="ic_scalable_capital" />
@@ -1326,6 +1328,7 @@
     <AppIcon name="de.momox/de.momox.ui.component.splash.SplashActivity" image="ic_momox" />
     <AppIcon name="de.momox.medimops/de.medimops.ui.main.MainActivity" image="ic_medimops" />
     <AppIcon name="com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon" />
+    <AppIcon name="com.amazon.mShop.android.business.shopping/com.amazon.mShop.home.HomeActivity" image="ic_amazon_business" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity" image="ic_paypal" />
     <AppIcon name="com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity" image="ic_paypal" />
@@ -1678,6 +1681,8 @@
     <AppIcon name="com.termux/com.termux.app.TermuxActivity" image="ic_termux" />
     <AppIcon name="com.termux/.app.TermuxActivity" image="ic_termux" />
     <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="ic_termux" />
+    <AppIcon name="de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity" image="ic_miele" />
+    <AppIcon name="de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity" image="ic_miele_scout" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

@@ -127,6 +127,7 @@
     <item drawable="ic_arte" />
     <item drawable="ic_audible" />
     <item drawable="ic_prime_video" />
+    <item drawable="ic_fire_tv" />
     <item drawable="ic_steam" />
     <item drawable="ic_crunchyroll" />
     <item drawable="ic_wikipedia" />
@@ -240,6 +241,7 @@
     <item drawable="ic_stepstone" />
     <item drawable="ic_nextcloud" />
     <item drawable="ic_dropbox" />
+    <item drawable="ic_amazon_a_to_z" />
 
     <category title="Finance" />
     <item drawable="ic_scalable_capital" />
@@ -275,6 +277,7 @@
     <item drawable="ic_momox" />
     <item drawable="ic_medimops" />
     <item drawable="ic_amazon" />
+    <item drawable="ic_amazon_business" />
     <item drawable="ic_paypal" />
     <item drawable="ic_freecash" />
     <item drawable="ic_klarna" />
@@ -420,6 +423,8 @@
     <item drawable="ic_bitwarden" />
     <item drawable="ic_wetter_com" />
     <item drawable="ic_termux" />
+    <item drawable="ic_miele" />
+    <item drawable="ic_miele_scout" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

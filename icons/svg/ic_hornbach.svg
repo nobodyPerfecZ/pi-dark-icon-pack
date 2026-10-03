@@ -1,17 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <defs>
-        <clipPath id="circleClip"><circle cx="96" cy="96" r="50"/></clipPath>
-    </defs>
-    <g clip-path="url(#circleClip)">
-    <g fill="#D6DDF7" transform="translate(96, 96) scale(0.5952) translate(-96, -96)">
-        <path d="M 60.38 0 L 0 60.38 L 0 86.25 L 86.25 0 Z"/>
-        <path d="M 99.75 0 L 0 99.75 L 0 125.62 L 125.62 0 Z"/>
-        <path d="M 139.12 0 L 0 139.12 L 0 165 L 165 0 Z"/>
-        <path d="M 192 0 L 178.5 0 L 0 178.5 L 0 192 L 12.38 192 L 192 12.38 Z"/>
-        <path d="M 84 133.88 L 71.06 146.81 L 116.25 192 L 142.12 192 Z"/>
-        <path d="M 103.69 114.19 L 90.75 127.12 L 155.62 192 L 181.5 192 Z"/>
-        <path d="M 192 189 L 192 163.12 L 123.38 94.5 L 110.44 107.44 Z"/>
-        <path d="M 192 149.62 L 192 123.75 L 143.06 74.81 L 130.12 87.75 Z"/>
-    </g></g>
+    <defs><clipPath id="hornbachClip"><circle cx="96" cy="96" r="66"/></clipPath></defs>
+    <g clip-path="url(#hornbachClip)"><path fill="#D6DDF7" transform="translate(96, 96) scale(0.2583) translate(-255.5, -255.5)" d="M160.5,0 L230.5,0 L0,230.5 L0,160.5Z M265.5,0 L335.5,0 L0,335.5 L0,265.5Z M370.5,0 L440.5,0 L0,440.5 L0,370.5Z M475.5,0 L545.5,0 L0,545.5 L0,475.5Z M189.25,391.75 L224.25,356.75 L427.5,560 L357.5,560Z M241.75,339.25 L276.75,304.25 L532.5,560 L462.5,560Z M294.25,286.75 L329.25,251.75 L637.5,560 L567.5,560Z M346.75,234.25 L381.75,199.25 L742.5,560 L672.5,560Z"/></g>
 </svg>
