@@ -177,7 +177,9 @@ Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`
   icon-request list both go silently wrong — no crash, just wrong numbers.
 - **Icon requests:** the app has no network access, so a request is not posted through the GitHub
   API — `IconRequestBuilder` builds an `issues/new` URL whose `body` is the finished issue and the
-  browser takes it from there. Keep those headings in step with
+  GitHub app, or without it the browser, takes it from there. Open it with `openIssueRequest`, NEVER
+  `openUrl`: the two need different URLs (`IssueRequest`) — given `template=`, the GitHub app discards
+  `body` and shows the bare template. Keep those headings in step with
   `.github/ISSUE_TEMPLATE/icon_request.md`, and keep the `<item>` lines in the exact shape
   `generate_xmls.py` expects — pasteability into `categories` is the whole point of the format.
   Change requests for an existing icon work the same way: `IconChangeRequestBuilder` mirrors
