@@ -1372,6 +1372,7 @@
     <item component="ComponentInfo{de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity}" drawable="ic_edeka" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.FragmentActivity}" drawable="ic_netto_plus" />
+    <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.MainActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity}" drawable="ic_temu" />
     <item component="ComponentInfo{de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity}" drawable="ic_otto" />
     <item component="ComponentInfo{de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity}" drawable="ic_otto" />
@@ -1426,6 +1427,7 @@
     <item component="ComponentInfo{de.payback.client.android/de.payback.client.android.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/payback.client.android.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.payback.client.android/de.payback.core.ui.MainActivity}" drawable="ic_payback" />
+    <item component="ComponentInfo{de.payback.client.android/de.payback.app.ui.main.MainActivity}" drawable="ic_payback" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity}" drawable="ic_mobile_de" />
     <item component="ComponentInfo{de.mobile.android.app/de.mobile.android.app.SplashActivity}" drawable="ic_mobile_de" />
@@ -1575,6 +1577,10 @@
     <item component="ComponentInfo{proton.android.pass/proton.android.pass.ui.MainActivity}" drawable="ic_proton_pass" />
     <item component="ComponentInfo{proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity}" drawable="ic_proton_authenticator" />
     <item component="ComponentInfo{proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity}" drawable="ic_proton_authenticator" />
+    <item component="ComponentInfo{com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity}" drawable="ic_authenticator" />
+    <item component="ComponentInfo{com.azure.authenticator/com.azure.authenticator.ui.MainActivity}" drawable="ic_authenticator" />
+    <item component="ComponentInfo{com.nect.app.prod/com.nect.dashboard.ui.MainActivity}" drawable="ic_nect_wallet" />
+    <item component="ComponentInfo{com.nect.app.prod/com.nect.app.MainActivity}" drawable="ic_nect_wallet" />
     <item component="ComponentInfo{de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity}" drawable="ic_congstar" />
     <item component="ComponentInfo{canvasm.myo2/canvasm.myo2.SplashActivity}" drawable="ic_mein_o2" />
     <item component="ComponentInfo{canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity}" drawable="ic_mein_o2" />

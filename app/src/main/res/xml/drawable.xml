@@ -380,6 +380,8 @@
     <item drawable="ic_phone_clone" />
     <item drawable="ic_proton_pass" />
     <item drawable="ic_proton_authenticator" />
+    <item drawable="ic_authenticator" />
+    <item drawable="ic_nect_wallet" />
     <item drawable="ic_congstar" />
     <item drawable="ic_mein_o2" />
     <item drawable="ic_aldi_talk" />

@@ -1369,6 +1369,7 @@
     <AppIcon name="de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity" image="ic_edeka" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.FragmentActivity" image="ic_netto_plus" />
+    <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity" image="ic_temu" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity" image="ic_otto" />
     <AppIcon name="de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity" image="ic_otto" />
@@ -1423,6 +1424,7 @@
     <AppIcon name="de.payback.client.android/de.payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/payback.client.android.MainActivity" image="ic_payback" />
     <AppIcon name="de.payback.client.android/de.payback.core.ui.MainActivity" image="ic_payback" />
+    <AppIcon name="de.payback.client.android/de.payback.app.ui.main.MainActivity" image="ic_payback" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity" image="ic_mobile_de" />
     <AppIcon name="de.mobile.android.app/de.mobile.android.app.SplashActivity" image="ic_mobile_de" />
@@ -1572,6 +1574,10 @@
     <AppIcon name="proton.android.pass/proton.android.pass.ui.MainActivity" image="ic_proton_pass" />
     <AppIcon name="proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
     <AppIcon name="proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity" image="ic_proton_authenticator" />
+    <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity" image="ic_authenticator" />
+    <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.MainActivity" image="ic_authenticator" />
+    <AppIcon name="com.nect.app.prod/com.nect.dashboard.ui.MainActivity" image="ic_nect_wallet" />
+    <AppIcon name="com.nect.app.prod/com.nect.app.MainActivity" image="ic_nect_wallet" />
     <AppIcon name="de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity" image="ic_congstar" />
     <AppIcon name="canvasm.myo2/canvasm.myo2.SplashActivity" image="ic_mein_o2" />
     <AppIcon name="canvasm.myo2/com.tuenti.messenger.ui.activity.MainActivity" image="ic_mein_o2" />

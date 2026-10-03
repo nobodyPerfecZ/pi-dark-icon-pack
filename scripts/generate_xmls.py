@@ -1656,6 +1656,9 @@ categories = {
         ("ic_edeka", "de.edeka.genuss/edeka.digital.app.edeka2020.ui.overview.Edeka2020MainActivity"),
         ("ic_netto_plus", "com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity"),
         ("ic_netto_plus", "com.valuephone.vpnetto/de.netto.b2c.FragmentActivity"),
+        # Netto plus: the current launcher activity, from the app's own icon request (#382,
+        # SM-S931B, Android 16); Arcticons carries it too. The two above are older names.
+        ("ic_netto_plus", "com.valuephone.vpnetto/de.netto.b2c.MainActivity"),
         ("ic_temu", "com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity"),
         ("ic_otto", "de.cellular.ottohybrid/de.cellular.ottohybrid.MainActivity"),
         ("ic_otto", "de.cellular.ottohybrid/de.cellular.ottohybrid.ui.MainActivity"),
@@ -1714,6 +1717,9 @@ categories = {
         ("ic_payback", "de.payback.client.android/de.payback.client.android.MainActivity"),
         ("ic_payback", "de.payback.client.android/payback.client.android.MainActivity"),
         ("ic_payback", "de.payback.client.android/de.payback.core.ui.MainActivity"),
+        # PAYBACK: the current launcher activity, from the app's own icon request (#381,
+        # SM-S931B, Android 16); the only one Arcticons carries. The four above are older names.
+        ("ic_payback", "de.payback.client.android/de.payback.app.ui.main.MainActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity"),
         ("ic_mobile_de", "de.mobile.android.app/de.mobile.android.app.SplashActivity"),
@@ -2034,6 +2040,15 @@ categories = {
         # confirmed on a device.
         ("ic_proton_authenticator", "proton.android.authenticator/proton.android.authenticator.app.ui.MainActivity"),
         ("ic_proton_authenticator", "proton.android.authenticator.fdroid/proton.android.authenticator.app.ui.MainActivity"),
+        # Authenticator (Microsoft): ui.LaunchActivity from the app's own icon request (#378,
+        # SM-S931B, Android 16); ui.MainActivity from Arcticons -- not confirmed on a device.
+        ("ic_authenticator", "com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity"),
+        ("ic_authenticator", "com.azure.authenticator/com.azure.authenticator.ui.MainActivity"),
+        # Nect Wallet: dashboard.ui.MainActivity from the app's own icon request (#380,
+        # SM-S931B, Android 16); app.MainActivity is the older name, from Arcticons -- not
+        # confirmed on a device.
+        ("ic_nect_wallet", "com.nect.app.prod/com.nect.dashboard.ui.MainActivity"),
+        ("ic_nect_wallet", "com.nect.app.prod/com.nect.app.MainActivity"),
         # congstar: not installed here and no device was reachable, so the component comes
         # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
         # this one and nothing else. The activity is de.congstar.meincongstar.ui.login
