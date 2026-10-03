@@ -4,6 +4,9 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import com.nobodyperfecz.nobodydark.domain.IssueRequest
+
+private const val GITHUB_APP = "com.github.android"
 
 /**
  * Opens a URL, returning false if the device has no browser or mail client. Callers that have
@@ -21,12 +24,24 @@ fun Context.openUrl(url: String): Boolean =
     }
 
 /**
- * Opens a URL in the browser, even when an installed app has claimed its host.
+ * Opens a prefilled GitHub issue in the GitHub app if it is installed, otherwise in the browser.
  *
- * The prefilled GitHub requests need this. The GitHub app registers for `github.com` links, so a
- * plain [openUrl] lands there — and the app drops the `title` and `body` query parameters, leaving
- * the user with the bare issue template and every placeholder still in it. Only the browser honours
- * the prefill.
+ * The target is chosen here rather than left to Android, because each one needs its own URL (see
+ * [IssueRequest]) and a plain [openUrl] cannot know which of the two will answer: the GitHub app
+ * registers for `github.com` links, and handed the browser's URL it shows the bare issue template
+ * with every placeholder still in it. Naming the package needs no `<queries>` entry — a missing or
+ * disabled app simply fails to start, and the browser takes over.
+ */
+fun Context.openIssueRequest(request: IssueRequest): Boolean {
+    val inApp =
+        Intent(Intent.ACTION_VIEW, Uri.parse(request.appUrl))
+            .setPackage(GITHUB_APP)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    return startSafely(inApp) || openInBrowser(request.browserUrl)
+}
+
+/**
+ * Opens a URL in the browser, even when an installed app has claimed its host.
  *
  * The selector does the routing: the intent is resolved as if it were a hostless `https:` link,
  * which no app-link filter can match and only browsers handle, and the real URL is what gets

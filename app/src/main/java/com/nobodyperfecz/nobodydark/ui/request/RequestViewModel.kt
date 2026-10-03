@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.nobodyperfecz.nobodydark.data.InstalledAppsRepository
 import com.nobodyperfecz.nobodydark.data.model.InstalledApp
 import com.nobodyperfecz.nobodydark.domain.IconRequestBuilder
+import com.nobodyperfecz.nobodydark.domain.IssueRequest
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -76,16 +77,16 @@ class RequestViewModel(
     }
 
     /**
-     * The URL of a GitHub issue prefilled with the selected app, or null if nothing is selected.
+     * A GitHub issue prefilled with the selected app, or null if nothing is selected.
      *
      * The list shows one row per launcher activity, but the request is per app: every unthemed
      * activity of the selected package goes along, because a missing one means the icon silently
      * does not apply there.
      */
-    fun issueUrl(): String? {
+    fun issueRequest(): IssueRequest? {
         val current = _state.value
         val app = current.apps.find { it.component == current.selected } ?: return null
         val activities = current.apps.filter { it.packageName == app.packageName }
-        return IconRequestBuilder.issueUrl(context, app, activities)
+        return IconRequestBuilder.issueRequest(context, app, activities)
     }
 }

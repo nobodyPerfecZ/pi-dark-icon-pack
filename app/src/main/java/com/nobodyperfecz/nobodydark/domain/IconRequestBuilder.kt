@@ -1,20 +1,18 @@
 package com.nobodyperfecz.nobodydark.domain
 
 import android.content.Context
-import android.net.Uri
 import android.os.Build
 import com.nobodyperfecz.nobodydark.BuildConfig
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.data.model.InstalledApp
 
 /**
- * Builds the URL that opens a prefilled icon request on GitHub — one app per request, so each issue
- * can be traced, reviewed and closed on its own.
+ * Builds the links that open a prefilled icon request on GitHub — one app per request, so each
+ * issue can be traced, reviewed and closed on its own.
  *
  * The app has no network access and never will, so a request is not posted through the API — it is
- * handed to the browser as a prefilled `issues/new` form and the user presses Submit themselves. It
- * has to be the browser: the GitHub app also answers `github.com` links but ignores the prefill, so
- * the URL is opened with `openInBrowser`, never `openUrl`.
+ * handed to the GitHub app, or failing that the browser, as a prefilled `issues/new` form and the
+ * user presses Submit themselves. The two take slightly different URLs — see [IssueRequest].
  *
  * `.github/ISSUE_TEMPLATE/icon_request.md` is a markdown template, not an issue form, so GitHub
  * accepts no per-field parameters: the whole issue body arrives as one `body` value that replaces
@@ -34,28 +32,17 @@ object IconRequestBuilder {
      * [app] names the request — its label is the issue title. [activities] are all of that app's
      * unthemed launcher activities, [app] included, and each becomes one `<item>` line.
      */
-    fun issueUrl(context: Context, app: InstalledApp, activities: List<InstalledApp>): String {
+    fun issueRequest(
+        context: Context,
+        app: InstalledApp,
+        activities: List<InstalledApp>,
+    ): IssueRequest {
         val base = context.getString(R.string.about_github_url) + "/issues/new"
         val title = context.getString(R.string.request_issue_title, app.label)
         val appName = context.getString(R.string.app_name)
-        return build(base, title, appName, app, activities)
+        val body = issueBody(appName, app, activities)
+        return IssueRequest.of(base, "icon_request.md", title, body)
     }
-
-    private fun build(
-        base: String,
-        title: String,
-        appName: String,
-        app: InstalledApp,
-        activities: List<InstalledApp>,
-    ): String =
-        Uri.parse(base)
-            .buildUpon()
-            .appendQueryParameter("template", "icon_request.md")
-            .appendQueryParameter("labels", "enhancement")
-            .appendQueryParameter("title", title)
-            .appendQueryParameter("body", issueBody(appName, app, activities))
-            .build()
-            .toString()
 
     private fun issueBody(
         appName: String,
