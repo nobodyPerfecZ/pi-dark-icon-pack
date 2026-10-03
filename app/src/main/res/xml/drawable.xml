@@ -82,6 +82,7 @@
     <item drawable="ic_mistral" />
     <item drawable="ic_notebooklm" />
     <item drawable="ic_grok" />
+    <item drawable="ic_lumo" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />
@@ -208,6 +209,7 @@
     <item drawable="ic_outlook" />
     <item drawable="ic_teams" />
     <item drawable="ic_zoom" />
+    <item drawable="ic_proton_meet" />
     <item drawable="ic_adobe_acrobat" />
     <item drawable="ic_powerpoint" />
     <item drawable="ic_onenote" />
@@ -256,6 +258,8 @@
     <item drawable="ic_hvb_mobile_banking" />
     <item drawable="ic_postbank" />
     <item drawable="ic_finanzguru" />
+    <item drawable="ic_kraken" />
+    <item drawable="ic_proton_wallet" />
 
     <category title="Shopping" />
     <item drawable="ic_momox" />
