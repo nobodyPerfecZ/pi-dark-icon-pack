@@ -482,6 +482,17 @@ categories = {
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity"),
         ("ic_facebook", "com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity"),
+        # Facebook's alternate-icon launcher aliases, from Arcticons' appfilter -- not confirmed
+        # on a device. A launcher reports the alias, so each needs its own row.
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.blue_fb"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.dreamy_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.fab_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.fierce_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.katana"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.loved_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.quiet_cool"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic"),
+        ("ic_facebook", "com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic"),
         ("ic_x", "com.twitter.android/com.twitter.app.main.MainActivity"),
         ("ic_x", "com.twitter.android/com.twitter.android.LoginActivity"),
         ("ic_x", "com.twitter.android/com.twitter.android.MainActivity"),

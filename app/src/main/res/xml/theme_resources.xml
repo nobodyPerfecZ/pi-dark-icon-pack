@@ -369,6 +369,15 @@
     <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity" image="ic_facebook" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity" image="ic_facebook" />
     <AppIcon name="com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.blue_fb" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.dreamy_ic" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.fab_ic" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.fierce_ic" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.katana" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.loved_ic" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.quiet_cool" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic" image="ic_facebook" />
+    <AppIcon name="com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic" image="ic_facebook" />
     <AppIcon name="com.twitter.android/com.twitter.app.main.MainActivity" image="ic_x" />
     <AppIcon name="com.twitter.android/com.twitter.android.LoginActivity" image="ic_x" />
     <AppIcon name="com.twitter.android/com.twitter.android.MainActivity" image="ic_x" />
