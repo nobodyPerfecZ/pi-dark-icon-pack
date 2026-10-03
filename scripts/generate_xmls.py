@@ -1564,9 +1564,9 @@ categories = {
         ("ic_finanzguru", "de.dwins.financeguru/de.dwins.financeguru.MainActivity"),
         # Kraken and Kraken Pro: both observed on a device (SM-S931B, Android 16) via
         # query-activities and the app's own icon requests (#366, #367). The two tiles carry
-        # the same mark on different purples, so they share one drawable.
+        # the same mark on different purples, so Kraken Pro gets the brand's Pro lockup.
         ("ic_kraken", "com.kraken.invest.app/com.kraken.invest.app.MainActivity"),
-        ("ic_kraken", "com.kraken.trade/com.kraken.trade.MainActivity"),
+        ("ic_kraken_pro", "com.kraken.trade/com.kraken.trade.MainActivity"),
         # Proton Wallet: observed on a device (SM-S931B, Android 16) via query-activities and
         # the app's own icon request (#370).
         ("ic_proton_wallet", "me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity"),

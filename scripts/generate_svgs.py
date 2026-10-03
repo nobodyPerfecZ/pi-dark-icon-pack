@@ -7910,7 +7910,7 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
             M 272.55 223.75 L 273.69 223.31 L 274.11 224.95 L 273.87 263.99 L 271.6 271.87 L 269.6 275.71 L 266.7 279.78 L 262.76 283.66 L 255.96 287.91 L 250.93 289.8 L 244.98 290.82 L 239.03 290.7 L 231.09 288.73 L 225.22 285.69 L 221.26 282.63 L 218.44 279.69 L 215.13 274.91 L 213.19 270.94 L 211.36 263.97 L 211.03 233.01 L 211.44 231.31 L 229.82 224.18 L 230.22 225.9 L 230.25 259.98 L 231.29 264.86 L 233.2 267.86 L 237.05 270.91 L 240.01 271.95 L 244.99 271.97 L 248.79 270.57 L 250.95 268.93 L 253.88 264.94 L 254.79 261.96 L 255.11 231.06 L 256.17 230.17 Z"/>
         <path fill="#D6DDF7" d="M 417.75 182.76 L 419.84 182.16 L 420.16 182.89 L 420.17 193.92 L 420.57 195.43 L 446.15 195.7 L 446.96 196.09 L 459.26 227.74 L 460 228.33 L 460.84 227.84 L 473.32 195.44 L 487.64 195.36 L 485.81 200.9 L 465.97 247.93 L 465.1 248.3 L 455.9 248.3 L 454.07 247.87 L 437.64 208.51 L 436.13 207.62 L 421.81 207.62 L 420.27 208.27 L 420.17 209.12 L 420.19 228.96 L 421.19 232.86 L 423.12 234.83 L 425.11 235.66 L 434.83 236.17 L 434.89 247.89 L 434.22 248.3 L 426 248.3 L 420.03 247.85 L 414.24 245.52 L 410.19 241.87 L 408.36 238.82 L 406.99 234 L 406.57 208.43 L 405.19 207.62 L 397.59 207.41 L 397.11 205.94 L 397.11 197.08 L 397.24 196.24 L 397.86 195.81 L 405.72 195.61 L 406.55 194.68 L 406.65 187.82 L 407.14 187.07 Z"/>
     </g>""",
-    # 420. Kraken (com.kraken.invest.app) and Kraken Pro (com.kraken.trade). Traced off the Play
+    # 420. Kraken (com.kraken.invest.app). Traced off the Play
     #   512 tile of the Kraken app: the white mark on purple -- a semicircular dome standing on
     #   four round-ended legs, with three round-topped slots between them.
     #   Coverage field = (G - 80) / 175. The mark is built from six fitted numbers rather than a
@@ -7919,12 +7919,11 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
     #   Fitted by Nelder-Mead on coverage L1: L1 398 (~0.27 px average edge error), IoU 0.990,
     #   area 48,941 vs 49,086.
     #   Kraken Pro's tile carries the SAME mark at 0.9375 the size on a darker gradient (IoU
-    #   0.989 after rescaling), which one colour cannot tell apart, so both packages share this
-    #   drawable instead of shipping two identical ones.
+    #   0.989 after rescaling), which one colour cannot tell apart -- see ic_kraken_pro.
     #   Scale 0.31: a solid, heavy mark, so it is held to reach r 56.3 (bottom corners) rather
     #   than pushed to the pack's outer band.
-    #   Components: both observed on a device (SM-S931B, Android 16) via query-activities and
-    #   the app's own icon requests (#366, #367).
+    #   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+    #   app's own icon request (#366).
     "ic_kraken": """<g transform="translate(96, 96) scale(0.31) translate(-255.45, -244.89)">
         <path fill="#D6DDF7" d="M 103.49 275.99 A 151.96 151.96 0 0 1 407.42 275.99 L 407.42 344.19 A 21.57 21.57 0 0 1 364.28 344.19 L 364.28 277.68 A 21.90 21.90 0 0 0 320.49 277.68 L 320.49 344.19 A 21.57 21.57 0 0 1 277.35 344.19 L 277.35 277.68 A 21.90 21.90 0 0 0 233.56 277.68 L 233.56 344.19 A 21.57 21.57 0 0 1 190.42 344.19 L 190.42 277.68 A 21.90 21.90 0 0 0 146.63 277.68 L 146.63 344.19 A 21.57 21.57 0 0 1 103.49 344.19 Z"/>
     </g>""",
@@ -7987,6 +7986,31 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
         <path fill="#D6DDF7" d="M 99 158.8 L 254.9 158.8 A 91.5 91.5 0 0 1 346.4 250.3 L 346.4 386 L 140.2 386 L 194.5 328.8 L 161.5 297.5 L 99 297.5 Z"/>
         <path fill="#313133" d="M 80 252 L 161.5 252 A 45.5 45.5 0 0 1 161.5 343 L 80 343 Z"/>
         <circle cx="161.2" cy="297.7" r="24.2" fill="#D6DDF7"/>
+    </g>""",
+    # 424. Kraken Pro (com.kraken.trade). NOT traced off the Play tile: that carries the bare
+    #   Kraken mark on a darker purple, which in one colour is ic_kraken again. This is Kraken's
+    #   own Pro lockup instead -- the mark over a rounded plate with "PRO" knocked out of it --
+    #   taken from the APK pulled off the device (res/drawable-xxhdpi/bootsplash_logo.png,
+    #   864 x 864, the lockup at x 311..551, y 270..594). Coordinates below are that asset's,
+    #   less (300, 260).
+    #   Mark: the ic_kraken model refitted to this asset -- dome centre (132.00, 130.18),
+    #   r 119.92, legs 34.13 wide, caps centred at y 184.16, slot arcs at y 131.48; its
+    #   proportions match the tile's to 0.2 percent. Plate: x 12.02..252.12 (the mark's own
+    #   width), y 221.50..333.98, corner r 18.43, 20.3 below the legs; fitted on its rim, L1 54.
+    #   "PRO" is not traced but set in the brand's own face, which the APK bundles
+    #   (res/font/krakenbrand_medium.ttf -- Medium beat Regular and Bold on coverage L1):
+    #   94.8 px/em, baseline y 311.1, 1.53 px tracking, fitted to the plate's holes, IoU 0.965
+    #   at a 68 px cap height. Whole lockup against the asset: IoU 0.9935, area 51,569 vs
+    #   51,644.
+    #   Scale 0.3: the plate's corners reach r 58.3. "PRO" is 20 px tall at 192 and still
+    #   reads as a plate with lettering at 48.
+    #   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+    #   app's own icon request (#367).
+    "ic_kraken_pro": """<g transform="translate(96, 96) scale(0.3) translate(-132.00, -172.12)">
+        <path fill="#D6DDF7" d="M 12.08 130.18 A 119.92 119.92 0 0 1 251.92 130.18 L 251.92 184.16 A 17.06 17.06 0 0 1 217.80 184.16 L 217.80 131.48 A 17.22 17.22 0 0 0 183.35 131.48 L 183.35 184.16 A 17.06 17.06 0 0 1 149.23 184.16 L 149.23 131.48 A 17.22 17.22 0 0 0 114.78 131.48 L 114.78 184.16 A 17.06 17.06 0 0 1 80.65 184.16 L 80.65 131.48 A 17.22 17.22 0 0 0 46.21 131.48 L 46.21 184.16 A 17.06 17.06 0 0 1 12.08 184.16 Z"/>
+        <rect x="12.02" y="221.50" width="240.10" height="112.48" rx="18.43" fill="#D6DDF7"/>
+        <!-- "PRO" cutouts, Kraken Brand Medium -->
+        <path fill="#313133" fill-rule="evenodd" d="M42.59 244.26H67.52Q73.78 244.26 79.09 246.63Q84.4 249 87.67 253.7Q90.94 258.39 90.94 265.12Q90.94 271.85 87.67 276.64Q84.4 281.42 79.09 283.79Q73.78 286.16 67.52 286.16H53.97V311.1H42.59ZM66.86 275.83Q72.07 275.83 75.63 273.22Q79.18 270.62 79.18 265.21Q79.18 259.81 75.63 257.2Q72.07 254.6 66.86 254.6H53.97V275.83Z M100.62 244.26H126.31Q136.93 244.26 142.95 249.24Q148.97 254.22 148.97 263.32Q148.97 269.2 145.7 273.79Q142.43 278.39 136.55 280Q140.72 280.76 142.95 283.46Q145.18 286.16 146.41 290.9L149.63 303.61Q151.15 309.1 152 311.1H139.87Q139.49 310.15 137.78 303.89L135.22 293.56Q133.9 288.82 131.29 286.92Q128.68 285.03 123.47 285.03H112V311.1H100.62ZM125.08 274.98Q130.67 274.98 133.94 272.18Q137.21 269.39 137.21 264.55Q137.21 259.62 133.99 257.01Q130.77 254.41 125.08 254.41H112V274.98Z M160.08 277.73Q160.08 267.58 164.39 259.67Q168.7 251.75 176.43 247.3Q184.15 242.84 193.92 242.84Q203.68 242.84 211.36 247.3Q219.04 251.75 223.4 259.72Q227.76 267.68 227.76 277.73Q227.76 287.78 223.4 295.69Q219.04 303.61 211.36 308.06Q203.68 312.52 193.92 312.52Q184.15 312.52 176.43 308.06Q168.7 303.61 164.39 295.69Q160.08 287.78 160.08 277.73ZM193.92 301.62Q200.46 301.62 205.48 298.63Q210.51 295.64 213.26 290.24Q216.01 284.84 216.01 277.73Q216.01 270.62 213.26 265.17Q210.51 259.72 205.48 256.73Q200.46 253.74 193.92 253.74Q187.38 253.74 182.35 256.73Q177.33 259.72 174.58 265.17Q171.83 270.62 171.83 277.73Q171.83 284.84 174.58 290.24Q177.33 295.64 182.35 298.63Q187.38 301.62 193.92 301.62Z"/>
     </g>""",
 }
 

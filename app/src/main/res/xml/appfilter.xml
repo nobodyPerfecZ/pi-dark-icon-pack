@@ -1296,7 +1296,7 @@
     <item component="ComponentInfo{de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity}" drawable="ic_postbank" />
     <item component="ComponentInfo{de.dwins.financeguru/de.dwins.financeguru.MainActivity}" drawable="ic_finanzguru" />
     <item component="ComponentInfo{com.kraken.invest.app/com.kraken.invest.app.MainActivity}" drawable="ic_kraken" />
-    <item component="ComponentInfo{com.kraken.trade/com.kraken.trade.MainActivity}" drawable="ic_kraken" />
+    <item component="ComponentInfo{com.kraken.trade/com.kraken.trade.MainActivity}" drawable="ic_kraken_pro" />
     <item component="ComponentInfo{me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity}" drawable="ic_proton_wallet" />
 
     <!-- Shopping -->

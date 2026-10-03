@@ -259,6 +259,7 @@
     <item drawable="ic_postbank" />
     <item drawable="ic_finanzguru" />
     <item drawable="ic_kraken" />
+    <item drawable="ic_kraken_pro" />
     <item drawable="ic_proton_wallet" />
 
     <category title="Shopping" />
