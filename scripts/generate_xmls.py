@@ -818,6 +818,9 @@ categories = {
         ("ic_audible", "com.audible.application/com.audible.application.MainLauncher"),
         ("ic_prime_video", "com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity"),
         ("ic_prime_video", "com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity"),
+        # Fire TV (#418). Component observed on the device (SM-S931B, 2026-10-03) with
+        # query-activities: one launcher activity.
+        ("ic_fire_tv", "com.amazon.storm.lightning.client.aosp/com.amazon.storm.lightning.client.aosp.MainActivity"),
         ("ic_steam", "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity"),
         ("ic_steam", "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity"),
         ("ic_steam", "com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity"),
@@ -1468,6 +1471,9 @@ categories = {
         ("ic_nextcloud", "com.nextcloud.client/com.nmc.android.ui.LauncherActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DbxMainActivity"),
         ("ic_dropbox", "com.dropbox.android/com.dropbox.android.activity.DropboxBrowser"),
+        # Amazon A to Z (#417). Component observed on the device (SM-S931B, 2026-10-03) with
+        # query-activities: one launcher activity.
+        ("ic_amazon_a_to_z", "com.amazon.atozm/com.amazon.atozm.MainActivity"),
     ],
     "Finance": [
         ("ic_scalable_capital", "capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity"),
@@ -1619,6 +1625,9 @@ categories = {
         ("ic_momox", "de.momox/de.momox.ui.component.splash.SplashActivity"),
         ("ic_medimops", "de.momox.medimops/de.medimops.ui.main.MainActivity"),
         ("ic_amazon", "com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity"),
+        # Amazon Business (#416). Component observed on the device (SM-S931B, 2026-10-03) with
+        # query-activities: one launcher activity, the same class name as the shopping app's.
+        ("ic_amazon_business", "com.amazon.mShop.android.business.shopping/com.amazon.mShop.home.HomeActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity"),
         ("ic_paypal", "com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity"),

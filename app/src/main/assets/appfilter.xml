@@ -685,6 +685,7 @@
     <item component="ComponentInfo{com.audible.application/com.audible.application.MainLauncher}" drawable="ic_audible" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="ic_prime_video" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="ic_prime_video" />
+    <item component="ComponentInfo{com.amazon.storm.lightning.client.aosp/com.amazon.storm.lightning.client.aosp.MainActivity}" drawable="ic_fire_tv" />
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity}" drawable="ic_steam" />
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity}" drawable="ic_steam" />
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity}" drawable="ic_steam" />
@@ -1242,6 +1243,7 @@
     <item component="ComponentInfo{com.nextcloud.client/com.nmc.android.ui.LauncherActivity}" drawable="ic_nextcloud" />
     <item component="ComponentInfo{com.dropbox.android/com.dropbox.android.activity.DbxMainActivity}" drawable="ic_dropbox" />
     <item component="ComponentInfo{com.dropbox.android/com.dropbox.android.activity.DropboxBrowser}" drawable="ic_dropbox" />
+    <item component="ComponentInfo{com.amazon.atozm/com.amazon.atozm.MainActivity}" drawable="ic_amazon_a_to_z" />
 
     <!-- Finance -->
     <item component="ComponentInfo{capital.scalable.droid/capital.scalable.droid.redesign.screens.cockpit.CockpitActivity}" drawable="ic_scalable_capital" />
@@ -1329,6 +1331,7 @@
     <item component="ComponentInfo{de.momox/de.momox.ui.component.splash.SplashActivity}" drawable="ic_momox" />
     <item component="ComponentInfo{de.momox.medimops/de.medimops.ui.main.MainActivity}" drawable="ic_medimops" />
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon" />
+    <item component="ComponentInfo{com.amazon.mShop.android.business.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon_business" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity}" drawable="ic_paypal" />
     <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity}" drawable="ic_paypal" />
