@@ -388,6 +388,9 @@
     <AppIcon name="com.zhiliaoapp.musically/com.ss.android.ugc.trill.splash.I18nSplashActivity" image="ic_tiktok" />
     <AppIcon name="com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity" image="ic_tiktok" />
     <AppIcon name="com.zhiliaoapp.musically/com.zhiliaoapp.musically.activity.SplashActivity" image="ic_tiktok" />
+    <AppIcon name="com.zhiliaoapp.musically.go/com.zhiliaoapp.musically.go.mini.MainActivity" image="ic_tiktok_lite" />
+    <AppIcon name="com.ss.android.ugc.tiktok.pro/com.ss.android.ugc.aweme.splash.SplashActivity" image="ic_tiktok_pro" />
+    <AppIcon name="com.ss.android.tt.creator/com.ss.android.ugc.aweme.splash.SplashActivity" image="ic_tiktok_studio" />
     <AppIcon name="com.snapchat.android/com.snap.mushroom.MainActivity" image="ic_snapchat" />
     <AppIcon name="com.snapchat.android/com.snap.mushroom.MushroomMainActivity" image="ic_snapchat" />
     <AppIcon name="com.snapchat.android/com.snapchat.android.AiWaveAlias" image="ic_snapchat" />
@@ -1064,6 +1067,7 @@
     <AppIcon name="com.android.contacts/com.sec.android.app.contacts.RecntcallEntryActivity" image="ic_contacts_system" />
     <AppIcon name="com.android.contacts/com.sec.android.app.contacts.contacts_blueEntryActivity" image="ic_contacts_system" />
     <AppIcon name="com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity" image="ic_contacts_system" />
+    <AppIcon name="com.joom/com.joom.ui.main.MainActivity" image="ic_joom" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.home.ui.MainActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.SplashActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.MainActivity" image="ic_aliexpress" />
