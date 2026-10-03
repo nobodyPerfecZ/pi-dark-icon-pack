@@ -12,7 +12,9 @@ import com.nobodyperfecz.nobodydark.data.model.InstalledApp
  * can be traced, reviewed and closed on its own.
  *
  * The app has no network access and never will, so a request is not posted through the API — it is
- * handed to the browser as a prefilled `issues/new` form and the user presses Submit themselves.
+ * handed to the browser as a prefilled `issues/new` form and the user presses Submit themselves. It
+ * has to be the browser: the GitHub app also answers `github.com` links but ignores the prefill, so
+ * the URL is opened with `openInBrowser`, never `openUrl`.
  *
  * `.github/ISSUE_TEMPLATE/icon_request.md` is a markdown template, not an issue form, so GitHub
  * accepts no per-field parameters: the whole issue body arrives as one `body` value that replaces

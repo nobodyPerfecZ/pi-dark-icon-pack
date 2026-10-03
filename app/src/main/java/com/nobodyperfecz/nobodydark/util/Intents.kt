@@ -20,6 +20,30 @@ fun Context.openUrl(url: String): Boolean =
         false
     }
 
+/**
+ * Opens a URL in the browser, even when an installed app has claimed its host.
+ *
+ * The prefilled GitHub requests need this. The GitHub app registers for `github.com` links, so a
+ * plain [openUrl] lands there — and the app drops the `title` and `body` query parameters, leaving
+ * the user with the bare issue template and every placeholder still in it. Only the browser honours
+ * the prefill.
+ *
+ * The selector does the routing: the intent is resolved as if it were a hostless `https:` link,
+ * which no app-link filter can match and only browsers handle, and the real URL is what gets
+ * delivered. Nothing is queried, so this needs no `<queries>` entry. A device with no browser falls
+ * back to [openUrl], so whatever does handle the link still gets the chance.
+ */
+fun Context.openInBrowser(url: String): Boolean {
+    val browser =
+        Intent(Intent.ACTION_VIEW, Uri.fromParts("https", "", null))
+            .addCategory(Intent.CATEGORY_BROWSABLE)
+    val intent =
+        Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).apply {
+            selector = browser
+        }
+    return startSafely(intent) || openUrl(url)
+}
+
 fun Context.startSafely(intent: Intent): Boolean =
     try {
         startActivity(intent)

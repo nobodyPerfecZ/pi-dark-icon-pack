@@ -45,7 +45,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
-import com.nobodyperfecz.nobodydark.util.openUrl
+import com.nobodyperfecz.nobodydark.util.openInBrowser
 import com.nobodyperfecz.nobodydark.util.toImageBitmap
 import kotlinx.coroutines.launch
 
@@ -153,7 +153,7 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
             ExtendedFloatingActionButton(
                 onClick = {
                     val url = viewModel.issueUrl()
-                    if (url != null && context.openUrl(url)) {
+                    if (url != null && context.openInBrowser(url)) {
                         viewModel.onRequestSent()
                     } else {
                         scope.launch { snackbarHostState.showSnackbar(failedMessage) }

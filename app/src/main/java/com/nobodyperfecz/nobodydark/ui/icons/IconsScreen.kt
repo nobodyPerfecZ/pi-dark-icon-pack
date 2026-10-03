@@ -32,7 +32,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.data.model.IconItem
 import com.nobodyperfecz.nobodydark.ui.components.IconGridItem
-import com.nobodyperfecz.nobodydark.util.openUrl
+import com.nobodyperfecz.nobodydark.util.openInBrowser
 import kotlinx.coroutines.launch
 
 @Composable
@@ -102,7 +102,7 @@ fun IconsScreen(viewModel: IconsViewModel, contentPadding: PaddingValues) {
             onRequestChange = {
                 preview = null
                 scope.launch {
-                    if (!context.openUrl(viewModel.changeRequestUrl(icon))) {
+                    if (!context.openInBrowser(viewModel.changeRequestUrl(icon))) {
                         snackbarHostState.showSnackbar(failedMessage)
                     }
                 }
