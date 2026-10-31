@@ -32,4 +32,4 @@ jobs:
     - name: Build with Gradle
       # No `clean`: the checkout is fresh, and it would defeat the build cache. lintVitalRelease
       # is skipped because lint has abortOnError = false, so it can never fail this job.
-      run: ./gradlew :app:assembleRelease -x lintVitalRelease --build-cache --stacktrace
+      run: ./gradlew :app:assembleRelease :app:bundleRelease -x lintVitalRelease --build-cache --stacktrace

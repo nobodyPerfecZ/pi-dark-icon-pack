@@ -32,11 +32,33 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 
+    // Credentials come from ~/.gradle/gradle.properties or ORG_GRADLE_PROJECT_* variables, never
+    // from the repo. Without them the build stays unsigned, which is what CI on PRs relies on.
+    signingConfigs {
+        ['upload': 'UPLOAD', 'app': 'APP'].each { name, prefix ->
+            if (project.hasProperty("${prefix}_STORE_FILE")) {
+                create(name) {
+                    storeFile rootProject.file(project.property("${prefix}_STORE_FILE"))
+                    storePassword project.property("${prefix}_STORE_PASSWORD")
+                    keyAlias project.property("${prefix}_KEY_ALIAS")
+                    keyPassword project.property("${prefix}_KEY_PASSWORD")
+                }
+            }
+        }
+    }
+
     buildTypes {
+        // Google Play: signed with the upload key, Play re-signs it with the app signing key.
         release {
             debuggable false
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig = android.signingConfigs.findByName('upload')
+        }
+        // GitHub releases: signed with the app signing key, so it updates over a Play install.
+        github {
+            initWith release
+            signingConfig = android.signingConfigs.findByName('app')
         }
     }
 

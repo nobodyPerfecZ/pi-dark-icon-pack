@@ -102,7 +102,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 
 ## Commands
 
-- **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease` (what CI builds)
+- **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease :app:bundleRelease` (what CI builds)
 - **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
 - **Python setup:** `uv sync` (creates `.venv/` from `uv.lock`)
 - **Python lint:** `uv run ruff check scripts` · **Format:** `uv run ruff format scripts`
@@ -120,10 +120,13 @@ verified by building and installing.
 
 ## CI/CD Pipelines
 
-Both run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`.
+Building and linting run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`.
+Publishing a GitHub release triggers the release workflow, which signs with the secrets of the
+`release` environment: it attaches the `github` APK and the Play `.aab` to the release.
 
 - [Building](.github/workflows/build.yml)
 - [Linting](.github/workflows/lint.yml)
+- [Release](.github/workflows/release.yml)
 
 ## Templates
 
