@@ -2032,6 +2032,9 @@ categories = {
         # older builds. APK was the 2024-12-18 build; confirm on a device.
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity"),
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
+        # Shell: the fuel retailer's app. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#424): one launcher activity; Arcticons carries the same component.
+        ("ic_shell", "com.shell.sitibv.retail/com.mobgen.fireblade.presentation.splash.SplashActivity"),
         ("ic_spritpreise_deutschland", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
         # Benzinpreis-Blitz: from the app's own icon request (#404, SM-S931B, Android 16);

@@ -1554,6 +1554,7 @@
     <AppIcon name="de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity" image="ic_myfritz" />
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity" image="ic_clever_tanken" />
     <AppIcon name="de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity" image="ic_clever_tanken" />
+    <AppIcon name="com.shell.sitibv.retail/com.mobgen.fireblade.presentation.splash.SplashActivity" image="ic_shell" />
     <AppIcon name="tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity" image="ic_spritpreise_deutschland" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
     <AppIcon name="de.mwwebwork.benzinpreisblitz/de.mwwebwork.benzinpreisblitz.MainActivity" image="ic_benzinpreis_blitz" />
