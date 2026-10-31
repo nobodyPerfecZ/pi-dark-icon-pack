@@ -353,6 +353,7 @@
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
     <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
     <AppIcon name="com.suno.android/com.suno.android.MainActivity" image="ic_suno" />
+    <AppIcon name="com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity" image="ic_copilot" />
 
     <!-- Social -->
     <AppIcon name="com.instagram.android/com.instagram.mainactivity.InstagramMainActivity" image="ic_instagram" />

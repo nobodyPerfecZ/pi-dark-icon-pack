@@ -86,6 +86,7 @@
     <item drawable="ic_grok" />
     <item drawable="ic_lumo" />
     <item drawable="ic_suno" />
+    <item drawable="ic_copilot" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />

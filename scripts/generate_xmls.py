@@ -466,6 +466,10 @@ categories = {
         # Suno: from the app's own icon request (#408, SM-S931B, Android 16); Arcticons
         # carries the same one and nothing else.
         ("ic_suno", "com.suno.android/com.suno.android.MainActivity"),
+        # Copilot: Microsoft's app under the former Office package. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#421): one launcher activity. Arcticons also
+        # lists the older officemobile.OfficeMobileActivity, which is not exposed now, so not mapped.
+        ("ic_copilot", "com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity"),
     ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
