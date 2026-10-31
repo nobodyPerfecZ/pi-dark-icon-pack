@@ -883,6 +883,10 @@ categories = {
         # Adobe Firefly. Component observed on the device (SM-S931B, Android 17) by the icon request
         # (#433): one launcher activity; Arcticons carries the same component.
         ("ic_adobe_firefly", "com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity"),
+        # Adobe Photoshop Express. Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#435): one launcher activity, also in Arcticons. Arcticons' older MainActivity and
+        # PhotoshopMobile are not exposed now, so they are not mapped.
+        ("ic_adobe_photoshop_express", "com.adobe.psmobile/com.adobe.psmobile.SplashScreen"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
