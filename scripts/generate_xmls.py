@@ -1409,6 +1409,10 @@ categories = {
         # one launcher activity, also in Arcticons. Arcticons' other entry is a repackager's stub, not
         # an Adobe activity, so it is not mapped.
         ("ic_adobe_scan", "com.adobe.scan.android/com.adobe.scan.android.SplashActivity"),
+        # Adobe Digital Editions: e-book reader. Component observed on the device (SM-S931B, Android 17)
+        # by the icon request (#438): one launcher activity. Not in Arcticons yet, so the request is the
+        # only source.
+        ("ic_digital_editions", "com.adobe.digitaleditions/com.adobe.reader.ReaderMainActivity"),
         # Adobe Analytics dashboards. Component observed on the device (SM-S931B, Android 17) by the icon
         # request (#429): one launcher activity. Not in Arcticons yet, so the request is the only source.
         ("ic_adobe_analytics", "com.adobe.analyticsdashboards/com.adobe.analyticsdashboards.MainActivity"),
