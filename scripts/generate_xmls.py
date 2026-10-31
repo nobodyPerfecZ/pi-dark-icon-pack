@@ -868,6 +868,10 @@ categories = {
         # Adobe Premiere: video editor. Component observed on the device (SM-S931B, Android 17) by the
         # icon request (#426): one launcher activity. Not in Arcticons yet, so the request is the only source.
         ("ic_premiere", "com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity"),
+        # Adobe Lightroom: photo editor. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#427): one launcher activity, also in Arcticons. Arcticons' older
+        # LrMobileActivity is not exposed now, so it is not mapped.
+        ("ic_lightroom", "com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
