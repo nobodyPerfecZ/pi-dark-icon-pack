@@ -69,7 +69,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 │   ├── generate_xmls.py        # `categories` dict of (drawable, component) pairs, plus
 │   │                           #   `drawable_only` for picker-only icons (folders).
 │   │                           #   Emits all six XMLs, into res/xml/ AND assets/.
-│   ├── convert_icons.py        # ALL svg → png via cairosvg (usually not installed)
+│   ├── convert_icons.py        # ALL svg → png via cairosvg (in the uv environment)
 │   ├── banner.py               # Startup banner the three .py scripts print (stdlib only)
 │   └── convert-icons.sh        # ALL svg → png via Inkscape (/usr/bin/inkscape)
 ├── icons/
@@ -94,6 +94,7 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 ├── build.gradle                # Spotless config + shared SDK levels (ext block)
 ├── settings.gradle
 ├── gradle.properties
+├── pyproject.toml, uv.lock     # Python env for scripts/ (cairosvg, ruff). .venv/ is untracked
 ├── README.md
 ├── CLAUDE.md                   # Points at this file
 └── AGENTS.md
@@ -103,10 +104,11 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 
 - **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease` (what CI builds)
 - **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
-- **Python lint:** `ruff check scripts` · **Format:** `ruff format scripts`
+- **Python setup:** `uv sync` (creates `.venv/` from `uv.lock`)
+- **Python lint:** `uv run ruff check scripts` · **Format:** `uv run ruff format scripts`
 - **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
-- **Regenerate mappings:** `python3 scripts/generate_xmls.py`
-- **Regenerate icons:** `python3 scripts/generate_svgs.py ic_foo ic_bar` — **ALWAYS pass explicit names**
+- **Regenerate mappings:** `uv run python scripts/generate_xmls.py`
+- **Regenerate icons:** `uv run python scripts/generate_svgs.py ic_foo ic_bar` — **ALWAYS pass explicit names**
 - **Render one PNG:** `inkscape -w 192 -h 192 icons/svg/ic_foo.svg -o app/src/main/res/drawable-nodpi/ic_foo.png`
 - **Verify components on a device:** `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`
 - **Look a component up when the app is not installed:** fetch a maintained pack's appfilter and
