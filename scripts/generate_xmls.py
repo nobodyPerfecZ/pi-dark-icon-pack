@@ -2024,6 +2024,9 @@ categories = {
         # package rather than under the app's own package, so it could not have been inferred. Delta-Icons
         # and CandyBar do not carry the package. Confirm on a device when the app is installed.
         ("ic_myfritz", "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity"),
+        # Tapo: TP-Link's smart home app. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#425): one launcher activity; Arcticons carries the same component.
+        ("ic_tapo", "com.tplink.iot/com.tplink.iot.view.welcome.StartupActivity"),
         # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
         # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
         # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.

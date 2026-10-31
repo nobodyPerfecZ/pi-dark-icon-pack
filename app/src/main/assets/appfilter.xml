@@ -1555,6 +1555,7 @@
     <item component="ComponentInfo{de.avm.android.fritzapp/de.avm.android.fritzapp.gui.FRITZApp}" drawable="ic_fritz_fon" />
     <item component="ComponentInfo{de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity}" drawable="ic_fritz_tv" />
     <item component="ComponentInfo{de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity}" drawable="ic_myfritz" />
+    <item component="ComponentInfo{com.tplink.iot/com.tplink.iot.view.welcome.StartupActivity}" drawable="ic_tapo" />
     <item component="ComponentInfo{de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity}" drawable="ic_clever_tanken" />
     <item component="ComponentInfo{de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity}" drawable="ic_clever_tanken" />
     <item component="ComponentInfo{com.shell.sitibv.retail/com.mobgen.fireblade.presentation.splash.SplashActivity}" drawable="ic_shell" />
