@@ -1364,6 +1364,7 @@
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity" image="ic_lidl_plus" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher" image="ic_lidl_plus" />
     <AppIcon name="de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity" image="ic_aldi_nord" />
+    <AppIcon name="de.apptiv.business.android.aldi_de/com.aldi.ui.launch.LaunchScreenActivity" image="ic_aldi_sued" />
     <AppIcon name="de.tchibo.app/de.tchibo.beta.MainActivity" image="ic_tchibo" />
     <AppIcon name="com.fressnapf.mobileapp/com.fressnapf.app.ui.main.MainActivity" image="ic_fressnapf" />
     <AppIcon name="com.media.markt/com.media.markt.MainActivity" image="ic_mediamarkt" />

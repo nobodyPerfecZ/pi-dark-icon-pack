@@ -1672,6 +1672,10 @@ categories = {
         # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
         # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
         ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
+        # ALDI SÜD: observed on the device (SM-S931B, Android 17) by the icon request (#423): one launcher
+        # activity, also in Arcticons. Arcticons' older splash.SplashActivity is not exposed now, so not
+        # mapped. The request suggested ic_aldi_süd; resource names must be ASCII.
+        ("ic_aldi_sued", "de.apptiv.business.android.aldi_de/com.aldi.ui.launch.LaunchScreenActivity"),
         # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
         # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
         # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
