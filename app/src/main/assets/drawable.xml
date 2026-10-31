@@ -426,6 +426,7 @@
     <item drawable="ic_termux" />
     <item drawable="ic_miele" />
     <item drawable="ic_miele_scout" />
+    <item drawable="ic_hp" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />

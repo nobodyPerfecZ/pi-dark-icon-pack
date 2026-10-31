@@ -2294,6 +2294,10 @@ categories = {
         # each app exposes exactly one launcher activity.
         ("ic_miele", "de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity"),
         ("ic_miele_scout", "de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity"),
+        # HP (printer app). Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#420): one launcher activity. Arcticons also lists base.PrinterControlActivity and
+        # base.UiDrawerBaseAct from older builds; neither is exposed now, so they are not mapped.
+        ("ic_hp", "com.hp.printercontrol/com.hp.printercontrol.hpx.PrinterControlWrapperActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

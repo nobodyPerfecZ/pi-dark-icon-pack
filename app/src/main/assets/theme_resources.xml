@@ -1684,6 +1684,7 @@
     <AppIcon name="com.termux/com.termux.app.TermuxFailsafeActivity" image="ic_termux" />
     <AppIcon name="de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity" image="ic_miele" />
     <AppIcon name="de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity" image="ic_miele_scout" />
+    <AppIcon name="com.hp.printercontrol/com.hp.printercontrol.hpx.PrinterControlWrapperActivity" image="ic_hp" />
 
     <!-- Launchers -->
     <AppIcon name="com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher" image="ic_nova_launcher" />

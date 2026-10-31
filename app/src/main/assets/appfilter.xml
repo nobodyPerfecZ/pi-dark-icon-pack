@@ -1687,6 +1687,7 @@
     <item component="ComponentInfo{com.termux/com.termux.app.TermuxFailsafeActivity}" drawable="ic_termux" />
     <item component="ComponentInfo{de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity}" drawable="ic_miele" />
     <item component="ComponentInfo{de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity}" drawable="ic_miele_scout" />
+    <item component="ComponentInfo{com.hp.printercontrol/com.hp.printercontrol.hpx.PrinterControlWrapperActivity}" drawable="ic_hp" />
 
     <!-- Launchers -->
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher}" drawable="ic_nova_launcher" />
