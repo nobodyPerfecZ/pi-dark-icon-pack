@@ -3,6 +3,7 @@
 ### Android ###
 # Built application files
 *.apk
+*.aab
 *.ap_
 
 # Files for the ART/Dalvik VM
@@ -43,7 +44,10 @@ captures/
 .idea/libraries
 
 # Keystore files
+keys/
 *.jks
+*.keystore
+keystore.properties
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild
