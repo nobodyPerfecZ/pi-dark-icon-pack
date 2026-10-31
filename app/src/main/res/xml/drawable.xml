@@ -76,6 +76,7 @@
     <item drawable="ic_simpleclub" />
     <item drawable="ic_untis_mobile" />
     <item drawable="ic_anton" />
+    <item drawable="ic_aqua" />
 
     <category title="AI" />
     <item drawable="ic_claude" />

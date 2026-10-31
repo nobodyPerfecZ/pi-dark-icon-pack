@@ -449,6 +449,10 @@ categories = {
         # ANTON: from the app's own icon request (#385, SM-S931B, Android 16); Arcticons
         # carries the same one and nothing else.
         ("ic_anton", "com.solocode.anton/com.solocode.anton.MainActivity"),
+        # Aqua: Adobe's creative app for children. Component observed on the device (SM-S931B, Android 17)
+        # by the icon request (#437): one launcher activity. Not in Arcticons yet, so the request is the
+        # only source.
+        ("ic_aqua", "com.adobe.aqua/com.adobe.aqua.LoginActivity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),

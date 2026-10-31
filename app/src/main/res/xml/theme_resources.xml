@@ -340,6 +340,7 @@
     <AppIcon name="com.grupet.web.app/com.untis.mobile.activities.PreLoadDataActivity" image="ic_untis_mobile" />
     <AppIcon name="com.grupet.web.app/com.grupet.web.app.gui.android.activities.TimetableActivity" image="ic_untis_mobile" />
     <AppIcon name="com.solocode.anton/com.solocode.anton.MainActivity" image="ic_anton" />
+    <AppIcon name="com.adobe.aqua/com.adobe.aqua.LoginActivity" image="ic_aqua" />
 
     <!-- AI -->
     <AppIcon name="com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity" image="ic_claude" />
