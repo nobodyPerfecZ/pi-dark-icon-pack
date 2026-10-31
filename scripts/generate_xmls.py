@@ -1403,6 +1403,10 @@ categories = {
         # Adobe Connect: web conferencing. Component observed on the device (SM-S931B, Android 17) by the
         # icon request (#430): one launcher activity; Arcticons carries the same component.
         ("ic_adobe_connect", "com.adobe.connect.android.mobile/com.adobe.connect.android.mobile.view.homepage.SplashScreenActivity"),
+        # Adobe MAX: conference app, on a third-party events platform. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#434): one launcher activity. Not in Arcticons
+        # yet, so the request is the only source.
+        ("ic_adobe_max", "com.adobe.adobemax/com.amego.mobile.MainActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
