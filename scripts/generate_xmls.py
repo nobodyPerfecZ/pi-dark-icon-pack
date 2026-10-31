@@ -453,6 +453,10 @@ categories = {
         # by the icon request (#437): one launcher activity. Not in Arcticons yet, so the request is the
         # only source.
         ("ic_aqua", "com.adobe.aqua/com.adobe.aqua.LoginActivity"),
+        # Adobe Learning Manager, still under the Captivate Prime package. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#439): one launcher activity. Not in Arcticons yet,
+        # so the request is the only source.
+        ("ic_learning_manager", "com.adobe.captivateprime/com.adobe.captivateprime.MainActivity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
