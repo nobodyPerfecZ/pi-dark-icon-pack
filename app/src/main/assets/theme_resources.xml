@@ -1505,6 +1505,7 @@
     <AppIcon name="eu.thalia.consumer.app/com.musketeer.host.MainActivity" image="ic_thalia_lesen_hoeren" />
     <AppIcon name="eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity" image="ic_osiander" />
     <AppIcon name="grit.storytel.app/grit.storytel.app.MainActivity" image="ic_storytel" />
+    <AppIcon name="com.canda.mobileapp/com.deloitte.canda.view.splash.SplashActivity" image="ic_c_a" />
 
     <!-- Tools -->
     <AppIcon name="com.onepassword.android/com.onepassword.android.app.StartActivity" image="ic_1password" />

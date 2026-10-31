@@ -1508,6 +1508,7 @@
     <item component="ComponentInfo{eu.thalia.consumer.app/com.musketeer.host.MainActivity}" drawable="ic_thalia_lesen_hoeren" />
     <item component="ComponentInfo{eu.thalia.osi/eu.thalia.app.ui.appstart.BootActivity}" drawable="ic_osiander" />
     <item component="ComponentInfo{grit.storytel.app/grit.storytel.app.MainActivity}" drawable="ic_storytel" />
+    <item component="ComponentInfo{com.canda.mobileapp/com.deloitte.canda.view.splash.SplashActivity}" drawable="ic_c_a" />
 
     <!-- Tools -->
     <item component="ComponentInfo{com.onepassword.android/com.onepassword.android.app.StartActivity}" drawable="ic_1password" />

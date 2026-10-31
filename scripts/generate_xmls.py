@@ -1924,6 +1924,9 @@ categories = {
         # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
         # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
         ("ic_storytel", "grit.storytel.app/grit.storytel.app.MainActivity"),
+        # C&A: fashion retailer's shop app. Component observed on the device (SM-S931B, Android 17) by
+        # the icon request (#419): one launcher activity; Arcticons carries the same component.
+        ("ic_c_a", "com.canda.mobileapp/com.deloitte.canda.view.splash.SplashActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
