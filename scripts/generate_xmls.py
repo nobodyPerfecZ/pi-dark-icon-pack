@@ -895,6 +895,10 @@ categories = {
         # request (#435): one launcher activity, also in Arcticons. Arcticons' older MainActivity and
         # PhotoshopMobile are not exposed now, so they are not mapped.
         ("ic_adobe_photoshop_express", "com.adobe.psmobile/com.adobe.psmobile.SplashScreen"),
+        # Adobe Photoshop. Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#440): one launcher activity, also in Arcticons. Arcticons' MainActivity is not exposed now,
+        # so it is not mapped.
+        ("ic_photoshop", "com.adobe.photoshop.retail/com.adobe.photoshop.LoadingActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
