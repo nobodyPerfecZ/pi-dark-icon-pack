@@ -1183,6 +1183,7 @@
     <AppIcon name="proton.android.meet/proton.android.meet.activity.MainActivity" image="ic_proton_meet" />
     <AppIcon name="com.adobe.reader/com.adobe.reader.AdobeReader" image="ic_adobe_acrobat" />
     <AppIcon name="com.adobe.echosign/com.adobe.echosign.ui.ASLauncherActivity" image="ic_adobe_acrobat_sign" />
+    <AppIcon name="com.adobe.scan.android/com.adobe.scan.android.SplashActivity" image="ic_adobe_scan" />
     <AppIcon name="com.adobe.analyticsdashboards/com.adobe.analyticsdashboards.MainActivity" image="ic_adobe_analytics" />
     <AppIcon name="com.adobe.connect.android.mobile/com.adobe.connect.android.mobile.view.homepage.SplashScreenActivity" image="ic_adobe_connect" />
     <AppIcon name="com.adobe.adobemax/com.amego.mobile.MainActivity" image="ic_adobe_max" />
