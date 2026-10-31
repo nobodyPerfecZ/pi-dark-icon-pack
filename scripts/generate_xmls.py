@@ -865,6 +865,9 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        # Adobe Premiere: video editor. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#426): one launcher activity. Not in Arcticons yet, so the request is the only source.
+        ("ic_premiere", "com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
