@@ -1562,6 +1562,7 @@
     <item component="ComponentInfo{com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity}" drawable="ic_volkswagen" />
     <item component="ComponentInfo{de.sim.servicewelt/de.sim.servicewelt.MainActivity}" drawable="ic_sim_de" />
     <item component="ComponentInfo{de.sim.servicewelt/de.serviceworld.ui.MainActivity}" drawable="ic_sim_de" />
+    <item component="ComponentInfo{de.blitzer/de.blitzer.activity.SplashScreen}" drawable="ic_blitzer_de" />
     <item component="ComponentInfo{de.blitzer.plus/de.blitzer.activity.SplashScreen}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity}" drawable="ic_blitzer_de_pro" />
     <item component="ComponentInfo{de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11}" drawable="ic_blitzer_de_pro" />

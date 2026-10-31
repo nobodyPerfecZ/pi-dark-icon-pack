@@ -1559,6 +1559,7 @@
     <AppIcon name="com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity" image="ic_volkswagen" />
     <AppIcon name="de.sim.servicewelt/de.sim.servicewelt.MainActivity" image="ic_sim_de" />
     <AppIcon name="de.sim.servicewelt/de.serviceworld.ui.MainActivity" image="ic_sim_de" />
+    <AppIcon name="de.blitzer/de.blitzer.activity.SplashScreen" image="ic_blitzer_de" />
     <AppIcon name="de.blitzer.plus/de.blitzer.activity.SplashScreen" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity" image="ic_blitzer_de_pro" />
     <AppIcon name="de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11" image="ic_blitzer_de_pro" />

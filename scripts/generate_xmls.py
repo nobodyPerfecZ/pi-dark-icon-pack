@@ -2040,6 +2040,9 @@ categories = {
         ("ic_volkswagen", "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.serviceworld.ui.MainActivity"),
+        # Blitzer.de: the free app. Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#422): one launcher activity; Arcticons carries the same component.
+        ("ic_blitzer_de", "de.blitzer/de.blitzer.activity.SplashScreen"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11"),
