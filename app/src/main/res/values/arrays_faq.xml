@@ -24,13 +24,12 @@
     </string-array>
 
     <string-array name="changelog">
-        <item>1.0.4</item>
-        <item>• Icon requests now open a prefilled GitHub issue instead of an email.</item>
-        <item>• An icon looks off? Tap it in Icons and choose Request change.</item>
-        <item>• Splash screen and home screen texts reworked.</item>
-        <item>• 107 new app icons — 385 in the pack.</item>
-        <item>• Icon fixes, among them Bolt, Dott, eBay, Spritpreise and FRITZ!App Smart Home.</item>
-        <item>• Launcher fixes for Apple TV, Proton Mail and GWH.</item>
+        <item>1.0.5</item>
+        <item>• Icon requests open in the GitHub app, or in the browser without it.</item>
+        <item>• Every GitHub release now comes with a signed APK.</item>
+        <item>• 57 new app icons — 442 in the pack.</item>
+        <item>• Icon fixes, among them Amazon, Booking, Outlook, Teams and Uber.</item>
+        <item>• Launcher fixes for Netto plus, PAYBACK and VR Banking.</item>
     </string-array>
 
 </resources>
