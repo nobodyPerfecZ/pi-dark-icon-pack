@@ -12,7 +12,7 @@ android {
         applicationId 'com.nobodyperfecz.nobodydark'
         minSdkVersion rootProject.ext.MinSdk
         targetSdkVersion rootProject.ext.TargetSdk
-        versionCode 2
+        versionCode 1
         versionName '1.0.5'
     }
 
