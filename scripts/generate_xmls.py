@@ -1389,6 +1389,9 @@ categories = {
         # Adobe Analytics dashboards. Component observed on the device (SM-S931B, Android 17) by the icon
         # request (#429): one launcher activity. Not in Arcticons yet, so the request is the only source.
         ("ic_adobe_analytics", "com.adobe.analyticsdashboards/com.adobe.analyticsdashboards.MainActivity"),
+        # Adobe Connect: web conferencing. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#430): one launcher activity; Arcticons carries the same component.
+        ("ic_adobe_connect", "com.adobe.connect.android.mobile/com.adobe.connect.android.mobile.view.homepage.SplashScreenActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
