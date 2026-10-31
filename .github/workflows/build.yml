@@ -18,9 +18,18 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-        cache: gradle
+    # Caches dependencies, the build cache and the configuration cache. Only main and develop
+    # write it; PRs restore from their base branch. The configuration cache is only kept when
+    # the GRADLE_ENCRYPTION_KEY secret is set -- without it everything else still works.
+    - name: Set up Gradle
+      uses: gradle/actions/setup-gradle@v6
+      with:
+        cache-read-only: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/develop' }}
+        cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     - name: Build with Gradle
-      run: ./gradlew clean :app:assembleRelease --stacktrace
+      # No `clean`: the checkout is fresh, and it would defeat the build cache. lintVitalRelease
+      # is skipped because lint has abortOnError = false, so it can never fail this job.
+      run: ./gradlew :app:assembleRelease :app:bundleRelease -x lintVitalRelease --build-cache --stacktrace

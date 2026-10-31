@@ -1,0 +1,58 @@
+name: Release
+
+on:
+  release:
+    types: [ published ]
+
+jobs:
+  release:
+
+    runs-on: ubuntu-latest
+    # The signing secrets live in this environment, so only this job can reach them.
+    environment: release
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+    # No caches here: the configuration cache would store the signing passwords.
+    - name: Set up Gradle
+      uses: gradle/actions/setup-gradle@v6
+      with:
+        cache-disabled: true
+
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+    - name: Restore signing keys
+      env:
+        UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+        APP_KEYSTORE_BASE64: ${{ secrets.APP_KEYSTORE_BASE64 }}
+      run: |
+        echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+        echo "$APP_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/app.jks"
+    - name: Build signed bundle and APK
+      # Each key has one password (PKCS12), so the store and key passwords are the same secret.
+      env:
+        ORG_GRADLE_PROJECT_UPLOAD_STORE_FILE: ${{ runner.temp }}/upload.jks
+        ORG_GRADLE_PROJECT_UPLOAD_STORE_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
+        ORG_GRADLE_PROJECT_UPLOAD_KEY_ALIAS: upload
+        ORG_GRADLE_PROJECT_UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
+        ORG_GRADLE_PROJECT_APP_STORE_FILE: ${{ runner.temp }}/app.jks
+        ORG_GRADLE_PROJECT_APP_STORE_PASSWORD: ${{ secrets.APP_STORE_PASSWORD }}
+        ORG_GRADLE_PROJECT_APP_KEY_ALIAS: app
+        ORG_GRADLE_PROJECT_APP_KEY_PASSWORD: ${{ secrets.APP_STORE_PASSWORD }}
+      run: >-
+        ./gradlew :app:bundleRelease :app:assembleGithub
+        -x lintVitalRelease -x lintVitalGithub
+        --no-configuration-cache --stacktrace
+
+    - name: Attach APK and bundle to the release
+      env:
+        GH_TOKEN: ${{ github.token }}
+        TAG: ${{ github.event.release.tag_name }}
+      run: gh release upload "$TAG" app/build/outputs/apk/github/*.apk app/build/outputs/bundle/release/*.aab

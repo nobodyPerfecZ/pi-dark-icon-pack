@@ -1,18 +1,17 @@
 package com.nobodyperfecz.nobodydark.domain
 
 import android.content.Context
-import android.net.Uri
 import com.nobodyperfecz.nobodydark.R
 import com.nobodyperfecz.nobodydark.data.model.IconItem
 
 /**
- * Builds the URL that opens a prefilled change request on GitHub for an icon already in the pack —
+ * Builds the links that open a prefilled change request on GitHub for an icon already in the pack —
  * typically because the brand has redesigned its logo and the glyph no longer matches it.
  *
- * The sibling of [IconRequestBuilder], and handed to the browser the same way: the app has no
- * network access, so the whole issue travels as the `body` of an `issues/new` URL and the user
- * presses Submit. The headings mirror `.github/ISSUE_TEMPLATE/icon_change.md` for the same reason
- * the add request mirrors `icon_request.md`.
+ * The sibling of [IconRequestBuilder], and handed over the same way: the app has no network access,
+ * so the whole issue travels as the `body` of an `issues/new` URL and the user presses Submit. The
+ * headings mirror `.github/ISSUE_TEMPLATE/icon_change.md` for the same reason the add request
+ * mirrors `icon_request.md`.
  *
  * What the app cannot know is *what* is wrong, so that section is left as an HTML comment for the
  * user to replace in the browser. Everything else — the drawable, the apps it themes, their Play
@@ -21,18 +20,12 @@ import com.nobodyperfecz.nobodydark.data.model.IconItem
 object IconChangeRequestBuilder {
 
     /** [components] are every `package/activity` that [icon] is mapped to in `appfilter.xml`. */
-    fun issueUrl(context: Context, icon: IconItem, components: List<String>): String {
+    fun issueRequest(context: Context, icon: IconItem, components: List<String>): IssueRequest {
         val base = context.getString(R.string.about_github_url) + "/issues/new"
         val title = context.getString(R.string.icon_change_issue_title, icon.displayName)
         val appName = context.getString(R.string.app_name)
-        return Uri.parse(base)
-            .buildUpon()
-            .appendQueryParameter("template", "icon_change.md")
-            .appendQueryParameter("labels", "enhancement")
-            .appendQueryParameter("title", title)
-            .appendQueryParameter("body", issueBody(appName, icon, components))
-            .build()
-            .toString()
+        val body = issueBody(appName, icon, components)
+        return IssueRequest.of(base, "icon_change.md", title, body)
     }
 
     private fun issueBody(appName: String, icon: IconItem, components: List<String>): String =

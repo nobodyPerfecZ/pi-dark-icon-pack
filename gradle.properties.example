@@ -1,0 +1,14 @@
+# Template for the signing credentials. Copy these lines to ~/.gradle/gradle.properties and fill in
+# the passwords. NEVER put real values here or in the repo's gradle.properties: both are tracked.
+
+# Upload key: signs the .aab for Google Play (./gradlew :app:bundleRelease)
+UPLOAD_STORE_FILE=keys/nobodyperfecz-dark-icon-pack-upload.jks
+UPLOAD_STORE_PASSWORD=CHANGE_ME_UPLOAD_PASSWORD
+UPLOAD_KEY_ALIAS=upload
+UPLOAD_KEY_PASSWORD=CHANGE_ME_UPLOAD_PASSWORD
+
+# App signing key: signs the .apk for GitHub releases (./gradlew :app:assembleGithub)
+APP_STORE_FILE=keys/nobodyperfecz-dark-icon-pack-app.jks
+APP_STORE_PASSWORD=CHANGE_ME_APP_PASSWORD
+APP_KEY_ALIAS=app
+APP_KEY_PASSWORD=CHANGE_ME_APP_PASSWORD

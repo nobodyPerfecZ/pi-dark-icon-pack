@@ -8,6 +8,7 @@ import com.nobodyperfecz.nobodydark.data.SettingsRepository
 import com.nobodyperfecz.nobodydark.data.model.IconCategory
 import com.nobodyperfecz.nobodydark.data.model.IconItem
 import com.nobodyperfecz.nobodydark.domain.IconChangeRequestBuilder
+import com.nobodyperfecz.nobodydark.domain.IssueRequest
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -57,7 +58,11 @@ class IconsViewModel(
         _query.value = value
     }
 
-    /** The URL of a GitHub issue asking for [icon] to be retraced, with every app it themes. */
-    suspend fun changeRequestUrl(icon: IconItem): String =
-        IconChangeRequestBuilder.issueUrl(context, icon, iconPack.componentsFor(icon.drawableName))
+    /** A GitHub issue asking for [icon] to be retraced, with every app it themes. */
+    suspend fun changeRequest(icon: IconItem): IssueRequest =
+        IconChangeRequestBuilder.issueRequest(
+            context,
+            icon,
+            iconPack.componentsFor(icon.drawableName),
+        )
 }

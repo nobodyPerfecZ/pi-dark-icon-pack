@@ -21,13 +21,12 @@
     </string-array>
 
     <string-array name="changelog">
-        <item>1.0.4</item>
-        <item>• Icon-Anfragen öffnen jetzt ein vorausgefülltes GitHub-Issue statt einer E-Mail.</item>
-        <item>• Ein Icon passt nicht? Tippe es unter „Icons“ an und wähle „Änderung anfragen“.</item>
-        <item>• Splash-Screen und Texte auf dem Startbildschirm überarbeitet.</item>
-        <item>• 107 neue App-Icons — 385 im Pack.</item>
-        <item>• Icon-Korrekturen, unter anderem Bolt, Dott, eBay, Spritpreise und FRITZ!App Smart Home.</item>
-        <item>• Launcher-Korrekturen für Apple TV, Proton Mail und GWH.</item>
+        <item>1.0.5</item>
+        <item>• Icon-Anfragen öffnen sich in der GitHub-App oder, ohne sie, im Browser.</item>
+        <item>• Jedes GitHub-Release enthält jetzt eine signierte APK.</item>
+        <item>• 57 neue App-Icons — 442 im Pack.</item>
+        <item>• Icon-Korrekturen, unter anderem Amazon, Booking, Outlook, Teams und Uber.</item>
+        <item>• Launcher-Korrekturen für Netto plus, PAYBACK und VR Banking.</item>
     </string-array>
 
 </resources>
