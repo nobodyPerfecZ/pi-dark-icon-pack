@@ -449,6 +449,14 @@ categories = {
         # ANTON: from the app's own icon request (#385, SM-S931B, Android 16); Arcticons
         # carries the same one and nothing else.
         ("ic_anton", "com.solocode.anton/com.solocode.anton.MainActivity"),
+        # Aqua: Adobe's creative app for children. Component observed on the device (SM-S931B, Android 17)
+        # by the icon request (#437): one launcher activity. Not in Arcticons yet, so the request is the
+        # only source.
+        ("ic_aqua", "com.adobe.aqua/com.adobe.aqua.LoginActivity"),
+        # Adobe Learning Manager, still under the Captivate Prime package. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#439): one launcher activity. Not in Arcticons yet,
+        # so the request is the only source.
+        ("ic_learning_manager", "com.adobe.captivateprime/com.adobe.captivateprime.MainActivity"),
     ],
     "AI": [
         ("ic_claude", "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"),
@@ -466,6 +474,10 @@ categories = {
         # Suno: from the app's own icon request (#408, SM-S931B, Android 16); Arcticons
         # carries the same one and nothing else.
         ("ic_suno", "com.suno.android/com.suno.android.MainActivity"),
+        # Copilot: Microsoft's app under the former Office package. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#421): one launcher activity. Arcticons also
+        # lists the older officemobile.OfficeMobileActivity, which is not exposed now, so not mapped.
+        ("ic_copilot", "com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity"),
     ],
     "Social": [
         ("ic_instagram", "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity"),
@@ -861,6 +873,32 @@ categories = {
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.main.MainActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity"),
         ("ic_capcut", "com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity"),
+        # Adobe Premiere: video editor. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#426): one launcher activity. Not in Arcticons yet, so the request is the only source.
+        ("ic_premiere", "com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity"),
+        # Adobe Lightroom: photo editor. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#427): one launcher activity, also in Arcticons. Arcticons' older
+        # LrMobileActivity is not exposed now, so it is not mapped.
+        ("ic_lightroom", "com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity"),
+        # Adobe Express. Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#431): one launcher activity, also in Arcticons. Arcticons' older SplashActivity is not
+        # exposed now, so it is not mapped.
+        ("ic_adobe_express", "com.adobe.spark.post/com.adobe.express.app.view.RoutingActivity"),
+        # Adobe Express (Beta). Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#432): one launcher activity, also in Arcticons. Arcticons' ExpressActivity is not
+        # exposed now, so it is not mapped.
+        ("ic_adobe_express_beta", "com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity"),
+        # Adobe Firefly. Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#433): one launcher activity; Arcticons carries the same component.
+        ("ic_adobe_firefly", "com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity"),
+        # Adobe Photoshop Express. Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#435): one launcher activity, also in Arcticons. Arcticons' older MainActivity and
+        # PhotoshopMobile are not exposed now, so they are not mapped.
+        ("ic_adobe_photoshop_express", "com.adobe.psmobile/com.adobe.psmobile.SplashScreen"),
+        # Adobe Photoshop. Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#440): one launcher activity, also in Arcticons. Arcticons' MainActivity is not exposed now,
+        # so it is not mapped.
+        ("ic_photoshop", "com.adobe.photoshop.retail/com.adobe.photoshop.LoadingActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),
@@ -1371,6 +1409,28 @@ categories = {
         # also the only one: no alternate-icon aliases and no legacy names. The Play
         # archived-app stub is left out. Confirm on a device when Acrobat is installed.
         ("ic_adobe_acrobat", "com.adobe.reader/com.adobe.reader.AdobeReader"),
+        # Adobe Acrobat Sign: e-signature app, still under the EchoSign package. Component observed on the
+        # device (SM-S931B, Android 17) by the icon request (#428): one launcher activity; Arcticons
+        # carries the same component.
+        ("ic_adobe_acrobat_sign", "com.adobe.echosign/com.adobe.echosign.ui.ASLauncherActivity"),
+        # Adobe Scan. Component observed on the device (SM-S931B, Android 17) by the icon request (#436):
+        # one launcher activity, also in Arcticons. Arcticons' other entry is a repackager's stub, not
+        # an Adobe activity, so it is not mapped.
+        ("ic_adobe_scan", "com.adobe.scan.android/com.adobe.scan.android.SplashActivity"),
+        # Adobe Digital Editions: e-book reader. Component observed on the device (SM-S931B, Android 17)
+        # by the icon request (#438): one launcher activity. Not in Arcticons yet, so the request is the
+        # only source.
+        ("ic_digital_editions", "com.adobe.digitaleditions/com.adobe.reader.ReaderMainActivity"),
+        # Adobe Analytics dashboards. Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#429): one launcher activity. Not in Arcticons yet, so the request is the only source.
+        ("ic_adobe_analytics", "com.adobe.analyticsdashboards/com.adobe.analyticsdashboards.MainActivity"),
+        # Adobe Connect: web conferencing. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#430): one launcher activity; Arcticons carries the same component.
+        ("ic_adobe_connect", "com.adobe.connect.android.mobile/com.adobe.connect.android.mobile.view.homepage.SplashScreenActivity"),
+        # Adobe MAX: conference app, on a third-party events platform. Component observed on the device
+        # (SM-S931B, Android 17) by the icon request (#434): one launcher activity. Not in Arcticons
+        # yet, so the request is the only source.
+        ("ic_adobe_max", "com.adobe.adobemax/com.amego.mobile.MainActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
@@ -1668,6 +1728,10 @@ categories = {
         # with MAIN + LAUNCHER, no aliases. Arcticons' main.MainActivity (present, not a launcher) and
         # activities.MainActivity (absent) are left out (issue #332). Confirm on a device.
         ("ic_aldi_nord", "de.aldiNord.android/de.aldiNord.android.applobby.AppLobbyActivity"),
+        # ALDI SÜD: observed on the device (SM-S931B, Android 17) by the icon request (#423): one launcher
+        # activity, also in Arcticons. Arcticons' older splash.SplashActivity is not exposed now, so not
+        # mapped. The request suggested ic_aldi_süd; resource names must be ASCII.
+        ("ic_aldi_sued", "de.apptiv.business.android.aldi_de/com.aldi.ui.launch.LaunchScreenActivity"),
         # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
         # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
         # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
@@ -1924,6 +1988,9 @@ categories = {
         # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
         # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
         ("ic_storytel", "grit.storytel.app/grit.storytel.app.MainActivity"),
+        # C&A: fashion retailer's shop app. Component observed on the device (SM-S931B, Android 17) by
+        # the icon request (#419): one launcher activity; Arcticons carries the same component.
+        ("ic_c_a", "com.canda.mobileapp/com.deloitte.canda.view.splash.SplashActivity"),
     ],
     "Tools": [
         ("ic_1password", "com.onepassword.android/com.onepassword.android.app.StartActivity"),
@@ -2013,6 +2080,9 @@ categories = {
         # package rather than under the app's own package, so it could not have been inferred. Delta-Icons
         # and CandyBar do not carry the package. Confirm on a device when the app is installed.
         ("ic_myfritz", "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity"),
+        # Tapo: TP-Link's smart home app. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#425): one launcher activity; Arcticons carries the same component.
+        ("ic_tapo", "com.tplink.iot/com.tplink.iot.view.welcome.StartupActivity"),
         # clever tanken (de.mobilesoftwareag.clevertanken): German fuel-price comparison app.
         # activities.SplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
         # results 2025-05-20): of 41 activities it is the only one with MAIN + LAUNCHER, no aliases.
@@ -2021,6 +2091,9 @@ categories = {
         # older builds. APK was the 2024-12-18 build; confirm on a device.
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.activities.SplashActivity"),
         ("ic_clever_tanken", "de.mobilesoftwareag.clevertanken/de.mobilesoftwareag.clevertanken.CleverTankenActivity"),
+        # Shell: the fuel retailer's app. Component observed on the device (SM-S931B, Android 17) by the
+        # icon request (#424): one launcher activity; Arcticons carries the same component.
+        ("ic_shell", "com.shell.sitibv.retail/com.mobgen.fireblade.presentation.splash.SplashActivity"),
         ("ic_spritpreise_deutschland", "tech.pertiller.spritpreise.de/tech.pertiller.spritpreise.MainActivity"),
         ("ic_spritpreise", "com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity"),
         # Benzinpreis-Blitz: from the app's own icon request (#404, SM-S931B, Android 16);
@@ -2033,6 +2106,9 @@ categories = {
         ("ic_volkswagen", "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.sim.servicewelt.MainActivity"),
         ("ic_sim_de", "de.sim.servicewelt/de.serviceworld.ui.MainActivity"),
+        # Blitzer.de: the free app. Component observed on the device (SM-S931B, Android 17) by the icon
+        # request (#422): one launcher activity; Arcticons carries the same component.
+        ("ic_blitzer_de", "de.blitzer/de.blitzer.activity.SplashScreen"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/de.blitzer.activity.SplashScreen"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivity"),
         ("ic_blitzer_de_pro", "de.blitzer.plus/com.eifrig.blitzerde.activity.splash.SplashActivityAlias11"),
@@ -2291,6 +2367,10 @@ categories = {
         # each app exposes exactly one launcher activity.
         ("ic_miele", "de.miele.infocontrol/crc641d7bafa858a7525d.LauncherActivity"),
         ("ic_miele_scout", "de.miele.ScoutRX2/de.miele.scoutrx2.ui.activities.SplashActivity"),
+        # HP (printer app). Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#420): one launcher activity. Arcticons also lists base.PrinterControlActivity and
+        # base.UiDrawerBaseAct from older builds; neither is exposed now, so they are not mapped.
+        ("ic_hp", "com.hp.printercontrol/com.hp.printercontrol.hpx.PrinterControlWrapperActivity"),
     ],
     "Launchers": [
         ("ic_nova_launcher", "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher"),

@@ -76,6 +76,8 @@
     <item drawable="ic_simpleclub" />
     <item drawable="ic_untis_mobile" />
     <item drawable="ic_anton" />
+    <item drawable="ic_aqua" />
+    <item drawable="ic_learning_manager" />
 
     <category title="AI" />
     <item drawable="ic_claude" />
@@ -86,6 +88,7 @@
     <item drawable="ic_grok" />
     <item drawable="ic_lumo" />
     <item drawable="ic_suno" />
+    <item drawable="ic_copilot" />
 
     <category title="Social" />
     <item drawable="ic_instagram" />
@@ -140,6 +143,13 @@
     <item drawable="ic_hbo_max" />
     <item drawable="ic_disney_plus" />
     <item drawable="ic_capcut" />
+    <item drawable="ic_premiere" />
+    <item drawable="ic_lightroom" />
+    <item drawable="ic_adobe_express" />
+    <item drawable="ic_adobe_express_beta" />
+    <item drawable="ic_adobe_firefly" />
+    <item drawable="ic_adobe_photoshop_express" />
+    <item drawable="ic_photoshop" />
     <item drawable="ic_amazon_music" />
     <item drawable="ic_zattoo" />
     <item drawable="ic_sportschau" />
@@ -221,6 +231,12 @@
     <item drawable="ic_zoom" />
     <item drawable="ic_proton_meet" />
     <item drawable="ic_adobe_acrobat" />
+    <item drawable="ic_adobe_acrobat_sign" />
+    <item drawable="ic_adobe_scan" />
+    <item drawable="ic_digital_editions" />
+    <item drawable="ic_adobe_analytics" />
+    <item drawable="ic_adobe_connect" />
+    <item drawable="ic_adobe_max" />
     <item drawable="ic_powerpoint" />
     <item drawable="ic_onenote" />
     <item drawable="ic_onedrive" />
@@ -289,6 +305,7 @@
     <item drawable="ic_vinted" />
     <item drawable="ic_lidl_plus" />
     <item drawable="ic_aldi_nord" />
+    <item drawable="ic_aldi_sued" />
     <item drawable="ic_tchibo" />
     <item drawable="ic_fressnapf" />
     <item drawable="ic_mediamarkt" />
@@ -349,6 +366,7 @@
     <item drawable="ic_thalia_lesen_hoeren" />
     <item drawable="ic_osiander" />
     <item drawable="ic_storytel" />
+    <item drawable="ic_c_a" />
     <item drawable="ic_momox_fashion" />
     <item drawable="ic_momox_shop" />
 
@@ -371,12 +389,15 @@
     <item drawable="ic_fritz_fon" />
     <item drawable="ic_fritz_tv" />
     <item drawable="ic_myfritz" />
+    <item drawable="ic_tapo" />
     <item drawable="ic_clever_tanken" />
+    <item drawable="ic_shell" />
     <item drawable="ic_spritpreise_deutschland" />
     <item drawable="ic_spritpreise" />
     <item drawable="ic_benzinpreis_blitz" />
     <item drawable="ic_volkswagen" />
     <item drawable="ic_sim_de" />
+    <item drawable="ic_blitzer_de" />
     <item drawable="ic_blitzer_de_pro" />
     <item drawable="ic_tier" />
     <item drawable="ic_nextbike" />
@@ -425,6 +446,7 @@
     <item drawable="ic_termux" />
     <item drawable="ic_miele" />
     <item drawable="ic_miele_scout" />
+    <item drawable="ic_hp" />
 
     <category title="Launchers" />
     <item drawable="ic_nova_launcher" />
