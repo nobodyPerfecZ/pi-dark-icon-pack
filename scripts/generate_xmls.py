@@ -1382,6 +1382,10 @@ categories = {
         # also the only one: no alternate-icon aliases and no legacy names. The Play
         # archived-app stub is left out. Confirm on a device when Acrobat is installed.
         ("ic_adobe_acrobat", "com.adobe.reader/com.adobe.reader.AdobeReader"),
+        # Adobe Acrobat Sign: e-signature app, still under the EchoSign package. Component observed on the
+        # device (SM-S931B, Android 17) by the icon request (#428): one launcher activity; Arcticons
+        # carries the same component.
+        ("ic_adobe_acrobat_sign", "com.adobe.echosign/com.adobe.echosign.ui.ASLauncherActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity"),
         ("ic_powerpoint", "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity"),
         ("ic_onenote", "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity"),
