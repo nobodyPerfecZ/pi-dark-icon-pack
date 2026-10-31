@@ -880,6 +880,9 @@ categories = {
         # request (#432): one launcher activity, also in Arcticons. Arcticons' ExpressActivity is not
         # exposed now, so it is not mapped.
         ("ic_adobe_express_beta", "com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity"),
+        # Adobe Firefly. Component observed on the device (SM-S931B, Android 17) by the icon request
+        # (#433): one launcher activity; Arcticons carries the same component.
+        ("ic_adobe_firefly", "com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity"),
         ("ic_amazon_music", "com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity"),

@@ -728,6 +728,7 @@
     <AppIcon name="com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity" image="ic_lightroom" />
     <AppIcon name="com.adobe.spark.post/com.adobe.express.app.view.RoutingActivity" image="ic_adobe_express" />
     <AppIcon name="com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity" image="ic_adobe_express_beta" />
+    <AppIcon name="com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity" image="ic_adobe_firefly" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity" image="ic_amazon_music" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity" image="ic_amazon_music" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.library.activity.LaunchActivity" image="ic_amazon_music" />
