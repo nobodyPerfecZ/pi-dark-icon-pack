@@ -359,6 +359,8 @@
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity}" drawable="ic_openai" />
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="ic_openai" />
     <item component="ComponentInfo{com.suno.android/com.suno.android.MainActivity}" drawable="ic_suno" />
+    <item component="ComponentInfo{com.t3.chat/com.t3.chat.MainActivity}" drawable="ic_t3_chat" />
+    <item component="ComponentInfo{com.t3tools.t3code/com.t3tools.t3code.MainActivity}" drawable="ic_t3_code" />
 
     <!-- Social -->
     <item component="ComponentInfo{xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity}" drawable="ic_bluesky" />
