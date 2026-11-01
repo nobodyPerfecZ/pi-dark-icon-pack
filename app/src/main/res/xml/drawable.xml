@@ -89,6 +89,8 @@
     <item drawable="ic_notebooklm" />
     <item drawable="ic_openai" />
     <item drawable="ic_suno" />
+    <item drawable="ic_t3_chat" />
+    <item drawable="ic_t3_code" />
 
     <category title="Social" />
     <item drawable="ic_bluesky" />

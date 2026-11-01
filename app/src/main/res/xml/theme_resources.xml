@@ -356,6 +356,8 @@
     <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity" image="ic_openai" />
     <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.MainActivity" image="ic_openai" />
     <AppIcon name="com.suno.android/com.suno.android.MainActivity" image="ic_suno" />
+    <AppIcon name="com.t3.chat/com.t3.chat.MainActivity" image="ic_t3_chat" />
+    <AppIcon name="com.t3tools.t3code/com.t3tools.t3code.MainActivity" image="ic_t3_code" />
 
     <!-- Social -->
     <AppIcon name="xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity" image="ic_bluesky" />
