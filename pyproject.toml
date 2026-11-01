@@ -19,12 +19,13 @@ dev = [
     "deptry>=0.25.1",
     "ruff>=0.17.3",
     "rumdl>=0.3.2",
+    "tox-uv>=1.37.3",
     "ty>=0.0.95",
 ]
 
 [project.urls]
-Homepage = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack-icon-pack"
-Issues = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack-icon-pack/issues"
+Homepage = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack"
+Issues = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues"
 
 [tool.ruff]
 line-length = 88
