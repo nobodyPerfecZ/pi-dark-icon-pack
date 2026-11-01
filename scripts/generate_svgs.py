@@ -12,9 +12,15 @@ svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
 os.makedirs(svg_dir, exist_ok=True)
 
 
+SVG_TAG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" '
+    'width="192" height="192">'
+)
+
+
 # Helper to generate full SVG with the dark circle background and the glyph
-def make_svg(glyph_content):
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+def make_svg(glyph_content: str) -> str:
+    return f"""{SVG_TAG}
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     {glyph_content}
 </svg>"""

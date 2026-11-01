@@ -10,3 +10,10 @@ dependencies = [
 dev = [
     "ruff>=0.17.3",
 ]
+
+# The scripts import each other as top-level modules, so scripts/ is the import root.
+[tool.ty.environment]
+root = ["scripts"]
+
+[tool.ruff]
+src = ["scripts"]

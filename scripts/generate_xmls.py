@@ -20,14 +20,14 @@ os.makedirs(xml_dir, exist_ok=True)
 os.makedirs(assets_dir, exist_ok=True)
 
 
-def write_both(filename, content):
+def write_both(filename: str, content: str) -> None:
     for directory in (xml_dir, assets_dir):
         with open(os.path.join(directory, filename), "w") as f:
             f.write(content)
 
 
-# Every row is sorted, not appended: two PRs that each add an icon then touch different lines
-# of these files instead of both growing the end of a category.
+# Every row is sorted, not appended: two PRs that each add an icon then touch different
+# lines of these files instead of both growing the end of a category.
 drawables = {category: [] for category in CATEGORIES}
 components = {category: [] for category in CATEGORIES}
 for drawable, icon in load_icons().items():
@@ -50,7 +50,10 @@ appfilter_content = """<?xml version="1.0" encoding="UTF-8"?>
 for category in mapped:
     appfilter_content += f"    <!-- {category} -->\n"
     for drawable, component in components[category]:
-        appfilter_content += f'    <item component="ComponentInfo{{{component}}}" drawable="{drawable}" />\n'
+        appfilter_content += (
+            f'    <item component="ComponentInfo{{{component}}}" '
+            f'drawable="{drawable}" />\n'
+        )
     appfilter_content += "\n"
 appfilter_content += "</resources>\n"
 write_both("appfilter.xml", appfilter_content)
