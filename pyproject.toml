@@ -1,19 +1,56 @@
 [project]
 name = "nobodyperfecz-dark-icon-pack"
 version = "0.1.0"
+description = "A hand-crafted dark icon pack for Android"
+authors = [{ name = "Dennis Jabs" }]
 requires-python = ">=3.12"
+readme = "README.md"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+
 dependencies = [
     "cairosvg>=2.9.1",
 ]
 
 [dependency-groups]
 dev = [
+    "bandit>=1.9.4",
+    "deptry>=0.25.1",
     "ruff>=0.17.3",
+    "rumdl>=0.3.2",
+    "ty>=0.0.95",
 ]
+
+[project.urls]
+Homepage = "https://github.com/nobodyPerfecZ/nobody-dark"
+Issues = "https://github.com/nobodyPerfecZ/nobody-dark/issues"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+src = ["scripts"]
+
+[tool.ruff.lint]
+ignore = ["E203"]
+select = ["E", "F", "B", "I"]
+mccabe.max-complexity = 10
 
 # The scripts import each other as top-level modules, so scripts/ is the import root.
 [tool.ty.environment]
 root = ["scripts"]
 
-[tool.ruff]
-src = ["scripts"]
+[tool.rumdl]
+disable = ["MD033", "MD041", "MD013"]
+exclude = [
+    ".git",
+    ".github",
+    "node_modules",
+    "vendor",
+    "dist",
+    "build",
+    "CHANGELOG.md",
+    "LICENSE.md",
+]
+
+[tool.deptry.per_rule_ignores]
+DEP003 = ["banner", "icon_defs"]

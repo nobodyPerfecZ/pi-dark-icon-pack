@@ -53,7 +53,7 @@ def _problems(name, icon):
 
 
 def load_icons():
-    """Returns {drawable: icon}, sorted by drawable, so output order is deterministic."""
+    """Returns {drawable: icon}, sorted by drawable, so output order is stable."""
     icons = {}
     for filename in sorted(os.listdir(src_dir)):
         name, extension = os.path.splitext(filename)
