@@ -7,10 +7,10 @@ One file, icons/src/<drawable>.toml, describes one icon:
     glyph       SVG markup for make_svg(). Absent: the PNG has no SVG source.
 """
 
-import os
 import re
 import sys
 import tomllib
+from pathlib import Path
 
 # Picker order. A new category is the one icon change that touches a shared file.
 CATEGORIES = (
@@ -34,8 +34,7 @@ CATEGORIES = (
 
 KNOWN_KEYS = {"category", "components", "glyph"}
 
-script_dir = os.path.dirname(os.path.abspath(__file__))
-src_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "src"))
+src_dir = Path(__file__).resolve().parent.parent / "icons" / "src"
 
 
 def _problems(name, icon):
@@ -55,11 +54,9 @@ def _problems(name, icon):
 def load_icons():
     """Returns {drawable: icon}, sorted by drawable, so output order is stable."""
     icons = {}
-    for filename in sorted(os.listdir(src_dir)):
-        name, extension = os.path.splitext(filename)
-        if extension == ".toml":
-            with open(os.path.join(src_dir, filename), "rb") as f:
-                icons[name] = tomllib.load(f)
+    for path in sorted(src_dir.glob("*.toml")):
+        with path.open("rb") as f:
+            icons[path.stem] = tomllib.load(f)
 
     problems = [f"{n}: {p}" for n, icon in icons.items() for p in _problems(n, icon)]
     owners = {}

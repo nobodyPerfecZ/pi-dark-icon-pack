@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
-import glob
-import os
 import sys
+from pathlib import Path
 
 from banner import print_banner
 
-script_dir = os.path.dirname(os.path.abspath(__file__))
-svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
-out_dir = os.path.abspath(
-    os.path.join(script_dir, "..", "app", "src", "main", "res", "drawable-nodpi")
-)
+project_dir = Path(__file__).resolve().parent.parent
+svg_dir = project_dir / "icons" / "svg"
+out_dir = project_dir / "app" / "src" / "main" / "res" / "drawable-nodpi"
 
 
 def main() -> None:
@@ -23,9 +20,9 @@ def main() -> None:
         print("Error: cairosvg not found. Please run within the virtual environment.")
         sys.exit(1)
 
-    os.makedirs(out_dir, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
 
-    svg_files = sorted(glob.glob(os.path.join(svg_dir, "*.svg")))
+    svg_files = sorted(svg_dir.glob("*.svg"))
     if not svg_files:
         print(f"No SVG files found in {svg_dir}")
         sys.exit(0)
@@ -35,13 +32,15 @@ def main() -> None:
     failed = 0
 
     for svg_file in svg_files:
-        filename = os.path.basename(svg_file)
-        name_without_ext = os.path.splitext(filename)[0]
-        png_file = os.path.join(out_dir, f"{name_without_ext}.png")
+        name_without_ext = svg_file.stem
+        png_file = out_dir / f"{name_without_ext}.png"
 
         try:
             cairosvg.svg2png(
-                url=svg_file, write_to=png_file, output_width=192, output_height=192
+                url=str(svg_file),
+                write_to=str(png_file),
+                output_width=192,
+                output_height=192,
             )
             print(f"  ✓ {name_without_ext}")
             converted += 1

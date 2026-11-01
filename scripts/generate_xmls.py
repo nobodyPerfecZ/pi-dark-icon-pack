@@ -1,22 +1,17 @@
 #!/usr/bin/env python3
-import os
+from pathlib import Path
 
 from banner import print_banner
 from icon_defs import CATEGORIES, load_icons
 
-script_dir = os.path.dirname(os.path.abspath(__file__))
-xml_dir = os.path.abspath(
-    os.path.join(script_dir, "..", "app", "src", "main", "res", "xml")
-)
-assets_dir = os.path.abspath(
-    os.path.join(script_dir, "..", "app", "src", "main", "assets")
-)
+main_dir = Path(__file__).resolve().parent.parent / "app" / "src" / "main"
+xml_dir = main_dir / "res" / "xml"
+assets_dir = main_dir / "assets"
 
 
 def write_both(filename: str, content: str) -> None:
     for directory in (xml_dir, assets_dir):
-        with open(os.path.join(directory, filename), "w") as f:
-            f.write(content)
+        (directory / filename).write_text(content)
 
 
 def main() -> None:
@@ -24,8 +19,8 @@ def main() -> None:
         "~ DARK ICON PACK",
         subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
     )
-    os.makedirs(xml_dir, exist_ok=True)
-    os.makedirs(assets_dir, exist_ok=True)
+    xml_dir.mkdir(parents=True, exist_ok=True)
+    assets_dir.mkdir(parents=True, exist_ok=True)
 
     # Every row is sorted, not appended: two PRs that each add an icon then touch
     # different lines of these files instead of both growing the end of a category.

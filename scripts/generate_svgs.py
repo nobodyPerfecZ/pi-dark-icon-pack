@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-import os
 import sys
+from pathlib import Path
 
 from banner import print_banner
 from icon_defs import load_icons
 
-script_dir = os.path.dirname(os.path.abspath(__file__))
-svg_dir = os.path.abspath(os.path.join(script_dir, "..", "icons", "svg"))
+svg_dir = Path(__file__).resolve().parent.parent / "icons" / "svg"
 
 SVG_TAG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" '
@@ -26,7 +25,7 @@ def main(requested: list[str]) -> None:
     print_banner(
         "~ DARK ICON PACK", subtitle="generate_svgs.py - icons/src/ -> icons/svg/"
     )
-    os.makedirs(svg_dir, exist_ok=True)
+    svg_dir.mkdir(parents=True, exist_ok=True)
 
     icons = {
         name: icon["glyph"] for name, icon in load_icons().items() if "glyph" in icon
@@ -38,9 +37,7 @@ def main(requested: list[str]) -> None:
     if unknown:
         sys.exit(f"Unknown icon names: {', '.join(unknown)}")
     for name in names:
-        filepath = os.path.join(svg_dir, f"{name}.svg")
-        with open(filepath, "w") as f:
-            f.write(make_svg(icons[name]))
+        (svg_dir / f"{name}.svg").write_text(make_svg(icons[name]))
         print(f"Created {name}.svg")
 
     print(f"{len(names)} SVG icons successfully generated!")
