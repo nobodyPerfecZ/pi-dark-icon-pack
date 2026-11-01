@@ -1,0 +1,28 @@
+# X (formerly Twitter)
+category = "Social"
+components = [
+    "com.twitter.android/com.twitter.app.main.MainActivity",
+    "com.twitter.android/com.twitter.android.LoginActivity",
+    "com.twitter.android/com.twitter.android.MainActivity",
+    "com.twitter.android/com.twitter.android.StartActivity",
+    "com.twitter.android/com.twitter.android.stub.MainActivity",
+    "com.twitter.android/com.twitter.applib.StartActivity",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon25",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8",
+    "com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20",
+    "com.twitter.android/com.x.android.main.MainActivity",
+]
+glyph = """<g transform="translate(95.5, 95.5) scale(0.8319) translate(-95.5, -95.5)"><g transform="translate(42, 42) scale(4.5)" fill="#D6DDF7">
+        <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+    </g></g>"""

@@ -1,0 +1,28 @@
+# PAYBACK (the current app mark is not the wordmark but the four-dot square:
+# a 2x2 grid of circles, three drawn as rings and the top-right one filled.
+# Measured off the 512 tile, where the geometry is exact and symmetric about
+# the tile centre: every circle is 107 across (r=53.5), the ring stroke is 11
+# wide (counter 85 across, so the stroke centreline sits at r=48), and the
+# centres form a square of side 121 at (195|316, 195|316). The rings are
+# stroked rather than cut out because the gaps already hold the four lobes
+# apart, so no background-coloured cutout is needed. Scale 0.4315 puts the
+# cluster's furthest point -- the outer corner of a diagonal circle -- at
+# r = 60 in the 192 tile: the mark reaches on its diagonal like a square
+# does, so it is held below a disc-shaped glyph's radius to match the pack's
+# 58-66 band by weight rather than by bounding box.)
+category = "Shopping"
+components = [
+    "de.payback.client.android/de.payback.client.android.activity.SplashActivity",
+    "de.payback.client.android/de.payback.client.android.MainActivity",
+    "de.payback.client.android/payback.client.android.MainActivity",
+    "de.payback.client.android/de.payback.core.ui.MainActivity",
+    # PAYBACK: the current launcher activity, from the app's own icon request (#381,
+    # SM-S931B, Android 16); the only one Arcticons carries. The four above are older names.
+    "de.payback.client.android/de.payback.app.ui.main.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.4315) translate(-255.5, -255.5)">
+        <circle cx="195" cy="195" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+        <circle cx="316" cy="195" r="53.5" fill="#D6DDF7"/>
+        <circle cx="195" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+        <circle cx="316" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
+    </g>"""

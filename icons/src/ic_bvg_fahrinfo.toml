@@ -1,0 +1,91 @@
+# 341. BVG Fahrinfo (de.eos.uptrade.android.fahrinfo.berlin). Traced off the Play 512
+#   tile: two flat colours, the BVG yellow ground #F0D522 and the near-black mark #252525,
+#   no gradient and no shadow. The tile carries THREE things, not one - the network
+#   diagram (x 76..435, y 52..243), a divider rule, and the "BVG" wordmark below it - and
+#   they come out as five ink components: the diagram (26981 px), the rule (12288 px,
+#   x 0..511) and the letters B, V and G (x 146..208, 217..287, 296..365, y 360..471).
+#   Only the diagram is drawn here, and that is the one real judgement call in this icon,
+#   so the arithmetic behind it is worth recording. The rule bleeds off BOTH tile edges,
+#   so it has no self-contained geometry to trace and is meaningless once the wordmark it
+#   underlines is gone. Keeping everything would make the bbox 512 x 420, half-diagonal
+#   331, so at this density band's median reach the scale falls to 0.188 - which turns the
+#   24-unit line stroke into 1.13 px at 48 and the capsule ring into 0.56 px, and renders
+#   the 111-unit letters at 5.2 px, i.e. illegible. The pack also treats its ~19 <text>
+#   glyphs as a legacy shortcut rather than the standard. The network diagram is BVG's
+#   actual mark and carries the recognition on its own, so it is the glyph.
+#   Structurally this is a STROKED drawing, not a filled outline, and it is emitted that
+#   way - three polylines plus two rounded rects, no path literal anywhere. Centrelines
+#   came from an exact Euclidean distance transform (Felzenszwalb's 1D method, since scipy
+#   is not installed here) with the ridge taken at d > 11.5; the maximum distance anywhere
+#   in the diagram is 12.81, at a join, and the half-width is 12.
+#   Stroke width is a uniform 24 for the lines: every column run through a horizontal bar
+#   measures exactly 24, and the diagonals agree - their horizontal cut is 32.83 wide at
+#   dx/dy -0.9315, which is 24.0 measured perpendicular. The capsule ring is 12, exactly
+#   half the line width, which is the one proportion in the mark that has to be right.
+#   The two capsules are identical: their interior holes are both exactly 52 x 116 with
+#   areas 5451 and 5455 against 5452 for a perfect stadium (52*64 + pi*26^2), so the caps
+#   are true semicircles of r 26. That also settles a question the diagonals raise - the
+#   caps being circular rather than elliptical proves the artwork is isotropic and has not
+#   been squashed. Ring centrelines are therefore 64 x 128 stadiums, rx 32, centred
+#   (160, 126) and (352, 170). They are drawn with a BACKGROUND fill, not `none`, so the
+#   lines running underneath are masked exactly as the source composites them - the source
+#   capsules are yellow inside, so the lines stop at the outer wall.
+#   Bar centrelines sit at y 64, 104, 148, 192 and 232 - spacing 40, 44, 44, 40.
+#   The diagonals are the one place where the obvious guess is wrong. They are NOT 45
+#   degrees. Fitting the EDT ridge gives dx/dy -1.074, but that is contaminated by the
+#   medial axis bulging at the round joins; measuring the 0.5 isoline sub-pixel on both
+#   edges over 16 clean rows each gives dx/dy -0.9333 and -0.9298 with rms 0.039 and
+#   0.042. The two agree to 0.4%, so roughly 47 degrees from horizontal is the design and
+#   not noise, and the measured values are used. Corners land at (274.65, 104) ->
+#   (311.98, 64) and (200.06, 232) -> (237.25, 192).
+#   Reconstruction IoU against the diagram component is 0.9980, with 16 model-only and 39
+#   source-only pixels out of 26981 - the best fit in this batch, which is what a stroked
+#   model should give when the source is itself a stroked drawing.
+#   Measured bbox x 76..436, y 52..244 (360 x 192, aspect 1.88 - much the widest glyph in
+#   the pack), centre (256.00, 148.00). The x-centre is the tile centre exactly; the
+#   y-centre is not, because the diagram occupies only the tile's upper half with the
+#   wordmark below, and the glyph is centred on the diagram's own bbox as usual.
+#   Furthest point is a round line cap at r 199.68 - mass on a curve, not a corner.
+#   Sizing used the sparse band, as ic_deutschlandcard did: a line drawing has a low fill
+#   ratio, 0.215 here, and of the 54 icons in the pack at density 0.17-0.26 the median
+#   reach is 62.22 and the median ink 2723. Scale 0.31160 gives reach 61.94 and ink 2613,
+#   landing on both.
+#   At 48 px this is the busiest glyph in the pack and it was checked carefully: the line
+#   stroke is 1.87 px, the capsule ring 0.93 px, each capsule interior 4.0 x 9.0 px and the
+#   bar spacing 3.4 px. The capsules still read as outlined shapes because their interiors
+#   stay open, which is the feature that has to survive. Thickening the ring to 15 or 18
+#   was tried and rejected - it closes the interiors up and departs from a measured
+#   proportion for no gain.
+#   Component de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp comes from
+#   published appfilters rather than `adb ... query-activities` - no device was reachable -
+#   and Arcticons and Delta-Icons carry it and nothing else for this package. HafasApp is
+#   the HAFAS journey-planner SDK's own activity, and 14 different packages in Arcticons
+#   expose that same class name (DB Navigator, VBB, CFL, Bayern-Navi ...), each a separate
+#   app with its own icon - the package qualifier is doing all the work in this mapping, so
+#   do not shorten it. Not mapped: com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG
+#   Tickets), separate BVG apps with their own icons. Confirm on a device the next time
+#   BVG Fahrinfo is installed.
+category = "Tools"
+components = [
+    # BVG Fahrinfo: not installed here and no device was reachable, so the component
+    # comes from published appfilters, corroborated by Arcticons and Delta-Icons; it is
+    # the only one. HafasApp is the HAFAS journey-planner SDK's activity and 14 other
+    # packages expose the same class name (DB Navigator, VBB, CFL ...), so the package
+    # qualifier is what makes this mapping specific - do not shorten it. Not mapped:
+    # com.trafi.whitelabel.bvg (Jelbi) and de.bvg.ticket (BVG Tickets), separate BVG
+    # apps with their own icons. Confirm on a device the next time it is installed.
+    "de.eos.uptrade.android.fahrinfo.berlin/de.hafas.main.HafasApp",
+]
+glyph = """<g transform="translate(96, 96) scale(0.31160) translate(-256.00, -148.00)">
+        <!-- the three routes. Uniform 24 stroke, round caps and joins; the diagonals are
+             measured at dx/dy -0.93, not the 45 degrees they look like -->
+        <g fill="none" stroke="#D6DDF7" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 88 104 L 274.65 104 L 311.98 64 L 424 64"/>
+            <path d="M 88 148 L 424 148"/>
+            <path d="M 88 232 L 200.06 232 L 237.25 192 L 424 192"/>
+        </g>
+        <!-- the two stations. Background fill, so the routes stop at the outer wall exactly
+             as the source composites them; ring stroke 12, half the route width -->
+        <rect x="128" y="62" width="64" height="128" rx="32" fill="#313133" stroke="#D6DDF7" stroke-width="12"/>
+        <rect x="320" y="106" width="64" height="128" rx="32" fill="#313133" stroke="#D6DDF7" stroke-width="12"/>
+    </g>"""

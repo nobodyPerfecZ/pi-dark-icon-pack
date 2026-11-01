@@ -1,0 +1,12 @@
+# 4. YouTube
+category = "Google"
+components = [
+    "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity",
+    "com.google.android.youtube/com.google.android.youtube.HomeActivity",
+    "com.google.android.youtube/com.google.android.youtube.HomePage",
+    "com.google.android.youtube/com.google.android.youtube.app.froyo.phone.HomeActivity",
+    "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell",
+    "com.google.android.youtube/com.google.android.youtube.app.tablet.HomeActivity",
+]
+glyph = """<rect x="46" y="56" width="100" height="80" rx="24" fill="#D6DDF7"/>
+    <path d="M 86 78 L 86 114 L 116 96 Z" fill="#313133"/>"""

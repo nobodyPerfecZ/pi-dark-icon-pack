@@ -1,0 +1,96 @@
+# 330. Waze (com.waze). Traced off the Play 512 tile: the 2020 "Wazer" mark - a white
+#   speech-bubble face with a heavy black outline, black eyes and a black smile, riding on
+#   two black wheels, all on a cyan (#33CCFF) ground.
+#   Three inks, so the monochrome call is the whole job here. The ground is cyan rather
+#   than white, so unlike ic_medimops or ic_momox_shop it COULD have become the circle -
+#   but the pack's circle is a flat #313133 that never takes a brand colour, so the ground
+#   is dropped and the mark alone becomes the glyph.
+#   That leaves white body against black outline-and-wheels. Three treatments were built
+#   and rendered side by side at 192 and 48 px:
+#     (a) the whole silhouette - body, its outline and both wheels as one shape - with the
+#         eyes and smile cut in the background colour;
+#     (b) the white body only, with the wheels re-added as disks trimmed back by a
+#         background gap of the outline's own 17.8-unit width;
+#     (c) the white body with FULL wheel disks, held off it by a background ring.
+#   (a) ships. Both (b) and (c) have to INVENT the separation - the source has none, its
+#   wheels are drawn in the same black as the outline they touch - and at 48 px the freed
+#   wheels read as two loose bubbles drifting below the face. (a) keeps the source's own
+#   silhouette exactly, and the wheels survive as the two feet with the notch between
+#   them, which is what the mark resolves to at a glance anyway.
+#   Two coverage fields, each normalised against its own ink the way ic_momox_shop's are:
+#   white over min-channel 51..255 (cyan to white), black over max-channel 255..0. The
+#   silhouette is their per-pixel max. Contours at the 0.5 isoline by marching squares,
+#   reduced by Douglas-Peucker at 0.4 units to match ic_momox_shop: silhouette 101 points
+#   at IoU 0.9991, smile 44 points at IoU 0.9887, against the isolines they came from. At
+#   scale 0.26815 that tolerance is 0.107 px in the 192 tile, well under the quarter-pixel
+#   the render resolves, so both are drawn with straight segments. The eyes are NOT traced:
+#   a Kasa fit gives r 18.00 at (239.33, 201.67) and r 17.98 at (346.90, 201.67) at rms
+#   0.08 px, so they are drawn as exact circles with arc commands. One even-odd path, four
+#   subpaths: silhouette, left eye, right eye, smile.
+#   The mark is drawn on one stroke weight - the outline measures 17.8 units at the crown
+#   (silhouette top 76.13 against body top 93.94) and the smile 18 at its lowest point - so
+#   nothing is thinner than the outline and nothing had to be thickened for the small size.
+#   Measured silhouette bbox x 78.48..436.30, y 76.13..435.37 (357.8 x 359.2 - square in
+#   its tile), centre (257.39, 255.75), which is 1.9 right and 0.3 above the tile centre.
+#   The ink centroid is (265.70, 255.23), 8.3 right of the bbox centre because the tail
+#   hangs off the left while the head mass sits right; the bbox centre is used anyway, as
+#   everywhere else in the pack.
+#   Furthest point is the crown of the head at r 193.92. Sizing deliberately does NOT use
+#   the pack's usual r 58-66 reach: this is a near-solid disc - 75 percent of its bounding
+#   circle is ink - and the pack's other dense round marks are all scaled by weight rather
+#   than reach, which puts ic_spotify and ic_chrome at r 49.7 and ic_edge at r 50.1
+#   against a pack median of 60.3. Scale 0.26815 lands the crown at r 51.7 for 6276 lit px,
+#   between ic_edge (6286) and ic_chrome (6599). Taken out to the median reach it would
+#   carry about 8500 lit px and rank among the four heaviest icons in the pack.
+#   That leaves the eyes 9.7 px across and the smile 4.8 thick in the 192 tile. Checked at
+#   48 px: both still read, and the face is the whole point of this mark - it is the first
+#   thing that would have gone had the glyph been pushed out to the usual reach.
+#   Component com.waze/com.waze.FreeMapAppActivity is from published appfilters rather than
+#   `adb ... query-activities` - no device was reachable. Arcticons, snow and frost each
+#   carry exactly that one, so it is corroborated three ways. Arcticons also lists
+#   com.google.android.archive.ReactivateActivity, the Play archived-app stub, left out
+#   here on the ic_sketchbook precedent. A launcher activity added since could be missing;
+#   confirm on the device the next time Waze is installed.
+category = "Tools"
+components = [
+    # Waze: not installed here and no device was reachable, so the component comes
+    # from published appfilters rather than `adb ... query-activities`. Arcticons,
+    # snow and frost each carry exactly com.waze.FreeMapAppActivity and nothing else,
+    # so it is corroborated three ways. Arcticons additionally lists
+    # com.google.android.archive.ReactivateActivity, the Play archived-app stub, left
+    # out on the ic_sketchbook precedent above. A launcher activity added since could
+    # be missing; confirm on the device the next time Waze is installed.
+    "com.waze/com.waze.FreeMapAppActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.26815) translate(-257.39, -255.75)">
+        <!-- one even-odd path: the silhouette (body + its outline + the two wheels, which
+             the source draws as one connected black-and-white mass), then the holes -
+             the two eyes as true circles, then the smile -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 257.0 76.8 L 240.0 79.7 L 222.0 84.8 L 210.0 89.6 L 196.0 96.7 L 182.0 105.6 L 168.0 117.0
+              L 156.9 128.0 L 146.8 140.0 L 137.8 153.0 L 130.6 166.0 L 123.8 182.0 L 118.8 198.0
+              L 116.6 208.0 L 114.7 222.0 L 113.9 238.0 L 113.9 265.0 L 113.4 270.0 L 112.3 274.0
+              L 107.4 282.0 L 101.0 287.4 L 95.0 290.2 L 83.3 292.0 L 80.1 294.0 L 78.5 297.0 L 78.7 306.0
+              L 82.6 317.0 L 88.7 328.0 L 95.8 338.0 L 108.0 352.0 L 118.0 361.4 L 128.0 369.3 L 140.0 377.2
+              L 150.4 383.0 L 149.9 391.0 L 150.6 399.0 L 152.6 406.0 L 154.8 411.0 L 157.7 416.0
+              L 163.0 422.3 L 169.0 427.4 L 174.0 430.4 L 181.0 433.4 L 190.0 435.3 L 199.0 435.4
+              L 209.0 433.2 L 214.0 431.3 L 221.0 427.1 L 229.0 419.6 L 235.3 410.0 L 239.0 399.6
+              L 275.0 399.5 L 276.4 400.0 L 278.8 408.0 L 283.8 417.0 L 290.2 424.0 L 297.0 429.2
+              L 306.0 433.3 L 315.0 435.3 L 325.0 435.3 L 331.0 434.3 L 340.0 431.2 L 348.0 426.3
+              L 354.5 420.0 L 358.2 415.0 L 362.4 406.0 L 364.4 398.0 L 365.0 390.0 L 364.4 383.0
+              L 362.2 374.0 L 373.0 366.2 L 382.8 358.0 L 389.2 352.0 L 399.2 341.0 L 412.2 323.0
+              L 422.3 304.0 L 427.2 292.0 L 430.3 282.0 L 433.3 270.0 L 435.3 257.0 L 436.3 245.0
+              L 436.3 230.0 L 435.3 218.0 L 433.2 205.0 L 429.4 190.0 L 424.4 176.0 L 417.3 161.0
+              L 410.1 149.0 L 402.2 138.0 L 394.6 129.0 L 381.0 115.6 L 370.0 106.7 L 358.0 98.7 L 343.0 90.7
+              L 331.0 85.7 L 315.0 80.7 L 300.0 77.7 L 291.0 76.6 L 275.0 76.1 L 258.0 76.7 L 257.0 76.8 Z
+              M 221.3 201.7 A 18.00 18.00 0 1 0 257.3 201.7 A 18.00 18.00 0 1 0 221.3 201.7 Z
+              M 328.9 201.7 A 17.98 17.98 0 1 0 364.9 201.7 A 17.98 17.98 0 1 0 328.9 201.7 Z
+              M 234.0 255.7 L 232.0 256.6 L 228.7 260.0 L 227.6 263.0 L 227.6 266.0 L 229.8 271.0
+              L 234.6 279.0 L 243.3 289.0 L 252.0 296.4 L 264.0 303.3 L 276.0 307.5 L 288.0 309.5
+              L 299.0 309.4 L 311.0 307.4 L 323.0 303.2 L 332.0 298.3 L 341.0 291.4 L 347.4 285.0
+              L 351.4 280.0 L 358.5 268.0 L 359.2 264.0 L 357.4 259.0 L 355.0 256.8 L 352.0 255.5
+              L 347.0 255.9 L 342.8 259.0 L 338.3 267.0 L 334.0 272.5 L 328.6 278.0 L 323.0 282.4
+              L 316.0 286.4 L 308.0 289.4 L 298.0 291.2 L 290.0 291.4 L 278.0 289.2 L 273.0 287.4
+              L 265.0 283.3 L 258.1 278.0 L 253.0 272.9 L 248.5 267.0 L 242.9 258.0 L 239.0 255.6
+              L 235.0 255.5 L 234.0 255.7 Z"/>
+    </g>"""

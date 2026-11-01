@@ -1,0 +1,28 @@
+# 374. Vivaldi Browser (com.vivaldi.browser). Fast, privacy-focused browser with built-in ad blocker.
+#   Launcher components observed from maintained appfilters (Arcticons and snow):
+#   com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,
+#   IconAlt19, IconAlt20, plus Vivaldi Snapshot (com.vivaldi.browser.snapshot).
+#   Traced from the official Play Store 512 tile (com.vivaldi.browser) and canonical vector logomark.
+#   The emblem features the stylized Vivaldi 'V' lettermark.
+#   In 24-unit coordinate space, the glyph spans x=[6.00, 17.90] (width 12.00) and y=[7.50, 18.20]
+#   (height 10.80), centered at (11.95, 12.85).
+#   Centered with transform="translate(96, 96) scale(8.5) translate(-11.95, -12.85)".
+#   Scale 8.5 places the furthest corner reach at r = 62.71 px from center (leaving a 21.29 px margin
+#   to the r=84 canvas circle), squarely within the pack's standard r ≈ 58–66 band.
+#   Ink weight: 3,783 px, closely matching the pack median (~3,867 px) and peer browser ic_brave (3,892 px).
+#   Tested at 48 px: the 'V' mark remains distinct, sharp, and instantly recognizable.
+category = "Browsers"
+components = [
+    # Vivaldi Browser (com.vivaldi.browser): Fast, privacy-focused browser with built-in ad blocker.
+    # Launcher components observed from maintained appfilters (Arcticons and snow):
+    # com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,
+    # IconAlt19, IconAlt20, plus Vivaldi Snapshot (com.vivaldi.browser.snapshot).
+    "com.vivaldi.browser/com.google.android.apps.chrome.Main",
+    "com.vivaldi.browser/com.vivaldi.browser.IconAlt0",
+    "com.vivaldi.browser/com.vivaldi.browser.IconAlt17",
+    "com.vivaldi.browser/com.vivaldi.browser.IconAlt19",
+    "com.vivaldi.browser/com.vivaldi.browser.IconAlt20",
+    "com.vivaldi.browser.snapshot/com.google.android.apps.chrome.Main",
+    "com.vivaldi.browser.snapshot/com.vivaldi.browser.snapshot.IconAlt0",
+]
+glyph = """<path fill="#D6DDF7" transform="translate(96, 96) scale(8.5) translate(-11.95, -12.85)" d="M7.568 7.496a1.433 1.433 0 00-.142.004A1.5 1.5 0 006.21 9.75l1.701 3c.93 1.582 1.839 3.202 2.791 4.822a1.417 1.417 0 001.41.75 1.5 1.5 0 001.223-.81l4.447-7.762A1.56 1.56 0 0018 8.768a1.5 1.5 0 10-2.828.914 2.513 2.513 0 01.256 1.119v.246a2.393 2.393 0 01-2.52 2.13 2.348 2.348 0 01-1.965-1.214c-.307-.51-.6-1.035-.9-1.553-.42-.72-.826-1.41-1.246-2.16a1.433 1.433 0 00-1.229-.754Z"/>"""

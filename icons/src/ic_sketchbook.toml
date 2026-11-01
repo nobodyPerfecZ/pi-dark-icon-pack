@@ -1,0 +1,54 @@
+# 309. Sketchbook (com.adsk.sketchbook). The Play 512 tile is an orange gradient ground with
+#   the pencil standing on it and a long drop shadow thrown to the lower right. The shadow is
+#   an effect, so it is dropped; the ground becomes the circle; the pencil is the glyph.
+#   Separating the two was the only awkward part of the read - the shadow is dark enough to
+#   pass any luminance test - but it stays warm: r-b is 121 on the shadow and 174 on the
+#   ground, against 82 or less for every tone on the pencil, so the silhouette is r-b < 100.
+#   The pencil bleeds off the bottom edge and no uncropped brand art exists (simple-icons has
+#   only the Autodesk "A", Wikimedia only a screenshot), so the tile's crop IS the mark and is
+#   kept, as with ic_stiftung_warentest - a free-floating pencil would need an invented
+#   ferrule and eraser that the brand has never drawn.
+#   Geometry, all measured off the 512: axis x=255, cone flanks x = 268.94 -/+ 0.32285y by
+#   least squares over y 90..300 (max deviation 0.81), giving a virtual apex at (255, 43.2).
+#   The drawn tip is a circular cap, r 9.67 centred (255, 74.67), tangent to both flanks at
+#   y 71.7 and cresting at y 65.0 - which is exactly where the artwork's tip starts, so the
+#   cap is measured rather than fitted. Cone meets the barrel at y 347.5; the barrel is
+#   parallel at x 157..353 down to the crop at y 512. The silhouette matches the source at
+#   IoU 0.9901.
+#   Inside, the source separates everything by colour alone, so every internal line here is a
+#   cut with no counterpart width in the artwork: the graphite/wood boundary at y 150.5 (flat
+#   to within 2 units across the cone, under what the final render resolves) and the three
+#   facet arches, crests at y 302/306/302 on axes 183.5/254.3/324.7, traced as one scalloped
+#   line of 28 points with the facet dividers at x 213 and 294 carrying on to the crop.
+#   Those cuts are incisions (7 and 12 units, 1.8 and 3.1 px in the 192 tile), NOT gaps: at
+#   gap width the three arches stop reading as one faceted barrel and turn into three legs.
+#   The graphite line is the wider of the two because it is the primary structural read - at
+#   48 px the arches soften to a suggestion while the silhouette and that line still carry.
+#   Furthest points are the two bottom corners at r 244.1, so scale 0.26 lands the reach at
+#   62.5, a little over the pack median of 59.6. That is deliberate: those corners are a crop
+#   edge rather than a formed extremity, so they do not throw the way ic_stiftung_warentest's
+#   square corners do, and the mark is narrow enough (50 x 116) that 3759 lit px still sits
+#   under the median 4136.
+category = "Tools"
+components = [
+    # Sketchbook: not installed on the device (com.samsung.android.app.sketchbook is
+    # Samsung's unrelated app), so the component comes from the Arcticons appfilter
+    # rather than `adb ... query-activities`. Only this one is attested; Arcticons also
+    # lists com.google.android.archive.ReactivateActivity, the Play archived-app stub,
+    # which is left out because the pack maps no other app's archive stub.
+    "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook",
+]
+glyph = """<g transform="translate(96, 96) scale(0.26) translate(-255, -288.5)">
+        <!-- pencil silhouette: circular tip cap, cone flanks, parallel barrel, flat bottom crop -->
+        <path fill="#D6DDF7" d="M 245.8 71.7 A 9.67 9.67 0 0 1 264.2 71.7 L 353 347.5 L 353 512
+              L 157 512 L 157 347.5 Z"/>
+        <!-- graphite/wood boundary -->
+        <path fill="none" stroke="#313133" stroke-width="12" d="M 214 150.5 L 296 150.5"/>
+        <!-- the three facet arches, one scalloped cut -->
+        <path fill="none" stroke="#313133" stroke-width="7" stroke-linejoin="round" d="M 153 359 L 157 347 L 165 320 L 171 311 L 177 305 L 181 303 L 185 303 L 189 305 L 197 314 L 204 329
+L 213 359 L 227 328 L 233 319 L 241 311 L 249 307 L 262 308 L 269 312 L 275 318 L 286 337
+L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 L 349 339
+              L 352 353 L 355 365"/>
+        <!-- facet dividers, from the arch valleys to the crop -->
+        <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
+    </g>"""

@@ -1,0 +1,22 @@
+# 422. Proton Meet (proton.android.meet). Traced off the Play 512 tile: a camera, x 100..412,
+#   y 128..384, a round-cornered body with the lens wedge on the right and a small round
+#   notch where the two meet, top and bottom. Two layers, as with the other Proton marks:
+#   the whole camera behind, and a front panel flush left and bottom whose top sits at
+#   y 173 and whose right edge stops at x 345, rising into a rounded shoulder before the
+#   wedge. The artwork holds them apart by tint, so the back is an outline and the front
+#   filled, as in ic_proton_mail. Silhouette from the coverage field (255 - min RGB against
+#   the local ink), front panel from the colour-gradient edge between the layers; both
+#   simplified to 0.3 px. Scale 0.29 and the 18-unit stroke are ic_proton_mail's, so the
+#   family matches; the corners reach r 57.
+#   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+#   app's own icon request (#369).
+category = "Productivity"
+components = [
+    # Proton Meet: observed on a device (SM-S931B, Android 16) via query-activities and
+    # the app's own icon request (#369).
+    "proton.android.meet/proton.android.meet.activity.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.29) translate(-256.0, -256.0)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="18" stroke-linejoin="round" d="M 288.5 383.6 L 132.5 383.8 L 126.5 382.8 L 118.5 379.5 L 111.5 374.5 L 107.0 369.5 L 104.0 364.5 L 102.4 360.5 L 101.2 356.5 L 100.5 351.5 L 100.5 160.5 L 101.2 155.5 L 102.3 151.5 L 105.1 145.5 L 109.5 139.5 L 115.5 134.3 L 123.5 130.2 L 126.5 129.2 L 133.5 128.2 L 286.5 128.2 L 292.5 129.1 L 296.5 130.3 L 302.5 133.1 L 305.5 135.1 L 312.9 142.5 L 318.0 151.5 L 320.5 154.0 L 323.5 155.8 L 328.5 156.9 L 333.5 156.0 L 365.5 135.5 L 371.5 133.2 L 375.5 132.3 L 384.5 132.2 L 389.5 133.4 L 394.5 135.3 L 401.5 140.1 L 407.0 146.5 L 409.0 150.5 L 410.8 155.5 L 411.5 161.5 L 411.5 351.5 L 410.8 356.5 L 408.7 362.5 L 403.0 370.5 L 396.5 375.5 L 388.5 378.9 L 382.5 379.9 L 376.5 379.8 L 371.5 378.8 L 364.5 375.9 L 351.5 367.7 L 348.5 365.2 L 333.5 356.3 L 329.5 355.2 L 326.5 355.4 L 321.5 357.2 L 318.5 360.0 L 312.9 369.5 L 308.5 374.3 L 304.5 377.6 L 299.5 380.5 L 296.5 381.7 Z"/>
+        <path fill="#D6DDF7" d="M 288.5 383.6 L 133.5 383.8 L 126.5 382.8 L 120.5 380.5 L 114.5 377.0 L 109.5 372.5 L 106.4 368.5 L 103.1 362.5 L 101.2 356.5 L 100.5 351.5 L 100.5 173.5 L 101.5 173.0 L 222.5 173.0 L 231.5 175.2 L 238.9 179.5 L 246.5 187.1 L 252.0 196.5 L 255.5 199.8 L 258.5 201.0 L 265.5 200.8 L 271.5 197.8 L 296.5 181.2 L 299.5 179.8 L 301.5 178.2 L 304.5 177.0 L 319.5 177.0 L 324.5 178.2 L 333.5 183.2 L 338.0 187.5 L 340.8 191.5 L 342.8 195.5 L 345.0 202.5 L 344.8 359.5 L 343.5 362.0 L 342.5 361.9 L 335.5 357.3 L 332.5 355.9 L 328.5 355.2 L 323.5 356.2 L 321.5 357.2 L 318.0 360.5 L 312.9 369.5 L 305.5 376.8 L 298.5 380.9 L 292.5 382.9 Z"/>
+    </g>"""

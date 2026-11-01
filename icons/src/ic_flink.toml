@@ -1,0 +1,47 @@
+# 386. Flink (com.pickery.app). German grocery-delivery shop.
+#   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+#   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.pickery.app.json). Of its
+#   99 activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+#   com.flink.consumer.feature.splash.LauncherSplashActivity. Arcticons additionally carries the
+#   older plain .splash.SplashActivity, which is mapped too so older builds still resolve; in the
+#   current build the sibling .splash.DeepLinkSplashActivity handles deep links and is NOT a launcher
+#   entry, so it is left out. The APK analysed was the 2024-12-18 build; confirm on the device the
+#   next time the app is installed.
+#   Note the classes are com.flink.consumer.*, NOT com.pickery.* — Pickery is the company behind the
+#   Flink brand — another case of the component not following the package name.
+#   Traced from the official Play Store 512 tile (com.pickery.app); Flink publishes no vector and
+#   simple-icons has no entry, so this is a bitmap trace. Traced with potrace at the tile's NATIVE
+#   512 px and verified against the tile's own pixels at IoU 0.9947. Unusually, upsampling first hurt
+#   (768 -> 0.9931) before helping again (1024 -> 0.9954, 1536 -> 0.9984 at 7x the path data):
+#   resampling fine italic type just moves the aliasing around, so the native trace is both the most
+#   faithful cheap option and the shortest.
+#   The emblem is the Flink wordmark — no standalone symbol exists — set in bold italic with the
+#   accent tick above the "k". It is traced as an outline, NOT set as a <text> element, for the same
+#   reason as ic_shein: the legacy <text> entries render in whatever font the rasteriser picks.
+#   In the tile's 512 coordinate space, the mark bounds span x=[49.00, 462.75] (width 413.75) and
+#   y=[203.00, 308.75] (height 105.75), centered at (255.88, 255.88).
+#   Centered with transform="translate(96, 96) scale(0.242) translate(-255.88, -255.88)".
+#   SIZED BY WIDTH, not by reach: every wordmark already in the pack spans 99-100 px across the
+#   192 tile — ic_rewe 100, ic_check24 99, ic_otto 99, ic_ebay 99, ic_temu 99 — and their r falls
+#   out at ~50 as a consequence. Scale 0.242 puts this one at 98 px wide and r = 50.1, matching that
+#   cluster. The pack's r ≈ 58–66 band does not apply here: it describes symbol glyphs, and stretching
+#   a 4:1 wordmark to reach it would overrun the tile horizontally.
+#   Ink weight: 1,151 px, in the wordmark range (ic_check24 794, ic_ebay 1,256, ic_rewe 1,608) and
+#   far below the symbol marks, as a line of type should be.
+#   Monochrome: the source is one flat colour on a plain ground, so it maps directly with no cutouts;
+#   fill-rule="evenodd" keeps the counters of the "F", "l", "i" and "n" open.
+#   Tested at 48 px: legible as a wordmark but soft, the same as ic_check24 at that size — inherent
+#   to five characters in a 48 px tile, not a fault of the scale.
+category = "Shopping"
+components = [
+    # Flink (com.pickery.app): German grocery-delivery shop.
+    # LauncherSplashActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+    # results 2025-05-20): of 99 activities it is the only one with MAIN + LAUNCHER, no aliases.
+    # The plain SplashActivity is the older name, carried by Arcticons, and is mapped so older
+    # builds still resolve. DeepLinkSplashActivity handles deep links and is not a launcher entry.
+    # The classes are com.flink.consumer.*, not com.pickery.* -- Pickery is the company behind the
+    # Flink brand. APK was the 2024-12-18 build; confirm on a device.
+    "com.pickery.app/com.flink.consumer.feature.splash.LauncherSplashActivity",
+    "com.pickery.app/com.flink.consumer.feature.splash.SplashActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.242) translate(-255.88, -255.88)" d="M50.4,305.2C51.2,303.2 59.8,280.6 69.5,255C79.2,229.4 87.6,207.3 88.2,205.8L89.2,203L128.1,203C149.9,203 167,203.4 167,203.9C167,204.4 165.8,207.9 164.4,211.6C163,215.4 160.9,220.9 159.8,223.8L157.9,229L134.5,229L111.2,229L108.1,237.1C106.4,241.5 105,245.6 105,246.1C105,246.6 114,247 126.1,247C142.6,247 147.1,247.3 146.7,248.2C146.5,248.9 144.3,254.8 141.9,261.2L137.5,273L116,273L94.5,273L91.6,280.8C90,285 86.9,293.1 84.8,298.8L80.8,309L64.9,309L49.1,309L50.4,305.2ZM137,308.3C137,307.9 145.9,284 156.8,255.3L176.5,203L190.8,203C198.6,203 205,203.3 205,203.8C205,204.2 196.1,228 185.3,256.7L165.5,309L151.2,309C143.4,309 137,308.7 137,308.3ZM192.9,270.5L207.5,232L221.7,232C229.6,232 236,232.3 236,232.8C235.9,233.2 229.5,250.4 221.7,271L207.5,308.5L192.9,308.8L178.3,309.1L192.9,270.5ZM220,308.8C220,308.6 226.5,291.4 234.4,270.5L248.9,232.5L263,232.2C276.3,232 277.2,232.1 276.5,233.7C274.3,239 274.5,239.6 277.4,237.2C290.1,227.3 312.2,229 317.9,240.4C321.2,247 320.5,249.9 308.1,282.5L298.3,308.5L283.6,308.8L269,309.1L270.1,306.3C291.1,251.4 291,252 281.4,252C270.8,252 269.8,253.7 251.6,301.8L248.8,309L234.4,309C226.5,309 220,308.9 220,308.8ZM311,308.5C311,307.5 350.3,204.5 350.9,203.7C351.3,203.3 358,203.1 365.7,203.2L379.7,203.5L369.3,230.9C363.6,245.9 359,258.4 359.2,258.5C359.4,258.7 365.8,252.8 373.5,245.5L387.5,232.1L403.5,232.1L419.5,232L412,239.3C407.9,243.3 399,251.7 392.3,258L380.1,269.5L387.5,287.2C391.5,296.9 395.1,305.8 395.5,306.9C396.1,309 395.9,309 381.7,309L367.3,309L360.4,291.6C356.6,282 353.2,274.4 352.9,274.8C352.5,275.2 349.4,283 345.9,292.2L339.6,309L325.3,309C317.4,309 311,308.8 311,308.5ZM425,226.8C425,226.6 427,221.3 429.4,215L433.8,203.5L448.4,203.2L463,202.9L460.4,209.7C459,213.5 456.9,218.9 455.8,221.8L453.9,227L439.4,227C431.5,227 425,226.9 425,226.8Z"/>"""

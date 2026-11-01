@@ -1,0 +1,37 @@
+# 352. OneFootball (de.motain.iliga). The stylized "1" mark with its ball, traced off
+#   the Play Store 512 tile.
+#   Components de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity,
+#   de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity, and
+#   de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity observed from
+#   maintained appfilters (Arcticons, Lawnicons, Delta) rather than a live device; confirm
+#   on a device the next time the app is installed.
+#   Flat #1A1A1A glyph on neon yellow-green #E1FF57, green channel separates them 26 to
+#   255 and gives (255 - G) / 229 coverage with no gradient.
+#   Three disconnected pieces and no holes: the top-left curved beak (18,528 px), the
+#   diagonal parallelogram stem (32,126 px, edges at -19.56 deg from vertical), and the
+#   ball (a circle of r 73.50 centred at 386.75, 361.53, 16,911 px). Total ink 67,240 px.
+#   Matches the brand geometry to IoU 0.98707 across 67,565 px.
+#   Measured bbox in 512 frame: x 51.50..460.25 (w 408.75), y 77.00..431.00 (h 354.00),
+#   aspect 1.155, density 0.465, centre (255.88, 254.00), placed at the tile centre
+#   (255.50, 255.50). Furthest point is at radius 230.6 px on the ball's outer edge.
+#   Scale 0.2600 lands reach at 62.20 and ink at 4,661 px, dead-centre on the pack's
+#   aspect-matched medians (reach 60.8-62.3, ink 4,685).
+#   Checked at 48 px: the beak-stem gap (4.2 px at 192, 1.05 px at 48) and stem-ball
+#   gap (5.9 px at 192, 1.48 px at 48) stay open and readable.
+category = "Media"
+components = [
+    # OneFootball: not installed here and no device was reachable, so the components
+    # come from published appfilters (Arcticons, Lawnicons, Delta) rather than
+    # `adb ... query-activities`. Confirm on a device the next time OneFootball is installed.
+    "de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity",
+    "de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity",
+    "de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.2600) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <!-- the top-left curved beak -->
+        <path d="M 193.50 77.00 A 102.50 102.50 0 0 1 80.00 149.50 L 51.50 229.00 C 187.00 245.50, 247.50 178.50, 281.00 77.00 Z"/>
+        <!-- the diagonal parallelogram stem -->
+        <path d="M 296.50 77.00 L 386.50 77.00 L 260.85 431.00 L 170.85 431.00 Z"/>
+        <!-- the ball -->
+        <circle cx="386.75" cy="361.53" r="73.50"/>
+    </g>"""

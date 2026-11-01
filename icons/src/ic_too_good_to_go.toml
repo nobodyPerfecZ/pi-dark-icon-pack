@@ -1,0 +1,21 @@
+# Too Good To Go (the three-petal mark, traced off the 512 store tile by fitting
+# the three stroked ellipses to the white mask; IoU 0.94. Centreline radii and
+# angles as measured: right 74.8x126.7 @31.5, middle 85.5x142.6 @-1.9,
+# left 148.3x86.9 @49.1; measured stroke 16.4, opened to 17.6 (~6 in the 192
+# tile) so the outlines still read at 48px. Outer bbox 70,101-440,410 -> reach
+# r=186 about the 255.5 centre, so scale 0.34 puts the furthest point at r=63.
+# Petals are filled in the background colour and drawn back-to-front (right,
+# middle, left) to reproduce the logo's overlap order.)
+category = "Shopping"
+components = [
+    "com.app.tgtg/com.app.tgtg.activities.login.SplashActivity",
+    "com.app.tgtg/com.app.tgtg.activities.ActivitySplash",
+    "com.app.tgtg/com.app.tgtg.activities.SplashActivity",
+    "com.app.tgtg/com.app.tgtg.feature.login.SplashActivity",
+    "com.app.tgtg/com.app.tgtg.activities.main.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.34) translate(-255.5, -255.5)" fill="#313133" stroke="#D6DDF7" stroke-width="17.6">
+        <ellipse cx="339.4" cy="266" rx="74.8" ry="126.7" transform="rotate(31.5 339.4 266)"/>
+        <ellipse cx="261.1" cy="250.7" rx="85.5" ry="142.6" transform="rotate(-1.9 261.1 250.7)"/>
+        <ellipse cx="194.6" cy="277.1" rx="148.3" ry="86.9" transform="rotate(49.1 194.6 277.1)"/>
+    </g>"""

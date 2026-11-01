@@ -1,0 +1,36 @@
+# 25. Telegram
+category = "Messaging"
+components = [
+    "org.telegram.messenger/org.telegram.ui.LaunchActivity",
+    "org.telegram.messenger/org.telegram.messenger.AquaIcon",
+    "org.telegram.messenger/org.telegram.messenger.ClassicIcon",
+    "org.telegram.messenger/org.telegram.messenger.CloudIcon",
+    "org.telegram.messenger/org.telegram.messenger.ColoredIcon",
+    "org.telegram.messenger/org.telegram.messenger.DarkIcon",
+    "org.telegram.messenger/org.telegram.messenger.DefaultIcon",
+    "org.telegram.messenger/org.telegram.messenger.MaterialIcon",
+    "org.telegram.messenger/org.telegram.messenger.MerioIcon",
+    "org.telegram.messenger/org.telegram.messenger.MusheenIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoAquaIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoMusheenIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoNeonIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoPremiumIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoPusheenIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoRainbowIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoSpaceIcon",
+    "org.telegram.messenger/org.telegram.messenger.NekoTurboIcon",
+    "org.telegram.messenger/org.telegram.messenger.NeonIcon",
+    "org.telegram.messenger/org.telegram.messenger.NoxIcon",
+    "org.telegram.messenger/org.telegram.messenger.OldSchoolIcon",
+    "org.telegram.messenger/org.telegram.messenger.PremiumIcon",
+    "org.telegram.messenger/org.telegram.messenger.RainbowIcon",
+    "org.telegram.messenger/org.telegram.messenger.SpaceIcon",
+    "org.telegram.messenger/org.telegram.messenger.ThemedClassicIcon",
+    "org.telegram.messenger/org.telegram.messenger.ThemedXEyeIcon",
+    "org.telegram.messenger/org.telegram.messenger.TurboIcon",
+    "org.telegram.messenger/org.telegram.messenger.VintageIcon",
+    "org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon",
+]
+glyph = """<g transform="translate(96.0, 96.0) scale(0.8319) translate(-93.0, -94.0)">
+        <path d="M 44 92 L 142 44 L 122 144 L 94 116 L 82 132 L 80 110 L 122 68 L 70 100 Z" fill="#D6DDF7"/>
+    </g>"""

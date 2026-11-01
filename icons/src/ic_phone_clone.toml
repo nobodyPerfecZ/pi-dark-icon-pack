@@ -1,0 +1,8 @@
+# Telefon klonen / Phone Clone (two phones with transfer bolt, like the official mark)
+category = "Tools"
+components = [
+    "com.oneplus.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity",
+]
+glyph = """<rect x="58" y="50" width="42" height="70" rx="10" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <rect x="88" y="72" width="42" height="70" rx="10" fill="#D6DDF7" stroke="#313133" stroke-width="6"/>
+    <path d="M 113 84 L 96 109 L 106 109 L 103 130 L 121 104 L 111 104 Z" fill="#313133"/>"""

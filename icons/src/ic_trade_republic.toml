@@ -1,0 +1,7 @@
+# 62. Trade Republic
+category = "Shopping"
+components = [
+    "de.traderepublic.app/de.traderepublic.app.ui.splash.LaunchActivity",
+]
+glyph = """<g transform="translate(95.5, 97.5) scale(1.0879) translate(-95.5, -97.5)"><path d="M 52 84 L 84 76 L 112 88 L 140 80" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/>
+    <path d="M 52 116 L 84 108 L 112 120 L 140 112" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linejoin="miter"/></g>"""

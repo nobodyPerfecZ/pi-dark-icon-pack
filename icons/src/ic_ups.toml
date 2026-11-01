@@ -1,0 +1,55 @@
+# 389. UPS (com.ups.mobile.android). Parcel shipping and tracking.
+#   Launcher components observed from published appfilters rather than a device — unlike the other
+#   recent additions there is NO manifest dump for this package in the beerphilipp/taptrap dataset
+#   (404), so the APK route was unavailable. Corroborated three ways instead: Arcticons, Delta-Icons
+#   and Lawnicons all carry com.ups.mobile.android.MainActivity and crc6466778ac8e5630834.
+#   SplashActivity; Arcticons and Lawnicons additionally carry .android.beta.MainActivity. All three
+#   are mapped.
+#   The crc64... class is a Xamarin/MAUI-generated name — the hash is derived from the managed type's
+#   namespace at build time — so it is stable only as long as UPS keeps that type where it is. If the
+#   icon ever stops applying, that entry is the first thing to re-observe on a device.
+#   Traced from the official Play Store 512 tile (com.ups.mobile.android); UPS publishes no vector
+#   and simple-icons has no entry, so this is a bitmap trace, verified against the tile's own gold
+#   pixels at IoU 0.9805.
+#   Traced at the tile's NATIVE 512 px on purpose. Higher resolutions do score better against the
+#   512-px reference (1024 -> 0.9831 at 3x the path data, 1536 -> 0.9891 at 9x, which would make this
+#   the second-longest path in the file) but the icon renders at 192 px, and the 512 and 1024 traces
+#   were rendered side by side there: identical to the eye, 18 px of ink apart out of 3,295 (0.5%).
+#   The extra fidelity is below the output resolution, so it buys nothing.
+#   The ® mark is deliberately EXCLUDED. It sits outside the shield at the bottom right and is two
+#   separate components of 207 and 124 px on the 512 tile — about 5 px across once scaled into the
+#   192 tile, where it renders as a smudge. It is a legal symbol rather than part of the mark, so the
+#   trace keeps only the largest connected component.
+#   The emblem is the UPS shield: a curved-top heraldic shield with the "UPS" letterform inside it.
+#   Monochrome: the source is three colours (white ground, brown shield field, gold border and
+#   letters) and maps onto the pack idiom exactly — the gold becomes the glyph and the brown field
+#   becomes a #313133 cutout drawn over it, which leaves the border band AND the letters standing in
+#   glyph colour without a third path. This is the ic_jodel / ic_knuspr structure. Flattening the two
+#   inks instead would have produced a plain shield with no letters in it. Both paths need
+#   fill-rule="evenodd".
+#   In the tile's 512 coordinate space, the shield bounds span x=[94.75, 417.00] (width 322.25) and
+#   y=[63.75, 447.00] (height 383.25), centered at (255.88, 255.38).
+#   Centered with transform="translate(96, 96) scale(0.28) translate(-255.88, -255.38)".
+#   Scale 0.28 places the furthest reach — the shield's bottom point — at r = 60.1 px from center
+#   (leaving a 23.9 px margin to the r=84 canvas circle), essentially on the pack median (r ≈ 60.9).
+#   The mark spans x in [52, 138] and y in [44, 147], taller than wide, as a shield is.
+#   Ink weight: 3,295 px, a little under the median (~3,893), which is right for a mark that is
+#   mostly a thin border band plus three letters rather than a filled shape.
+#   Tested at 48 px: the border band stays unbroken and the "UPS" letters stay separate from it.
+category = "Tools"
+components = [
+    # UPS (com.ups.mobile.android): Parcel shipping and tracking.
+    # No taptrap manifest dump exists for this package (404), so unlike the other recent additions
+    # the components come from published appfilters only. Arcticons, Delta-Icons and Lawnicons all
+    # carry MainActivity and crc6466778ac8e5630834.SplashActivity; Arcticons and Lawnicons also
+    # carry beta.MainActivity. The crc64... class is a Xamarin/MAUI build-generated name, stable
+    # only while UPS keeps that managed type where it is -- re-observe it on a device first if the
+    # icon ever stops applying. Confirm on a device when the app is installed.
+    "com.ups.mobile.android/com.ups.mobile.android.MainActivity",
+    "com.ups.mobile.android/com.ups.mobile.android.beta.MainActivity",
+    "com.ups.mobile.android/crc6466778ac8e5630834.SplashActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.28) translate(-255.88, -255.38)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M238,439.4C133.8,391.9 111.1,372.1 97.3,317C95.8,311.2 95.6,298.4 95.3,205.4L94.9,100.3L105.2,95.3C150.2,73.2 192.7,64.5 256,64.5C319.3,64.5 361.8,73.2 406.8,95.3L417.1,100.3L416.7,205.4C416.4,298.4 416.2,311.2 414.7,317C400.9,372.2 376.9,393 271.8,440.4C254.1,448.4 257.9,448.5 238,439.4Z"/>
+        <path fill="#313133" fill-rule="evenodd" d="M235,437.4C140.1,393.7 115.4,373.8 101.6,330.2C95.5,310.8 95.7,314.8 95.3,203.3L94.9,101.1L104.7,96.2C190,53.4 322,53.4 407.3,96.2L417.1,101.1L416.7,203.3C416.3,314.8 416.5,310.8 410.4,330.2C400.7,360.8 383.1,381.3 349,401.3C333.3,410.4 257.1,447.7 255.6,446.9C255.6,446.9 246.3,442.6 235,437.4ZM271.7,433.4C359.2,394 385.2,375 400.9,339.3C410.7,316.9 411,312.7 411,200.4L411,104.3L400.8,99.5C315.8,60 193,60 108.2,99.5L98,104.3L98,200.4C98,301.2 98.2,306.3 102.5,322.8C110.7,354 127.7,375.4 159.3,394.2C176.8,404.7 249.3,440.3 254.2,440.9C254.5,441 262.4,437.6 271.7,433.4ZM252,424.3C234.9,417.8 174.1,387 159,377.2C139.4,364.5 125.1,346.3 118.1,325C112.9,309 112.8,307.5 112.3,243.4L111.8,183.3L122.2,174.8C171.7,134.1 227.4,112.9 300.5,106.9C314.8,105.7 376.7,106.3 390,107.8L396.5,108.5L396.5,204.5C396.5,307.6 396.5,306.6 391.3,323.5C379.4,361.5 355.2,380.3 267.9,419.4C255,425.1 254.6,425.3 252,424.3ZM249,347.8L249,319.5L260.2,319.4C289.7,319.3 306.4,298.7 308.6,259.5C311.9,203.5 275.2,174.4 228.2,195.5L222,198.3L222,287.1L222,376L235.5,376L249,376L249,347.8ZM186.3,318.4C190.3,317.5 196.8,315.3 200.8,313.4L208,309.9L208,251L208,192L194.5,192L181,192L181,243.1L181,294.1L177.3,295.7C172.2,297.8 161.9,297.1 158.9,294.5C154.1,290.2 154,289.2 154,239L154,192L140,192L126,192L126,236.2C126,290.4 126.7,295.7 134.6,307.2C142.4,318.5 164.4,323.3 186.3,318.4ZM364.2,316.8C379.5,309.7 387.8,293.6 385.2,276C383.1,262.1 376.6,254.1 358.1,242.6C342.4,232.9 338.9,227.8 342.1,219.3C346.4,208.2 365,207.7 377.8,218.5C382.1,222.1 382.1,222.1 381.8,209.3L381.5,197.5L375,194.3C342.6,178 307.9,202.4 316.5,235.4C319.3,246.2 324.3,251.6 342.5,263.5C355.4,272 358.2,275.4 358.3,282.8C358.5,298.6 341.3,302.8 322.6,291.5C319.4,289.6 316.6,288 316.4,288C316.2,288 316,293.4 316,300L316,311.9L319.2,313.6C332.7,320.7 352.8,322.1 364.2,316.8ZM252,297.1L249.5,296.4L249.2,254.7C248.9,207 247.9,211.5 259,211.5C274.3,211.5 280.9,224 281,253C281,286.5 270.7,302.3 252,297.1Z"/>
+    </g>"""

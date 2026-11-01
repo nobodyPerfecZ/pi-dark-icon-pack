@@ -1,0 +1,91 @@
+# 342. MVGO (de.mvg.more). Traced off the Play 512 tile: three flat tones and no gradient
+#   anywhere - the blue ground #27569A, a white "G" and a mint #00EBAA "O", two rings of
+#   identical size that overlap, plus the G's crossbar. 256,500 of the tile's 262,144
+#   pixels are exactly one of four values, the fourth being the 859-pixel #A0FFC8 lens
+#   where the two rings cross and blend.
+#   Measuring this needed one correction that is worth recording, because the first pass
+#   was quietly wrong. Taking "ink" as distance-from-background and thresholding it treats
+#   the two tones differently: white is 486 away from the ground in channel-sum terms and
+#   mint only 204, so a common threshold puts the white ring's isoline further out than
+#   the mint one's. That pass gave the G a 36.44 stroke, the O 36.11, and the crossbar
+#   37.26 - a spurious 0.98 spread that made it look as though the bar were drawn heavier
+#   than the rings. Projecting each tone onto its OWN ground->tone axis removes the bias
+#   and the numbers collapse: G stroke 35.373, O 35.352, crossbar 35.589, agreeing to
+#   0.24. It is one weight, as the design obviously intends, and 35.44 is used throughout.
+#   Both rings measure the same to 0.05: G outer 113.621 inner 78.248 centred
+#   (157.005, 256.00); O outer 113.661 inner 78.302 centred (354.952, 256.01). They are
+#   emitted as STROKED circles - centreline radius 95.92, stroke 35.44 - rather than as
+#   filled annuli, which is what the source is and keeps the glyph to five elements.
+#   The crossbar is a stroked line at y 256 from x 171.93 to 235.20, the right end landing
+#   on the ring's inner edge so its round cap is buried in the wall. Its left cap is
+#   verified round rather than assumed: the edge moves 1.0 unit out over dy 6, and a
+#   circular cap of radius 17.72 predicts 0.99.
+#   Fidelity is reported as radial error, NOT as IoU, and the reason matters. Sampling the
+#   model's and the source's isolines along 135 rays per boundary gives mean errors of
+#   -0.20 (G outer), +0.01 (G inner), -0.14 (O outer) and +0.05 (O inner) - at most 0.2
+#   units, which is 0.06 px in the 192 tile. IoU over the same pair is only 0.9613,
+#   because thin rings have an enormous perimeter (~2560 units) for their ink (43,215 px),
+#   so a third-of-a-pixel rim plus the phase difference between the source's pixel grid
+#   and Inkscape's is enough to cost 4 points. On a shape like this IoU measures the
+#   rasteriser, not the trace; on a solid shape like ic_shop_apotheke it measures the
+#   trace. Quoting 0.9613 next to that icon's 0.9959 without this note would be misleading.
+#   The monochrome call is the whole problem with this icon and the source gives no help:
+#   it separates the two letters BY COLOUR and blends them where they cross, so it has no
+#   z-order to copy. Flat one-tone fill forces one, and three were rendered before
+#   choosing:
+#     - no separation at all: the two rings fuse into a single continuous outline that
+#       reads as an infinity sign or a pair of spectacles. "GO" is simply gone. Rejected.
+#     - G in front: the G's ring AND its crossbar both need haloes, and together they cut
+#       a wide swath out of the O's left side; what is left stops reading as an O.
+#       Rejected.
+#     - O in front, with the crossbar in front of the O - what is used. The O stays a
+#       whole ring, the O's halo takes only two narrow bites out of the G's ring, and the
+#       bar's rounded tip stays on top with its own gap. That last part is not a liberty:
+#       it is what the source itself shows in the LOWER crossing, where the white bar and
+#       ring sit solidly over the mint. The blend only happens in the upper lens, so this
+#       is the source's own resolution applied consistently to both crossings.
+#   Gap is 16 source units, 4.7 in the 192 tile, 1.17 px at 48 - the smallest ring that
+#   still reads at that size, as ic_wetter_com's 15 was.
+#   Measured bbox x 43.37..468.59, y 142.36..369.64 (425.2 x 227.3, aspect 1.87), centre
+#   (255.98, 256.00) - the tile centre to within half a unit, so no centring question.
+#   Furthest point is the outer edge of each ring on the horizontal axis, r 212.61 - mass
+#   on a curve, not a corner.
+#   Density is 0.291, so the mid band: of the 48 icons at 0.26-0.33 the median reach is
+#   62.09 and the median ink 3485. Scale 0.29367 gives reach 61.96 and ink 3508, landing
+#   on both to under 1%.
+#   At 48 px the ring stroke is 2.6 px, the gap 1.17 px and each ring's inner opening
+#   11.5 px, so the counters stay open and the "GO" survives - checked, since a two-letter
+#   glyph either reads or it does not.
+#   Component de.mvg.more/de.swm.mvgo.main.MainActivity comes from published appfilters
+#   rather than `adb ... query-activities` - no device was reachable - and Arcticons and
+#   Lawnicons carry it and nothing else, the latter naming it "MVGO". Two details worth
+#   keeping: the PACKAGE still says "more", from the app's old name MVG more before the
+#   MVGO rebrand, and the ACTIVITY sits under de.swm, Stadtwerke Muenchen, the operator's
+#   parent - so neither half matches the app's current name and neither is a typo. Not
+#   mapped: de.swm.mvgfahrinfo.muenchen (MVG Fahrinfo Muenchen) and
+#   de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG apps with their own
+#   icons, and com.cubic.rmvgo (RMVgo), a different operator in the Rhein-Main region with
+#   a confusingly similar name. Confirm on a device the next time MVGO is installed.
+category = "Tools"
+components = [
+    # MVGO: not installed here and no device was reachable, so the component comes from
+    # published appfilters, corroborated by Arcticons and Lawnicons; it is the only one.
+    # The package still says "more" (the app was MVG more before the MVGO rebrand) and
+    # the activity sits under de.swm (Stadtwerke Muenchen) - neither half matches the
+    # app's current name and neither is a typo. Not mapped: de.swm.mvgfahrinfo.muenchen
+    # (MVG Fahrinfo) and de.apptiv.business.android.mvgmeinrad (MVG Rad), separate MVG
+    # apps with their own icons, and com.cubic.rmvgo (RMVgo), a different operator.
+    # Confirm on a device the next time MVGO is installed.
+    "de.mvg.more/de.swm.mvgo.main.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.29367) translate(-255.98, -256.00)">
+        <!-- the G's ring, furthest back -->
+        <circle cx="157.005" cy="256" r="95.92" fill="none" stroke="#D6DDF7" stroke-width="35.44"/>
+        <!-- the O in front of it, its background halo biting the G's ring twice -->
+        <circle cx="354.952" cy="256" r="95.92" fill="none" stroke="#313133" stroke-width="67.44"/>
+        <circle cx="354.952" cy="256" r="95.92" fill="none" stroke="#D6DDF7" stroke-width="35.44"/>
+        <!-- the crossbar in front of both, as the source's lower crossing has it; its right
+             round cap is buried inside the G's ring wall -->
+        <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#313133" stroke-width="67.44" stroke-linecap="round"/>
+        <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#D6DDF7" stroke-width="35.44" stroke-linecap="round"/>
+    </g>"""

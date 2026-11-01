@@ -1,0 +1,9 @@
+category = "Ordner"
+glyph = """<!-- screwdriver: bottom-left handle to top-right tip -->
+    <path d="M56 136 L92 100" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linecap="round"/>
+    <path d="M92 100 L122 70" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M122 70 L134 58" fill="none" stroke="#D6DDF7" stroke-width="4" stroke-linecap="round"/>
+    <!-- wrench: bottom-right handle to top-left ring head -->
+    <path d="M136 136 L78 78" fill="none" stroke="#D6DDF7" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="68" cy="68" r="16" fill="#D6DDF7"/>
+    <circle cx="68" cy="68" r="7" fill="#313133"/>"""

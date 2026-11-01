@@ -1,0 +1,55 @@
+# 397. BlaBlaCar (com.comuto). Long-distance carpooling and bus marketplace.
+#   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+#   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.comuto.json). Of its 274
+#   activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+#   com.comuto.proxy.ProxyActivity. Arcticons, Delta-Icons and Lawnicons all carry that one plus two
+#   older names — com.comuto.SplashActivity and com.comuto.v3.activity.ProxyActivity — neither of
+#   which survives in the 2024-12-18 build; both are mapped so older builds resolve. NOT mapped:
+#   com.blablalines/com.comuto.squirrel.StartActivity (BlaBlaCar Daily in Arcticons), a separate
+#   commuting app with its own listing. Confirm on the device the next time the app is installed.
+#   Traced from the official Play Store 512 tile (com.comuto); BlaBlaCar publishes no vector and
+#   simple-icons has no entry, so this is a bitmap trace, verified against the tile's own pixels at
+#   IoU 0.9955.
+#   The emblem is BlaBlaCar's paired quotation marks: two comma shapes, the left one navy and the
+#   right one white, over a blue ground.
+#   Monochrome: NO CUTOUT NEEDED, and that is worth recording because the mark looks like it should
+#   need one. Navy and white both become the glyph colour, so if the two commas touched they would
+#   merge into one blob and the "66" would be lost. A dilation-based seam was built first to hold them
+#   apart — and measured only 19-78 px of navy-white contact at dilation radii 5-9, which is
+#   antialiasing, not adjacency. Scanlines through the overlap region then showed why: the shapes are
+#   separated by 33-51 px of BLUE GROUND at every row. The artwork already holds them apart, exactly
+#   as in ic_radio_de and ic_gls, so the union traces as two disjoint subpaths and the gap falls out
+#   as charcoal on its own. Check for a real gap before constructing a seam.
+#   fill-rule="evenodd" opens the counters inside each comma.
+#   Traced at the tile's NATIVE 512 px: 768 and 1024 score 0.9970 and 0.9981, but 512 and 1024 were
+#   rendered at 192 px and give 4,955 vs 4,968 px of ink (0.3% apart) — invisible. Seventh time the
+#   native trace has won on this precedent, and at 688 characters it is the cheapest path in this
+#   batch by a wide margin.
+#   NOTE THE OFF-CENTRE TRANSLATE: the pair's bounds centre on (261.00, 255.00), not the tile centre,
+#   because the two commas sit slightly right of middle in the artwork. Mild compared to
+#   ic_clever_tanken but the same principle — the glyph centres on the mark, not on the tile.
+#   In the tile's 512 coordinate space, the mark bounds span x=[77.00, 445.00] (width 368.00) and
+#   y=[100.00, 410.00] (height 310.00).
+#   Centered with transform="translate(96, 96) scale(0.26) translate(-261, -255)".
+#   Scale 0.26 places the furthest reach at r = 53.1 px from center, BELOW the pack's r ≈ 58–66 band,
+#   on the ic_flaconi / ic_dpd reasoning: this is a near-solid mark, so it is sized by visual weight.
+#   Ink weight: 4,955 px, level with ic_jodel (4,973) and just under ic_mastodon (5,352); all three
+#   were rendered side by side before settling here. At 0.29 (r 59.4, ink 6,180) the pair visibly
+#   outweighed both.
+#   The mark spans x in [49, 143] and y in [56, 135] — 95 x 80 px, wider than tall.
+#   Tested at 48 px: the gap between the two commas stays open, which is the whole reading of the
+#   mark; their inner counters close up, but that costs less than the pair merging would.
+category = "Tools"
+components = [
+    # BlaBlaCar (com.comuto): Long-distance carpooling and bus marketplace.
+    # proxy.ProxyActivity is observed from the real APK manifest (beerphilipp/taptrap dump, results
+    # 2025-05-20): of 274 activities it is the only one with MAIN + LAUNCHER, no aliases. All three
+    # packs carry it plus two older names, SplashActivity and v3.activity.ProxyActivity, neither of
+    # which survives in that build; both are mapped for older builds. Not mapped:
+    # com.blablalines (BlaBlaCar Daily), a separate commuting app with its own listing.
+    # APK was the 2024-12-18 build; confirm on a device.
+    "com.comuto/com.comuto.proxy.ProxyActivity",
+    "com.comuto/com.comuto.v3.activity.ProxyActivity",
+    "com.comuto/com.comuto.SplashActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.26) translate(-261, -255)" d="M164,409C76.9,390.4 54,291.9 103.4,148.5C108,135.1 121.2,101.4 122.2,100.5C122.6,100.2 182.1,110.7 182.4,111.2C182.6,111.4 168.8,190.8 166.6,202L166.2,204.5L182.8,204.6C203,204.7 213.6,207.1 229.7,215C242.7,221.5 242.1,220.4 240,233.5C230.8,289.8 237,335.2 258.2,366.5L263.4,374.2L255,382.4C230.8,405.7 196.1,415.9 164,409ZM326.3,409.5C305.8,405.8 285.5,395.2 271.1,380.6L264.8,374.2L270.8,365C301.1,319.1 290.6,258.3 246.7,224.4L242.8,221.5L246,207.5C254.7,169.7 278.4,101 282.8,101C284.4,101 341.4,111 341.6,111.3C341.7,111.4 338,132.6 333.4,158.5C328.8,184.3 325.2,205.5 325.3,205.6C325.4,205.6 329.3,205.3 334,204.7C374.8,200 417.6,224.6 436,263.3C471.6,338.2 407.1,424.2 326.3,409.5Z"/>"""

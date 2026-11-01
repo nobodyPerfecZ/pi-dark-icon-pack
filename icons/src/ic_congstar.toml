@@ -1,0 +1,89 @@
+# 348. congstar (de.congstar.meincongstar). The Play 512 tile is CAMPAIGN artwork: the
+#   brand mark shrunk into a white rounded square, its polarity inverted, ringed by 16
+#   coloured hearts in four tones (#FF6400, #65E842, #00A086, #EA7AEA, about 6,100 px
+#   each). Monochrome would flatten those four tones into one and leave a ring of 16
+#   identical blobs around a mark too small to read at 48 - so this follows
+#   ic_wiso_steuer_scan, which records taking a sibling's permanent artwork over a
+#   seasonal promo. The App Store serves the permanent mark at 1024 with no hearts, no
+#   rounded square, and in the brand's OWN polarity - a white disc with the star knocked
+#   out of it on #121212 - and that polarity is also the one that maps straight onto this
+#   pack: ink is the disc, the star is what is missing from it. (The Play tile inverts it,
+#   dark disc and white star; traced that way the glyph would have been a light rounded
+#   square with a hole in it.)
+#   Two flat colours, so coverage is (R - 18) / 237; 29 distinct colours in the whole
+#   file. Ink 305,994 px.
+#   ONE ink component and ONE background component, which is the fact that shapes the
+#   path: the star's two right-hand arms BREAK OUT through the rim, so the star is not a
+#   hole and this needs no cutout - the glyph is one closed subpath, and the two
+#   break-outs are where the boundary crosses from rim to star and back.
+#   THE RIM IS AN ELLIPSE, not a circle, and it announces itself the same way ic_postbank's
+#   arcs did. A circle fitted to the clean left arc gives rms 0.71 and max 2.28; refitted
+#   on the upper-right arc it moves to a different centre and radius entirely,
+#   (536.7, 533.2) r 425.7 against (516.3, 511.5) r 398.1. One ellipse - centre
+#   (535.637, 511.514), rx 418.131, ry 403.985, rotation -179.93 degrees, i.e. axis-aligned
+#   and just 3.5% oblate - fits at max 0.199 and rms 0.067 and accounts for 2,715 of the
+#   5,314 contour points in a single unbroken run.
+#   The star gives 8 straight edges (the other two lie outside the rim), at 15.15, 47.01,
+#   79.64, 116.57 and 159.80 degrees. They pair off parallel to within 0.4 degrees - but
+#   the five directions are NOT 36 degrees apart. The gaps are 31.8, 32.4, 37.1, 43.2 and
+#   35.4, so this is deliberately NOT a regular five-pointed star, and regularising it
+#   would be a correction of the artwork rather than of the trace.
+#   Every corner is a true circular arc, fitted at max 0.14-0.29 px. The three visible tips
+#   share one radius - 19.62, 19.88, 19.57, mean 19.69 - but the four inner corners do NOT:
+#   50.01, 36.80, 54.60 and 37.63, in two clusters. That asymmetry is drawn, like the edge
+#   angles, and is kept.
+#   The only sharp corners in the mark are the two break-out points, where a star edge
+#   crosses the rim: (864.6, 262.1) and (905.6, 699.9).
+#   Emitted as one 294.09 degree elliptical rim arc - split into five commands of at most
+#   60 degrees, for the reason recorded on ic_hvb_mobile_banking - plus 8 lines and 7
+#   circular corner arcs. No Beziers anywhere.
+#   IoU 0.99919, 134 model-only against 113 source-only px out of 305,994, and the model's
+#   bbox matches the source's exactly (x 118..905, y 108..915). Coordinates carry the usual
+#   +0.5 for pixel centres to pixel corners.
+#   Measured bbox 787.7 x 808.0, aspect 0.975, centre (512.0, 512.0). Worth noting that
+#   this is NOT the ellipse's centre, which sits at (535.637, 511.514), 24 units to the
+#   right: the rim is interrupted on the right by the two break-outs, so the mark's
+#   bounding box is not the disc's. Centred on the bbox, as the style guide says.
+#   Furthest point is (905, 700) at r 436.32 - the lower-right break-out, a SHARP corner.
+#   Density is 0.481. Sized by the ic_hvb_mobile_banking rule, since a disc glyph cannot
+#   meet a reach median and an ink median at once: reach 60.96 wants scale 0.13971 and puts
+#   ink 36% over, ink 4,401 wants 0.11992 and puts reach 14% under. Sizing on the DISC
+#   instead - the ellipse's mean radius 411.06 set to ic_chrome's measured 49.68 - gives
+#   0.1209, and here the two criteria happen to meet: at that scale ink lands at 4,316,
+#   1.9% under the band median, with reach 52.16.
+#   At 48 px the thing to watch is the clearance between each star tip and the rim, and it
+#   was measured rather than eyeballed: 0.96 px above the top tip, 1.31 px below the bottom
+#   one and 3.82 px to the left of the left one. The top one is the tightest white band in
+#   the pack so far; checked at 48, it holds, and the star and both break-outs still read.
+category = "Tools"
+components = [
+    # congstar: not installed here and no device was reachable, so the component comes
+    # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+    # this one and nothing else. The activity is de.congstar.meincongstar.ui.login
+    # .LoginActivity, and congstar's white-labels run the SAME class from their own
+    # packages -- de.congstar.ja (ja! mobil) and de.congstar.penny (Penny Mobil) both
+    # appear in the packs with it -- so the package qualifier is what makes this mapping
+    # specific; do not shorten it. Not mapped: those two, and de.congstar.fraenk
+    # (fraenk), which is a separate brand with its own icon. Confirm on a device the next
+    # time it is installed.
+    "de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.1209) translate(-512.00, -512.00)">
+        <!-- one closed subpath: the rim ellipse, then the star, whose two right-hand arms
+             break out through the rim so nothing here is a cutout -->
+        <path fill="#D6DDF7" d="
+              M 865.07 262.63
+              L 680.37 330.58 A 50.006 50.006 0 0 1 626.70 319.01
+              L 473.03 154.15 A 19.623 19.623 0 0 0 439.42 171.05
+              L 476.46 373.62 A 36.798 36.798 0 0 1 452.81 414.51
+              L 257.43 486.73 A 19.883 19.883 0 0 0 259.08 524.48
+              L 485.52 585.78 A 54.600 54.600 0 0 1 524.15 628.79
+              L 566.85 853.44 A 19.571 19.571 0 0 0 603.67 858.43
+              L 695.52 674.73 A 37.631 37.631 0 0 1 738.72 654.90
+              L 906.05 700.37 A 418.131 403.985 -179.929 0 1 560.90 915.29
+              A 418.131 403.985 -179.929 0 1 191.87 741.26
+              A 418.131 403.985 -179.929 0 1 154.87 346.12
+              A 418.131 403.985 -179.929 0 1 485.59 110.99
+              A 418.131 403.985 -179.929 0 1 865.07 262.63
+              Z"/>
+    </g>"""

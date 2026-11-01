@@ -1,0 +1,5 @@
+# No glyph: this icon is the PNG in res/drawable-nodpi/, it has no SVG source.
+category = "Launchers"
+components = [
+    "com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity",
+]

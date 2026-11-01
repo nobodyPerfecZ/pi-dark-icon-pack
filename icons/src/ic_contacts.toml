@@ -1,0 +1,8 @@
+# 12. Contacts
+category = "Google"
+components = [
+    "com.google.android.contacts/com.android.contacts.activities.PeopleActivity",
+    "com.google.android.contacts/com.google.android.youtube.app.honeycomb.Shell",
+]
+glyph = """<g transform="translate(95.5, 93.5) scale(1.02) translate(-95.5, -93.5)"><circle cx="96" cy="74" r="22" fill="#D6DDF7"/>
+    <path d="M 52 136 C 52 110 72 98 96 98 C 120 98 140 110 140 136 Z" fill="#D6DDF7"/></g>"""

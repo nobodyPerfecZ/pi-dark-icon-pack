@@ -1,0 +1,14 @@
+# Action (the ///A mark of the app icon, traced off the 512px store icon;
+# bbox 71.5,146.5 - 434.5,366 -> centred on 253,256. The counter of the A is
+# knocked out in the background colour.)
+category = "Shopping"
+components = [
+    "com.action.consumerapp/com.action.consumerapp.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.36) translate(-253, -256)" fill="#D6DDF7">
+        <path d="M 145 146.75 H 155.5 L 82 366 H 71.5 Z"/>
+        <path d="M 186.5 146.75 H 207.8 L 134.4 366 H 113.1 Z"/>
+        <path d="M 239.1 146.75 H 270.6 L 197.2 366 H 165.7 Z"/>
+        <path d="M 324 146.5 C 316 146.5 297.3 159.2 296 163 L 228.5 366 H 281 L 306.5 294.5 H 361 L 352 366 H 403.5 L 434.5 170 C 434.2 168 439 146.5 411 146.5 Z"/>
+        <path d="M 319 252.25 L 336.8 198.3 Q 339.75 189.25 349.25 189.25 L 371 189.25 Q 379.5 189.25 378.1 197.6 L 369 252.25 Z" fill="#313133"/>
+    </g>"""

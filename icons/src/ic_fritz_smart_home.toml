@@ -1,0 +1,37 @@
+# FRITZ!App Smart Home (de.avm.android.smarthome). Retraced from the Play Store 512 tile; it
+#   replaces a <text> FRITZ! plus a hand-drawn house, which depended on whatever font the build
+#   machine resolved and matched neither the logotype nor the app's own house mark.
+#   The tile is the same two-band lockup as ic_myfritz: the red FRITZ! logotype on the yellow band,
+#   a white mark on the blue one. The yellow/blue split is dropped -- one colour cannot carry it.
+#   The wordmark path is byte-identical to ic_myfritz's: the two tiles' red masks agree pixel for
+#   pixel (0 differing px, 13,893 each), so the same literal is used and the family renders the
+#   same wordmark at the same size. Both are scaled 0.28 for that reason.
+#   The house is a stroked outline, so it is emitted as two contours in one path with opposite
+#   winding -- nonzero fill keeps the interior open, no background-coloured cutout. Measured in
+#   pixel-centre coordinates: centreline walls at x = 149.62 / 361.38, bottom at y = 429.62, roof
+#   dx/dy = -1.5445 (33.0 deg from horizontal), stroke 17.75 px flat on both walls and the bottom;
+#   corners filleted on the centreline at r = 25.85 (apex), 12.88 (eaves), 20.89 (bottom).
+#   Power symbol: ring centred (255.5, 345.37), centreline r = 50.01, stroke 16.83, swept from
+#   -51.44 to 231.34 deg (282.8 deg) with round caps; bar a stadium, x = 247 to 264, y = 281.3 to
+#   329.8, r = 8.5. The gap between the arms is the artwork's own, so the bar stays separate.
+#   Everything sits +0.5 px from the measured values in x and +0.475 in y: a subpixel edge puts
+#   pixel i on [i-0.5, i+0.5] while SVG user space puts it on [i, i+1].
+#   Arcs are split to <= 60 deg -- a near-semicircular A command places its centre badly.
+#   Verified against the tile's coverage field: L1 113.8 over ~2,200 units of boundary = 0.05 px
+#   average edge error, area within 0.16%, IoU 0.99289 (IoU reads low for a mark this thin-walled).
+#   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px. Ink is 2,141 px, well under the
+#   3,849 median, which is what an outline mark weighs -- the ink median does not apply to a hollow
+#   glyph. Tested at 48 px: the house and the power symbol inside it both still read.
+category = "Tools"
+components = [
+    # FRITZ!App Smart Home (de.avm.android.smarthome): AVM's app for FRITZ! DECT sockets,
+    # thermostats and templates. Arcticons and Lawnicons both carry exactly this one component
+    # and nothing else; no device. Confirm on a device when the app is installed.
+    "de.avm.android.smarthome/de.avm.android.smarthome.activities.StartActivity",
+]
+glyph = """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M237.13,234.8A34.73,34.73 0 0 1 256,229.23A34.73,34.73 0 0 1 274.87,234.8L360.82,290.45A21.76,21.76 0 0 1 370.75,308.71L370.75,409.23A29.77,29.77 0 0 1 362.03,430.28A29.77,29.77 0 0 1 340.99,438.99L171.01,438.99A29.77,29.77 0 0 1 149.97,430.28A29.77,29.77 0 0 1 141.25,409.23L141.25,308.71A21.76,21.76 0 0 1 151.18,290.45ZM160.83,305.35A4,4 0 0 0 159,308.71L159,409.23A12.01,12.01 0 0 0 162.52,417.72A12.01,12.01 0 0 0 171.01,421.24L340.99,421.24A12.01,12.01 0 0 0 349.48,417.72A12.01,12.01 0 0 0 353,409.23L353,308.71A4,4 0 0 0 351.17,305.35L265.22,249.71A16.97,16.97 0 0 0 256,246.98A16.97,16.97 0 0 0 246.78,249.71Z"/>
+        <path d="M292.42,300.16A58.43,58.43 0 0 1 314.19,351.06A58.43,58.43 0 0 1 283.72,397.27A58.43,58.43 0 0 1 228.37,397.32A58.43,58.43 0 0 1 197.82,351.16A58.43,58.43 0 0 1 219.5,300.22A8.42,8.42 0 0 1 225.69,298.43A8.42,8.42 0 0 1 231.33,301.54A8.42,8.42 0 0 1 233.12,307.72A8.42,8.42 0 0 1 230.02,313.37A41.6,41.6 0 0 0 214.58,349.63A41.6,41.6 0 0 0 236.33,382.49A41.6,41.6 0 0 0 275.74,382.46A41.6,41.6 0 0 0 297.43,349.56A41.6,41.6 0 0 0 281.93,313.32A8.42,8.42 0 0 1 278.85,305.49A8.42,8.42 0 0 1 284.1,298.91A8.42,8.42 0 0 1 292.42,300.16Z"/>
+        <path d="M247.5,290.28A8.5,8.5 0 0 1 251.75,282.91A8.5,8.5 0 0 1 260.25,282.91A8.5,8.5 0 0 1 264.5,290.28L264.5,321.77A8.5,8.5 0 0 1 260.25,329.14A8.5,8.5 0 0 1 251.75,329.14A8.5,8.5 0 0 1 247.5,321.77Z"/>
+    </g>"""

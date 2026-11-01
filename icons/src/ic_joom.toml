@@ -1,0 +1,16 @@
+# 425. Joom (com.joom). Traced off the Play 512 tile: a black "J" -- a stem x 257..348,
+#   y 102..410, its top-left and bottom-right corners rounded off into quarter discs -- and
+#   a red dot (x 137..228, y 319..410, d 91) sitting on its baseline to the left. The two
+#   never touch, so both go in as ink. Contour at the 0.5 coverage level, polygon at eps
+#   0.35 px: 62 nodes, IoU 0.9914, area 31,043 vs 31,012.
+#   Scale 0.338, centred on the ink's smallest enclosing circle (254.0, 253.2): the J's
+#   top corner and the dot reach r 60, in the pack's usual band.
+#   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+#   app's own icon request (#373).
+category = "System"
+components = [
+    "com.joom/com.joom.ui.main.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.338) translate(-254.0, -253.2)">
+        <path fill-rule="evenodd" d="M 258.5 409.7 L 257.1 409.5 L 256.5 408.5 L 256.5 191.5 L 257.2 181.5 L 260.2 167.5 L 264.3 156.5 L 272.1 142.5 L 279.5 133.0 L 286.5 126.0 L 293.5 120.2 L 304.5 113.2 L 315.5 108.2 L 321.5 106.2 L 335.5 103.1 L 347.5 102.4 L 347.9 103.5 L 347.9 319.5 L 346.8 332.5 L 343.8 345.5 L 338.7 358.5 L 330.8 371.5 L 327.0 376.5 L 319.5 384.5 L 309.5 392.8 L 297.5 400.0 L 285.5 405.0 L 274.5 407.9 Z M 185.5 409.5 L 179.5 409.5 L 169.5 407.8 L 160.5 403.9 L 154.5 400.0 L 147.0 392.5 L 142.3 385.5 L 139.3 378.5 L 137.1 368.5 L 137.1 361.5 L 138.2 353.5 L 141.1 345.5 L 146.5 336.5 L 152.5 330.1 L 160.5 324.5 L 168.5 321.0 L 176.5 319.1 L 187.5 319.0 L 194.5 320.2 L 200.5 322.3 L 210.5 328.1 L 215.5 332.5 L 221.9 340.5 L 225.6 348.5 L 227.9 356.5 L 228.3 366.5 L 227.8 372.5 L 226.9 376.5 L 223.7 384.5 L 218.5 392.5 L 213.5 397.9 L 208.5 401.8 L 203.5 404.7 L 195.5 407.9 Z" fill="#D6DDF7"/>
+    </g>"""

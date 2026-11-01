@@ -1,0 +1,36 @@
+# 87. ÜSTRA (the GVH smiley the app actually ships -- a green blob with two
+# round eyes and a mouth bitten out of its top edge. Traced off the Play
+# Store 512 tile. The mouth opens upward into the background and the eyes sit
+# inside that opening, so nothing has to be cut out: the glyph is one closed
+# contour plus two discs. Measured on the tile: the eyes are exact circles,
+# r=25.97, centred (219.0, 147.6) and (294.0, 147.6) -- mirrored about
+# x=256.5, as are the mouth's two near-vertical ends at x=169.5 and x=343.5;
+# the mouth floor sits at y=253.5. The body itself is not symmetric: it
+# reaches x=83.5 at y=188 on the left but x=429.5 at y=229 on the right, and
+# its bottom tip is at (218, 388.5), so the mark's bbox centre is
+# (256.5, 255.0) rather than the tile centre and the translate uses that. The
+# contour has exactly two corners -- the left horn tip (169, 121.5) and the
+# right horn tip (344, 149.5) -- and is smooth everywhere else; it was
+# recovered by boundary-tracing the 0.5-coverage mask, pushed half a pixel out
+# along the normal, and fitted with 16 cubics at a worst deviation of 1.4px.
+# Tightening the fit to 36 cubics moved the score by 0.0003, so the residual
+# is the antialias rim, not the fit. Rasterises at IoU 0.986 against the
+# source mask at 1:1. S=0.285 puts the reach at 54.2 and the ink area at 4166
+# in the 192 tile, against pack medians of 57.9 and 3751 -- a solid mass like
+# this is sized down off the reach median so its ink does not overpower the
+# line marks it sits next to. Replaces a <text> "ÜSTRA" that rendered in
+# whatever the build machine substituted for Arial and was not the app's mark.)
+category = "System"
+components = [
+    "de.gvh.app/de.gvh.app.MainActivity",
+    "de.hafas.android.gvh/de.hafas.android.gvh.Main",
+    "de.hafas.android.gvh/de.hafas.android.gvh.MainActivity",
+    "de.hafas.android.gvh/de.hafas.android.gvh.StartActivity",
+    "de.hafas.android.gvh/de.hafas.android.gvh.SplashActivity",
+    "de.hafas.android.gvh/de.hafas.main.HafasApp",
+]
+glyph = """<g transform="translate(96, 96) scale(0.285) translate(-256.5, -255)" fill="#D6DDF7">
+        <path d="M 169 121.5 C 170.3 125.6 169.1 135.5 169.5 142 C 169.5 148.7 169.5 155.3 169.5 162 C 168.9 176.2 170 189.7 173.6 202.2 C 178.7 216.9 188 232.7 202.8 241.4 C 216.7 251.8 227.6 252 243 255 C 276.8 257.8 300.2 253.7 324.4 229.4 C 334.5 217.6 339.6 203.8 342.5 189 C 343.1 182.5 343.9 176 343.5 169 C 343.9 162.8 342.7 153.3 344 149.5 C 373.7 160.7 410 174.3 424.4 206.8 C 439.3 238.4 417.2 270.3 395.4 293.4 C 344.7 342.2 288.8 378.5 222 388.5 C 185.8 391.4 158.8 363.8 138.6 336.4 C 119.7 309.5 106.2 280.5 95.6 250.2 C 88.2 223.5 77 190.9 88.6 162.8 C 101.9 131.4 136.9 121.2 169 121.5 Z"/>
+        <circle cx="219" cy="147.5" r="26"/>
+        <circle cx="294" cy="147.5" r="26"/>
+    </g>"""

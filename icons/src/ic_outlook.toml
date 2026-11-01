@@ -1,0 +1,31 @@
+# 45. Outlook (com.microsoft.office.outlook). Retraced for #411: the entry was the simple-icons
+#   "O + calendar grid" logo, which Microsoft has retired -- the app icon is now an open envelope
+#   with two sheets fanned inside it, and the old glyph no longer looked like it at all.
+#   Traced off the Play 512 tile (blues on white). Outline: a rounded pentagon, symmetric about
+#   x 255.5 -- sides x 81.4 and 429.5, base y 429.6, roof edges at +-32.9 deg meeting in the apex;
+#   fillets r 57.2 (apex), 49 (shoulders), 59 (base). That model scores IoU 0.9976 on the tile.
+#   Inside, four colour boundaries (Sobel ridge, line fits to 0.6..1.0 px): the front flap's edge
+#   at +32.3 deg from the left shoulder, rolling over (r 39.7) into the base; the two sheet edges
+#   and the pocket's edge, parallel at -32.3 deg, the sheets ending in an r 26 cap against the
+#   roof. (A free circle fit on those caps read r 22..23; the centre's distance to BOTH tangent
+#   lines is 26 -- short-arc fits wander, the tangency does not.)
+#   Monochrome: the tile tells its five faces apart by blue alone, so the whole envelope is ink
+#   and the four boundaries are drawn as background-colour seams, 22 units (6 px at 192). The
+#   seams stop their end arcs 35 deg short of tangency and run straight out through the outline:
+#   ending tangent to it left a nick in the silhouette.
+#   Scale 0.28: the base corners are the furthest ink, 222 units out -> r 62, the pack's band;
+#   an angular block, so not pushed further. Tested at 48 px: seams hold at 1.5 px, the envelope
+#   and the fanned sheets still read.
+category = "Productivity"
+components = [
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity",
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu",
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity",
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.WearActivity",
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity",
+    "com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
+    <path fill="#D6DDF7" d="M224.44,90.25A57.20,57.20 0 0 1 255.53,81.06A57.20,57.20 0 0 1 286.61,90.25L407.17,168.30A49.00,49.00 0 0 1 429.54,209.43L429.54,370.61A59.00,59.00 0 0 1 412.26,412.33A59.00,59.00 0 0 1 370.54,429.61L140.43,429.61A59.00,59.00 0 0 1 98.71,412.33A59.00,59.00 0 0 1 81.43,370.61L81.43,209.49A49.00,49.00 0 0 1 103.80,168.35Z"/>
+    <path fill="none" stroke="#313133" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" d="M60.29,200.92L306.52,356.34A39.70,39.70 0 0 1 325.01,388.96A39.70,39.70 0 0 1 308.10,422.43L271.23,448.24 M122.61,240.26L288.42,135.36A26.00,26.00 0 0 0 299.27,121.34A26.00,26.00 0 0 0 298.61,103.62L281.70,61.92 M189.65,282.57L354.61,178.21A26.00,26.00 0 0 0 365.46,164.19A26.00,26.00 0 0 0 364.80,146.47L347.88,104.77 M255.65,324.23L450.67,200.85"/>
+    </g>"""

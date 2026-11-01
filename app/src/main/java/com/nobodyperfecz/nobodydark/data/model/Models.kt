@@ -25,9 +25,7 @@ data class InstalledApp(
 ) {
     val component: String = "$packageName/$activityName"
 
-    /**
-     * The drawable name this app would get in the pack, matching `generate_svgs.py` conventions.
-     */
+    /** The drawable name this app would get in the pack, matching the `icons/src/` file names. */
     val suggestedDrawableName: String =
         "ic_" +
             label
