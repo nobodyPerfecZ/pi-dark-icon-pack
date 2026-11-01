@@ -1,0 +1,23 @@
+# 287. Poco Launcher. Traced off the 512 Play tile for com.mi.android.globallauncher by
+#   masking the saturated P on the white tile; the '2.0' banner below y=385 is release
+#   chrome, not part of the mark, then vectorising that mask - the geometry is measured from
+#   the artwork, not eyeballed. Traced outline spans x 158-363, y 72-337, centred on (260.7,
+#   204.9); its furthest point is at r 155, so scale 0.3991 lands it at r 62 in the 192
+#   tile.
+category = "Launchers"
+components = [
+    # The Apply screen draws one of these next to every launcher it offers, installed or not,
+    # so the pack has to carry them all. Picker-only: launcher components can only be read off
+    # a device that has the launcher installed, and guessing one would map the icon to nothing
+    # at best. List them in `components` once verified with `adb ... query-activities`.
+]
+glyph = """<g transform="translate(96, 96) scale(0.3991) translate(-260.7, -204.9)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M179.8 337.5C169.5 333.7 161.4 324.5 158.5 313.5C156.7 306.3 156.2 179.7 158.0 165.0
+              C164.4 113.5 205.6 74.9 257.1 72.3C329.0 68.6 383.5 137.5 363.4 206.8
+              C347.4 262.1 288.7 294.5 233.3 278.4C228.7 277.1 224.8 276.0 224.6 276.0
+              C224.4 276.0 224.0 284.4 223.8 294.8C223.4 315.9 222.0 321.2 214.2 329.4
+              C206.0 337.9 190.7 341.5 179.8 337.5ZM279.5 214.3C286.9 210.5 294.2 202.8 297.8 195.2
+              C302.0 186.3 301.7 172.1 297.3 162.9C290.5 148.9 278.6 141.5 263.0 141.5
+              C246.5 141.6 234.7 148.7 227.8 162.8C223.2 172.0 223.0 186.2 227.2 195.2
+              C234.3 210.4 247.1 218.2 264.0 217.7C272.3 217.4 274.3 217.0 279.5 214.3Z"/>
+    </g>"""

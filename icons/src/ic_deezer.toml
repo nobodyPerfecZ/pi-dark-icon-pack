@@ -1,0 +1,120 @@
+# 335. Deezer (deezer.android.app). Traced off the Play 512 tile: black ground, the purple
+#   (162, 56, 255) blob-heart, and the white DEEZER wordmark stacked under it.
+#   Three tones again, but this time they separate in closed form with no thresholding
+#   guesswork at all, because the two inks differ per channel rather than only in level:
+#       heart     cH = (B - G) / 199     255cH - 56cH over black, and 0 under the white
+#       wordmark  cW = G / 255           the solid heart only reaches 56/255 = 0.22
+#   No inpainting either - the ground is flat black, so there is no bg to estimate.
+#   The composition is the real decision. The tile is a LOCKUP, mark over wordmark, and
+#   only the heart ships. Three reasons, in order of weight:
+#     1. The heart is the brand mark and the wordmark is store furniture. The evidence is
+#        sitting in the appfilter: Deezer ships TEN themed launcher activity-aliases -
+#        White, Black, Blue, Teal, Magenta, Lava, Dark, Pride, Halloween, Valentines - and
+#        those are colourways of the heart. A wordmark lockup does not get ten colourways.
+#     2. Both compositions were built and rendered at 192 and 48 px. Keeping the wordmark
+#        pushes rmax from 172.01 to 251.91, so the scale drops from 0.343 to 0.249 and the
+#        heart loses a third of its reach - to buy a line that is a smudge at 48 px anyway,
+#        exactly the way ic_medimops and ic_momox_shop degrade. The heart alone stays crisp.
+#     3. The pack's other streaming icons - ic_spotify, ic_youtube_music, ic_soundcloud,
+#        and now ic_shazam - are all marks, so the row reads as one family.
+#   The wordmark was traced before it was dropped, in case a later retrace wants it: 8
+#   contours (six letters plus the D and R counters), bbox x 91.50..418.67,
+#   y 391.33..447.50, so 327.2 x 56.2.
+#   Three disjoint subpaths, no holes: the heart at 160 points and the two detached
+#   ellipses the mark sets either side of it at 21 and 22. Douglas-Peucker at the standard
+#   0.4 - every lobe here is round and nothing is thin - for IoU 0.9960 against the
+#   isoline, 0.137 px in the 192 tile. One even-odd path.
+#   Measured bbox x 106.50..404.00, y 63.50..361.20 (297.5 x 297.7 - square to 0.2 units),
+#   centre (255.25, 212.35): on the tile centreline horizontally, 43 above the tile centre
+#   vertically, because the wordmark takes the lower third of the tile.
+#   Ink centroid (255.24, 194.08). Its x agrees with the bbox centre to 0.01, which is just
+#   the mark's own mirror symmetry turning up in the measurement; its y sits 18.3 high
+#   because a heart tapers to a point at the bottom. Both centrings were rendered, as for
+#   ic_bitwarden, and the centroid one visibly drops the heart low in the circle. The bbox
+#   centre ships.
+#   Furthest point is the upper-left lobe at (139.6, 85.0), r 172.01. The two flanking
+#   ellipses reach 170.3 and 170.2 - within 1.8 of the lobes - so the mark is drawn to a
+#   common circle and the reach is set by real mass rather than by an outlying detail,
+#   which is the trap the style guide warns about.
+#   Scale 0.34299 puts that at a nominal r 59.0, measured 58.1 with 5672 lit px. Of the 45
+#   icons in the pack at density 0.48-0.58 the median reach is 59.0 and the median ink
+#   5606, so it lands on both.
+#   Components come from published appfilters - no device was reachable.
+#   com.deezer.android.ui.activity.LauncherActivity is corroborated by Arcticons, snow and
+#   frost. The ten themed aliases are Arcticons-only and are mapped anyway, on the
+#   ic_strava and ic_blitzer_de_pro precedent: they are an in-app icon picker, and whichever
+#   the user has enabled is what the launcher resolves. The two legacy names,
+#   deezer.android.app.DZMidlet and dz.ApplicationScreens, are mapped too - distinctive
+#   enough that nobody invented them. Left out: com.jojoy.delegate.JojoyInstallerActivity,
+#   since Jojoy is a modded-APK store and that entry came off a repackaged build, the
+#   obfuscated com.deezer.android.ui.activity.RIzkE listed beside it, and the Play
+#   archived-app stub.
+#   Note the test being applied, because it differs from the one ic_shazam records: it is
+#   not how many packs list a name but whether the name is a real launcher activity of the
+#   genuine app. Ten systematically-named icon-picker aliases and two distinctive legacy
+#   names pass that; a lone plausible-looking MainActivity and a modded build's installer
+#   do not.
+category = "Media"
+components = [
+    # Deezer: not installed here and no device was reachable, so the components come
+    # from published appfilters. LauncherActivity is corroborated by Arcticons, snow
+    # and frost. The ten themed aliases are Arcticons-only and mapped anyway, on the
+    # ic_strava / ic_blitzer_de_pro precedent -- they are an in-app icon picker, and
+    # whichever one the user enabled is what the launcher resolves. DZMidlet and
+    # dz.ApplicationScreens are legacy names, distinctive enough not to be invented.
+    # Left out: com.jojoy.delegate.JojoyInstallerActivity (Jojoy is a modded-APK store,
+    # so that entry came off a repackaged build), the obfuscated RIzkE listed beside
+    # it, and the Play archived-app stub. Confirm on a device when Deezer is installed.
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivity",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlack",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityBlue",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityDark",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityHalloween",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityLava",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityMagenta",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityPride",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityValentines",
+    "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityWhite",
+    "deezer.android.app/deezer.android.app.DZMidlet",
+    "deezer.android.app/dz.ApplicationScreens",
+]
+glyph = """<g transform="translate(96, 96) scale(0.34299) translate(-255.25, -212.35)">
+        <!-- one even-odd path, three disjoint subpaths: the heart, then the two detached
+             ellipses the mark sets either side of it -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 173.0 63.6 L 171.0 64.5 L 168.0 67.2 L 162.8 76.0 L 157.7 92.0 L 155.0 105.8 L 154.0 106.3
+              L 152.2 98.0 L 149.5 90.0 L 147.5 86.0 L 144.0 83.0 L 142.0 83.2 L 139.6 85.0 L 136.8 90.0
+              L 133.9 99.0 L 130.7 116.0 L 128.8 135.0 L 128.2 170.0 L 129.8 198.0 L 131.7 212.0
+              L 134.6 225.0 L 138.7 235.0 L 140.3 237.0 L 143.0 238.5 L 146.0 237.2 L 148.3 234.0
+              L 152.0 224.0 L 155.9 247.0 L 158.7 259.0 L 161.5 268.0 L 165.7 277.0 L 168.6 281.0
+              L 172.0 283.4 L 175.0 283.8 L 177.0 283.3 L 180.0 281.0 L 182.4 278.0 L 187.2 268.0
+              L 193.0 247.2 L 195.6 273.0 L 198.7 292.0 L 201.9 305.0 L 206.7 317.0 L 210.0 321.0
+              L 212.0 322.0 L 215.0 321.5 L 217.0 319.9 L 221.2 313.0 L 224.2 304.0 L 226.7 293.0
+              L 227.0 292.0 L 228.0 292.5 L 230.6 311.0 L 233.6 325.0 L 236.7 336.0 L 240.5 346.0
+              L 244.9 354.0 L 250.0 359.4 L 255.0 361.2 L 259.0 360.3 L 264.0 356.0 L 267.0 351.8
+              L 273.2 338.0 L 279.3 314.0 L 283.0 290.5 L 287.5 308.0 L 289.9 314.0 L 292.7 319.0
+              L 295.0 321.2 L 298.0 322.1 L 301.0 320.5 L 304.4 316.0 L 308.3 306.0 L 311.3 294.0
+              L 315.3 270.0 L 317.0 251.0 L 318.0 248.2 L 321.7 263.0 L 323.7 269.0 L 327.5 277.0
+              L 332.0 282.4 L 335.0 283.7 L 338.0 283.5 L 340.0 282.5 L 343.5 279.0 L 346.4 274.0
+              L 349.3 267.0 L 353.3 253.0 L 358.0 224.3 L 362.7 235.0 L 366.0 238.2 L 368.0 238.5
+              L 370.0 237.3 L 373.4 232.0 L 376.2 224.0 L 379.3 209.0 L 381.3 191.0 L 382.3 174.0
+              L 382.4 152.0 L 381.4 131.0 L 379.2 112.0 L 376.3 98.0 L 373.3 89.0 L 371.0 85.3 L 368.0 82.9
+              L 365.0 83.7 L 360.9 90.0 L 356.0 107.4 L 351.4 87.0 L 346.2 73.0 L 341.0 65.5 L 338.0 63.7
+              L 334.0 63.9 L 329.0 68.2 L 323.8 78.0 L 320.9 87.0 L 317.8 100.0 L 314.0 123.8 L 310.3 105.0
+              L 306.3 92.0 L 304.5 88.0 L 301.0 83.4 L 298.0 81.7 L 295.0 82.6 L 292.6 85.0 L 287.8 95.0
+              L 283.8 110.0 L 280.7 128.0 L 278.3 153.0 L 277.0 159.7 L 271.3 141.0 L 267.4 133.0
+              L 262.0 126.0 L 259.0 123.8 L 255.0 123.0 L 252.0 123.7 L 249.0 125.5 L 246.5 128.0
+              L 243.0 133.2 L 238.8 142.0 L 233.0 160.2 L 230.2 131.0 L 227.3 113.0 L 224.3 100.0
+              L 219.3 87.0 L 216.0 83.0 L 213.0 81.7 L 210.0 82.9 L 206.6 87.0 L 201.8 99.0 L 198.7 112.0
+              L 197.0 122.0 L 196.0 121.5 L 192.3 98.0 L 189.3 86.0 L 186.3 77.0 L 181.0 67.5 L 178.0 64.6
+              L 174.0 63.5 L 173.0 63.6 Z
+              M 114.0 118.5 L 111.6 121.0 L 109.8 125.0 L 107.7 134.0 L 106.7 144.0 L 106.5 158.0
+              L 107.6 171.0 L 109.5 180.0 L 111.6 185.0 L 113.2 187.0 L 115.0 187.7 L 116.9 187.0
+              L 118.4 185.0 L 121.3 177.0 L 123.2 165.0 L 123.6 156.0 L 123.2 141.0 L 121.3 129.0
+              L 118.4 121.0 L 116.7 119.0 L 115.0 118.3 L 114.0 118.5 Z
+              M 394.0 118.7 L 390.7 124.0 L 388.7 131.0 L 387.0 146.0 L 386.8 157.0 L 387.6 168.0
+              L 389.7 179.0 L 392.7 186.0 L 394.0 187.4 L 396.0 187.7 L 397.4 187.0 L 399.4 184.0
+              L 402.2 175.0 L 404.0 158.0 L 404.0 148.0 L 402.4 132.0 L 400.3 124.0 L 398.2 120.0
+              L 397.0 118.9 L 395.0 118.4 L 394.0 118.7 Z"/>
+    </g>"""

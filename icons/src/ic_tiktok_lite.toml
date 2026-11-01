@@ -1,0 +1,17 @@
+# 426. TikTok Lite (com.zhiliaoapp.musically.go). Traced off the Play 512 tile: the TikTok
+#   note with a lightning bolt (x 93..167, y 76..194) off its top-left shoulder. The note is
+#   the tile's CYAN layer plus the white (min(G, B)), x 92..398, y 91..429 -- the white
+#   alone is only the overlap of the cyan and red copies and carries a notch in the bowl
+#   where they part. Contour at the 0.5 level, polygon at eps 0.35 px: 133 nodes, IoU 0.9957.
+#   Scale 0.334, centred on the smallest enclosing circle (229.8, 244.7) of note and bolt
+#   together: reach r 63. The note is smaller than ic_tiktok's so the bolt keeps its
+#   place; it is 25 x 39 px at 192 and still shows as a spark at 48.
+#   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+#   app's own icon request (#374).
+category = "Social"
+components = [
+    "com.zhiliaoapp.musically.go/com.zhiliaoapp.musically.go.mini.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.334) translate(-229.8, -244.7)">
+        <path fill-rule="evenodd" d="M 113.5 193.8 L 111.5 194.0 L 109.5 192.9 L 108.5 191.4 L 108.2 189.5 L 118.3 149.5 L 117.5 148.4 L 96.5 148.4 L 94.5 147.6 L 93.5 146.3 L 93.1 143.5 L 141.2 80.5 L 144.5 76.8 L 145.5 76.1 L 147.5 76.0 L 149.7 77.5 L 150.5 80.5 L 140.3 122.5 L 141.5 123.3 L 163.5 123.3 L 165.5 124.1 L 166.7 125.5 L 166.9 128.5 L 116.8 190.5 Z M 205.5 428.5 L 191.5 427.9 L 179.5 426.0 L 168.5 423.0 L 155.5 417.7 L 143.5 411.0 L 133.5 403.7 L 122.5 393.4 L 113.4 382.5 L 106.3 371.5 L 101.3 361.5 L 96.3 347.5 L 93.2 333.5 L 92.1 321.5 L 92.3 308.5 L 94.2 294.5 L 97.4 282.5 L 101.2 272.5 L 106.1 262.5 L 115.4 248.5 L 121.2 241.5 L 128.5 234.3 L 142.5 223.4 L 149.5 219.2 L 159.5 214.2 L 167.5 211.2 L 177.5 208.3 L 188.5 206.2 L 199.5 205.3 L 206.5 205.3 L 217.5 206.2 L 218.2 207.5 L 218.3 267.5 L 217.5 268.1 L 209.5 266.3 L 204.5 266.0 L 197.5 266.3 L 191.5 267.3 L 180.5 271.3 L 175.5 274.2 L 170.5 278.0 L 164.5 284.0 L 160.4 289.5 L 157.1 295.5 L 155.2 300.5 L 153.3 307.5 L 152.7 313.5 L 152.5 317.5 L 153.2 325.5 L 154.3 330.5 L 157.3 338.5 L 161.3 345.5 L 165.2 350.5 L 169.5 354.8 L 174.5 358.8 L 181.5 363.0 L 188.5 365.7 L 193.5 367.0 L 201.5 367.9 L 207.5 367.7 L 214.5 366.6 L 220.5 364.8 L 227.5 361.7 L 233.5 357.8 L 238.5 353.5 L 243.8 347.5 L 249.7 337.5 L 252.7 328.5 L 253.9 319.5 L 254.0 76.5 L 255.5 75.9 L 313.5 75.9 L 314.3 76.5 L 315.2 87.5 L 316.4 93.5 L 318.2 100.5 L 321.1 108.5 L 323.4 113.5 L 329.3 123.5 L 336.4 132.5 L 340.5 136.7 L 347.5 142.7 L 354.5 147.7 L 366.5 153.8 L 374.5 156.7 L 383.5 158.9 L 398.3 160.5 L 398.5 220.3 L 397.5 221.0 L 395.5 220.9 L 380.5 219.8 L 368.5 217.8 L 356.5 214.7 L 338.5 207.8 L 323.5 199.8 L 315.5 194.3 L 314.5 194.5 L 314.5 321.5 L 313.7 331.5 L 311.9 341.5 L 308.8 352.5 L 304.0 364.5 L 296.7 377.5 L 286.9 390.5 L 276.5 400.9 L 263.5 410.7 L 248.5 418.9 L 235.5 423.8 L 222.5 426.9 Z" fill="#D6DDF7"/>
+    </g>"""

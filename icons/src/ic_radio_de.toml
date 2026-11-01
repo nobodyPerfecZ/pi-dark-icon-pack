@@ -1,0 +1,52 @@
+# 382. radio.de (de.radio.android). German internet-radio and podcast streaming app.
+#   Launcher components observed from published appfilters rather than a device. Arcticons and
+#   Delta-Icons do NOT agree for the free package and carry no component in common:
+#   Arcticons has de.radio.android/de.radio.android.ui.AppActivity, Delta-Icons has
+#   .../de.radio.android.activity.LaunchActivity and .../de.radio.android.activity.StartupActivity.
+#   That reads as the app having renamed its launcher across releases with the packs recording
+#   different eras, so all three are mapped — dropping one silently loses the icon on whichever
+#   build a user has. A launcher activity added since could be missing; confirm on the device the
+#   next time the app is installed.
+#   Also mapped: de.radio.android.prime, the paid PRIME build (ui.AppActivity, AppActivity and
+#   activity.SplashActivity, all three corroborated by BOTH packs). Its tile is the same mark with
+#   the ring in magenta rather than white, which is the same glyph once monochrome — the
+#   ic_keepassdx free/pro/libre precedent. NOT mapped: at.radio.android, which is radio.at, a
+#   sibling brand with its own listing rather than a variant of this app.
+#   Traced from the official Play Store 512 tile (de.radio.android); radio.de publishes no vector
+#   and simple-icons has no entry, so this is a bitmap trace, made with potrace off a 1024-px
+#   render of the tile and verified against the tile's own pixels at IoU 0.9913. 1024 was needed
+#   here rather than the 768 used for ic_jodel: the thin ring is only ~4 px wide on the 512 tile,
+#   so it dominates the error and a coarser trace cost real accuracy (768 -> 0.9878, 512 -> 0.9838).
+#   The emblem is a tuning mark: a rounded-square "o" ring at bottom right and an arm running up-left
+#   to a filled dot, itself encircled by a thin open ring.
+#   In the tile's 512 coordinate space, the mark bounds span x=[98.50, 413.00] (width 314.50) and
+#   y=[99.50, 412.00] (height 312.50), centered at (255.75, 255.75) — the artwork is already centred.
+#   Centered with transform="translate(96, 96) scale(0.34) translate(-255.75, -255.75)".
+#   Scale 0.34 places the furthest reach at r = 65.2 px from center (leaving an 18.8 px margin to the
+#   r=84 canvas circle), at the top of the pack's r ≈ 58–66 band. The upper end is deliberate: this is
+#   a light, mostly-open mark laid out along a diagonal, and it needs the reach to carry weight.
+#   Ink weight: 3,394 px, just under the pack median (~3,893) and nowhere near the solid marks
+#   (Mastodon 5,352) — sized by reach, as an outline glyph should be.
+#   Monochrome: the source is three colours (black ground, green mark, white ring) but collapses
+#   cleanly, because the ring is already held off the dot by a ring of background in the artwork
+#   itself. Everything non-black becomes glyph colour and that gap keeps ring and dot apart, so no
+#   drawn cutout is needed; fill-rule="evenodd" opens the "o" counter and the ring.
+#   Tested at 48 px: the thin ring goes faint but stays visible and closed, and the arm and "o" hold.
+#   A scale of 0.32 was tried first and left the ring weaker still at that size.
+category = "Media"
+components = [
+    # radio.de: not installed here, so the components come from published appfilters. Arcticons and
+    # Delta-Icons carry NO component in common for the free package -- Arcticons has ui.AppActivity,
+    # Delta-Icons has activity.LaunchActivity and activity.StartupActivity -- which reads as a
+    # launcher rename recorded at different times. All three are mapped so every build resolves.
+    # The prime package is the paid PRIME build, same mark with a magenta ring, identical once
+    # monochrome, on the ic_keepassdx free/pro/libre precedent; its three are in both packs.
+    # Left out: at.radio.android, which is radio.at, a sibling brand rather than a variant.
+    "de.radio.android/de.radio.android.ui.AppActivity",
+    "de.radio.android/de.radio.android.activity.LaunchActivity",
+    "de.radio.android/de.radio.android.activity.StartupActivity",
+    "de.radio.android.prime/de.radio.android.ui.AppActivity",
+    "de.radio.android.prime/de.radio.android.AppActivity",
+    "de.radio.android.prime/de.radio.android.activity.SplashActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-255.75, -255.75)" d="M290.5,411.5C263.5,408.4 249.3,402.7 232.4,387.9C224.9,381.3 216,368.1 212.5,358.5C212.2,357.5 211.7,356.3 211.5,355.8C207.5,345.7 205.8,332 205.8,310.2C205.8,290.4 206.5,282.6 209.6,271.2C211.4,264.8 214.7,256 215.4,256C215.6,256 224.4,264.6 234.9,275.2L254.1,294.3L254,309C254,325.5 254.6,332 256.9,341C260,352.9 273.3,364 288.2,367.1C297.3,368.9 313.4,369.6 321.2,368.5C334.9,366.5 339.8,364.9 347,359.9C359.2,351.5 363.2,342.3 364.5,319C366.7,281.6 359.4,264.5 337.2,255.5C336.7,255.3 335.7,254.9 335,254.8C334.3,254.6 333,254.2 332,254C326.1,252.4 320.2,251.9 309.2,251.9C296.3,251.8 294.1,252.1 282.7,255C277.5,256.3 269.5,261.5 264.4,266.9C260.8,270.8 259.8,271.5 259.4,270.6C259.3,270.4 241.3,252.4 219.4,230.5L179.6,190.8L177.4,191.9C158.2,201.4 135.9,187.5 135.8,166C135.7,132.9 181.6,125.8 192.4,157.2C194.7,163.8 193.6,175.7 190.4,179.2C189.4,180.4 191.4,182.6 213.6,204.9L237.3,228.5L240.2,226.3C243.2,224.1 244.5,223.3 250.8,220C267,211.5 287.3,208 315.8,208.7C322.4,208.8 329,209.2 330.5,209.5C332,209.7 335.1,210.2 337.2,210.5C343.2,211.4 352.5,213.7 357.2,215.5C357.8,215.7 359.1,216.2 360.2,216.7C375.6,222.4 392.2,236.2 400.1,249.9C405.8,259.6 409.8,271.5 411.5,283.5C412.8,293.1 413,296.6 413,310.4C413,331.4 411.7,341.7 407.4,354.8C398.5,381.7 375.4,402.1 346.5,408.4C345.3,408.7 343.2,409.2 342,409.4C339.8,409.9 336.4,410.4 327.5,411.5C322.5,412.1 296,412.1 290.5,411.5ZM154.2,231.3C106.6,223 83.1,169.6 109.4,129.5C110.9,127.2 112.3,125.1 112.5,125C112.6,124.9 114,123.4 115.4,121.8C149.3,84.1 210.2,96.4 227.4,144.2C233.1,159.9 231.8,179.8 224.1,195.2C222.3,198.9 222.2,198.9 217.4,194.1C212.3,189.1 212.6,189.8 214.5,185C224.4,159.3 213,130.4 188.2,118.1C152.8,100.6 111.8,126.1 111.8,165.8C111.8,174.5 112,175.6 114.4,183.3C123.7,212.4 156.3,226.4 186.8,214.4C188.4,213.8 188.4,213.8 192.7,218.1C198,223.4 198,223.4 192.5,225.9C180.9,231.3 166.1,233.3 154.2,231.3Z"/>"""

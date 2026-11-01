@@ -1,0 +1,14 @@
+# 3. Google Maps
+category = "Google"
+components = [
+    "com.google.android.apps.maps/com.google.android.maps.MapsActivity",
+    "com.google.android.apps.maps/com.google.android.maps.LatitudeActivity",
+    "com.google.android.apps.maps/com.google.android.maps.PlacesActivity",
+    "com.google.android.apps.maps/com.google.android.maps.TrafficHubActivity",
+    "com.google.android.apps.maps/com.google.android.maps.driveabout.app.DestinationActivity",
+    "com.google.android.apps.maps/com.google.android.maps.driveabout.app.NavigationActivity",
+    "com.google.android.apps.maps/com.google.android.maps.driveabout.app.SearchActivity",
+    "com.google.android.apps.maps/com.google.android.maps.driveabout.app.SettingsActivity",
+]
+glyph = """<g transform="translate(95.5, 99.0) scale(0.9) translate(-95.5, -99.0)"><path d="M 96 44 C 72 44 52 64 52 88 C 52 116 96 156 96 156 C 96 156 140 116 140 88 C 140 64 120 44 96 44 Z" fill="#D6DDF7"/>
+    <circle cx="96" cy="84" r="16" fill="#313133"/></g>"""

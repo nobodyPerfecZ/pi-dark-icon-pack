@@ -1,0 +1,18 @@
+# 16. Instagram
+category = "Social"
+components = [
+    "com.instagram.android/com.instagram.mainactivity.InstagramMainActivity",
+    "com.instagram.android/com.instagram.android.InternalLauncher",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity.felipe",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity1",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity13",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity14",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity2",
+    "com.instagram.android/com.instagram.android.activity.MainTabActivity3",
+    "com.instagram.android/com.instagram.android.iconone",
+    "com.instagram.android/com.instagram.mainactivity.LauncherActivity",
+]
+glyph = """<rect x="52" y="52" width="88" height="88" rx="24" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <circle cx="96" cy="96" r="22" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <circle cx="118" cy="74" r="6" fill="#D6DDF7"/>"""

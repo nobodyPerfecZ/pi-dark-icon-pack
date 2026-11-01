@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="changelog">
+        <item>1.0.6</item>
+        <item>• New package name: this version installs as a new app, so apply the pack again.</item>
+        <item>• 2 new app icons — 444 in the pack.</item>
+    </string-array>
+
+</resources>

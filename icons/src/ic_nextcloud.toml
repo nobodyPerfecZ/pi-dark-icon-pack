@@ -1,0 +1,106 @@
+# 349. Nextcloud (com.nextcloud.client). Three rings on the brand's blue - one large,
+#   two small - overlapping so their outer circles merge into a single white shape with
+#   three holes. Traced off the Play 512 tile, which is opaque RGB with a diagonal
+#   gradient behind the mark. The RED channel is the one to use: the ground sits at
+#   1.9..24.5 there against the ink's 255, the widest separation of the three, and the
+#   gradient is a plain linear ramp - fitted on the 220,000 background pixels it comes
+#   out as bg = 0.02064x - 0.02353y + 13.927 with rms 0.758 of 255, so
+#   coverage = (R - bg) / (255 - bg) is good to about 0.002 px of edge position.
+#   Ink 29,170 px, ONE component with THREE holes, so this is one outer path plus three
+#   circles in the background colour - the pack's cutout convention, and here the cutouts
+#   really are circles.
+#   THE MEASUREMENT TRAP: the three OUTER circles cannot be fitted on their full arcs.
+#   Where the discs merge, the contour is pulled inward over a surprisingly wide zone -
+#   the big circle measures r 84.95 at its top and bottom, farthest from the junctions,
+#   falling smoothly to 84.55 towards them over about 70 degrees of arc, and a
+#   least-squares circle over the whole arc returns 84.74. That looks exactly like slight
+#   ellipticity, and an ellipse fit encourages it: rms drops from 0.137 to 0.039 with
+#   rx 84.37 against ry 84.96. It is NOT ellipticity. Restrict the fit to the plateau -
+#   points more than 60 degrees of arc from any junction - and the ellipse collapses back
+#   to a circle (axis ratio 0.9995) at r 84.954, which the shape's own bbox independently
+#   puts at 84.995. The three HOLES have no junctions, and they fit circles at rms 0.05
+#   with axis ratios of 0.999, so one elliptical element in an otherwise exactly circular
+#   construction was never plausible.
+#   The stroke width confirms it. With the contaminated radii the three rings measure
+#   32.11, 32.27 and 32.24; with the plateau radii they measure 32.365, 32.336 and
+#   32.340 - the same to 0.03, which is what a logo drawn at one stroke weight should give.
+#   Geometry, all six circles concentric in pairs to 0.07-0.16 and all three centres on
+#   one horizontal line at y 252.149..252.150:
+#     big   centre (255.790, 252.150) outer r 84.954  hole r 52.589
+#     left  centre (124.040, 252.149) outer r 55.201  hole r 22.865
+#     right centre (386.947, 252.149) outer r 55.208  hole r 22.868
+#   The small outer circles are 0.6498 and 0.6499 of the big one - 0.65 exactly. The
+#   spacings are 131.750 and 131.157, so the big ring sits 0.30 right of the two small
+#   ones' midpoint; that is under a third of a pixel and is left as measured rather than
+#   symmetrised.
+#   The outer boundary is four arcs meeting at the four circle-circle intersections
+#   (174.09, 228.86), (337.26, 228.08), (337.26, 276.22) and (174.09, 275.43): the big
+#   circle's top and bottom, 147.63 degrees each, and each small circle's outer sweep,
+#   310.10 and 308.30. Split at 60 degrees, per ic_hvb_mobile_banking.
+#   THE SECOND TRAP is worth more than the first: thresholded IoU is BIASED here and area
+#   is not. IoU comes out 0.99349 with a ONE-SIDED residual, 167 model-only against 24
+#   source-only - which on every earlier icon in this pack has meant the model is dilated.
+#   Eroding the whole mark by 0.08 px does balance it (89 against 106) at essentially the
+#   same IoU, and doing so would be WRONG. The source's coverage field sums to 29,272.4 px,
+#   a threshold-free measure of the true area; the model as measured has area 29,290.1
+#   from an 8x render, a match to 0.06%, while the "balanced" version comes out 29,157.7,
+#   0.4% small. So the one-sidedness is an artifact of comparing two thresholded masks
+#   whose antialiasing differs, not dilation. A control render ruled out the renderer: a
+#   circle drawn at r 84.954 measures back at 84.941.
+#   Note too that IoU reads low here for the accuracy achieved. Three rings give this mark
+#   about 2,250 units of boundary against only 29,170 px of ink, so those 191 residual
+#   pixels are 0.085 px of average edge error - the same accuracy that reads as 0.999 on a
+#   solid mark.
+#   Measured bbox x 68.77..442.23, y 167.20..337.19 - 373.5 x 170.0, aspect 2.197, centre
+#   (256.0, 253.0). Furthest point is the left ring's outer edge at r 186.53, on a curve.
+#   Density 0.461, and the scale is set on the aspect-matched family as ic_postbank's was,
+#   since a mark this wide has its reach thrown by the horizontal extent: of the 8 icons at
+#   aspect 1.9-2.6 AND density 0.38-0.58 the median reach is 62.72 and the median ink
+#   3,188, and those agree to 2% (0.33627 against 0.32976). Scale 0.3330 splits them, reach
+#   61.60 and ink 3,087, and a contact sheet against ic_sixt, ic_ikea and ic_hellofresh
+#   confirms it.
+#   At 48 px the ring stroke is 2.69 px and the small holes 3.81 px across; all three rings
+#   and all three holes stay distinct - checked.
+category = "Productivity"
+components = [
+    # Nextcloud: not installed here and no device was reachable, so the components come
+    # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry the same
+    # two and no others. Neither activity package is a typo:
+    # com.owncloud.android.ui.activity.FileDisplayActivity because Nextcloud is an
+    # ownCloud fork, and com.nmc.android.ui.LauncherActivity from the code it shares with
+    # Telekom's MagentaCLOUD white-label. Not mapped: com.nextcloud.android.beta
+    # (Nextcloud dev), and the third-party ecosystem apps -- Deck, Cookbook, News,
+    # Passwords and the rest -- which are separate apps by other authors with their own
+    # icons. Confirm on a device the next time it is installed.
+    "com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity",
+    "com.nextcloud.client/com.nmc.android.ui.LauncherActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.3330) translate(-256.00, -253.00)">
+        <!-- the merged outer boundary: big-circle top, right ring, big-circle bottom, left
+             ring, meeting at four cusps -->
+        <path fill="#D6DDF7" d="
+              M 174.59 229.36
+              A 84.9540 84.9540 0 0 1 220.55 175.58
+              A 84.9540 84.9540 0 0 1 291.29 175.24
+              A 84.9540 84.9540 0 0 1 337.76 228.58
+              A 55.2080 55.2080 0 0 1 375.25 198.81
+              A 55.2080 55.2080 0 0 1 421.90 209.51
+              A 55.2080 55.2080 0 0 1 442.65 252.65
+              A 55.2080 55.2080 0 0 1 421.90 295.79
+              A 55.2080 55.2080 0 0 1 375.25 306.49
+              A 55.2080 55.2080 0 0 1 337.76 276.72
+              A 84.9540 84.9540 0 0 1 291.29 330.06
+              A 84.9540 84.9540 0 0 1 220.55 329.72
+              A 84.9540 84.9540 0 0 1 174.59 275.93
+              A 55.2010 55.2010 0 0 1 137.30 306.35
+              A 55.2010 55.2010 0 0 1 90.31 295.96
+              A 55.2010 55.2010 0 0 1 69.34 252.65
+              A 55.2010 55.2010 0 0 1 90.32 209.34
+              A 55.2010 55.2010 0 0 1 137.30 198.94
+              A 55.2010 55.2010 0 0 1 174.59 229.36
+              Z"/>
+        <!-- the three holes, cut in the background colour; each concentric with its ring -->
+        <circle cx="256.29" cy="252.65" r="52.5888" fill="#313133"/>
+        <circle cx="124.54" cy="252.65" r="22.8654" fill="#313133"/>
+        <circle cx="387.45" cy="252.65" r="22.8684" fill="#313133"/>
+    </g>"""

@@ -1,0 +1,20 @@
+# Tapo (com.tplink.iot, #425).
+#   Traced off the Play 512 tile (a JPEG, so the field is blurred 0.6 px first): a house of two
+#   gradient bands on white. Outline from R against white: 1 ring, 47 nodes, IoU 0.9978, bbox
+#   exact bar 1 px at the apex (x 105..407, y 99..399).
+#   The two bands differ only in colour, so their boundary is drawn as a 12-unit background
+#   seam. Measured off the jump in G: circle (302.9, 162.6), r 67.8, rms 0.23 px over 33 rows.
+#   It runs close to a half circle, so it is two arcs through (235.1, 162.6), and it overshoots
+#   the roof above and ends just past the notch below.
+#   Placed on (256, 255), which puts the ink centroid at y 97; scale 0.33 -> 100 x 99,
+#   reach 65.8, ink 5564. Tested at 48 px: reads cleanly, the seam stays open.
+category = "Tools"
+components = [
+    # Tapo: TP-Link's smart home app. Component observed on the device (SM-S931B, Android 17) by the
+    # icon request (#425): one launcher activity; Arcticons carries the same component.
+    "com.tplink.iot/com.tplink.iot.view.welcome.StartupActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.33) translate(-256, -255)">
+        <path fill="#D6DDF7" d="M391.5,398.7 384.5,399.3 320.5,399.0 320.0,396.5 320.0,272.5 319.8,268.5 318.8,264.5 315.5,258.6 311.5,254.5 255.5,211.0 252.5,212.5 198.1,254.5 193.4,259.5 190.5,265.5 189.6,273.5 189.4,398.5 188.5,399.2 186.5,399.4 125.5,399.4 117.5,397.8 113.5,395.5 110.1,392.5 106.9,387.5 105.0,379.5 105.0,240.5 106.2,229.5 108.1,221.5 112.2,211.5 118.1,201.5 122.5,195.9 128.5,189.8 135.5,184.1 255.5,99.5 257.5,100.0 269.5,108.2 371.5,180.4 383.5,189.6 389.5,195.8 394.7,202.5 398.9,209.5 402.9,218.5 405.7,228.5 406.7,235.5 406.8,381.5 405.5,386.5 401.5,392.8 396.5,396.7Z"/>
+        <path fill="none" stroke="#313133" stroke-width="12" d="M272,102.3 A67.8,67.8 0 0 0 235.1,162.6 A67.8,67.8 0 0 0 260,215.1"/>
+    </g>"""

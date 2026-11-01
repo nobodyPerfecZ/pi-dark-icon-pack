@@ -1,0 +1,23 @@
+# Opera (the official mark: a plain red "O" — a true circular disc with a
+# tall elliptical counter punched out of it, both essentially centred;
+# measured off the Play Store icon, where the outer edge is a circle of
+# r=232 and the counter an ellipse of 121.5x170.5 on the 512 tile. The
+# logo's left-heavy look comes from its gradient shading, not its shape,
+# so in monochrome the ring stays an even thickness.)
+category = "Browsers"
+components = [
+    "com.opera.browser/com.opera.Opera",
+    "com.opera.browser/com.opera.Launcher1",
+    "com.opera.browser/com.opera.Launcher2",
+    "com.opera.browser/com.opera.Launcher3",
+    "com.opera.browser/com.opera.Launcher4",
+    "com.opera.browser/com.opera.Launcher5",
+    "com.opera.browser/com.opera.Launcher6",
+    "com.opera.browser/com.opera.Launcher7",
+    "com.opera.browser/com.opera.Launcher8",
+    "com.opera.browser/com.opera.Launcher9",
+    "com.opera.browser/com.opera.Launcher10",
+    "com.opera.browser/com.opera.Launcher11",
+]
+glyph = """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
+    <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>"""

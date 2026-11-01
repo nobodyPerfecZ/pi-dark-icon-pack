@@ -1,0 +1,173 @@
+package com.nobodyperfecz.darkiconpack.ui
+
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import com.nobodyperfecz.darkiconpack.R
+import com.nobodyperfecz.darkiconpack.appContainer
+import com.nobodyperfecz.darkiconpack.ui.about.AboutScreen
+import com.nobodyperfecz.darkiconpack.ui.about.LicensesScreen
+import com.nobodyperfecz.darkiconpack.ui.apply.ApplyScreen
+import com.nobodyperfecz.darkiconpack.ui.apply.ApplyViewModel
+import com.nobodyperfecz.darkiconpack.ui.faqs.FaqsScreen
+import com.nobodyperfecz.darkiconpack.ui.home.HomeScreen
+import com.nobodyperfecz.darkiconpack.ui.home.HomeViewModel
+import com.nobodyperfecz.darkiconpack.ui.icons.IconsScreen
+import com.nobodyperfecz.darkiconpack.ui.icons.IconsViewModel
+import com.nobodyperfecz.darkiconpack.ui.request.RequestScreen
+import com.nobodyperfecz.darkiconpack.ui.request.RequestViewModel
+import com.nobodyperfecz.darkiconpack.ui.settings.SettingsScreen
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -> Unit = {}) {
+    val navController = rememberNavController()
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val current =
+        Destination.entries.firstOrNull { it.route == backStackEntry?.destination?.route }
+            ?: Destination.HOME
+    val container = LocalContext.current.appContainer
+
+    val factory = remember {
+        viewModelFactory {
+            initializer { HomeViewModel(container.iconPack, container.installedApps) }
+            initializer {
+                IconsViewModel(container.appContext, container.iconPack, container.settings)
+            }
+        }
+    }
+
+    var moreExpanded by remember { mutableStateOf(false) }
+
+    Scaffold(
+        modifier = Modifier.fillMaxSize(),
+        topBar = {
+            TopAppBar(
+                title = { Text(stringResource(current.titleRes)) },
+                colors =
+                    TopAppBarDefaults.topAppBarColors(
+                        containerColor = MaterialTheme.colorScheme.background,
+                        titleContentColor = MaterialTheme.colorScheme.onBackground,
+                    ),
+                actions = {
+                    IconButton(onClick = { moreExpanded = true }) {
+                        Icon(
+                            painter = painterResource(R.drawable.ic_drawer_more),
+                            contentDescription = stringResource(R.string.start_more),
+                        )
+                    }
+                    DropdownMenu(
+                        expanded = moreExpanded,
+                        onDismissRequest = { moreExpanded = false },
+                    ) {
+                        // Settings is the hub: FAQs and About are reached from inside it.
+                        DropdownMenuItem(
+                            text = { Text(stringResource(Destination.SETTINGS.titleRes)) },
+                            onClick = {
+                                moreExpanded = false
+                                navController.navigateSingleTop(Destination.SETTINGS)
+                            },
+                        )
+                    }
+                },
+            )
+        },
+        bottomBar = {
+            NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceVariant) {
+                for (destination in Destination.bottomBar) {
+                    NavigationBarItem(
+                        selected = current == destination,
+                        onClick = { navController.navigateSingleTop(destination) },
+                        icon = {
+                            Icon(
+                                painter = painterResource(destination.iconRes!!),
+                                contentDescription = stringResource(destination.titleRes),
+                            )
+                        },
+                        label = { Text(stringResource(destination.titleRes)) },
+                    )
+                }
+            }
+        },
+    ) { padding ->
+        // The NavHost always starts at Home; a launcher shortcut then jumps straight to its tab, so
+        // that Back from the shortcut still lands on Home rather than leaving the app.
+        LaunchedEffect(startDestination) {
+            if (startDestination != Destination.HOME)
+                navController.navigateSingleTop(startDestination)
+        }
+
+        NavHost(navController = navController, startDestination = Destination.HOME.route) {
+            composable(Destination.HOME.route) {
+                HomeScreen(viewModel(factory = factory), padding, onLoaded = onHomeLoaded)
+            }
+            composable(Destination.ICONS.route) {
+                IconsScreen(viewModel(factory = factory), padding)
+            }
+            composable(Destination.APPLY.route) {
+                ApplyScreen(viewModel<ApplyViewModel>(), padding)
+            }
+            composable(Destination.REQUEST.route) {
+                val requestFactory = remember {
+                    viewModelFactory {
+                        initializer {
+                            RequestViewModel(container.appContext, container.installedApps)
+                        }
+                    }
+                }
+                RequestScreen(viewModel(factory = requestFactory), padding)
+            }
+            composable(Destination.SETTINGS.route) {
+                SettingsScreen(
+                    settings = container.settings,
+                    contentPadding = padding,
+                    onOpenFaqs = { navController.navigate(Destination.FAQS.route) },
+                    onOpenAbout = { navController.navigate(Destination.ABOUT.route) },
+                    onOpenLicenses = { navController.navigate(Destination.LICENSES.route) },
+                )
+            }
+            composable(Destination.FAQS.route) { FaqsScreen(padding) }
+            composable(Destination.ABOUT.route) { AboutScreen(padding) }
+            composable(Destination.LICENSES.route) { LicensesScreen(padding) }
+        }
+    }
+}
+
+/**
+ * Tapping the same tab twice should be a no-op, not a growing back stack. Drill-downs (Settings →
+ * About → Licenses) navigate plainly instead, so Back walks back up to the parent screen.
+ */
+private fun androidx.navigation.NavHostController.navigateSingleTop(destination: Destination) {
+    navigate(destination.route) {
+        launchSingleTop = true
+        restoreState = true
+        popUpTo(graph.startDestinationId) { saveState = true }
+    }
+}

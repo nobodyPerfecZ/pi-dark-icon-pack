@@ -1,0 +1,8 @@
+# 30. Youtube Music
+category = "Media"
+components = [
+    "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+]
+glyph = """<circle cx="96" cy="96" r="48" stroke="#D6DDF7" stroke-width="8" fill="none"/>
+    <circle cx="96" cy="96" r="32" stroke="#D6DDF7" stroke-width="6" fill="none"/>
+    <path d="M 88 84 L 88 108 L 108 96 Z" fill="#D6DDF7"/>"""

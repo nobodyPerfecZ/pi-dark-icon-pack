@@ -1,0 +1,70 @@
+# 324. Microsoft Excel (com.microsoft.office.excel). Traced off the Play 512 tile: the 2023
+#   Fluent mark, the third of the same lockup as ic_powerpoint and ic_onenote - a page, a badge
+#   hung off the lower left, a letter in it - and simplified the same way, for the same reason.
+#   Excel's division is two overlapping rounded panels reading as spreadsheet cells rather than
+#   OneNote's single S, but they are still colour boundaries INSIDE one page, so monochrome can
+#   only draw them as strokes, and strokes floating across the glyph read as damage. This was
+#   the worst of the three: two seams instead of one cut the page into notchy fragments, and at
+#   48 px it lit only 5491 px, the lightest of the family and the only one under ic_teams. The
+#   seams are dropped. What survives is the page plus the badge: badge filled in glyph colour,
+#   letter knocked out, held off the page by a gap.
+#   Geometry measured off the tile, edges taken at the half-value between the LOCAL fill and
+#   the ground rather than at a fixed threshold, since the page is a gradient on white.
+#     page     left 121.90, top 91.25, right 388.82, bottom 419.75 (266.92 x 328.50), centred
+#              on the tile to within 0.5. Corner radii are least-squares circle fits to the
+#              subpixel edge and are NOT uniform: 56.55 top-left (rms 0.10) and 56.58
+#              bottom-left (rms 0.15) against 27.68 top-right (rms 0.08) and 27.67 bottom-right
+#              (rms 0.08). As on ic_onenote the bottom-left arc is mostly hidden behind the
+#              badge and is fitted from the strip below it (y 392..418), 67 points at rms 0.15.
+#              NOTE the right-hand pair is 27.7 here against ic_onenote's 32.04/29.72, measured
+#              the same way at comparable rms. The page is otherwise the same shape to within
+#              0.3 in every edge, but Microsoft does not reuse the right corner radius between
+#              the two marks, so these are kept distinct rather than shared.
+#     badge    left 70.76 and bottom 388.81 off the silhouette where only the badge exists,
+#              right 224.50 and top 234.88 off the green/dark-green colour step; corner arc fit
+#              r 30.38, rms 0.09. That is 153.74 x 153.93 - within 0.2 of ic_powerpoint's and
+#              ic_onenote's badges in every dimension, the one part Microsoft does reuse across
+#              the Fluent Office marks, so all three carry the same plate at the same 22 gap.
+#   The X is the one contoured part, carried over from the first pass and re-verified against
+#   this tile: 1 contour, no counter, 34 points, IoU 0.9571 against the 0.5 isoline of the
+#   badge's locally-normalised coverage, bbox agreeing to within 0.5 units. It is drawn as a
+#   cutout in the background colour now rather than filled, since the badge beneath it is
+#   glyph colour.
+#   Gap 22 units, 6.4 px in the 192 tile and 1.6 px at 48, the same as the other two. Widths
+#   18/22/26 were rendered at both sizes and behave as they did there: below 22 the gap closes
+#   up at launcher size, above it reads as a drawn outline rather than as separation.
+#   Merged bbox x 70.76..388.82, y 91.25..419.75, centre (229.79, 255.50) - 25.6 left of the
+#   page's own centre, because the badge hangs out that side. Furthest points are the page's
+#   two right-hand corners, level at r 217.15 since their radii match, ahead of the badge's
+#   outer bottom-left at r 195.14. Scale 0.28918 lands that at r 62.8, the family reach.
+#   Now lights 6630 px against 5491 before - dropping the seams gives back what they cut out -
+#   and sits between ic_onenote (6522) and ic_onedrive (6826), where a filled page belongs.
+#   Filed under Productivity, next to the other Office icons.
+#   Components came from published appfilters, not a device - Excel is not installed here and
+#   no device is attached to this machine. com.microsoft.office.apphost.LaunchActivity is
+#   attested by Arcticons, snow and frost; Arcticons also carries
+#   com.microsoft.office.excel.excelMainActivity, the in-app document activity that older
+#   builds also exposed to the launcher, exactly as on ic_powerpoint. Both are taken (CandyBar
+#   and MaterialOS corroborate the apphost one). A launcher activity added since would be
+#   missing - confirm on the device the next time the app is installed.
+category = "Productivity"
+components = [
+    "com.microsoft.office.excel/com.microsoft.office.apphost.LaunchActivity",
+    "com.microsoft.office.excel/com.microsoft.office.excel.excelMainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.28918) translate(-229.79, -255.50)">
+        <!-- the page: soft corners on the left, tight ones on the right -->
+        <path fill="#D6DDF7" d="M 121.90 147.80 A 56.55 56.55 0 0 1 178.45 91.25 L 361.14 91.25 A 27.68 27.68 0 0 1 388.82 118.93 L 388.82 392.08 A 27.67 27.67 0 0 1 361.15 419.75 L 178.48 419.75 A 56.58 56.58 0 0 1 121.90 363.17 Z"/>
+        <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
+        <path fill="#313133" d="M 48.76 265.26 A 52.38 52.38 0 0 1 101.14 212.88 L 194.12 212.88 A 52.38 52.38 0 0 1 246.50 265.26 L 246.50 358.43 A 52.38 52.38 0 0 1 194.12 410.81 L 101.14 410.81 A 52.38 52.38 0 0 1 48.76 358.43 Z"/>
+        <!-- the badge -->
+        <path fill="#D6DDF7" d="M 70.76 265.26 A 30.38 30.38 0 0 1 101.14 234.88 L 194.12 234.88 A 30.38 30.38 0 0 1 224.50 265.26 L 224.50 358.43 A 30.38 30.38 0 0 1 194.12 388.81 L 101.14 388.81 A 30.38 30.38 0 0 1 70.76 358.43 Z"/>
+        <!-- the X, knocked out of the badge: one contour, no counter -->
+        <path fill="#313133" d="
+                  M 189.1 358 L 189.5 357 L 187.4 353 L 170 324 L 162.9 311 L 176 289
+                  L 189 266 L 167 265.8 L 166 266.1 L 154.5 287 L 153.5 288 L 153.4 289
+                  L 149 297.1 L 147.5 296 L 132.4 267 L 131 265.7 L 109 265.7 L 107.8 266
+                  L 108.5 268 L 126.3 299 L 133.2 312 L 106 357.2 L 107 358 L 128 358
+                  L 129 357.4 L 146.1 327 L 146.3 326 L 147 325 L 148 324.8 L 148.8 327
+                  L 160.6 349 L 161.7 352 L 165 357.5 L 167 358 Z"/>
+    </g>"""

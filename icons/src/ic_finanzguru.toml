@@ -1,0 +1,41 @@
+# 408. Finanzguru – Konten & Verträge (de.dwins.financeguru). German personal-finance app for accounts,
+#   contracts and subscriptions.
+#   Launcher component de.dwins.financeguru/de.dwins.financeguru.MainActivity observed from the official
+#   APK's AndroidManifest.xml (2.155.8, versionCode 2817, apkpure XAPK): the only activity with MAIN +
+#   LAUNCHER, no activity-aliases. Arcticons' SplashActivity does not exist in that build, so it is left
+#   out, as issue #329 asks; so is the malformed de.dwins.financeguru/de.dwins.financeguru entry.
+#   Paths are the app's own vector, not a trace: res/drawable/outline_guru.xml, the adaptive icon's
+#   monochrome layer, dumped with aapt2 — six filled paths in a 108 viewport drawing the guru as line
+#   art: turban with its knot loop and band, two eye dots, the moustache swept out to both sides, and
+#   the pointed beard with its curls. (The launcher foreground itself is PNG only.)
+#   Checked against the Play Store 512 tile, which is the same line drawing over a teal fill: the
+#   centrelines coincide everywhere at 6.725 px/unit, but this layer's lines are uniformly heavier
+#   (~1.65x the tile's ink), so the diff is an even rim along every line and IoU reads only 0.60 —
+#   a stroke-weight difference, not a geometry one. The heavier weight is what the designers chose for
+#   the single-colour icon and it is what keeps the lines open at pack size, so it is kept.
+#   Monochrome: kept as line art. The tile's teal fill cannot be carried in one colour without losing
+#   the inner lines (knot, band, curls) or the eyes and moustache tips that sit on the white face.
+#   In viewport space the drawing spans x=[34.51, 73.51], y=[21.50, 86.64] (39.0 x 65.1, tall) and is
+#   centred on its bounds (54.008, 54.070).
+#   Scale 1.9 gives a 74 x 124 px glyph with its furthest reach (the beard tip) at r = 61.7 px, inside
+#   the band. Ink is 2,751 px, well under the median, as for any line drawing, so reach sets the scale
+#   and the upper part of the band is used to keep the lines as heavy as possible. 1.8 (r 58.6) and
+#   1.7 (r 54.9) were rendered; both thin the lines for no gain.
+#   Tested at 48 px: the turban, beard and moustache silhouette read as the guru; the knot and beard
+#   curls close up into texture.
+category = "Finance"
+components = [
+    # Finanzguru (de.dwins.financeguru): German personal-finance app for accounts and contracts.
+    # MainActivity is observed from the official APK manifest (2.155.8): the only activity with MAIN +
+    # LAUNCHER, no aliases. Arcticons' SplashActivity is absent from that build and left out, as is its
+    # malformed package-only entry (issue #329). Confirm on a device.
+    "de.dwins.financeguru/de.dwins.financeguru.MainActivity",
+]
+glyph = """<g fill="#D6DDF7" transform="translate(96, 96) scale(1.9) translate(-54.008, -54.070)">
+        <path d="M41.18,55.09C41.29,55.12 41.39,55.14 41.5,55.14C41.69,55.14 41.89,55.08 42.06,54.99C42.34,54.83 42.54,54.57 42.62,54.26V54.26C42.67,54.1 43.62,51.28 46.95,46.94C49.06,44.22 51.37,41.72 53.82,39.53C58.44,43.76 61.23,47.5 62.76,49.92C64.46,52.61 65.03,54.29 65.03,54.29C65.18,54.78 65.63,55.11 66.15,55.11C66.32,55.11 66.46,55.07 66.6,54.98L66.7,54.94C67.11,54.79 67.39,54.41 67.43,53.97L68.95,36.57V36.52C68.95,33.76 68.18,31.04 66.73,28.66C66.72,28.64 66.71,28.62 66.7,28.6L66.66,28.53C63.9,24.13 59.12,21.5 53.88,21.5H53.62C45.43,21.65 38.79,28.45 38.82,36.65L40.33,54.02C40.35,54.53 40.7,54.97 41.18,55.09V55.09ZM61.28,38.14C60.8,37.74 60.08,37.78 59.63,38.27C59.22,38.75 59.27,39.47 59.75,39.91C61.87,41.78 63.87,43.83 65.7,45.99C65.74,46.03 65.77,46.06 65.81,46.1L65.48,49.86C63.89,47.13 60.9,42.88 55.59,37.97C58.64,35.39 61.91,32.98 65.31,30.8C66.19,32.54 66.65,34.48 66.65,36.44L66.09,42.89C64.53,41.19 62.92,39.59 61.28,38.14L61.28,38.14ZM54.09,30.04C54.38,30.21 55.04,31.36 55.04,33.36C55.04,34.39 54.54,35.36 54.09,36.02C53.64,35.35 53.15,34.39 53.15,33.36C53.15,31.36 53.8,30.2 54.09,30.04ZM57.38,33.53C57.38,33.48 57.38,33.42 57.38,33.36C57.38,30.09 56,27.72 54.09,27.72C52.19,27.72 50.81,30.09 50.81,33.36C50.81,35.16 51.7,36.72 52.4,37.66C46.99,42.56 43.92,46.88 42.29,49.65L42.01,46.38C42.4,45.57 44.46,41.5 49.08,36.23C49.5,35.74 49.44,35 48.96,34.58C48.72,34.38 48.42,34.28 48.11,34.3C47.8,34.32 47.51,34.47 47.31,34.7C44.69,37.7 42.86,40.3 41.65,42.25L41.16,36.59C41.17,29.54 46.87,23.81 53.88,23.8L54.09,23.82H54.13C58.05,23.9 61.73,25.78 64.07,28.88C61.71,30.38 59.47,31.94 57.38,33.53H57.38Z"/>
+        <path d="M73.12,59.02L73.1,59.01C72.62,58.6 71.9,58.65 71.46,59.12C69.91,60.87 67.72,61.96 65.39,62.17C65.16,59.37 63.94,56.77 61.9,54.8C59.73,52.69 56.89,51.53 53.88,51.53C50.88,51.53 48.02,52.69 45.85,54.79C43.82,56.76 42.6,59.35 42.38,62.14C40.12,61.89 38.07,60.83 36.56,59.13C36.36,58.89 36.06,58.75 35.75,58.73C35.44,58.71 35.13,58.81 34.92,59.01C34.68,59.21 34.53,59.51 34.51,59.82C34.49,60.14 34.6,60.45 34.8,60.67C36.74,62.84 39.47,64.21 42.36,64.48C42.51,66.81 43.27,71.84 46.81,77.09C50.24,82.2 51.02,83.53 51.26,84.21C51.37,84.5 51.58,84.73 51.85,84.87C52.14,85.01 52.46,85.03 52.76,84.92C53.13,84.78 53.41,84.46 53.51,84.09C53.74,83.53 53.95,82.96 54.16,82.37C54.31,83.35 54.39,84.43 54.26,85.2C54.23,85.3 54.22,85.4 54.22,85.5V85.53C54.24,85.92 54.46,86.27 54.77,86.45C54.9,86.54 55.04,86.6 55.2,86.63L55.4,86.64C55.47,86.64 55.54,86.63 55.6,86.62L55.67,86.61C55.72,86.59 55.77,86.58 55.81,86.56L55.86,86.54C56.03,86.47 56.18,86.36 56.3,86.21C57.81,84.69 64.95,76.86 65.41,64.5C68.4,64.29 71.22,62.91 73.23,60.66C73.64,60.18 73.59,59.46 73.12,59.03V59.02ZM49.57,59.86C48.2,61.09 46.53,61.86 44.72,62.11C45.16,57.91 48.4,54.53 52.58,53.94C52.35,56.2 51.27,58.33 49.57,59.86V59.86ZM63.08,62.09C59.01,61.43 55.85,58.08 55.41,53.97C59.48,54.64 62.64,57.99 63.08,62.09ZM52.66,79.36C52.49,79.92 52.33,80.46 52.16,80.96C51.45,79.82 50.38,78.19 48.75,75.78C45.63,71.14 44.89,66.61 44.72,64.45C48.82,63.99 52.36,61.34 54,57.59C55.61,61.27 59.08,63.92 63.11,64.43C62.78,72.98 58.87,79.32 56.51,82.4C56.32,80.79 55.8,78.3 54.49,77.99L54.45,77.98C54.39,77.97 54.31,77.96 54.21,77.96C53.78,77.96 53.01,78.15 52.66,79.36H52.66Z"/>
+        <path d="M53.48,71C53.67,71 53.82,70.94 53.94,70.9L54.05,70.87L54.11,70.83C56.47,69.24 57.89,66.48 57.8,63.61C57.8,62.97 57.29,62.46 56.64,62.46H56.57C55.91,62.5 55.42,63.03 55.46,63.66C55.52,65.72 54.54,67.65 52.85,68.84C52.49,69.04 52.28,69.42 52.28,69.86V69.89C52.3,70.2 52.43,70.48 52.64,70.69C52.85,70.89 53.13,71 53.42,71C53.44,71 53.45,71 53.47,71L53.48,71Z"/>
+        <path d="M57.63,49.44C57.63,50.29 58.32,50.98 59.17,50.98C60.02,50.98 60.71,50.29 60.71,49.44C60.71,48.59 60.02,47.9 59.17,47.9C58.32,47.9 57.63,48.59 57.63,49.44Z"/>
+        <path d="M54.32,76.67C54.47,76.67 54.7,76.63 54.91,76.51L54.94,76.49C58.52,74.05 60.59,70.01 60.46,65.68C60.45,65.03 59.94,64.53 59.3,64.53H59.22C58.57,64.57 58.08,65.1 58.12,65.73C58.24,69.23 56.58,72.51 53.69,74.51C53.34,74.7 53.12,75.09 53.12,75.53V75.56C53.14,75.87 53.27,76.15 53.49,76.36C53.7,76.56 53.97,76.67 54.26,76.67C54.28,76.67 54.3,76.67 54.32,76.67Z"/>
+        <path d="M47.39,49.44C47.39,50.29 48.08,50.98 48.93,50.98C49.78,50.98 50.47,50.29 50.47,49.44C50.47,48.59 49.78,47.9 48.93,47.9C48.08,47.9 47.39,48.59 47.39,49.44Z"/>
+    </g>"""

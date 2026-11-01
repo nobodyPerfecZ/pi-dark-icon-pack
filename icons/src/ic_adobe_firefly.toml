@@ -1,0 +1,14 @@
+# Adobe Firefly (com.adobe.firefly, #433).
+#   Traced off the Play 512 tile: white "Fi" with a four-point star as the dot of the i, on red.
+#   The block stands in for the pack's circle. Coverage from G (ground 16, ink 255): 3 rings,
+#   74 nodes, IoU 0.9975, area within 0.2 %, bbox exact (x 128..400, y 79..372).
+#   The star lifts the bbox, so the mark sits on its enclosing circle (258, 230), r 192.
+#   Scale 0.34, as ic_premiere and ic_lightroom, so the letters match -> 92 x 99, reach 65.4, ink 5090.
+#   Tested at 48 px: reads cleanly, the star stays clear of the i.
+category = "Media"
+components = [
+    # Adobe Firefly. Component observed on the device (SM-S931B, Android 17) by the icon request
+    # (#433): one launcher activity; Arcticons carries the same component.
+    "com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-258, -230)" d="M336.5,168.7 333.5,168.8 330.5,167.7 327.5,165.1 326.0,162.5 325.6,158.5 330.8,135.5 330.8,130.5 328.5,126.6 312.0,108.5 310.5,104.5 311.4,99.5 313.5,96.7 315.5,95.1 319.5,94.1 321.5,94.2 345.5,99.7 348.3,99.5 350.5,98.8 352.4,97.5 371.5,80.2 374.5,79.2 376.5,79.1 380.5,80.2 382.5,81.8 384.6,84.5 385.3,88.5 384.8,92.5 380.1,112.5 380.1,117.5 382.5,121.5 399.0,139.5 400.0,141.5 400.4,144.5 399.5,148.4 397.5,151.2 395.5,152.7 391.5,153.8 389.5,153.8 365.5,148.2 362.5,148.4 358.5,150.4 340.5,167.0ZM194.5,372.2 129.5,372.2 128.5,372.0 128.1,371.5 128.2,130.5 129.5,130.0 304.5,130.2 304.9,131.5 304.9,186.5 304.5,187.5 196.5,187.7 195.3,188.5 195.4,227.5 195.6,228.5 196.5,229.0 291.5,229.0 292.1,229.5 292.2,285.5 291.5,286.6 196.5,286.5 195.5,287.3 195.5,371.5ZM386.5,372.1 324.5,372.2 323.8,371.5 323.8,184.5 324.5,183.6 385.5,183.6 386.5,183.6 387.1,184.5 387.1,371.5Z"/>"""

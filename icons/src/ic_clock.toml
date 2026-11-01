@@ -1,0 +1,8 @@
+# 14. Clock
+category = "Google"
+components = [
+    "com.google.android.deskclock/com.android.deskclock.DeskClock",
+    "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage",
+]
+glyph = """<circle cx="96" cy="96" r="44" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+    <path d="M 96 96 L 96 68 M 96 96 L 118 96" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>"""

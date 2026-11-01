@@ -1,0 +1,82 @@
+# 337. Revolut (com.revolut.revolut). Traced off the Play 512 tile: flat white ground, the
+#   black R monogram, nothing else - no gradient, no shadow, no wordmark.
+#   First icon in this batch where the INK is the dark tone and the ground the light one,
+#   so the field is inverted: coverage = (255 - max_channel) / 255 rather than the
+#   min_channel form the others use. The ground is flat, so no inpainting.
+#   The monochrome call follows ic_medimops and the momox family: a white ground cannot
+#   become the circle, because the pack's circle is a flat #313133 that never takes the
+#   source's ground, so the R becomes the glyph and the circle stays flat.
+#   Structurally this is the easiest mark the pack has taken: TWO contours and no holes at
+#   all. The bar, bowl and leg are one shape, the vertical stem is a second detached one,
+#   and the bowl's inside is NOT a counter - it opens leftward into the same gap that
+#   separates the stem. That gap is the whole idea of the mark and it survives monochrome
+#   untouched, so unlike ic_waze or ic_strava there was no separation problem to solve.
+#   Douglas-Peucker at the standard 0.4: 56 points for the main shape at IoU 0.9968, 9 for
+#   the stem at 0.9990, 0.9975 for the pair, and 0.109 px in the 192 tile. The mark is
+#   mostly straight-edged - the stem is a true rectangle, 133.33..198.33 by 167.33..429.67,
+#   so 65.0 x 262.3, and its left edge sits on x 133.33 flush with the bar's, the two built
+#   on a shared left margin - so the ic_strava line-refit was considered and dropped: the
+#   bowl is a genuine curve, so there is no fixed vertex count to refit the outline to.
+#   What DP leaves behind is corner chamfers of about 0.7 units where the isoline cuts an
+#   antialiased corner at 45 degrees, which is 0.2 px in the 192 tile.
+#   Measured bbox x 133.33..410.89, y 81.33..429.67 (277.6 x 348.3, aspect 0.80), centre
+#   (272.11, 255.50).
+#   Centring produced the most interesting result of the batch, so it is worth setting out.
+#   Revolut's own tile is centred on the INK, not the bbox: the ink centroid (257.64,
+#   246.59) misses the tile centre by only (+2.1, -8.9) where the bbox centre misses it by
+#   (+16.6, +0.0). The designers pushed the mark right to compensate for the leg tapering
+#   away at the lower right. The pack still bbox-centres - but the first comparison
+#   rendered here was NOT a fair test, because moving the centre also changes rmax and
+#   therefore silently rescales the glyph. Re-rendered at a COMMON scale the answer is
+#   clear and it is not a matter of taste: centred on the centroid the reach goes from 60.8
+#   to 65.2 at the same size, and the leg tip crowds the circle. That is the general reason
+#   the bbox rule is right for THIS pack - the frame is a CIRCLE, and the bbox centre is
+#   what minimises the maximum radius, which is the exact quantity the sizing rule is
+#   calibrated on. A square frame would favour the centroid, which is presumably why the
+#   source tile uses it.
+#   Furthest point is the bar's top-left corner at (134.0, 81.3), r 222.28 - a square
+#   corner, so the reach here is thrown by a corner rather than by mass, the case the style
+#   guide flags.
+#   Scale 0.27353 puts that at a nominal r 60.8, measured 59.7 with 3967 lit px. Of the 54
+#   icons in the pack at density 0.31-0.41 the median reach is 60.8 and the median ink
+#   4047, so it lands on both.
+#   Strokes come out 15.32 px thinnest, 16.59 median and 22.43 thickest in the 192 tile -
+#   the heaviest-stroked glyph of this batch by some way, so nothing is near the edge at
+#   48 px. Checked there anyway: the gap between the stem and the bar stays open, which is
+#   what makes this a Revolut R rather than a plain one.
+#   Component com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity comes from
+#   published appfilters rather than `adb ... query-activities` - no device was reachable -
+#   and is corroborated by Arcticons, snow and frost. It is the only one: no alternate-icon
+#   aliases and no legacy names. Not mapped: com.revolut.business and com.revolut.junior,
+#   which are separate apps carrying their own icons. The Play archived-app stub is left
+#   out as usual - note in passing that Arcticons maps a com.revolut.junior archive stub to
+#   its parent "revolut" drawable, which looks like an error in that pack; either way it is
+#   a different package.
+category = "Finance"
+components = [
+    # Revolut: not installed here and no device was reachable, so the component comes
+    # from published appfilters; Arcticons, snow and frost all carry exactly this one
+    # and nothing else -- no alternate-icon aliases, no legacy names. Not mapped:
+    # com.revolut.business and com.revolut.junior, separate apps with their own icons.
+    # The Play archived-app stub is left out (Arcticons maps a com.revolut.junior stub
+    # to its parent drawable, which looks like an error there; different package
+    # either way). Confirm on a device the next time Revolut is installed.
+    "com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.27353) translate(-272.11, -255.50)">
+        <!-- one even-odd path, two disjoint subpaths: the R's bar, bowl and leg as one
+             shape, then the detached vertical stem. The bowl's inside opens left into the
+             gap between the two, so there is no counter to cut -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 134.0 81.3 L 133.3 82.0 L 133.3 136.0 L 134.0 137.3 L 298.0 137.5 L 308.0 139.7 L 315.0 142.8
+              L 321.0 146.5 L 329.0 154.1 L 333.3 160.0 L 336.3 166.0 L 338.4 173.0 L 339.4 181.0
+              L 339.2 187.0 L 337.3 196.0 L 333.4 205.0 L 330.0 209.9 L 325.0 215.4 L 319.0 220.1
+              L 311.0 224.3 L 304.0 226.4 L 297.0 227.4 L 232.0 227.4 L 230.1 228.0 L 228.4 230.0
+              L 228.2 232.0 L 228.6 283.0 L 334.0 429.4 L 410.0 429.7 L 410.9 429.0 L 306.5 284.0
+              L 307.0 283.2 L 325.0 280.4 L 335.0 277.3 L 348.0 271.5 L 358.0 265.4 L 367.0 258.4
+              L 376.5 249.0 L 386.2 236.0 L 393.2 223.0 L 398.3 209.0 L 400.3 200.0 L 401.8 183.0
+              L 401.2 170.0 L 397.3 152.0 L 393.5 142.0 L 387.3 130.0 L 380.4 120.0 L 370.0 108.6
+              L 356.0 97.6 L 346.0 91.8 L 337.0 87.8 L 319.0 82.8 L 304.0 81.3 L 135.0 81.3 L 134.0 81.3 Z
+              M 134.0 167.3 L 133.3 168.0 L 133.3 429.0 L 134.0 429.7 L 198.0 429.4 L 198.3 168.0
+              L 197.0 167.3 L 135.0 167.3 L 134.0 167.3 Z"/>
+    </g>"""

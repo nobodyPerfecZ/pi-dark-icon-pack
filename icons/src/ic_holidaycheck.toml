@@ -1,0 +1,50 @@
+# 395. HolidayCheck (com.holidaycheck). Hotel reviews and package-holiday booking.
+#   Launcher component observed from the app's real APK manifest: no icon pack carries HolidayCheck
+#   (Arcticons, Delta-Icons and Lawnicons all miss it) and no device was reachable, so it comes from
+#   the decompiled-manifest dump in a security-research dataset (beerphilipp/taptrap,
+#   vulnerable_app_detection/results/2025-05-20/output/com.holidaycheck.json). Of its 54 activities
+#   exactly ONE carries MAIN + LAUNCHER and there are no activity-aliases:
+#   com.holidaycheck.splash.SplashActivity. That is the manifest itself rather than a second-hand
+#   appfilter entry, but it is the 2024-12-18 build; confirm on the device when the app is installed.
+#   Traced from the official Play Store 512 tile (com.holidaycheck); HolidayCheck has no standalone
+#   symbol — the tile is the two-line wordmark plus the six rating dots — and publishes no vector, so
+#   this is a bitmap trace, verified against the tile's own pixels at IoU 0.9750.
+#   The six dots ARE part of the mark (they are HolidayCheck's rating dots and appear in the brand
+#   lockup), so unlike ic_ups's ® they are kept. They are yellow in the source against white type;
+#   both collapse to the glyph colour and stay separate on their own, because the artwork already
+#   leaves a band of ground between the dots and the word above.
+#   Traced at 768 px, chosen for a slightly different reason than the recent entries. All four
+#   resolutions render the SAME picture at 192 px — ink 1,345 / 1,357 / 1,356 / 1,361 for
+#   512 / 768 / 1024 / 1536 — so accuracy is not the deciding factor (IoU 0.9688 / 0.9750 / 0.9802 /
+#   0.9898; 1536 costs 2.6x the path data for a difference of 4 px of ink). 512 was rejected only
+#   because it lands the mark at 99 px wide instead of the 100 px the scale targets; 768 is the
+#   cheapest that reproduces the intended width exactly.
+#   Traced as an outline, NOT set as a <text> element, as with ic_shein, ic_flink, ic_uber_eats,
+#   ic_wolt, ic_gls and ic_tier.
+#   In the tile's 512 coordinate space, the mark bounds span x=[64.00, 447.75] (width 383.75) and
+#   y=[124.00, 388.75] (height 264.75), centered at (255.88, 256.38).
+#   Centered with transform="translate(96, 96) scale(0.2606) translate(-255.88, -256.38)".
+#   SIZED BY WIDTH, on the pack's wordmark convention rather than the r ≈ 58–66 symbol band: scale
+#   0.2606 puts it at exactly 100 px wide, with ic_rewe 100, ic_uber_eats 100, ic_wolt 100, ic_gls
+#   100, ic_bzst_iban 99, ic_check24 99, ic_otto 99, ic_ebay 99, ic_tier 99, ic_flink 98. Its
+#   r = 58.7 px follows from the block being three rows tall (two words plus the dot row, h 68 px);
+#   compare the two-line ic_uber_eats at r 62.1 and the one-line ic_rewe at r 50.8, both at the same
+#   width.
+#   Ink weight: 1,357 px — half of ic_uber_eats (2,671) at a comparable size, because HolidayCheck
+#   sets its name in a light-weight sans where Uber Eats uses a heavy one. That is faithful to the
+#   source, not an under-scale.
+#   Monochrome: no cutouts needed; fill-rule="evenodd" opens the counters of the "o", "d", "a", "e"
+#   and "C".
+#   Tested at 48 px: soft, like ic_check24 — seven light characters per line is at the format's limit
+#   — and the dot row reads as a dotted band rather than six countable dots. No scale inside the
+#   wordmark convention improves either.
+category = "Lifestyle"
+components = [
+    # HolidayCheck (com.holidaycheck): Hotel reviews and package-holiday booking.
+    # No icon pack carries HolidayCheck (Arcticons, Delta-Icons, Lawnicons all miss it) and no
+    # device was reachable, so the component comes from the decompiled APK manifest in a
+    # security-research dataset (beerphilipp/taptrap, results 2025-05-20): of 54 activities exactly
+    # one carries MAIN + LAUNCHER, no aliases. APK was the 2024-12-18 build; confirm on a device.
+    "com.holidaycheck/com.holidaycheck.splash.SplashActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2606) translate(-255.88, -256.38)" d="M73.4,387.9C63.8,384.1 61.1,371.6 68.4,364.4C79.3,353.6 97.2,365.3 91.7,379.7C89,386.6 80.1,390.6 73.4,387.9ZM129.6,387.4C119.4,382.8 118.6,368 128.3,362.3C142.2,354.2 157,371.7 146.4,383.8C142.4,388.5 135.3,390 129.6,387.4ZM188.2,388.2C186.1,387.8 181.4,383.5 179.9,380.5C173.1,367.1 190.9,353.7 202.1,363.9C213.9,374.5 204.2,391.3 188.2,388.2ZM244.3,387.4C228.6,379.9 237.1,356.1 253.8,360.6C265.4,363.7 268,379.8 258,386.4C254.4,388.8 248.1,389.3 244.3,387.4ZM302.1,388C296.2,386.1 291.8,377.8 293.3,371.4C297.2,355.1 321.3,357.7 321.5,374.3C321.6,384.2 312,391 302.1,388ZM358.3,387.4C348,382.7 347.2,368 357.1,362.3C370.4,354.5 385,370.6 375.8,382.8C371.7,388.2 364.4,390.2 358.3,387.4ZM98.3,332.3C77.8,328.4 65.5,314 64.2,292.3C62.6,263.8 85.8,243.2 115.1,247.3C126.2,248.9 127.5,249.9 126.9,256C126.4,261.7 126.4,261.7 120.5,259.7C101.4,253.3 81.8,263.5 78,281.8C72.4,308.5 94.5,328.7 120.6,320.7C126.8,318.8 127.3,319.2 127.3,325.3C127.3,329.8 127.3,329.9 125.2,330.9C120,333.3 107,334 98.3,332.3ZM230.3,332.3C218.3,329.7 210.2,321.5 208.1,309.7C203.8,286.5 215.4,269.7 235.6,269.7C252.3,269.7 259.9,277.1 262.7,296.2C263.9,304.8 266,304 240.9,304L219.2,304L219.7,306.8C222.2,321.8 236.2,327.7 252.8,320.7C258.3,318.4 258.5,318.5 258,328.1C257.9,331.8 240.1,334.5 230.3,332.3ZM293.3,332.1C259.8,323.4 264,272.2 298.6,269.6C310.2,268.7 315.6,270.9 314.9,276.3C314.4,280.8 314.2,280.9 309.3,279.7C293.5,276 283,284.6 283,301.3C283,318.3 294.4,327.3 309.7,322.6C312.1,321.9 314.4,321.5 314.7,321.8C315.5,322.6 315.7,329.9 314.8,330.8C312.4,333.2 300.4,334 293.3,332.1ZM141.8,330.8C140.1,329 140.1,245.8 141.7,243.5C143.2,241.4 150.9,241.3 152,243.3C152.4,244.1 152.7,251.2 152.7,261.7L152.7,278.8L155.3,276C164.7,266.2 183.9,267.3 191.1,278.2C194.8,283.6 195.3,288 195.3,310.6C195.3,333.3 195.7,332 189.7,332C183.7,332 184,332.9 184,313.5C184,285.6 182,279.8 172,278.8C157.6,277.4 152.7,286.5 152.7,313.9C152.7,332.4 152.8,332 146.6,332C143.8,332 142.6,331.7 141.8,330.8ZM326.4,331C325.1,329.7 324.8,245.7 326,243.3C326.8,241.8 334.5,241.4 335.9,242.8C336.5,243.4 336.7,250.1 336.7,268.7C336.7,282.5 336.8,294 337.1,294.2C337.3,294.4 342.8,289.2 349.2,282.6L361,270.7L367.9,270.7C376.6,270.7 376.6,270.9 367.9,279.2C364.2,282.8 358.3,288.4 354.8,291.7L348.5,297.8L354.4,304C371.9,322.4 378.3,329.5 378.3,330.5C378.3,332.6 365.1,332.5 363.2,330.5C361.2,328.5 358.6,325.5 350.3,316C346.7,311.8 342.6,307.2 341.3,305.8C340.1,304.4 338.8,302.8 338.5,302.3C337,299.7 336.7,302.2 336.7,316C336.7,329.8 336.6,330.7 335.4,331.3C333.4,332.4 327.6,332.2 326.4,331ZM250.7,293.5C250.7,281.1 235.4,274.2 225.7,282.1C222.6,284.7 219.4,291.5 219.9,294.8C220,295.1 226.9,295.3 235.3,295.3L250.7,295.3L250.7,293.5ZM408.2,248.8C403.2,244.9 403.1,244.7 405.5,238.6C406.5,235.9 408.9,229.7 410.7,224.9L414.1,216.1L407.3,197.5C403.6,187.3 399.4,175.8 398,172C396.6,168.2 394.7,162.9 393.7,160.4C390.9,152.9 391,152.7 397.3,152.7C404,152.7 403.2,151.6 409.3,170.3C416.5,192.4 419.4,200.9 419.9,201.5C420.2,201.8 424,191.3 428.3,178.2C437.6,150.2 436.2,152.7 442.4,152.7C448.7,152.7 448.7,152.6 445.2,162.2C443.5,166.7 440.3,175.4 438,181.7C435.8,187.9 432.6,196.7 430.9,201.1C429.3,205.6 426.8,212.6 425.4,216.8C423.9,220.9 420.9,229.6 418.6,236C416.4,242.4 414.4,248.3 414.2,249.1C413.5,252.2 412.4,252.1 408.2,248.8ZM165,214.1C130,203.9 136.6,151.3 172.9,151.3C192.1,151.3 203.7,163.3 203.7,183.3L203.7,192.3L201.1,197.5C194.4,211.4 179.3,218.2 165,214.1ZM283,214.4C259,208.5 255.6,164 278.4,153.6C287.8,149.3 300.5,151.1 307.1,157.8L310,160.6L310,143.1C310,130.4 310.2,125.4 310.8,124.8C311.8,123.8 319.5,123.8 320.5,124.8C322.1,126.4 321.6,212.5 320,213.3C315.7,215.7 309.8,213.2 310,209.1C310.2,205.8 310.1,205.8 307.9,208C301.9,214 291.8,216.6 283,214.4ZM349.7,214.9C344.9,213.8 343.2,213.1 340.4,211.3C332.1,205.7 330.7,192.6 337.6,184.9C343.1,178.7 349.2,176.7 363.2,176.2L373.3,175.8L373.3,173.8C373.3,162 359.7,156.8 346.4,163.5C342.9,165.2 340.9,164.7 340.3,161.7C339.6,158 340.1,157.1 344,155.2C356.2,149.1 373.9,150.7 379.8,158.5C384.7,165.1 385.3,168.8 385.3,193.4C385.3,215.3 385.7,214 379.5,214C375.4,214 374.7,213.2 374.7,209.1L374.7,205.8L373.3,207.6C368.8,213.3 357.7,216.7 349.7,214.9ZM65.2,213.3C63.9,212.5 63.3,133.4 64.6,131.4C65.4,130.1 72.6,129.6 74.6,130.6C75.9,131.3 76,131.8 76.2,148.2L76.3,165L96,165L115.7,165L116,148.2C116.4,129.3 116,130.5 121.5,130.1C128.6,129.7 128,125.7 128,171.9C128,217.4 128.5,214 122.3,214C115.7,214 116,214.9 116,194L116,176L96,176L76,176L76,194.2C76,207.5 75.8,212.6 75.2,213.2C74.2,214.2 66.8,214.2 65.2,213.3ZM217.2,213.3C215.7,212.4 215.3,126.3 216.8,124.8C217.8,123.8 225.5,123.8 226.5,124.8C227.1,125.4 227.3,136.3 227.3,169.8L227.3,214L222.8,214C220.4,214 217.8,213.7 217.2,213.3ZM243.2,213.3C241.7,212.4 241.3,154.9 242.8,153.5C243.9,152.3 251.6,152.4 252.6,153.6C253.1,154.2 253.3,162.8 253.2,184.1L253,213.7L248.7,213.8C246.3,213.9 243.8,213.7 243.2,213.3ZM179.6,204.6C189.3,201 194.5,187.4 190.9,175.3C185,155.3 160.3,156.1 155,176.5C150.3,194.7 164.1,210.4 179.6,204.6ZM297.2,204.9C313.9,199.5 314,167.1 297.4,161.4C285.1,157.2 275.8,166.2 275.7,182.3C275.7,199.6 284.7,209 297.2,204.9ZM363,204.9C369.9,202.7 373.6,197 373.2,189.3L373,185L368,184.8C353.7,184.2 345.6,188.4 345.7,196.4C345.8,203.9 354,207.9 363,204.9ZM241.3,133.3C241.3,126.2 241.8,125.8 249.3,126.1L253.7,126.3L253.9,131.9C254.1,139.1 253.9,139.3 246.9,139.3L241.3,139.3L241.3,133.3Z"/>"""

@@ -1,0 +1,29 @@
+# 284. Pixel Launcher. Traced off the 512 Play tile for
+#   com.google.android.apps.nexuslauncher (no public Play page; tile via the Wayback
+#   snapshot) by masking the white ring and G on the blue tile, then vectorising that mask -
+#   the geometry is measured from the artwork, not eyeballed. Traced outline spans x 65-452,
+#   y 59-458, centred on (258.5, 258.9); its furthest point is at r 206, so scale 0.3011
+#   lands it at r 62 in the 192 tile.
+category = "Launchers"
+components = [
+    # The Apply screen draws one of these next to every launcher it offers, installed or not,
+    # so the pack has to carry them all. Picker-only: launcher components can only be read off
+    # a device that has the launcher installed, and guessing one would map the icon to nothing
+    # at best. List them in `components` once verified with `adb ... query-activities`.
+]
+glyph = """<g transform="translate(96, 96) scale(0.3011) translate(-258.5, -258.9)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M244.0 458.4C191.5 454.1 148.4 434.6 112.9 399.1C57.4 343.6 39.1 262.8 65.0 188.5
+              C99.2 90.7 204.5 34.1 305.0 59.5C414.3 87.1 480.5 198.3 452.0 306.7
+              C431.3 385.8 365.9 444.5 285.5 456.4C275.2 457.9 251.9 459.1 244.0 458.4ZM290.0 440.0
+              C356.6 427.7 412.0 379.3 433.5 314.7C473.6 194.4 383.0 69.0 256.0 69.0
+              C153.0 69.0 69.0 153.0 69.0 256.0C69.0 350.5 139.7 430.1 234.3 442.0
+              C246.5 443.5 277.0 442.4 290.0 440.0ZM239.5 360.9C197.4 352.5 166.4 323.2 155.3 281.1
+              C151.5 266.9 151.5 243.8 155.3 229.7C172.4 165.5 241.4 131.9 301.5 158.5
+              C308.7 161.7 322.4 170.7 326.2 174.7L329.0 177.6L314.1 192.4L299.2 207.3L292.7 202.6
+              C274.4 189.5 249.6 188.2 228.5 199.3C220.5 203.5 208.3 215.7 203.7 224.0
+              C184.7 258.7 200.0 301.5 236.8 316.4C244.1 319.3 245.2 319.5 258.5 319.5
+              C273.7 319.5 277.7 318.6 289.5 312.7C300.8 307.1 312.0 292.9 314.5 281.2L315.2 278.0L286.6 278.0
+              L258.0 278.0L258.0 257.5L258.0 237.0L308.0 237.0L358.0 237.0L358.7 239.8
+              C360.2 245.1 359.5 273.0 357.6 281.8C349.0 322.6 324.7 348.9 286.2 359.2
+              C277.3 361.5 248.1 362.6 239.5 360.9Z"/>
+    </g>"""

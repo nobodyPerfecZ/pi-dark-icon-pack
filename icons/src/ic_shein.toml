@@ -1,0 +1,48 @@
+# 384. SHEIN (com.zzkko). Global fast-fashion online shop.
+#   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+#   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.zzkko.json). Of its 254
+#   activities exactly ONE carries MAIN + LAUNCHER — com.shein.welcome.WelcomeActivity — with no
+#   activity-aliases. The other three below are older names for the same welcome screen, attested by
+#   Arcticons, Delta-Icons and Lawnicons; the class has migrated
+#   com.zzkko.bussiness.login.ui -> com.zzkko.bussiness.welcome -> com.shein.user_service.welcome ->
+#   com.shein.welcome, so all four are mapped and users on older builds still resolve. Left out:
+#   com.google.android.archive.ReactivateActivity, the Play archived-app stub, on the
+#   ic_sketchbook/ic_waze precedent. The APK analysed was the 2024-12-18 build; confirm on the
+#   device the next time the app is installed.
+#   Traced from the official Play Store 512 tile (com.zzkko); SHEIN publishes no vector and
+#   simple-icons has no entry, so this is a bitmap trace, made with potrace off a 768-px render of
+#   the tile and verified against the tile's own pixels at IoU 0.9953 (1024 px reached 0.9962 for
+#   3.5x the path data). The letterform is traced as an outline, NOT set as a <text> element — the
+#   ~19 <text> SVGs elsewhere in this file are a legacy shortcut that renders in whatever font the
+#   rasteriser happens to pick, and ic_uestra and ic_zdf have already had to be replaced for it.
+#   The emblem is the SHEIN wordmark's "S" alone: a bold, high-contrast letterform with flat-cut
+#   terminals and a spine that thins sharply at the waist.
+#   In the tile's 512 coordinate space, the mark bounds span x=[152.25, 361.75] (width 209.50) and
+#   y=[118.00, 391.75] (height 273.75), centered at (257.00, 254.88).
+#   Centered with transform="translate(96, 96) scale(0.44) translate(-257, -254.88)".
+#   Scale 0.44 places the furthest reach — the top-right and bottom-left terminals — at r = 63.1 px
+#   from center (leaving a 20.9 px margin to the r=84 canvas circle), inside the pack's r ≈ 58–66
+#   band. Ink weight: 5,677 px, level with its shopping neighbours ic_zalando (5,811) and just under
+#   ic_amazon (6,598). Those two sit at a lower r (53.5 and 54.5) because they are compact solid
+#   shapes, whereas a tall open letterform needs more reach to carry the same weight — which is why
+#   both signals are quoted here rather than matching r alone. Rendered beside all three before
+#   choosing; 0.40 (r 57.4) read as undersized next to them.
+#   The mark spans x in [51, 141] and y in [36, 155] — clearly taller than wide, as the letter is.
+#   Monochrome: the source is one flat colour on a plain ground, so it maps directly with no cutouts.
+#   Tested at 48 px: the waist thins but does not break, and the counters stay open.
+category = "Shopping"
+components = [
+    # SHEIN (com.zzkko): Global fast-fashion online shop.
+    # com.shein.welcome.WelcomeActivity is observed from the real APK manifest (beerphilipp/taptrap
+    # dump, results 2025-05-20): of 254 activities it is the only one with MAIN + LAUNCHER, no
+    # aliases. The other three are older names for the same welcome screen, attested by Arcticons,
+    # Delta-Icons and Lawnicons -- the class migrated com.zzkko.bussiness.login.ui ->
+    # com.zzkko.bussiness.welcome -> com.shein.user_service.welcome -> com.shein.welcome -- so all
+    # four are mapped and older builds still resolve. Left out: the Play archived-app stub, on the
+    # ic_sketchbook/ic_waze precedent. APK was the 2024-12-18 build; confirm on a device.
+    "com.zzkko/com.shein.welcome.WelcomeActivity",
+    "com.zzkko/com.shein.user_service.welcome.WelcomeActivity",
+    "com.zzkko/com.zzkko.bussiness.welcome.WelcomeActivity",
+    "com.zzkko/com.zzkko.bussiness.login.ui.WelcomeActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.44) translate(-257, -254.88)" d="M247.3,391.6C246,391.5 241.7,391 237.7,390.6C213.6,388.3 192.8,381.8 174,370.8C165.2,365.6 152.7,357.1 152.7,356.3C152.7,355.9 154.5,353.9 156.8,351.9C159.1,350 164.8,344.9 169.3,340.7C194.3,317.7 192,319.4 195.2,321.9C197.4,323.6 200.9,325.9 205,328.5C246,353.6 302,346.6 302,316.4C302,299.5 292.1,292.5 246,276.8C217.3,267 207.3,262.5 193.8,253.6C140.6,218.3 153.7,145.4 217,124.4C251.3,113 303.5,117.4 332.2,134.1C334,135.2 335.6,136 335.8,136C336.4,136 349.1,144.6 351.6,146.8L354.2,149L340.3,161.7C332.6,168.6 324.6,176 322.4,178C320.1,180 317.5,182.4 316.5,183.2L314.7,184.8L311.9,182.5C277.5,154.8 219.6,161.8 219.7,193.7C219.8,210 233,219.2 278.3,234C326.7,249.9 350.7,267.8 358.6,294.1C370.9,334.6 348.9,371 303.1,386.4C289.8,390.8 262.9,393.3 247.3,391.6Z"/>"""

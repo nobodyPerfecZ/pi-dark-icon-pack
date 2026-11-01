@@ -14,7 +14,7 @@
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-442-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-444-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">
@@ -30,7 +30,7 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 
 ## Features ✨
 
-- **390+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
+- **440+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
 - **Searchable icon browser** — every icon sorted into 15 categories (Google, AI, Social, Finance,
   Tools, …), with a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
@@ -56,7 +56,7 @@ Build the APK with Gradle:
 
 The APK lands in `app/build/outputs/apk/debug/`.
 
-> ⚠️ **Important**: Requires JDK 17 and the Android SDK (target SDK 36).
+> ⚠️ **Important**: Requires JDK 21 and the Android SDK (target SDK 36).
 
 ## Usage 🚀
 
@@ -68,12 +68,13 @@ The APK lands in `app/build/outputs/apk/debug/`.
 
 ## Icon Workflow 🎨
 
-Icons are authored as SVGs and converted for the app with the scripts in `scripts/`:
+Each icon is one file in `icons/src/`, holding its glyph, category, launcher components and trace
+notes. The scripts in `scripts/` build everything else from those files:
 
 | Script                                | Purpose                                                                                                          |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/` (⚠️ a full regeneration overwrites hand-edited SVGs — see the script) |
-| `convert_icons.py` / `convert-icons.sh` | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                             |
+| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/`                                                                        |
+| `convert_icons.py`                    | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                              |
 | `generate_xmls.py`                    | Regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `res/xml/` and `assets/`            |
 
 ## Development 🔧

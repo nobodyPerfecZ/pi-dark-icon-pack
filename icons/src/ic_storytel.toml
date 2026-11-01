@@ -1,0 +1,30 @@
+# 403. Storytel – Hörbücher & Bücher (grit.storytel.app). Audiobook and e-book subscription app.
+#   Launcher component grit.storytel.app/grit.storytel.app.MainActivity observed from the official APK's
+#   AndroidManifest.xml (26.35, versionCode 2289319, apkpure XAPK): the only activity with MAIN +
+#   LAUNCHER, no activity-aliases. Matches Arcticons and smooty (issue #323). NOTE: apkpure's "latest"
+#   download is the Wear OS build (25.44.1-wearos), whose launcher is ui.launch.LaunchActivity — that is
+#   the watch app, not this one, and is not mapped. Pin the phone versionCode when re-checking.
+#   Paths are the app's own vector, not a trace: res/drawable/ic_launcher_foreground.xml, dumped with
+#   aapt2 — one nonzero path in a 108 viewport, the Storytel drop: a round head tapering down-left into
+#   a curved tail. (The launcher actually uses a PNG foreground; this drawable is its vector original.)
+#   Checked against the Play Store 512 tile: the same artwork at 8.803 px/unit, IoU 0.9978, area 80,043
+#   vs 79,916 px. The APK's ic_launcher_monochrome.xml is a slightly different redraw (IoU 0.9853), so
+#   it was not used.
+#   Monochrome: one colour on a plain ground, so no cutouts are needed.
+#   In viewport space the drop spans x=[36.00, 71.79], y=[34.00, 74.00] and is centred on its bounds
+#   (53.896, 54.000).
+#   Sized as a SOLID mass, like ic_osiander: it has no cutouts at all, so it is matched on ink to the
+#   pack's solid glyphs — ic_osiander (6,548 px) and ic_chrome (6,758 px). Scale 2.5 gives 6,442 px of
+#   ink with a 90 x 99 px glyph; the furthest reach (the tail tip, bottom left) is r = 61.9 px, inside
+#   the band. 2.4 (ink 5,937, r 59.7) reads lighter than its neighbours and 2.6 (ink 6,967, r 64.7)
+#   heavier.
+#   Tested at 48 px: the drop's silhouette and tail read cleanly; there is no inner detail to lose.
+category = "Shopping"
+components = [
+    # Storytel (grit.storytel.app): Audiobook and e-book subscription app.
+    # MainActivity is observed from the official phone APK manifest (26.35): the only activity with
+    # MAIN + LAUNCHER, no aliases; matches Arcticons and smooty (issue #323). The Wear OS build's
+    # ui.launch.LaunchActivity is the watch app and is not mapped. Confirm on a device.
+    "grit.storytel.app/grit.storytel.app.MainActivity",
+]
+glyph = """<path fill="#D6DDF7" transform="translate(96, 96) scale(2.5) translate(-53.896, -54.000)" d="M71.523,53.145C73.044,44.808 67.965,37.353 60.013,34.875C45.894,30.479 35.887,43.414 36.001,56.456C36.094,66.991 38.353,73.995 38.353,74C38.252,73.687 41.022,72.229 41.34,72.064C42.426,71.507 43.562,71.053 44.717,70.671C47.099,69.879 49.563,69.38 52.005,68.823C59.647,67.076 67.859,63.783 70.782,55.85C71.111,54.955 71.355,54.05 71.523,53.145Z"/>"""

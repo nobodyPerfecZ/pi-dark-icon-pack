@@ -1,0 +1,80 @@
+# 333. Strava (com.strava). Traced off the Play 512 tile: the chevron mark on a full-bleed
+#   orange gradient square - one SOLID white chevron, and below and right of it a second
+#   chevron the source draws at 50 percent white over the same ground.
+#   Three tones, so the un-mixing is the ic_canva problem with one more layer. Writing
+#   t = (min_channel - bg) / (255 - bg) for the white content, the three tones sit at
+#   t = 0, 0.5 and 1, and because t = cL + cV/2 by construction each chevron's own
+#   coverage comes out in closed form:
+#       cV = min(2t, 2 - 2t)        cL = t - cV/2
+#   Both are exact everywhere - on the ground-facing edges and at the two points where the
+#   chevrons touch - so neither needed the 0.25 px threshold fudge a single global cut
+#   would have forced. bg is the gradient's own min-channel, inpainted as ic_canva's is;
+#   residual rms 0.34, max 2.1, on a ground that only spans 0..38 here against Canva's
+#   0..90. One artefact is worth recording: the cV formula peaks at 1 halfway down ANY
+#   solid-chevron-to-ground ramp, so it leaves sub-pixel slivers on the solid chevron's
+#   edges - two of them cleared the 0.5 isoline, at areas 0.3 and 159.5 against the real
+#   contour's 12106, and are dropped by area.
+#   Monochrome: the source holds the two chevrons apart by OPACITY, which one ink cannot
+#   reproduce. It does not have to. They meet corner to corner, not along a shared face -
+#   both baselines sit on y 286.50 and the legs abut only near x 278 and x 346 - so the
+#   union still reads as two chevrons. Two treatments cutting a background gap along those
+#   contacts (8 and 14 units) were built and rendered: both pull the lower chevron's left
+#   leg back and read as damage rather than as separation. The union ships and no separator
+#   is invented, the same call as ic_waze.
+#   Geometry: both chevrons are straight-edged hexagons, so a traced polyline is the wrong
+#   final form for them. Each is refined into exact lines - segment the 0.5 isoline at its
+#   Douglas-Peucker corners, drop 10 percent of each run at the corners, fit every edge by
+#   total least squares, intersect consecutive edges. Edge residuals come out 0.00 to 0.12
+#   px and the IoU against the isoline rises from 0.9968 to 0.9980 on the solid chevron and
+#   from 0.9904 to 0.9986 on the 50 percent one. The fit recovers the artwork's own grid:
+#   all six bottom edges land on y 286.50, and the two apexes on x 231.00 and x 230.99.
+#   Six vertices each, so the whole glyph is 12 points - by far the shortest path of any
+#   traced icon in the pack, because the mark really is that simple.
+#   Measured bbox x 115.76..398.49, y 58.96..455.50 (282.7 x 396.5, aspect 0.71 - taller
+#   than wide, unusual here), centre (257.13, 257.23), which is the tile centre to within
+#   1.7. Ink centroid (260.23, 254.26), 3.1 right and 3.0 high; bbox centre used as always.
+#   Furthest point is the bottom point of the lower chevron at (313.0, 455.5), r 206.00.
+#   Scale 0.30097 puts it at a nominal r 62.0, measured 60.8 with 2994 lit px. That is the
+#   middle of its own weight class: of the 70 icons in the pack at density 0.20-0.31 the
+#   median reach is 62.3 and the median ink 3104. The style guide's rule that angular marks
+#   need a smaller scale than round ones is already priced into that band - a spiky mark
+#   scores a low density, and the band's median is where the pack has put such marks.
+#   Checked at 48 px: both chevrons stay separate and the corner contacts still read as
+#   contacts rather than as a join.
+#   Components come from published appfilters, not `adb ... query-activities` - no device
+#   was reachable. com.strava.SplashActivity is corroborated by Arcticons, snow and frost.
+#   The seven others are alternate-icon aliases: Strava ships an in-app icon picker and
+#   each choice is its own activity-alias carrying MAIN/LAUNCHER, so the launcher resolves
+#   whichever one the user has enabled. All seven are mapped - without them the pack fails
+#   silently for anyone who has changed their Strava icon - on the ic_blitzer_de_pro
+#   precedent, which maps SplashActivityAlias2/5/11 for the same reason. Only Arcticons
+#   lists them, so they are single-source. The Play archived-app stub is left out as usual.
+category = "Lifestyle"
+components = [
+    # Strava: not installed here and no device was reachable, so the components come
+    # from published appfilters. SplashActivity is corroborated by Arcticons, snow and
+    # frost. The seven below it are alternate-icon aliases -- Strava ships an in-app
+    # icon picker and each choice is its own activity-alias carrying MAIN/LAUNCHER, so
+    # the launcher resolves whichever one the user has enabled. All seven are mapped;
+    # without them the pack fails silently for anyone who changed their Strava icon.
+    # Same shape as the ic_blitzer_de_pro SplashActivityAlias entries in Tools. Only
+    # Arcticons lists the aliases, so they are single-source. The Play archived-app
+    # stub is left out. Confirm on a device the next time Strava is installed.
+    "com.strava/com.strava.SplashActivity",
+    "com.strava/com.strava.SplashActivityBlackIcon",
+    "com.strava/com.strava.SplashActivityCyclingIcon",
+    "com.strava/com.strava.SplashActivityGravelIcon",
+    "com.strava/com.strava.SplashActivityLocalLegendIcon",
+    "com.strava/com.strava.SplashActivityRoadIcon",
+    "com.strava/com.strava.SplashActivityRunningIcon",
+    "com.strava/com.strava.SplashActivityTealIcon",
+]
+glyph = """<g transform="translate(96, 96) scale(0.30097) translate(-257.13, -257.23)">
+        <!-- one even-odd path, two subpaths: the solid chevron, then the one the source
+             draws at 50 percent opacity. They meet corner to corner, so no separator
+             is needed - and none is invented -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 231.0 59.0 L 115.8 286.5 L 184.0 286.5 L 231.0 193.8 L 278.1 286.5 L 346.2 286.5 L 231.0 59.0 Z
+              M 227.5 286.5 L 313.0 455.5 L 398.5 286.5 L 347.3 286.5 L 313.0 354.7 L 278.7 286.5
+              L 227.5 286.5 Z"/>
+    </g>"""

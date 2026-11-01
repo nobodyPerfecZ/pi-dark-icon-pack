@@ -1,0 +1,22 @@
+# Ledger
+# Traced off the 512 Play tile. The mark is five sharp-cornered bars, all 22 thick, inside
+# a 352 square at x/y 80-432. Each corner bracket has an ASYMMETRIC pair of arms -- the
+# horizontal one runs 133 (80-213), the vertical only 86 (80-166); the old glyph drew them
+# equal, which is the main thing that read wrong. The L sits centred at 256: stem x 213-235
+# spanning y 189-323, foot y 301-323 running out to x 299, so its right edge lines up with
+# the inner edge of the right-hand brackets and its width matches their 86 gap.
+# Drawn as filled paths rather than strokes so the corners stay exactly square.
+# Half-extent 176, so scale 0.28409 gives a 100-wide square: the corners land at r = 71,
+# which is where the pack's other boxy glyphs sit (calendar 72, roboform 71) -- a square
+# throws its corners much further than a disc, so it takes a smaller scale than r 58-66.
+category = "Tools"
+components = [
+    "com.ledger.live/com.ledger.live.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.28409) translate(-256, -256)"><g fill="#D6DDF7">
+        <path d="M 80 80 L 213 80 L 213 102 L 102 102 L 102 166 L 80 166 Z"/>
+        <path d="M 432 80 L 299 80 L 299 102 L 410 102 L 410 166 L 432 166 Z"/>
+        <path d="M 80 432 L 213 432 L 213 410 L 102 410 L 102 346 L 80 346 Z"/>
+        <path d="M 432 432 L 299 432 L 299 410 L 410 410 L 410 346 L 432 346 Z"/>
+        <path d="M 213 189 L 235 189 L 235 301 L 299 301 L 299 323 L 213 323 Z"/>
+    </g></g>"""

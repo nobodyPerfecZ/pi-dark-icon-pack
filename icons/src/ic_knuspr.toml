@@ -1,0 +1,50 @@
+# 385. Knuspr (de.knuspr.app). German grocery-delivery shop, the Rohlik group's German brand.
+#   Launcher component observed from the app's real APK manifest: no icon pack carries Knuspr
+#   (Arcticons, Delta-Icons, Lawnicons, snow all miss it) and no device was reachable, so it comes
+#   from the decompiled-manifest dump in a security-research dataset (beerphilipp/taptrap,
+#   vulnerable_app_detection/results/2025-05-20/output/de.knuspr.app.json). Of its 22 activities
+#   exactly ONE carries MAIN + LAUNCHER and there are no activity-aliases:
+#   de.knuspr.app/cz.rohlik.app.ui.RohlikActivity.
+#   Note the class is cz.rohlik.*, NOT de.knuspr.* — Knuspr is the German brand of the Czech Rohlik
+#   group and ships their app. This is exactly the case the "never infer a component from the
+#   package name" rule exists for; a guessed de.knuspr.app.MainActivity would have failed silently.
+#   The APK analysed was the 2024-12-18 build, so a launcher activity added since would be missing;
+#   confirm on the device the next time the app is installed. NOT mapped: the sibling brands on the
+#   same codebase (rohlik.cz, Gurkerl.at, Kifli.hu) — separate packages with their own logos.
+#   Traced from the official Play Store 512 tile (de.knuspr.app), which is transparent-backed rather
+#   than on a solid ground; Knuspr publishes no vector and simple-icons has no entry, so this is a
+#   bitmap trace, made with potrace off a 768-px render and verified against the tile's own alpha
+#   channel at IoU 0.9952.
+#   The emblem is a croissant seen from above, built from stacked segments.
+#   Monochrome: the source uses two oranges — a light body (244,156,29) and a darker fold shadow
+#   (221,128,29) that is only ~8% of the mark — and collapsing both to one colour destroys the icon:
+#   rendered flat it reads as an amorphous blob, not a croissant (this was tried first and compared
+#   side by side). The fold shadows are therefore drawn as #313133 cutouts over the silhouette, which
+#   is the style guide's "hold shapes apart with a cutout in the background colour" — the segment
+#   divisions are what make the shape legible at all. Both paths need fill-rule="evenodd".
+#   In the tile's 512 coordinate space, the mark bounds span x=[133.75, 378.00] (width 244.25) and
+#   y=[75.50, 437.75] (height 362.25), centered at (255.88, 256.62).
+#   Centered with transform="translate(96, 96) scale(0.32) translate(-255.88, -256.62)".
+#   Scale 0.32 places the furthest reach at r = 65.4 px from center (leaving an 18.6 px margin to the
+#   r=84 canvas circle), at the top of the pack's r ≈ 58–66 band. The mark is tall and narrow —
+#   x in [57, 134] against y in [38, 153], so 77 x 115 px — which means height alone sets the reach
+#   and a mid-band r would have left it visibly slighter than its neighbours. Ink weight: 3,927 px,
+#   within 1% of the pack median (~3,893). Scale 0.30 (r 61.4, ink 3,426) was rendered next to
+#   ic_rewe, ic_lieferando and ic_todoist first and read as undersized against them.
+#   Tested at 48 px: the cutout slivers narrow but hold, so the segments stay separate.
+category = "Shopping"
+components = [
+    # Knuspr (de.knuspr.app): German grocery-delivery shop, the Rohlik group's German brand.
+    # No icon pack carries Knuspr and no device was reachable, so the component comes from the
+    # decompiled APK manifest in a security-research dataset (beerphilipp/taptrap, results
+    # 2025-05-20): of 22 activities exactly one carries MAIN + LAUNCHER, no aliases. The class is
+    # cz.rohlik.*, NOT de.knuspr.* -- Knuspr ships the Czech Rohlik group's app -- which is exactly
+    # why components are never inferred from the package name. APK was the 2024-12-18 build;
+    # confirm on a device. Not mapped: the sibling brands rohlik.cz, Gurkerl.at and Kifli.hu, which
+    # are separate packages with their own logos.
+    "de.knuspr.app/cz.rohlik.app.ui.RohlikActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.32) translate(-255.88, -256.62)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M300.7,437.5C294.2,437.2 294,437 298.4,433.9C306.8,428.1 328,408.5 328,406.6C328,405.4 314.2,404.3 307.1,405L301.9,405.5L292.8,412.6C269.8,430.5 264.3,432.5 252.5,426.8C238.9,420.2 216.1,399 204.1,381.7C200.8,377 200.8,376.9 203.5,376.3C212.5,374.3 231.7,366.5 253.3,355.8L268.3,348.5L265.7,347.8C257,345.8 229.4,348.5 221.2,352.3C195.5,364 181.9,367.2 174,363.2C143.7,348.1 122.5,263.5 140.2,228.7C143.8,221.7 153,219.3 181.7,217.7L197,216.9L203.3,214.4C213,210.5 230.6,200.7 230.7,199.2C230.7,196.7 173.9,198.1 156.2,201L153.3,201.5L153.3,198.6C153.4,182.9 165.5,146.3 175,133C182.8,122.1 189.5,120.3 209.9,123.9C217.7,125.4 219,125.4 221.5,124.6C228.7,122.3 244,114.4 244,112.9C244,111.2 216,104 209.1,104L205.7,103.9L208,101.9C212.2,98.3 234.3,83.9 241.3,80.2C263.4,68.6 289.8,80.2 286.7,100.1C285.4,108.4 278.9,127.3 277.3,127.3C276.7,127.3 267.8,136.4 267.5,137.3C267.4,137.6 268.1,138 269,138.3C285.5,142.4 285.8,144.7 276,189.3C275.2,192.8 274.3,197 274,198.7C272.8,204.8 269.9,210.7 265.2,216.8C263.1,219.4 263.2,220.7 265.4,220.7C275.5,220.7 278.5,225.7 281,246.7C284,271.7 285.6,277.5 294.5,296C299.2,305.7 299.6,309.6 296.2,312.7C293.3,315.3 293.3,315.3 298.7,317.9C308.2,322.4 310.7,324.7 322.5,339.3C341,362.4 342.5,365.4 338.3,371.5C337.1,373.3 336.8,374.1 337.5,374.3C337.9,374.4 340.6,375.1 343.3,375.7C367.8,381.4 382.7,399.7 376.9,417C370.8,435.3 352.5,440.2 300.7,437.5Z"/>
+        <path fill="#313133" fill-rule="evenodd" d="M321.3,405.2C318.9,404.9 313.8,404.7 309.8,404.9C305.9,405.1 302.7,405.1 302.7,405C302.7,404.9 306.6,401.4 311.5,397.3C316.4,393.1 323.9,386.2 328.4,381.9L336.4,374L342.2,375.4C345.4,376.2 348,377.1 348,377.4C348,379.5 337,396.4 331.6,402.5C328.3,406.3 328.5,406.2 321.3,405.2ZM231.1,348.1C232.3,347.3 238.5,344.2 244.8,341C255.9,335.6 262,332.4 273.7,326C281.5,321.7 283.2,320.8 288.2,317.9C293.2,314.9 293.3,314.9 299.7,318.3C305.2,321.2 309.3,324 309.3,325C309.3,326 294,334.9 273.9,345.5L269.4,347.8L259.2,347.5C250.3,347.2 237.2,347.9 231,349.1L229,349.5L231.1,348.1ZM254,219.3C247.3,218.5 223.7,217.4 209.8,217.3C202.9,217.2 197.5,217 197.6,216.8C197.8,216.6 200.9,215.3 204.4,213.9C213.9,210.1 229.2,201.5 230.8,199.1C231.7,197.7 269.8,201.2 271.8,202.8C272.9,203.7 272.4,205.4 269.5,210.3C263.3,220.6 263.6,220.5 254,219.3ZM263.3,136.4C257.5,134.7 239.6,130.1 234.3,129C231.4,128.3 226.8,127.3 224.1,126.7L219.2,125.6L221.4,124.7C230.7,121.2 243,114.9 244.1,113.2C244.4,112.6 253.4,115.8 260.7,119.1C267.2,122.1 276.7,126.8 276.7,127.1C276.7,127.7 267.2,137.3 266.7,137.3C266.5,137.2 265,136.8 263.3,136.4Z"/>
+    </g>"""

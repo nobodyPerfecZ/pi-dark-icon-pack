@@ -4,97 +4,66 @@ This file provides guidance to AI systems when working on the code in this repos
 
 ## Project Overview
 
-**nobodyPerfecZ Dark Icon Pack** — an Android icon pack: flat charcoal circles with soft periwinkle
+**nobodyperfecz-dark-icon-pack** is an Android icon pack: flat charcoal circles with soft periwinkle
 glyphs, Android 7.0+ (API 24), targeting SDK 36.
-
-The app is a self-contained **Kotlin + Jetpack Compose (Material 3)** dashboard, ~2000 lines, with no
-dashboard library behind it. It has one activity, one Compose `NavHost`, and three repositories held
-by a hand-rolled `AppContainer` — no DI framework, no tests. It previously reskinned a third-party
-dashboard library; that dependency is gone, and with it the ~25 transitive libraries it pulled in for
-features this pack never used.
-
-The icons are the actual product. They are **not drawn in a vector editor** — every glyph is a path
-literal inside `scripts/generate_svgs.py`, and the launcher mapping files are emitted from a table in
-`scripts/generate_xmls.py`. The Python scripts are the source of truth; the SVGs, PNGs and XMLs in
-`app/` are build output that happens to be committed.
 
 ## Project Structure
 
 ```text
 .
 ├── app/
-│   ├── build.gradle            # SDK levels, Compose deps. AGP 9 supplies Kotlin support
-│   │                           #   itself — do NOT add the kotlin-android plugin.
+│   ├── build.gradle            # SDK levels and dependencies
 │   └── src/main/
-│       ├── AndroidManifest.xml # One activity + ~24 launcher intent filters (Nova, ADW,
-│       │                       #   Lawnchair, Solo, Sony …), plus the load-bearing
-│       │                       #   <queries> block. No permissions at all.
-│       ├── assets/             # Launcher-readable copies. See READ_ME_IMPORTANT.txt.
-│       │   ├── appfilter.xml, drawable.xml, theme_resources.xml  # GENERATED — see scripts/
-│       │   ├── themecfg.xml, desk.xml, app_func_theme.xml    # GO Launcher stock, still
-│       │   └── READ_ME_IMPORTANT.txt                         #   placeholder values
-│       ├── java/com/nobodyperfecz/nobodydark/
-│       │   ├── IconPackApplication.kt / AppContainer.kt  # Application + the repository holder
-│       │   ├── activities/MainActivity.kt  # The ONLY activity. Its FQCN is part of the
-│       │   │                               #   launcher contract — never rename it.
-│       │   ├── ui/                # AppRoot (Scaffold + NavHost), Destinations, theme/,
-│       │   │                      #   components/, and one package per screen:
-│       │   │                      #   home, icons, apply, request, settings, about, faqs
-│       │   ├── data/              # IconPackRepository (parses the generated XMLs),
-│       │   │                      #   InstalledAppsRepository (coverage + missing apps),
-│       │   │                      #   SettingsRepository, LauncherCatalog
-│       │   ├── domain/            # IconRequestBuilder / IconChangeRequestBuilder (the
-│       │   │                       #   prefilled GitHub issue URLs), LauncherApplier
-│       │   └── util/              # drawable-by-name lookup, HTML text, icon mask shapes
+│       ├── AndroidManifest.xml # One activity, launcher filters, load-bearing <queries>
+│       ├── assets/             # Launcher-readable copies
+│       │   ├── appfilter.xml, drawable.xml, theme_resources.xml  # GENERATED
+│       │   ├── themecfg.xml, desk.xml, app_func_theme.xml        # GO Launcher placeholders
+│       │   └── READ_ME_IMPORTANT.txt
+│       ├── java/com/nobodyperfecz/darkiconpack/
+│       │   ├── IconPackApplication.kt, AppContainer.kt  # Application, repository holder
+│       │   ├── activities/MainActivity.kt               # The ONLY activity
+│       │   ├── ui/             # AppRoot, navigation, theme, components, one package per screen
+│       │   ├── data/           # Repositories, LauncherCatalog
+│       │   ├── domain/         # GitHub issue URL builders, LauncherApplier
+│       │   └── util/           # Drawable lookup, HTML text, icon mask shapes
 │       └── res/
-│           ├── xml/            # appfilter/drawable/theme_resources GENERATED; shortcuts,
-│           │                   #   themecfg, themeinfo hand-kept
-│           ├── drawable-nodpi/ # ic_*.png — GENERATED from icons/svg/ (192×192)
-│           │                   #   plus dashboard art (home_image, about_image,
-│           │                   #   profile_picture)
-│           ├── drawable/       # The app's own nav/shortcut/donate vectors
+│           ├── xml/            # appfilter, drawable, theme_resources GENERATED, rest hand-kept
+│           ├── drawable-nodpi/ # ic_*.png GENERATED, plus dashboard art
+│           ├── drawable/       # Nav, shortcut and donate vectors
 │           ├── values/
-│           │   ├── strings.xml   # ALL user-facing copy
-│           │   ├── arrays_faq.xml # FAQ Q/A + changelog; the two FAQ arrays MUST stay
-│           │   │                  #   index-aligned, in every locale
-│           │   ├── themes.xml    # ONLY the splash/window themes — the app is themed in Compose
-│           │   ├── colors.xml    # Only what XML needs (splash, shortcut icons, glyph)
-│           │   └── apex_settings.xml, dashboard_icon_pack.xml   # launcher protocol, keep
-│           ├── values-de/      # German — covers de, de-AT, de-CH …
-│           ├── values-night/   # Dark splash + glyph colour
+│           │   ├── strings.xml           # ALL user-facing text
+│           │   ├── arrays_changelog.xml  # Changelog entries
+│           │   ├── themes.xml            # Splash and window themes only
+│           │   ├── colors.xml            # Only colours XML needs
+│           │   └── apex_settings.xml, dashboard_icon_pack.xml  # Launcher protocol
+│           ├── values-de/      # German, covers de, de-AT, de-CH
+│           ├── values-night/   # Dark splash and glyph colour
 │           └── font/, mipmap-*/
-├── scripts/                    # THE SOURCE OF TRUTH for every icon and mapping
-│   ├── generate_svgs.py        # `icons` dict: drawable name → glyph markup. Emits icons/svg/.
-│   │                           #   ⚠️ No args = full regeneration = clobbers hand-edited SVGs
-│   ├── generate_xmls.py        # `categories` dict of (drawable, component) pairs, plus
-│   │                           #   `drawable_only` for picker-only icons (folders).
-│   │                           #   Emits all six XMLs, into res/xml/ AND assets/.
-│   ├── convert_icons.py        # ALL svg → png via cairosvg (in the uv environment)
-│   ├── banner.py               # Startup banner the three .py scripts print (stdlib only)
-│   └── convert-icons.sh        # ALL svg → png via Inkscape (/usr/bin/inkscape)
+├── scripts/
+│   ├── icon_defs.py            # Loads and validates icons/src/, holds CATEGORIES
+│   ├── generate_svgs.py        # icons/src/ → icons/svg/
+│   ├── generate_xmls.py        # icons/src/ → all six XMLs in res/xml/ and assets/
+│   ├── convert_icons.py        # icons/svg/ → PNGs
+│   └── banner.py               # Startup banner for the scripts
 ├── icons/
-│   ├── svg/                    # GENERATED by generate_svgs.py — do not hand-edit
-│   │                           #   (except the three already divergent, see below)
-│   ├── brand/                  # HAND-AUTHORED dashboard artwork, no generator:
-│   │                           #   home_image, nav_head, about_image, profile_picture,
-│   │                           #   ic_splash_screen
+│   ├── src/                    # SOURCE OF TRUTH, one ic_<app>.toml per icon
+│   ├── svg/                    # GENERATED
+│   ├── brand/                  # Hand-authored dashboard artwork
 │   └── ic_launcher.svg
 ├── docs/
-│   ├── superpowers/specs/      # Original design spec — colours are HISTORICAL, see below
+│   ├── superpowers/specs/      # Original design spec, colours are historical
 │   ├── superpowers/plans/
-│   ├── images/                 # README logo + preview
+│   ├── images/                 # README logo and preview
 │   └── fonts/                  # Space Grotesk licence
 ├── .github/
-│   ├── ISSUE_TEMPLATE/         # bug / feature / icon_request / icon_change / chore /
-│   │                           #   question .md + config.yml. icon_request.md is what the
-│   │                           #   Request screen prefills, icon_change.md what the Icons
-│   │                           #   preview's "Request change" prefills (whole `body`) —
-│   │                           #   headings are a contract
-│   └── workflows/              # build.yml, lint.yml
-├── build.gradle                # Spotless config + shared SDK levels (ext block)
+│   ├── ISSUE_TEMPLATE/         # Issue templates, headings are a contract with the app
+│   ├── workflows/              # CI pipelines
+│   └── pull_request_template.md
+├── build.gradle                # Spotless config, shared SDK levels
 ├── settings.gradle
 ├── gradle.properties
-├── pyproject.toml, uv.lock     # Python env for scripts/ (cairosvg, ruff). .venv/ is untracked
+├── pyproject.toml, uv.lock     # Python environment for scripts/
+├── tox.ini                     # Runs every Python check
 ├── README.md
 ├── CLAUDE.md                   # Points at this file
 └── AGENTS.md
@@ -102,27 +71,38 @@ literal inside `scripts/generate_svgs.py`, and the launcher mapping files are em
 
 ## Commands
 
-- **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease :app:bundleRelease` (what CI builds)
-- **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
-- **Python setup:** `uv sync` (creates `.venv/` from `uv.lock`)
-- **Python lint:** `uv run ruff check scripts` · **Format:** `uv run ruff format scripts`
-- **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
-- **Regenerate mappings:** `uv run python scripts/generate_xmls.py`
-- **Regenerate icons:** `uv run python scripts/generate_svgs.py ic_foo ic_bar` — **ALWAYS pass explicit names**
-- **Render one PNG:** `inkscape -w 192 -h 192 icons/svg/ic_foo.svg -o app/src/main/res/drawable-nodpi/ic_foo.png`
 - **Verify components on a device:** `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`
-- **Look a component up when the app is not installed:** fetch a maintained pack's appfilter and
-  grep the package — `curl -sL https://raw.githubusercontent.com/Donnnno/Arcticons/main/app/src/main/assets/appfilter.xml | grep -i '<pkg>'`
+- **Look a component up when the app is not installed:** `curl -sL https://raw.githubusercontent.com/Donnnno/Arcticons/main/app/src/main/assets/appfilter.xml | grep -i '<pkg>'`
 
-Requires **JDK 17** (JDK 21 also works locally) and the Android SDK. There are no tests —
-`app/src/test` and `app/src/androidTest` do not exist, so there is no test command; changes are
-verified by building and installing.
+### Java (Gradle)
+
+- **Build:** `./gradlew assembleDebug`
+- **Release:** `./gradlew :app:assembleRelease :app:bundleRelease`
+- **Format:** `./gradlew spotlessApply`
+- **Check:** `./gradlew spotlessCheck`
+- **Lint:** `./gradlew lint`
+- **JVM tests:** `./gradlew :app:testDebugUnitTest`
+- **Device tests (emulator):** `./gradlew :app:connectedDebugAndroidTest`
+  - **Device tests (real device):**
+  1. `./gradlew :app:installDebug :app:installDebugAndroidTest`
+  2. `adb shell am instrument -w com.nobodyperfecz.darkiconpack.test/androidx.test.runner.AndroidJUnitRunner`
+  3. `adb uninstall com.nobodyperfecz.darkiconpack.test`
+
+### Python
+
+- **Setup:** `uv sync`
+- **All Checks:** `uv run tox`
+- **Lint:** `uv run ruff check scripts`
+- **Format:** `uv run ruff format scripts`
+- **Type check:** `uv run ty check`
+- **Security audit:** `uv run bandit -q -r scripts`
+- **Dependency check:** `uv run deptry scripts`
+- **Markdown lint:** `uv run rumdl check .`
+- **Regenerate mappings:** `uv run python scripts/generate_xmls.py`
+- **Regenerate icons:** `uv run python scripts/generate_svgs.py ic_foo ic_bar`
+- **Render PNGs:** `uv run python scripts/convert_icons.py ic_foo ic_bar`
 
 ## CI/CD Pipelines
-
-Building and linting run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`.
-Publishing a GitHub release triggers the release workflow, which signs with the secrets of the
-`release` environment: it attaches the `github` APK and the Play `.aab` to the release.
 
 - [Building](.github/workflows/build.yml)
 - [Linting](.github/workflows/lint.yml)
@@ -136,131 +116,77 @@ Publishing a GitHub release triggers the release workflow, which signs with the 
 - [Icon change](.github/ISSUE_TEMPLATE/icon_change.md)
 - [Chore](.github/ISSUE_TEMPLATE/chore.md)
 - [Question](.github/ISSUE_TEMPLATE/question.md)
-- [Icon request](.github/ISSUE_TEMPLATE/icon_request.md)
+- [Pull request](.github/pull_request_template.md)
 
 ## Coding Standards
 
-- **Generated Code:** NEVER hand-edit `icons/svg/*.svg`, `res/drawable-nodpi/ic_*.png`, or the six
-  `appfilter.xml` / `drawable.xml` / `theme_resources.xml` files. ALWAYS edit the script in
-  `scripts/` and re-run it — an edit to the output is silently reverted by the next run.
-- **SVG regeneration:** ALWAYS pass explicit icon names to `generate_svgs.py`. A bare run regenerates
-  everything and overwrites `ic_gmail`, `ic_google_calendar` and `ic_settings`, which have been
-  hand-edited away from the generator.
-- **PNG regeneration:** For a one-icon change, run Inkscape on that single file. NEVER run the bulk
-  converters for one icon — they rewrite 200+ PNGs and bury the change.
-- **Both directories:** `appfilter.xml`, `drawable.xml` and `theme_resources.xml` live in BOTH
-  `res/xml/` and `assets/`. `generate_xmls.py` writes all six; launchers read the `assets/` copies and
-  the app reads the `res/xml/` ones. NEVER sync them by hand and NEVER add a Gradle task to copy them
-  — the generator already does it, and a build-time copy into a source directory breaks Gradle's
-  up-to-date checking.
-- **Components:** Component names MUST be observed, never guessed or inferred from a package name.
-  One app usually needs SEVERAL launcher activities — missing one means the icon silently does not
-  apply. Two sources count as observed, in this order:
-  1. **The device** — install the app and run `adb ... query-activities` (see Commands). Always
-     preferred: it is authoritative, current, and returns the complete set in one shot.
-  2. **Published appfilters** — when the app is not installed and installing it is not practical.
-     Take the component out of a maintained icon pack's `appfilter.xml`, which records real
-     `ComponentInfo{…}` strings submitted by device icon requests. Fetch the raw file and grep the
-     package, rather than trusting a search-result summary. Cross-check at least two packs where
-     the app is old enough to appear in several, and prefer entries from actively-maintained ones:
-     - [Arcticons](https://github.com/Donnnno/Arcticons) `app/src/main/assets/appfilter.xml` — the
-       broadest and most current; carries new apps the others miss. Too large for GitHub code
-       search to index, so fetch the raw file directly.
-     - [CandyBar](https://github.com/zixpo/candybar), [MaterialOS](https://github.com/materialos/android-icon-pack),
-       [snow](https://github.com/baitmooth/snow), [frost](https://github.com/dkanada/frost) — useful
-       for corroboration, and for the legacy aliases an app still exposes.
+### Repository
 
-     Record in the icon's comment that the component came from appfilters rather than a device, and
-     note that a launcher activity added since could be missing. Confirm on the device the next time
-     the app is installed.
-- **The launcher contract:** `applicationId`, `@string/iconpack`, the ~24 launcher `<intent-filter>`
-  blocks, and the activity's fully-qualified name
-  `com.nobodyperfecz.nobodydark.activities.MainActivity` are all baked into launchers that have
-  applied the pack. NEVER rename or move any of them.
-- **`<queries>`:** the MAIN/LAUNCHER entry in `AndroidManifest.xml` is load-bearing. Without it
-  `queryIntentActivities` returns a filtered subset on API 30+, and the coverage percentage and the
-  icon-request list both go silently wrong — no crash, just wrong numbers.
-- **Icon requests:** the app has no network access, so a request is not posted through the GitHub
-  API — `IconRequestBuilder` builds an `issues/new` URL whose `body` is the finished issue and the
-  GitHub app, or without it the browser, takes it from there. Open it with `openIssueRequest`, NEVER
-  `openUrl`: the two need different URLs (`IssueRequest`) — given `template=`, the GitHub app discards
-  `body` and shows the bare template. Keep those headings in step with
-  `.github/ISSUE_TEMPLATE/icon_request.md`, and keep the `<item>` lines in the exact shape
-  `generate_xmls.py` expects — pasteability into `categories` is the whole point of the format.
-  Change requests for an existing icon work the same way: `IconChangeRequestBuilder` mirrors
-  `.github/ISSUE_TEMPLATE/icon_change.md` and lists the packages the drawable themes.
-- **Apply screen:** `data/LauncherCatalog.kt` holds one entry per launcher. Only add a
-  `DIRECT_INTENT` entry whose apply intent you have verified on a device — a wrong action string
-  fails silently and reads as a broken pack. Unverified launchers belong in `MANUAL`.
-- **Compose, not XML:** the app is themed and laid out entirely in `ui/theme/` and the screen
-  packages. `res/layout/` and `res/menu/` do not exist. `values/themes.xml` holds ONLY the splash and
-  window themes; add colours to `ui/theme/Color.kt`, not to `colors.xml`.
-- **Localization:** German strings go in `values-de/` (no region qualifier, so it covers de-AT and
-  de-CH too). NEVER add a user-facing string without its German counterpart. The two arrays in
-  `arrays_faq.xml` MUST stay index-aligned, in every locale.
-- **Kotlin:** formatted by Spotless (ktfmt, kotlinlang style). ALWAYS run `./gradlew spotlessApply`
-  before committing — `spotlessCheck` gates CI. AGP 9 provides Kotlin support itself; do NOT add the
-  `org.jetbrains.kotlin.android` plugin, it is rejected.
-- **Python:** Linted and formatted by ruff. The big data tables in `scripts/` are wrapped in
-  `# fmt: off` — KEEP one `(icon, component)` entry per line and leave that guard in place.
-- **Comments:** An icon entry MUST carry a comment recording what was measured off the source artwork
-  and why its scale was chosen. This is the only record of the trace; it is what makes a later
-  retrace possible.
-- **Secrets:** the app has no licence checker, billing, or network access of any kind.
-  `local.properties` is untracked and stays that way.
+- **Conventional Commits:** ALWAYS write commits as `<type>: <summary>` in the past tense:
+  - `<type>`: `feat`, `fix`, `refactor`, `chore` or `minor`
+  - `<summary>`: one-line text which summarizes the commit changes.
+
+### Kotlin
+
+- **Formatting:** ALWAYS run `./gradlew spotlessApply` before committing.
+- **Kotlin Plugin:** ALWAYS use AGP's built-in Kotlin support. NEVER add `org.jetbrains.kotlin.android`.
+- **Compose:** ALWAYS build UI in Compose. NEVER add `res/layout/` or `res/menu/`.
+- **Colours:** ALWAYS add colours to `ui/theme/Color.kt`, NEVER to `colors.xml`.
+- **Localization:** ALWAYS add every user-facing string to `values/` and `values-de/`.
+- **App ID:** NEVER change `applicationId` or `@string/iconpack`.
+- **Launcher Filters:** NEVER remove or move the launcher `<intent-filter>` blocks in `AndroidManifest.xml`.
+- **Main Activity:** NEVER rename or move `activities.MainActivity`.
+- **Queries:** NEVER remove the MAIN/LAUNCHER entry of `<queries>` in `AndroidManifest.xml`.
+
+### Python
+
+- **Type Hints:** All functions and methods MUST include complete type hints for arguments and return values.
+- **Function Docstrings:** All functions and methods MUST include `Google Python Style Guide` docstring format. Keep them concise, short and human-readable.
+- **Module Docstrings:** NEVER write module docstrings.
+- **Logging:** ALWAYS use `loguru` for logging.
+- **Logging Message:** ALWAYS use f-strings for the logging message.
+- **Modern Python:** ALWAYS use modern Python features and best practices, e.g. `pathlib` over `os` for file operations.
+- **Comments:** Good code is self-documenting, avoid comments unless absolutely necessary. Keep them concise, short and human-readable.
+
+### Icons
+
+- **Generated Files:** NEVER hand-edit generated SVGs, PNGs or XMLs. ALWAYS edit `icons/src/` and re-run the generators.
+- **Icon Sources:** ALWAYS add a new icon as a new `icons/src/ic_<app>.toml`. NEVER put per-icon data in a shared file.
+- **Icon Regeneration:** ALWAYS pass the names of the changed icons to `generate_svgs.py` and `convert_icons.py`. NEVER regenerate every SVG or PNG.
 
 ## Icon Style Guide
 
 The composition is fixed by `make_svg()` in `generate_svgs.py` and is not negotiable per icon:
 
-| Property | Value |
-| --- | --- |
-| Canvas | 192 × 192, transparent |
-| Circle | Flat `#313133`, centred, r = 84 |
-| Glyph | Flat `#D6DDF7`, filled shapes |
-| Cutouts | Drawn in `#313133`, the background colour |
-| Effects | None — no gradients, shadows or strokes-as-decoration |
+| Property | Value                                                 |
+|----------|-------------------------------------------------------|
+| Canvas   | 192 × 192, transparent                                |
+| Circle   | Flat `#313133`, centred, r = 84                       |
+| Glyph    | Flat `#D6DDF7`, filled shapes                         |
+| Cutouts  | Drawn in `#313133`, the background colour             |
+| Effects  | None — no gradients, shadows or strokes-as-decoration |
 
 ### Tracing
 
-Trace from the app's **Play Store artwork on its 512 tile**, not from memory and not from a
-third-party icon set — brands rebrand, and the pack has already had to retrace several icons that
-were drawn from retired logos. Measure the real geometry off the PNG (edge positions, slopes, corner
-radii) rather than eyeballing it. Place the result with:
+Trace from the app's **current Play Store artwork on its 512 tile**, NEVER from memory or a
+third-party icon set. Measure edges, slopes and corner radii off the PNG. Place the result with:
 
-```
+```text
 transform="translate(96, 96) scale(S) translate(-255.5, -255.5)"
 ```
 
-Older glyphs derived from simple-icons use the 24-unit form `translate(42, 42) scale(4.5)`; both are
-fine, but new traces should use the 512 form.
+Older glyphs use the 24-unit form `translate(42, 42) scale(4.5)`. New traces MUST use the 512 form.
 
-### Sizing
+### Size
 
-Size by **visual weight, not bounding box**. Choose `S` so the glyph's furthest point lands at about
-the same radius from centre as comparable icons already in the pack — most sit at r ≈ 58–66 in the
-192 tile. Shape matters: a square or an X throws its corners much further than a disc throws its
-edge, so angular marks need a smaller `S` than round ones to read at the same weight.
+Size by **visual weight, not bounding box**. Choose `S` so the glyph's furthest point sits at
+r ≈ 58–66 in the 192 tile. Angular marks need a smaller `S` than round ones, their corners reach
+further out.
 
 ### Monochrome
 
-The source artwork usually separates its parts by colour, which a one-colour glyph cannot do. Where
-shapes would merge, hold them apart by drawing one as an outline and the other filled, or by a cutout
-in the background colour. Check that the result still reads at 48 px, not just at 192.
-
-> ⚠️ `docs/superpowers/specs/2026-06-28-*-design.md` is the ORIGINAL spec. Its colours
-> (`#1A1A1A` / `#6495ED`) and its "no sharp corners, rounded shape language" rule are historical and
-> no longer describe the pack. Follow the table above.
-
-## Repo Conventions
-
-- Branch off `develop`; PRs target `develop`. `main` is the release branch. Icon work uses
-  `feature/icon-<app>`.
-- Commits: `feat: added <App> app icon` for a new icon, `fix: ...` for a retrace or tweak.
-- Adding an icon: glyph into `generate_svgs.py` → `(drawable, component)` rows into the right
-  category in `generate_xmls.py` → run both generators → render the PNG.
-- The icon-count badge in `README.md` should equal the `<item drawable=` count in
-  `app/src/main/res/xml/drawable.xml`.
+Where shapes would merge in one colour, draw one as an outline and the other filled, or separate
+them with a cutout. ALWAYS check that the result still reads at 48 px.
 
 ## Resources
 
@@ -278,6 +204,7 @@ in the background colour. Check that the result still reads at 48 px, not just a
 
 ### Code Quality & Tooling
 
-- [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-gradle) · [ktfmt](https://github.com/facebook/ktfmt)
+- [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-gradle)
+- [ktfmt](https://github.com/facebook/ktfmt)
 - [ruff](https://docs.astral.sh/ruff/)
-- [Inkscape CLI](https://inkscape.org/doc/inkscape-man.html) · [cairosvg](https://cairosvg.org/documentation/)
+- [cairosvg](https://cairosvg.org/documentation/)

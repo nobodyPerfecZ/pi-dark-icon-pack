@@ -1,0 +1,51 @@
+# 396. trivago (com.trivago). Hotel price comparison.
+#   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+#   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.trivago.json). Of its 50
+#   activities exactly ONE carries MAIN + LAUNCHER, with no activity-aliases:
+#   com.trivago.ft.main.frontend.MainActivity, which all three packs also carry. Arcticons and
+#   Lawnicons additionally carry com.trivago.ft.splash.frontend.SplashActivity, which no longer exists
+#   in the 2024-12-18 build at all — the app dropped its splash activity — so it is the older name and
+#   is mapped for older builds. Confirm on the device the next time the app is installed.
+#   Traced from the official Play Store 512 tile (com.trivago); trivago has no standalone symbol — the
+#   tile is the wordmark — and publishes no vector, so this is a bitmap trace, verified against the
+#   tile's own saturated pixels at IoU 0.9814.
+#   Extracted by SATURATION, not brightness: the ground is off-white (248,248,246) and the letters are
+#   three saturated brand colours, so the mask is max-channel minus min-channel > 60. A brightness
+#   threshold would have inverted the mark, since the ground is the lightest thing in the tile.
+#   Traced at the tile's NATIVE 512 px: 768 and 1024 score 0.9844 and 0.9889, but all three were
+#   rendered at 192 px and give 965 / 970 / 971 px of ink at 100 px wide — the same picture — so the
+#   cheapest wins, on the ic_ups / ic_gls / ic_dpd / ic_clever_tanken / ic_tier / ic_nextbike
+#   precedent. Unlike ic_holidaycheck, 512 already lands the intended width exactly, so nothing
+#   argues for going higher.
+#   Traced as an outline, NOT set as a <text> element, as with the other wordmarks here.
+#   Monochrome: the source is THREE colours — red "tri", orange "va", blue "go" — and all three
+#   collapse to the glyph colour with NO cutouts, because the colour split is decorative rather than
+#   structural: it does not separate overlapping shapes, and ordinary letter-spacing already holds the
+#   glyphs apart. Contrast ic_knuspr, where dropping the second colour destroyed the mark, and ic_ups,
+#   where the second colour had to become a cutout. Worth checking before assuming a multicolour
+#   source needs special handling — here it needs none.
+#   fill-rule="evenodd" keeps the counters of the "r", "i", "v", "a", "g" and "o" open.
+#   In the tile's 512 coordinate space, the mark bounds span x=[62.50, 449.25] (width 386.75) and
+#   y=[201.50, 311.00] (height 109.50), centered at (255.88, 256.25).
+#   Centered with transform="translate(96, 96) scale(0.2586) translate(-255.88, -256.25)".
+#   SIZED BY WIDTH, on the pack's wordmark convention rather than the r ≈ 58–66 symbol band: scale
+#   0.2586 puts it at exactly 100 px wide, with ic_rewe 100, ic_uber_eats 100, ic_wolt 100, ic_gls 100,
+#   ic_holidaycheck 100, ic_bzst_iban 99, ic_check24 99, ic_otto 99, ic_ebay 99, ic_tier 99,
+#   ic_flink 98. Its r = 50.6 px follows, in line with the other one-line wordmarks (ic_rewe 50.8,
+#   ic_wolt 50.9, ic_gls 50.8, ic_ebay 50.8).
+#   Ink weight: 965 px — light, between ic_check24 (794) and ic_ebay (1,256), which is right for seven
+#   lowercase characters in a rounded sans with generous counters.
+#   Tested at 48 px: soft like the other wordmarks, but the distinctive angled-stem "t" survives and
+#   carries the silhouette.
+category = "Lifestyle"
+components = [
+    # trivago (com.trivago): Hotel price comparison.
+    # ft.main.frontend.MainActivity is observed from the real APK manifest (beerphilipp/taptrap
+    # dump, results 2025-05-20): of 50 activities it is the only one with MAIN + LAUNCHER, no
+    # aliases; all three packs carry it too. ft.splash.frontend.SplashActivity no longer exists in
+    # that build at all -- the app dropped its splash activity -- so it is the older name, carried
+    # by Arcticons and Lawnicons, and is mapped for older builds. Confirm on a device.
+    "com.trivago/com.trivago.ft.main.frontend.MainActivity",
+    "com.trivago/com.trivago.ft.splash.frontend.SplashActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.2586) translate(-255.88, -256.25)" d="M339.4,308.6C333.9,306 326,299.5 326,297.6C326,297 329.4,294.4 333.5,291.8L341,287.1L344.8,289.6C352.2,294.7 363,290.7 364.6,282.3C365.4,277.9 365,277.7 360.7,279.5C339.1,288.5 318,263.9 327.9,241.4C334.2,227.2 353.2,221.1 362.8,230.1L365,232.1L365,229.5L365,227L374.5,227L384.1,227L383.8,257.8C383.5,292.4 383.3,293.4 375.2,301.4C366.1,310.6 350.2,313.8 339.4,308.6ZM83.7,282.5C67,276.3 63,267.3 63,236L63,213.3L71.7,207.7C82.5,200.8 82,200.3 82,217.1C82,224.7 82.2,231 82.3,231C82.5,231 90,227 99,222C119.3,210.8 118,210.8 118,222.3C118,233.6 119.6,231.9 98.2,243.6C79.6,253.8 79.2,254.4 86,261.2C93.1,268.3 104.3,265.4 107.2,255.8L108.3,251.9L117.4,252.2L126.5,252.5L126.3,256.7C125.5,275.3 102.3,289.3 83.7,282.5ZM273.9,281.2C257.9,272.9 254.8,247.1 268,233.9C277,224.9 292.2,223.4 300.2,230.7C301.9,232.2 302,232.1 302,229.7L302,227L311.5,227L321,227L321,255L321,283L311.5,283C302.9,283 302,282.8 302,281.1C302,279.4 301.7,279.4 297.3,281.6C290.4,285.1 281.1,285 273.9,281.2ZM404.3,281C376,266.7 386.9,226.5 419,226.5C458.9,226.5 459.9,282.2 420,283.8C411,284.1 410.2,284 404.3,281ZM131.2,255.2L131.5,227.5L140.8,227.2L150,226.9L150,230.1L150,233.2L153,230.6C156.7,227.6 162.7,225.8 167.8,226.2L171.5,226.5L171.5,235.4L171.5,244.4L165.5,244.1C153.8,243.6 150.8,248.5 150.2,268.8L149.7,283L140.4,283L131,283L131.2,255.2ZM177,255L177,227L186.5,227L196,227L196,255L196,283L186.5,283L177,283L177,255ZM211.6,256.2C205.6,241.5 200.5,228.9 200.3,228.2C199.9,227.3 202.3,227 210.3,227L220.7,227L226,241C229,248.7 231.6,255 231.9,255C232.3,255 234.8,248.8 237.7,241.2L242.8,227.5L252.9,227.2C258.4,227.1 263,227.2 263,227.6C263,228 258,240.6 251.9,255.7L240.7,283L231.6,283L222.4,283L211.6,256.2ZM299.2,264.2C307.6,255.8 300.1,240.4 288.6,242.5C277.1,244.7 274.8,262.5 285.5,267.1C289.4,268.8 296,267.4 299.2,264.2ZM424,266.7C429.1,264.2 431.5,254.9 428.6,249.2C422.2,236.8 407.3,242 408.3,256.4C408.9,265.9 416.2,270.6 424,266.7ZM363,262.5C370.3,255.9 365.4,242 355.8,242C344.9,242 340.3,258.2 349.8,263.5C353.2,265.4 360.4,264.9 363,262.5ZM179.1,219.4C174.7,215.8 174.7,209.2 178.9,204.9C185.6,198.3 197,202.8 197,212C197,221 186.3,225.5 179.1,219.4Z"/>"""

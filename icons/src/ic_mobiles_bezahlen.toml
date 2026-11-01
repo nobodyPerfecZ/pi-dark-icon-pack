@@ -1,0 +1,30 @@
+# 443. Mobiles Bezahlen (com.s_payment.mobiles_bezahlen). The Sparkassen's NFC pay app.
+#   Traced off the Play 512 tile: white on Sparkasse red (238, 0, 0) -- the Sparkasse "S"
+#   with its dot at the upper left (dot x 122..151, y 65..94; S x 92..181, y 104..181) and
+#   four contactless arcs growing to the lower right (heights 100, 147, 195, 243;
+#   x 160..352, y 188..431). Coverage taken on G; contour at the 0.5 level, eps 0.4 px:
+#   6 rings, 206 nodes, IoU 0.9913.
+#   Monochrome: white on a flat ground, so it goes in as ink unchanged, in the tile's own
+#   off-centre layout.
+#   Scale 0.312, centred on the bbox (221.9, 248.0): furthest point at r 64. Six thin,
+#   separate pieces that carry little ink, so the upper half of the 58-66 band.
+#   Components: the hashed launcher_baa0... alias from the app's own icon request (#405,
+#   SM-S931B, Android 16), as ic_sparkasse's aliases are; convego.ui.MainActivity from
+#   Arcticons, not confirmed on a device.
+category = "Shopping"
+components = [
+    # Mobiles Bezahlen: the hashed launcher alias from the app's own icon request (#405,
+    # SM-S931B, Android 16); convego.ui.MainActivity from Arcticons -- not confirmed on a
+    # device.
+    "com.s_payment.mobiles_bezahlen/com.s_payment.mobiles_bezahlen.launcher_baa083a7a092f38e8deb2bc73613cf9c91197cf30cc045df4157288cc7937a73",
+    "com.s_payment.mobiles_bezahlen/com.gieseckedevrient.convego.ui.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.312) translate(-221.9, -248.0)">
+        <path fill="#D6DDF7" d="
+            M 139.5 94.7 L 133.5 94.6 L 130.5 93.7 L 127.5 91.9 L 124.4 88.5 L 122.0 83.5 L 122.1 76.5 L 124.3 71.5 L 128.5 67.4 L 133.5 65.3 L 139.5 65.2 L 144.5 67.1 L 149.8 72.5 L 151.7 78.5 L 151.7 81.5 L 150.7 85.5 L 149.0 88.5 L 144.5 92.8 Z
+            M 169.5 181.6 L 105.5 181.8 L 101.5 180.9 L 96.5 177.7 L 93.2 173.5 L 92.2 170.5 L 91.8 161.5 L 92.5 160.9 L 159.5 160.9 L 160.6 160.5 L 160.7 152.5 L 159.5 151.9 L 92.5 151.9 L 91.8 150.5 L 91.9 117.5 L 93.1 112.5 L 95.0 109.5 L 100.5 105.2 L 105.5 104.0 L 168.5 104.0 L 173.5 105.5 L 176.5 107.5 L 180.8 113.5 L 181.8 117.5 L 181.5 124.8 L 113.5 124.9 L 112.7 125.5 L 112.7 132.5 L 113.5 133.9 L 181.5 134.1 L 181.8 167.5 L 181.0 171.5 L 179.7 174.5 L 177.3 177.5 L 174.5 179.8 Z
+            M 266.5 406.7 L 261.5 406.8 L 256.5 404.5 L 254.3 402.5 L 252.4 399.5 L 251.1 394.5 L 252.3 388.5 L 259.8 374.5 L 266.8 356.5 L 271.8 336.5 L 273.8 319.5 L 273.7 298.5 L 271.9 283.5 L 269.8 273.5 L 265.8 259.5 L 262.8 251.5 L 256.8 238.5 L 252.2 230.5 L 251.1 225.5 L 252.3 219.5 L 255.5 215.5 L 259.5 213.0 L 264.5 212.2 L 270.5 214.0 L 275.0 218.5 L 281.5 230.5 L 288.0 245.5 L 292.9 260.5 L 296.8 277.5 L 298.7 290.5 L 299.7 305.5 L 299.5 317.5 L 297.7 336.5 L 295.7 347.5 L 291.8 362.5 L 285.7 379.5 L 276.9 397.5 L 272.5 403.7 L 269.5 405.8 Z
+            M 314.5 430.6 L 307.5 430.9 L 302.5 428.5 L 300.5 426.5 L 298.2 422.5 L 297.7 418.5 L 298.2 414.5 L 309.7 391.5 L 317.7 369.5 L 322.8 348.5 L 325.8 326.5 L 326.3 304.5 L 325.7 291.5 L 323.8 276.5 L 320.6 260.5 L 312.8 235.5 L 307.8 223.5 L 299.0 206.5 L 298.0 203.5 L 298.1 197.5 L 300.0 193.5 L 303.5 190.0 L 309.5 188.0 L 313.5 188.3 L 316.5 189.5 L 319.5 191.7 L 321.8 194.5 L 332.8 216.5 L 338.0 229.5 L 344.8 251.5 L 347.9 265.5 L 350.9 285.5 L 351.9 300.5 L 351.8 321.5 L 349.8 342.5 L 346.8 359.5 L 342.7 375.5 L 334.9 397.5 L 325.7 417.5 L 320.5 426.5 L 316.5 429.8 Z
+            M 175.5 359.6 L 170.5 359.8 L 167.5 358.8 L 164.5 356.9 L 161.2 352.5 L 160.0 347.5 L 160.2 344.5 L 161.2 341.5 L 166.9 332.5 L 169.8 325.5 L 171.8 317.5 L 172.3 310.5 L 171.9 302.5 L 169.8 293.5 L 166.8 286.5 L 161.2 277.5 L 160.2 274.5 L 160.2 269.5 L 161.3 266.5 L 164.5 262.5 L 168.5 260.2 L 171.5 259.5 L 176.5 260.0 L 180.5 262.0 L 183.8 265.5 L 187.8 271.5 L 191.8 279.5 L 194.8 287.5 L 196.9 296.5 L 197.9 305.5 L 197.8 315.5 L 196.8 323.5 L 194.8 331.5 L 191.9 339.5 L 187.9 347.5 L 182.5 355.4 L 179.5 358.0 Z
+            M 219.5 382.6 L 215.5 382.8 L 210.5 380.9 L 206.2 376.5 L 204.5 370.5 L 205.3 365.5 L 211.8 353.5 L 215.9 343.5 L 218.8 333.5 L 220.9 321.5 L 221.5 305.5 L 220.7 295.5 L 218.8 285.5 L 214.8 272.5 L 210.8 263.5 L 205.2 253.5 L 204.5 249.5 L 205.3 244.5 L 207.0 241.5 L 210.5 238.2 L 216.5 236.3 L 222.5 237.3 L 226.5 240.1 L 230.7 246.5 L 235.8 256.5 L 241.8 272.5 L 244.6 283.5 L 246.8 298.5 L 247.2 308.5 L 246.8 321.5 L 245.8 329.5 L 243.8 339.5 L 238.8 355.5 L 231.9 370.5 L 227.7 377.5 L 224.5 380.6 Z"/>
+    </g>"""

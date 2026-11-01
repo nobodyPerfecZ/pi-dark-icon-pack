@@ -1,0 +1,20 @@
+# Adobe Analytics (com.adobe.analyticsdashboards, #429).
+#   Traced off the Play 512 tile: purple ring round a pale bar chart and trend line, on a dark
+#   gradient block that stands in for the pack's circle. The ring is two true circles, centre
+#   (255.5, 255), r 170.6 and 153.1, rms 0.08 px, so it is drawn as one circle stroke. The
+#   chart from G (ground 34, ink 216): 6 rings, 72 nodes, mask IoU 0.9946, bbox x 138..364,
+#   y 175..372. The block's gradient leaks into the coverage sum, so area is no score here.
+#   The trend line is only 7 units wide and went faint at 48 px, so the chart carries a 3-unit
+#   same-colour stroke, 1.5 a side; this is the one departure from the trace.
+#   Centred on the ring; scale 0.38 -> reach 64.7, ink 4198. Tested at 48 px: the ring, the bars
+#   and the line all read.
+category = "Productivity"
+components = [
+    # Adobe Analytics dashboards. Component observed on the device (SM-S931B, Android 17) by the icon
+    # request (#429): one launcher activity. Not in Arcticons yet, so the request is the only source.
+    "com.adobe.analyticsdashboards/com.adobe.analyticsdashboards.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.38) translate(-255.5, -255)">
+        <circle cx="255.5" cy="255" r="161.85" fill="none" stroke="#D6DDF7" stroke-width="17.55"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" stroke="#D6DDF7" stroke-width="3" d="M139.5,268.6 138.5,268.8 138.2,268.5 138.0,264.5 138.5,263.1 161.5,257.9 162.5,257.2 196.1,218.5 200.5,214.1 234.5,227.6 308.5,174.8 309.5,174.5 310.5,175.1 345.5,208.3 346.5,208.2 348.5,206.8 360.5,197.1 361.5,196.8 362.2,197.5 364.2,200.5 364.0,201.5 362.5,202.8 345.5,216.0 308.5,181.7 235.5,233.4 232.5,232.8 201.5,220.9 165.3,262.5ZM295.5,363.8 292.5,364.4 292.0,363.5 292.0,218.5 292.5,218.0 307.5,218.0 308.0,218.5 308.0,357.5 307.5,358.7ZM336.5,334.8 336.0,333.5 336.0,237.5 336.5,237.0 351.5,237.0 352.0,237.5 352.0,315.5 345.9,324.5ZM261.5,372.0 248.5,372.0 246.5,371.6 246.0,370.5 246.0,250.5 246.5,250.0 261.5,250.0 262.0,250.5 262.0,371.5ZM217.5,365.2 205.5,360.9 202.6,359.5 202.0,358.5 202.0,256.5 202.5,256.0 217.5,256.0 218.0,256.5 218.0,364.5ZM172.5,335.9 164.4,327.5 157.3,318.5 157.0,317.5 157.0,288.5 157.5,288.0 172.5,288.0 173.0,288.5 173.0,334.5Z"/>
+    </g>"""

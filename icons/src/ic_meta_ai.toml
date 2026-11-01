@@ -1,0 +1,23 @@
+# 93. Meta AI. Traced off the 512 Play tile for com.facebook.stella (Meta AI).
+#   The mark is the 7-ellipsoid rotating ring (IoU 0.976 against Play tile).
+#   The ring is centered on (256.0, 256.0) with outer extent at r 187.0; scale
+#   0.3300 lands it at r 61.7 in the 192 tile.
+category = "Tools"
+components = [
+    "com.meta.ai/com.meta.ai.MainActivity",
+    "com.facebook.stella/com.facebook.stella.MainActivity",
+    "com.facebook.stella/com.facebook.stella.SplashActivity",
+    "com.facebook.stella/com.facebook.stella.StartActivity",
+    "com.facebook.stella/com.facebook.stella.LauncherActivity",
+    "com.facebook.stella/com.facebook.stella.ui.MainActivity",
+    "com.facebook.stella/com.facebook.stella.app.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.3300) translate(-256.0, -256.0)" fill="#D6DDF7">
+        <ellipse cx="256.7" cy="125.5" rx="40.1" ry="60.5" transform="rotate(145.6 256.7 125.5)"/>
+        <ellipse cx="358.0" cy="175.3" rx="40.4" ry="60.6" transform="rotate(15.8 358.0 175.3)"/>
+        <ellipse cx="154.6" cy="173.5" rx="60.8" ry="40.1" transform="rotate(3.7 154.6 173.5)"/>
+        <ellipse cx="128.2" cy="283.3" rx="40.5" ry="60.4" transform="rotate(42.6 128.2 283.3)"/>
+        <ellipse cx="381.9" cy="285.7" rx="40.5" ry="61.0" transform="rotate(68.0 381.9 285.7)"/>
+        <ellipse cx="197.7" cy="372.2" rx="40.1" ry="60.6" transform="rotate(170.8 197.7 372.2)"/>
+        <ellipse cx="310.8" cy="373.5" rx="40.4" ry="60.4" transform="rotate(118.9 310.8 373.5)"/>
+    </g>"""

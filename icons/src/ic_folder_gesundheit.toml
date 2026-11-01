@@ -1,0 +1,6 @@
+category = "Ordner"
+glyph = """<g transform="translate(96.0, 96.0) scale(1.2024) translate(-96.0, -101.0)">
+    <g transform="translate(0, 6)">
+        <path d="M96 134 C36 96 50 56 78 56 C89 56 96 66 96 73 C96 66 103 56 114 56 C142 56 156 96 96 134 Z" fill="#D6DDF7"/>
+        <path d="M56 97 L78 97 L86 79 L98 117 L108 97 L136 97" fill="none" stroke="#313133" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g></g>"""

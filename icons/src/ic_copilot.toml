@@ -1,0 +1,16 @@
+# Copilot (com.microsoft.office.officehubrow, #421).
+#   Traced off the Play 512 tile: two rounded lobes on white, touching only at their tips
+#   round an open centre. Both lobes are gradients, so coverage comes from the distance to
+#   white, normalised by the local ink: 2 rings, 112 nodes, mask IoU 0.9990, bbox exact
+#   (x 51..461, y 64..448), the lobes 180-degree symmetric about (256, 256).
+#   Smallest enclosing circle (256, 256), r 221; scale 0.27 -> width 110, reach 59.5, ink 7175,
+#   in line with the pack's solid marks (ic_teams 61.5 / 6794, ic_outlook 61.6 / 6336).
+#   Tested at 48 px: reads cleanly, the centre stays open.
+category = "AI"
+components = [
+    # Copilot: Microsoft's app under the former Office package. Component observed on the device
+    # (SM-S931B, Android 17) by the icon request (#421): one launcher activity. Arcticons also
+    # lists the older officemobile.OfficeMobileActivity, which is not exposed now, so not mapped.
+    "com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity",
+]
+glyph = """<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.27) translate(-256, -256)" d="M350.5,447.6 342.5,448.1 240.5,448.0 231.5,446.9 219.5,442.9 211.5,438.8 202.5,432.0 195.3,424.5 192.3,420.5 188.1,413.5 184.3,404.5 182.2,396.5 181.4,391.5 181.1,380.5 182.3,371.5 187.5,352.1 231.5,352.0 239.5,350.9 247.5,348.8 258.5,343.8 268.5,336.8 275.8,329.5 280.9,322.5 284.8,315.5 288.8,304.5 323.2,166.5 324.5,163.1 325.3,162.5 325.5,160.7 328.5,160.7 330.5,160.0 397.5,160.0 402.5,160.2 409.5,161.2 417.5,163.4 422.5,165.3 431.5,170.2 440.7,177.5 447.8,185.5 449.9,188.5 455.9,199.5 458.8,208.5 459.9,213.5 460.7,221.5 460.7,226.5 459.9,234.5 422.8,383.5 418.9,395.5 416.0,401.5 410.8,410.5 403.8,419.5 396.5,426.8 387.5,433.8 378.5,439.0 370.5,442.6 360.5,445.8ZM186.5,352.1 112.5,352.0 107.5,351.7 97.5,349.7 89.5,346.8 83.5,343.7 77.5,339.8 71.5,334.8 68.3,331.5 62.0,323.5 56.1,312.5 53.1,303.5 52.1,298.5 51.2,288.5 52.2,277.5 89.2,128.5 91.3,121.5 94.1,114.5 99.3,104.5 104.1,97.5 112.5,88.1 120.5,81.2 129.5,75.2 139.5,70.2 148.5,67.1 156.5,65.2 167.5,64.0 266.5,63.9 274.5,64.2 280.5,65.2 287.5,67.2 294.5,70.1 300.5,73.3 309.5,80.1 314.9,85.5 318.9,90.5 322.8,96.5 325.7,102.5 327.7,107.5 329.8,115.5 330.8,122.5 331.0,128.5 329.8,140.5 325.0,159.5 324.5,160.0 280.5,160.1 268.5,162.1 259.5,165.2 253.5,168.2 248.5,171.4 240.5,178.0 233.2,186.5 227.2,196.5 223.2,207.5 187.9,349.5 187.2,351.5Z"/>"""

@@ -1,0 +1,29 @@
+# DKB (the app mark is the white "DKB" wordmark on the blue tile — a bold
+# geometric grotesque, traced off the 512 tile rather than set as text, so the
+# letterforms do not depend on a font being installed at conversion time.
+# Measured: cap line y=181.5, baseline y=329.5 (cap height 148) and a stem width
+# of 41 on all three letters; the wordmark spans x=57.5..452.8, so its own centre
+# (255.15, 255.5) is the tile centre to within half a unit.
+#   D  — the bowl is a true circle, r=74.45 about (112.54, 255.5); the counter is
+#        squarer, a superellipse rx=47.14 ry=37 n=2.44 springing from the stem.
+#   K  — straight edges throughout (line fits rms<0.08): the arms are NOT quite
+#        parallel, 47.3 wide at the cap and 44.5 where they meet the stem, and the
+#        right-hand notch vertex sits at (281.4, 249.3), above the optical centre.
+#   B  — two superelliptical bowls tangent to the cap line and the baseline
+#        (rx=46.40 ry=38.25 n=2.16 and rx=47.46 ry=43.50 n=2.07) crossing at the
+#        waist y=248.5; the bars run 33 / 23.5 / 34.5 thick top to bottom.
+# Curves are emitted as cubic Beziers, within 0.06 of the fitted superellipses;
+# re-rendered at 512 the trace holds a mean edge deviation of 0.6 against the
+# source artwork. Scale: the pack normalises wordmarks to 100 wide (otto, uber,
+# bolt, magentatv, booking, hbo_max all land at 99-100), so S = 100/395.3 =
+# 0.2530, putting the cap height at 37 and the furthest corner at r = 53.
+category = "Finance"
+components = [
+    "com.dkbcodefactory.banking/com.dkbcodefactory.banking.MainActivity",
+    "com.dkbcodefactory.banking/com.dkbcodefactory.banking.ui.MainActivity",
+    "com.dkbcodefactory.banking/com.dkbcodefactory.banking.SplashActivity",
+    "com.dkbcodefactory.banking/de.dkb.banking.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.2530) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 57.50 181.50 L 112.54 181.50 C 132.36 181.50 151.33 188.78 165.50 202.86 C 179.63 216.90 186.99 235.66 186.99 255.50 C 186.99 275.34 179.63 294.10 165.50 308.14 C 151.33 322.22 132.36 329.50 112.54 329.50 L 57.50 329.50 Z M 98.50 218.50 C 110.83 218.50 123.98 219.77 134.00 227.63 C 143.20 234.86 145.64 244.24 145.64 255.50 C 145.64 266.76 143.20 276.14 134.00 283.37 C 123.98 291.23 110.83 292.50 98.50 292.50 Z M 203.50 181.50 L 244.50 181.50 L 244.50 237.36 L 277.22 181.50 L 324.48 181.50 L 281.39 249.29 L 328.68 329.50 L 281.37 329.50 L 244.50 265.18 L 244.50 329.50 L 203.50 329.50 Z M 339.50 181.50 L 398.23 181.50 C 410.29 181.50 422.39 184.17 431.89 192.00 C 440.56 199.14 444.63 208.60 444.63 219.75 C 444.63 231.51 440.06 241.36 430.63 248.50 C 444.45 256.14 452.80 269.89 452.80 286.00 C 452.80 298.03 448.19 308.97 439.29 317.12 C 429.98 325.66 417.81 329.50 405.34 329.50 L 339.50 329.50 Z M 380.50 214.50 L 391.88 214.50 C 395.78 214.50 399.58 215.42 402.53 218.09 C 405.36 220.66 406.50 223.99 406.50 227.75 C 406.50 231.51 405.36 234.84 402.53 237.41 C 399.58 240.08 395.78 241.00 391.88 241.00 L 380.50 241.00 Z M 380.50 264.50 L 394.43 264.50 C 398.65 264.50 402.66 265.79 405.73 268.77 C 408.76 271.71 410.13 275.57 410.13 279.75 C 410.13 283.93 408.76 287.79 405.73 290.73 C 402.66 293.71 398.65 295.00 394.43 295.00 L 380.50 295.00 Z"/>
+    </g>"""
