@@ -2,12 +2,9 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.5</item>
-        <item>• Icon-Anfragen öffnen sich in der GitHub-App oder, ohne sie, im Browser.</item>
-        <item>• Jedes GitHub-Release enthält jetzt eine signierte APK.</item>
-        <item>• 57 neue App-Icons — 442 im Pack.</item>
-        <item>• Icon-Korrekturen, unter anderem Amazon, Booking, Outlook, Teams und Uber.</item>
-        <item>• Launcher-Korrekturen für Netto plus, PAYBACK und VR Banking.</item>
+        <item>1.0.6</item>
+        <item>• Neuer Paketname: Diese Version wird als neue App installiert, wende das Pack also erneut an.</item>
+        <item>• 2 neue App-Icons — 444 im Pack.</item>
     </string-array>
 
 </resources>

@@ -14,7 +14,7 @@
         <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-442-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-444-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">
@@ -30,7 +30,7 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 
 ## Features ✨
 
-- **390+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
+- **440+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
 - **Searchable icon browser** — every icon sorted into 15 categories (Google, AI, Social, Finance,
   Tools, …), with a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
