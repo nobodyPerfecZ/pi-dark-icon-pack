@@ -9,6 +9,7 @@ from banner import print_banner
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 SVG_DIR = PROJECT_DIR / "icons" / "svg"
 OUT_DIR = PROJECT_DIR / "app" / "src" / "main" / "res" / "drawable-nodpi"
+ICON_SIZE = 192
 
 
 def main() -> None:
@@ -30,7 +31,8 @@ def main() -> None:
         sys.exit(0)
 
     logger.info(
-        f"Converting {len(svg_files)} SVG icons to 192x192 PNG using cairosvg..."
+        f"Converting {len(svg_files)} SVG icons to {ICON_SIZE}x{ICON_SIZE} PNG "
+        "using cairosvg..."
     )
     converted = 0
     failed = 0
@@ -43,8 +45,8 @@ def main() -> None:
             cairosvg.svg2png(
                 url=str(svg_file),
                 write_to=str(png_file),
-                output_width=192,
-                output_height=192,
+                output_width=ICON_SIZE,
+                output_height=ICON_SIZE,
             )
             logger.info(f"Converted {name_without_ext}")
             converted += 1
