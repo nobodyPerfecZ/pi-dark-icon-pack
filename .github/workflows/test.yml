@@ -7,7 +7,7 @@ on:
     branches: [ "main", "develop" ]
 
 jobs:
-  unit-and-integration:
+  unit:
 
     runs-on: ubuntu-latest
 
@@ -26,8 +26,30 @@ jobs:
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
-    - name: Run the JVM tests
-      run: ./gradlew :app:testDebugUnitTest --build-cache --stacktrace
+    - name: Run the unit and contract tests
+      run: ./gradlew :app:testDebugUnitTest --tests '*.darkiconpack.unit.*' --tests '*.darkiconpack.contract.*' --build-cache --stacktrace
+
+  integration:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: set up JDK 21
+      uses: actions/setup-java@v4
+      with:
+        java-version: '21'
+        distribution: 'temurin'
+    - name: Set up Gradle
+      uses: gradle/actions/setup-gradle@v6
+      with:
+        cache-read-only: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/develop' }}
+        cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
+
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+    - name: Run the integration tests
+      run: ./gradlew :app:testDebugUnitTest --tests '*.darkiconpack.integration.*' --build-cache --stacktrace
 
   e2e:
 
