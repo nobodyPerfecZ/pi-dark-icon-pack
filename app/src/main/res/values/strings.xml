@@ -73,6 +73,20 @@
     <string name="settings_version">Version</string>
     <string name="settings_about_desc">About the app</string>
 
+    <!-- ==== FAQs ==== -->
+    <string name="faq_apply_question">How do I apply the icon pack?</string>
+    <string name="faq_apply_answer">Open the Apply tab and pick your launcher. If it is listed as installed, one tap is usually enough; otherwise the app shows you where the setting lives.</string>
+    <string name="faq_old_icon_question">I applied the pack, but some apps still have their old icon.</string>
+    <string name="faq_old_icon_answer">That app is not in the pack yet. The Home tab shows how many of your apps are covered, and the Request tab lets you ask for the missing ones.</string>
+    <string name="faq_missing_app_question">Can I get an icon for an app that is missing?</string>
+    <string name="faq_missing_app_answer">Yes. Open the Request tab, pick the app and tap Request icon. It opens as a prefilled GitHub issue in your browser, with the entries needed to add the icon — review it and submit.</string>
+    <string name="faq_icon_changed_question">An icon changed after an update. Why?</string>
+    <string name="faq_icon_changed_answer">Icons are traced from an app\'s current artwork. When a brand redesigns its logo, the icon is retraced to match.</string>
+    <string name="faq_logo_mismatch_question">An icon does not match the app\'s current logo.</string>
+    <string name="faq_logo_mismatch_answer">Open the Icons tab, tap the icon and choose Request change. It opens a prefilled GitHub issue — describe what differs and submit it, and the icon is retraced from the app\'s current artwork.</string>
+    <string name="faq_launcher_support_question">Does the pack work on my launcher?</string>
+    <string name="faq_launcher_support_answer">Any launcher that supports third-party icon packs will work — Nova, Lawnchair, Niagara, Apex, Action, Smart and many more. Some stock launchers, including the Pixel and Nothing launchers, do not support icon packs at all.</string>
+
     <!-- ==== About ==== -->
     <string name="about_title" translatable="false">NobodyPerfecZ</string>
     <string name="about_desc">

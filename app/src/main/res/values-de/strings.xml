@@ -71,6 +71,20 @@
     <string name="settings_version">Version</string>
     <string name="settings_about_desc">Infos zur App</string>
 
+    <!-- ==== Häufige Fragen ==== -->
+    <string name="faq_apply_question">Wie wende ich das Icon Pack an?</string>
+    <string name="faq_apply_answer">Öffne den Tab „Anwenden“ und wähle deinen Launcher. Ist er als installiert gelistet, genügt meist ein Tippen; ansonsten zeigt dir die App, wo die Einstellung liegt.</string>
+    <string name="faq_old_icon_question">Ich habe das Pack angewendet, aber manche Apps haben noch ihr altes Icon.</string>
+    <string name="faq_old_icon_answer">Diese App ist noch nicht im Pack. Der Start-Tab zeigt, wie viele deiner Apps abgedeckt sind, und über den Tab „Anfragen“ kannst du die fehlenden anfragen.</string>
+    <string name="faq_missing_app_question">Kann ich ein Icon für eine fehlende App bekommen?</string>
+    <string name="faq_missing_app_answer">Ja. Öffne den Tab „Anfragen“, wähle die App und tippe auf „Icon anfragen“. Sie öffnet sich als vorausgefülltes GitHub-Issue im Browser, mit den Einträgen, die zum Hinzufügen nötig sind — prüfe es und sende es ab.</string>
+    <string name="faq_icon_changed_question">Ein Icon hat sich nach einem Update geändert. Warum?</string>
+    <string name="faq_icon_changed_answer">Icons werden vom aktuellen Artwork einer App abgezeichnet. Gestaltet eine Marke ihr Logo neu, wird das Icon passend neu gezeichnet.</string>
+    <string name="faq_logo_mismatch_question">Ein Icon passt nicht zum aktuellen Logo der App.</string>
+    <string name="faq_logo_mismatch_answer">Öffne den Tab „Icons“, tippe auf das Icon und wähle „Änderung anfragen“. Das öffnet ein vorausgefülltes GitHub-Issue — beschreibe, was abweicht, und sende es ab; das Icon wird dann vom aktuellen Artwork der App neu gezeichnet.</string>
+    <string name="faq_launcher_support_question">Funktioniert das Pack mit meinem Launcher?</string>
+    <string name="faq_launcher_support_answer">Jeder Launcher, der Icon Packs von Drittanbietern unterstützt, funktioniert — Nova, Lawnchair, Niagara, Apex, Action, Smart und viele mehr. Manche vorinstallierten Launcher, darunter der Pixel- und der Nothing-Launcher, unterstützen Icon Packs überhaupt nicht.</string>
+
     <!-- ==== Über ==== -->
     <string name="about_desc">
         <![CDATA[

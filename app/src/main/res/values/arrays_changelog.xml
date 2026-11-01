@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="changelog">
+        <item>1.0.5</item>
+        <item>• Icon requests open in the GitHub app, or in the browser without it.</item>
+        <item>• Every GitHub release now comes with a signed APK.</item>
+        <item>• 57 new app icons — 442 in the pack.</item>
+        <item>• Icon fixes, among them Amazon, Booking, Outlook, Teams and Uber.</item>
+        <item>• Launcher fixes for Netto plus, PAYBACK and VR Banking.</item>
+    </string-array>
+
+</resources>

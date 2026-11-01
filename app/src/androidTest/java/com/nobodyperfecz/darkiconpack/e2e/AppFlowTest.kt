@@ -91,11 +91,10 @@ class AppFlowTest {
 
     @Test
     fun settingsDrillsDownAndBackWalksBackUp() {
-        val question = rule.activity.resources.getStringArray(R.array.faq_questions).first()
         robot.openSettings()
 
         robot.tap(robot.text(R.string.nav_faqs))
-        robot.waitForText(question)
+        robot.waitForText(robot.text(R.string.faq_apply_question))
         pressBack()
         robot.waitForText(robot.text(R.string.settings_theme))
 
