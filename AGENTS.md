@@ -106,7 +106,7 @@ that happens to be committed.
 - **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
 - **Python setup:** `uv sync` (creates `.venv/` from `uv.lock`)
 - **Python lint:** `uv run ruff check scripts` · **Format:** `uv run ruff format scripts`
-- **All Python checks:** `uv run tox` — ruff, ty, deptry and bandit over `scripts/`, without changing any file
+- **All Python checks:** `uv run tox` — ruff, rumdl, ty, deptry and bandit. Applies ruff and rumdl fixes to your files, and stops at the first failing tool
 - **Python types and audit:** `uv run ty check` · `uv run bandit -q -r scripts` · `uv run deptry scripts`
 - **Markdown lint:** `uv run rumdl check .`
 - **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
