@@ -21,9 +21,9 @@ components = [
     "com.BuhlData.MeinBuero2/com.BuhlData.MeinBuero2.SplashActivity",
     "com.BuhlData.MeinBuero2/com.buhldata.meinbuero.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.267) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.267) translate(-255.5, -255.5)">
         <path fill="#D6DDF7" d="M 195.95 91.9 L 232.1 91.9 L 232.1 232.1 L 91.9 232.1 L 91.9 195.95 A 129 129 0 0 0 195.95 91.9 Z"/>
         <path fill="#D6DDF7" d="M 278.8 91.9 L 419.1 91.9 L 419.1 232.1 L 382.11 232.1 A 128.75 128.75 0 0 0 278.8 128.88 Z"/>
         <path fill="#D6DDF7" d="M 91.9 278.8 L 128.89 278.8 A 128.75 128.75 0 0 0 232.1 382.12 L 232.1 419.1 L 91.9 419.1 Z"/>
         <path fill="#D6DDF7" d="M 278.8 278.8 L 419.1 278.8 L 419.1 316.92 A 126 126 0 0 0 316.92 419.1 L 278.8 419.1 Z"/>
-    </g>'''
+    </g>"""

@@ -28,6 +28,6 @@ components = [
     "com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity",
     "com.netbiscuits.kicker/de.kicker.news.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.2906) translate(-262.99, -254.01)">
+glyph = """<g transform="translate(96, 96) scale(0.2906) translate(-262.99, -254.01)">
         <path fill="#D6DDF7" d="M 133.48 97.65 L 216.72 97.65 L 216.72 280.27 L 280.46 204.47 L 387.08 204.47 L 292.42 302.25 L 392.50 410.37 L 284.53 410.37 L 216.72 329.50 L 216.72 410.37 L 133.48 410.37 Z"/>
-    </g>'''
+    </g>"""

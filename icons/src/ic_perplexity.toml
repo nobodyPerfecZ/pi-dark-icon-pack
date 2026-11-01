@@ -10,7 +10,7 @@ components = [
     "ai.perplexity.app.android/ai.perplexity.app.android.assistant.AssistantActivity",
     "ai.perplexity.app.android/ai.perplexity.app.android.ui.common.TrampolineActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.2500) translate(-256.0, -256.0)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.2500) translate(-256.0, -256.0)" fill="#D6DDF7">
         <path fill-rule="evenodd" d="M 249.8 337.4 L 144.2 443.0 V 291.4 L 249.8 185.8 V 337.4 Z
                  M 249.8 155.7 L 131.7 37.6 V 164.5 H 81.0 V 345.6 H 131.7 V 473.1
                  L 249.8 355.1 V 476.0 H 262.2 V 355.1 L 380.3 473.1 V 345.6 H 431.0
@@ -20,4 +20,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.2500) translate(-256.0, -256.
                  M 380.3 333.1 H 418.5 V 177.0 H 271.1 L 380.3 286.2 V 333.1 Z
                  M 131.7 286.2 L 240.9 177.0 H 93.5 V 333.1 H 131.7 V 286.2 Z
                  M 262.2 337.4 V 185.8 L 367.8 291.4 V 443.0 L 262.2 337.4 Z"/>
-    </g>'''
+    </g>"""

@@ -10,7 +10,7 @@ components = [
     # a device that has the launcher installed, and guessing one would map the icon to nothing
     # at best. List them in `components` once verified with `adb ... query-activities`.
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3561) translate(-273.0, -259.5)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.3561) translate(-273.0, -259.5)" fill="#D6DDF7">
         <path fill-rule="evenodd" d="M179.4 389.4C174.1 387.5 168.3 381.9 165.6 376.1C163.6 371.7 163.5 370.0 163.5 337.5L163.5 303.5
               L166.5 298.0C173.7 285.0 178.3 283.8 220.2 284.2L251.5 284.5L256.9 287.5
               C262.6 290.7 266.0 294.4 268.5 300.3C270.5 305.1 270.7 367.8 268.8 374.4
@@ -20,4 +20,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3561) translate(-273.0, -259.
               C183.9 269.3 171.6 257.2 165.9 239.8C163.5 232.5 163.5 232.5 163.5 184.5L163.5 136.5L166.2 129.2
               C184.5 79.0 253.2 80.8 268.4 131.9C270.7 139.8 270.8 228.5 268.5 237.5
               C263.8 255.6 249.6 269.9 231.1 275.4C223.7 277.6 209.2 277.4 202.0 275.1Z"/>
-    </g>'''
+    </g>"""

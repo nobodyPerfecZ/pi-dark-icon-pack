@@ -10,7 +10,7 @@ components = [
     "com.google.android.keep/com.google.android.keep.activities.NoteToSelfActivity",
     "com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity",
 ]
-glyph = '''<g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><rect x="56" y="52" width="80" height="88" rx="16" fill="#D6DDF7"/>
+glyph = """<g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><rect x="56" y="52" width="80" height="88" rx="16" fill="#D6DDF7"/>
     <circle cx="96" cy="86" r="22" fill="#313133"/>
     <rect x="88" y="102" width="16" height="8" rx="4" fill="#313133"/>
-    <rect x="91" y="112" width="10" height="4" rx="2" fill="#313133"/></g>'''
+    <rect x="91" y="112" width="10" height="4" rx="2" fill="#313133"/></g>"""

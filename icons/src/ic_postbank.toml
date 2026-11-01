@@ -67,7 +67,7 @@ components = [
     # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
     "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3280) translate(-256.00, -256.50)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.3280) translate(-256.00, -256.50)" fill="#D6DDF7">
         <!-- the big band; outer and inner arcs are ellipses sharing the mark's ~25 degree
              tilt, the bottom edge is exactly horizontal -->
         <path d="
@@ -92,4 +92,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3280) translate(-256.00, -256
               L 412.57 236.15
               A 74.790 112.440 -149.057 0 0 367.03 281.97
               A 74.790 112.440 -149.057 0 0 343.08 343.21 Z"/>
-    </g>'''
+    </g>"""

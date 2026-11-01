@@ -36,7 +36,7 @@ category = "Shopping"
 components = [
     "de.momox.medimops/de.medimops.ui.main.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.30608) translate(-255.26, -228.92)">
+glyph = """<g transform="translate(96, 96) scale(0.30608) translate(-255.26, -228.92)">
         <!-- one even-odd path, subpaths in order: m, e, d, i dot, i stem, m, o, p, s,
              then the four counters: e, d, o, p -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
@@ -87,4 +87,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.30608) translate(-255.26, -22
               L 336.0 219.7 L 340.0 217.6 Z M 396.0 217.1 L 400.0 217.8 L 404.5 221.0 L 407.3 226.0
               L 407.5 230.0 L 406.0 234.9 L 403.0 238.4 L 399.0 240.4 L 395.0 240.7 L 390.0 239.4
               L 387.0 236.9 L 384.6 233.0 L 383.9 229.0 L 385.0 224.0 L 388.0 220.0 L 392.0 217.6 Z"/>
-    </g>'''
+    </g>"""

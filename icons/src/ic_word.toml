@@ -58,7 +58,7 @@ components = [
     "com.microsoft.office.word/com.microsoft.office.apphost.LaunchActivity",
     "com.microsoft.office.word/com.microsoft.office.word.WordActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28924) translate(-230.01, -255.47)">
+glyph = """<g transform="translate(96, 96) scale(0.28924) translate(-230.01, -255.47)">
         <!-- the page: soft corners on the left, tight ones on the right -->
         <path fill="#D6DDF7" d="M 122.05 147.88 A 56.70 56.70 0 0 1 178.75 91.18 L 360.95 91.18 A 28.25 28.25 0 0 1 389.20 119.43 L 389.20 391.64 A 28.12 28.12 0 0 1 361.08 419.76 L 178.51 419.76 A 56.46 56.46 0 0 1 122.05 363.30 Z"/>
         <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
@@ -71,4 +71,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.28924) translate(-230.01, -25
                   L 159.36 265.72 L 171.72 327.02 L 183.36 265.71 L 203.01 265.72
                   L 183.35 358.05 L 159.41 358.09 L 147.80 302.73 L 135.40 358.06
                   L 111.37 358.08 Z"/>
-    </g>'''
+    </g>"""

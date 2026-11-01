@@ -10,7 +10,7 @@ components = [
     "com.kfc.global/com.kfc.global.MainActivity",
     "com.kfc.uk.mobileapp/com.kfc.uk.mobileapp.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.2750) translate(-256.0, -256.0)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.2750) translate(-256.0, -256.0)" fill="#D6DDF7">
         <path d="M 472.2 191.8 C 473.2 192.1 474.0 192.8 474.5 193.6 C 475.0 194.5 475.2
                  195.5 475.0 196.5 L 467.8 228.6 C 467.7 229.4 467.3 230.0 466.7 230.5 C
                  466.1 231.0 465.3 231.3 464.6 231.3 H 454.4 C 454.0 231.3 453.5 231.2
@@ -73,4 +73,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.2750) translate(-256.0, -256.
                  191.2 346.7 191.7 C 346.8 192.2 346.9 192.7 346.8 193.2 L 339.5 226.0 C
                  339.3 226.8 338.9 227.4 338.3 227.9 C 337.7 228.4 337.0 228.7 336.2
                  228.7 H 325.5"/>
-    </g>'''
+    </g>"""

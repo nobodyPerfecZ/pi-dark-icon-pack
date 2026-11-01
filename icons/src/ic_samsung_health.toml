@@ -6,8 +6,8 @@ components = [
     "com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity",
     "com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity",
 ]
-glyph = '''<g transform="translate(96.0, 96.0) scale(0.7953) translate(-96.0, -100.5)">    <g fill="#D6DDF7">
+glyph = """<g transform="translate(96.0, 96.0) scale(0.7953) translate(-96.0, -100.5)">    <g fill="#D6DDF7">
     <circle cx="108" cy="52" r="12.5"/>
     <path d="M 103 46 C 93 35 76 34 66 44 C 76 47 84 53 87 63 C 91 56 97 50 103 46 Z"/>
     <path d="M 104 58 C 112 60 118 66 121 74 C 128 76 136 78 141 84 C 143 88 141 92 136 93 C 128 94 118 92 112 90 C 110 96 108 100 108 104 C 116 112 121 124 120 137 L 114 164 L 96 164 L 101 140 C 99 133 93 129 86 128 L 68 158 L 50 147 L 72 114 C 74 100 78 88 84 78 C 88 68 95 60 104 58 Z"/>
-    </g></g>'''
+    </g></g>"""

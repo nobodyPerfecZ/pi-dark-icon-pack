@@ -13,7 +13,7 @@ components = [
     # carries the same component. The earlier `...appletv.MainActivity` was a guess.
     "com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3437) translate(-255.5, -255.5)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.3437) translate(-255.5, -255.5)" fill="#D6DDF7">
         <!-- apple body (the bite is a concavity, not a hole) -->
         <path d="M 180.5 209 L 190.5 209.5 L 203.5 213.5 L 210.5 218 L 218 225.5 L 218 227.5 L 215 229
               L 208.5 235 L 202.5 244 L 199 255.5 L 199 266.5 L 201.5 276.5 L 202.5 277 L 203.5 280.5
@@ -38,4 +38,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3437) translate(-255.5, -255.
         <path d="M 316.5 215.5 L 344.5 216 L 375 314.5 L 376.5 314 L 376.5 310.5 L 405.5 217 L 407 215.5
               L 434.5 216 L 389.5 344 L 361.5 344 L 360.5 343 L 330.5 256.5 L 323.5 239.5 L 323 235.5
               L 316 217.5 Z"/>
-    </g>'''
+    </g>"""

@@ -29,7 +29,7 @@ components = [
     "de.corporatebenefits.app/de.corporatebenefits.app.ui.MainActivity",
     "com.corporatebenefits.app/com.corporatebenefits.app.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
         <!-- C: circle with its right side squared off at x = 305 -->
         <path fill="#D6DDF7" d="M 305 77.9 L 234.9 77.9 A 133 133 0 0 0 234.9 343.9 L 305 343.9 Z"/>
         <!-- B: upper bar -->
@@ -39,4 +39,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)
         <!-- the crossing, held apart by a hairline rather than cut away -->
         <path fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="round"
               d="M 204 170.4 H 305 V 343.9 H 234.9 A 133 133 0 0 1 204 340.3 Z"/>
-    </g>'''
+    </g>"""

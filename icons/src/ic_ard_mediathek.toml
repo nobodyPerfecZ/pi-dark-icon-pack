@@ -15,7 +15,7 @@ components = [
     "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity",
     "de.swr.avp.ard/de.swr.avp.ard.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.34) translate(-256, -255.5)"><g fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.34) translate(-256, -255.5)"><g fill="#D6DDF7">
         <!-- A: silhouette with the two counters knocked out around the crossbar -->
         <path fill-rule="evenodd" d="M 97 217 L 117 217 L 143 295 L 71 295 Z
                  M 106 232 L 117 266 L 95 266 Z
@@ -32,4 +32,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.34) translate(-256, -255.5)">
         <path d="M 288 206 A 84.5 84.5 0 1 1 288 305 L 300.6 295.9 A 69 69 0 1 0 300.6 215.1 Z"/>
         <!-- The 1: body plus flag -->
         <path d="M 314 236 L 383 212 L 383 281 L 337 297 L 337 245 L 314 253 Z"/>
-    </g></g>'''
+    </g></g>"""

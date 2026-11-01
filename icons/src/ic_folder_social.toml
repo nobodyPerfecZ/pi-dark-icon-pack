@@ -1,7 +1,7 @@
 category = "Ordner"
-glyph = '''<g transform="translate(-3,2)"><path d="M96 52 h44 a12 12 0 0 1 12 12 v20 a12 12 0 0 1 -12 12 l0 14 -16 -14 h-28 a12 12 0 0 1 -12 -12 v-20 a12 12 0 0 1 12 -12 z" fill="#D6DDF7"/>
+glyph = """<g transform="translate(-3,2)"><path d="M96 52 h44 a12 12 0 0 1 12 12 v20 a12 12 0 0 1 -12 12 l0 14 -16 -14 h-28 a12 12 0 0 1 -12 -12 v-20 a12 12 0 0 1 12 -12 z" fill="#D6DDF7"/>
     <path d="M52 82 h44 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-24 l-16 14 0 -14 a12 12 0 0 1 -12 -12 v-22 a12 12 0 0 1 12 -12 z" fill="#D6DDF7" stroke="#313133" stroke-width="6" stroke-linejoin="round"/>
     <circle cx="62" cy="105" r="4.5" fill="#313133"/>
     <circle cx="76" cy="105" r="4.5" fill="#313133"/>
     <circle cx="90" cy="105" r="4.5" fill="#313133"/>
-  </g>'''
+  </g>"""

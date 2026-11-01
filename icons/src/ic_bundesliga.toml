@@ -23,7 +23,7 @@ components = [
     # Confirm on a device the next time Bundesliga is installed.
     "com.bundesliga/com.bundesliga.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.2600) translate(-255.50, -262.00)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.2600) translate(-255.50, -262.00)" fill="#D6DDF7">
         <!-- the ball: a disc centred at (435.34, 242.19) with r = 25.63 -->
         <circle cx="435.34" cy="242.19" r="25.63"/>
         <!-- the kicker: a single closed path -->
@@ -58,4 +58,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.2600) translate(-255.50, -262
               L 200.64 173.72 C 195.90 183.94, 186.16 204.86, 182.75 225.51 C 192.97 226.41, 239.12 233.07, 239.12 233.07 L 240.24 236.85
               C 240.24 236.85, 259.72 239.19, 275.64 246.75 C 279.20 247.60, 288.14 246.27, 294.00 248.98 C 294.42 248.72, 295.38 247.76, 295.76 247.49 C 316.51 253.88, 333.65 264.74, 353.72 269.58
               C 353.72 269.58, 363.03 271.87, 366.23 272.51 C 373.63 273.95, 378.36 274.27, 382.25 274.58 C 388.69 275.06, 392.26 274.96, 396.94 275.22 C 400.24 275.44, 404.29 274.90, 405.62 279.75 Z"/>
-    </g>'''
+    </g>"""

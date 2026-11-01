@@ -8,6 +8,6 @@ components = [
     "tv.twitch.android.app/tv.twitch.android.apps.TwitchActivity",
     "tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity",
 ]
-glyph = '''<g transform="translate(96.0, 96.0) scale(1.0879) translate(-97.5, -87.5)"><path d="M 52 48 L 132 48 L 144 60 L 144 116 L 116 116 L 104 128 L 92 128 L 92 116 L 52 116 Z" fill="#D6DDF7"/>
+glyph = """<g transform="translate(96.0, 96.0) scale(1.0879) translate(-97.5, -87.5)"><path d="M 52 48 L 132 48 L 144 60 L 144 116 L 116 116 L 104 128 L 92 128 L 92 116 L 52 116 Z" fill="#D6DDF7"/>
     <rect x="76" y="68" width="10" height="24" rx="2" fill="#313133"/>
-    <rect x="104" y="68" width="10" height="24" rx="2" fill="#313133"/></g>'''
+    <rect x="104" y="68" width="10" height="24" rx="2" fill="#313133"/></g>"""

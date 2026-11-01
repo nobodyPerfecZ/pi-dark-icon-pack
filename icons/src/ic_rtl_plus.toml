@@ -44,7 +44,7 @@ components = [
     "de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity",
     "de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.35965) translate(-255.67, -255.0)">
+glyph = """<g transform="translate(96, 96) scale(0.35965) translate(-255.67, -255.0)">
         <!-- one even-odd path: the three tiles, then R and its bowl counter, T, L, and the + -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
               M 83.00 229.00 L 175.42 229.00 L 175.42 281.00 L 83.00 281.00 Z M 184.66 229.00
@@ -64,4 +64,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.35965) translate(-255.67, -25
               M 393.33 253.00 L 394.00 258.20 L 407.00 258.20 L 408.00 269.11 L 413.33 269.00
               L 414.00 258.67 L 427.00 258.20 L 428.33 257.00 L 427.67 252.00 L 414.00 251.33
               L 413.80 242.00 L 413.00 240.80 L 407.89 241.00 L 407.00 251.80 L 394.00 251.80 Z"/>
-    </g>'''
+    </g>"""

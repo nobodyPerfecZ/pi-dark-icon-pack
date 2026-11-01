@@ -43,7 +43,7 @@ components = [
     "com.microsoft.office.powerpoint/com.microsoft.office.apphost.LaunchActivity",
     "com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.PPTActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -255.32)">
+glyph = """<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -255.32)">
         <!-- the disc -->
         <path fill="#D6DDF7" d="M 83.60 255.32 A 171.87 171.87 0 1 0 427.34 255.32 A 171.87 171.87 0 1 0 83.60 255.32 Z"/>
         <!-- the gap that holds the badge off the disc: the badge outline grown by 22 -->
@@ -60,4 +60,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.29814) translate(-249.13, -25
                   M 158 308.2 L 153.5 311 L 149 312.2 L 137.9 312 L 137.5 283 L 138 282
                   L 146 281.7 L 153 282.4 L 157 284.5 L 159.5 287 L 161.6 291 L 162.4 297
                   L 161.3 303 Z"/>
-    </g>'''
+    </g>"""

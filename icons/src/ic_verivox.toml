@@ -78,7 +78,7 @@ components = [
     # is installed.
     "de.verivox.contractmanager/de.verivox.contractmanager.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3050) translate(-256.00, -256.00)">
+glyph = """<g transform="translate(96, 96) scale(0.3050) translate(-256.00, -256.00)">
         <!-- one closed contour: both orange wedges reach the outside, so there is no cutout -->
         <path fill="#D6DDF7" d="
               M 262.26 302.08
@@ -99,4 +99,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3050) translate(-256.00, -256
               C 184.33 90.47 243.71 91.42 279.50 103.38
               C 291.67 107.45 306.83 115.23 313.75 126.50
               C 321.22 138.66 316.64 147.85 312.43 159.80 Z"/>
-    </g>'''
+    </g>"""

@@ -3,5 +3,5 @@ category = "System"
 components = [
     "com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity",
 ]
-glyph = '''<circle cx="96" cy="96" r="44" fill="#D6DDF7"/>
-    <path d="M 77 97 L 90 110 L 116 84" stroke="#313133" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'''
+glyph = """<circle cx="96" cy="96" r="44" fill="#D6DDF7"/>
+    <path d="M 77 97 L 90 110 L 116 84" stroke="#313133" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>"""

@@ -17,7 +17,7 @@ components = [
     "com.bitpanda.bitpanda/com.bitpanda.bitpanda.SplashActivity",
     "io.bitpanda.app/io.bitpanda.app.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.4520) translate(-256, -256)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.4520) translate(-256, -256)" fill="#D6DDF7">
         <path fill-rule="evenodd" d="M 260.0 139.9 L 254.0 140.6 L 247.0 142.7 L 183.0 162.6 L 181.4 164.0 L 202.0 178.5 L 278.0 154.8
               L 284.0 153.6 L 293.0 153.5 L 293.6 153.0 L 285.0 146.6 L 278.0 142.8 L 271.0 140.5 Z
               M 282.0 158.9 L 205.0 182.6 L 203.5 184.0 L 203.5 317.0 L 204.0 317.8 L 206.0 317.5 L 223.0 312.2
@@ -39,4 +39,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.4520) translate(-256, -256)" 
               L 232.0 227.7 L 229.4 229.0 L 229.4 249.0 L 230.0 250.1 L 284.0 233.2 L 291.0 229.4 L 295.5 225.0
               L 299.3 219.0 L 301.3 213.0 L 301.9 206.0 L 301.6 193.0 L 299.5 189.0 L 296.0 185.8 L 293.0 184.4
               Z"/>
-    </g>'''
+    </g>"""

@@ -18,8 +18,8 @@ components = [
     "de.number26.android/com.n26.MainActivity",
     "de.number26.android/de.number26.android.ui.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.335) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.335) translate(-255.5, -255.5)">
         <path fill="#D6DDF7" d="M 183 89 L 329 89 L 329 115 L 183 115 Z"/>
         <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
         <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
-    </g>'''
+    </g>"""

@@ -19,4 +19,4 @@ components = [
     "com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity",
     "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity",
 ]
-glyph = '''<g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><path d="M 64 52 C 58 52 52 58 52 64 C 52 108 84 140 128 140 C 134 140 140 134 140 128 L 126 104 C 124 100 118 100 114 104 L 106 112 C 92 104 84 96 76 82 L 84 74 C 88 70 88 64 84 60 Z" fill="#D6DDF7"/></g>'''
+glyph = """<g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><path d="M 64 52 C 58 52 52 58 52 64 C 52 108 84 140 128 140 C 134 140 140 134 140 128 L 126 104 C 124 100 118 100 114 104 L 106 112 C 92 104 84 96 76 82 L 84 74 C 88 70 88 64 84 60 Z" fill="#D6DDF7"/></g>"""

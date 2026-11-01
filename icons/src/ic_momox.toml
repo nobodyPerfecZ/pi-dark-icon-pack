@@ -34,7 +34,7 @@ components = [
     "de.momox/de.momox.inbound.ui.MainActivity",
     "de.momox/de.momox.ui.component.splash.SplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.29331) translate(-255.15, -253.77)">
+glyph = """<g transform="translate(96, 96) scale(0.29331) translate(-255.15, -253.77)">
         <!-- one even-odd path, subpaths in order: m, m, x, o, o, then the two o counters -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
               M 44.0 286.9 L 59.0 287.0 L 59.6 286.0 L 59.9 245.0 L 61.7 241.0 L 65.0 237.7 L 72.0 235.7
@@ -66,4 +66,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.29331) translate(-255.15, -25
               L 365.0 236.2 L 359.0 236.7 L 353.0 239.9 L 348.6 245.0 L 346.7 250.0 L 346.9 258.0
               L 350.6 265.0 L 356.0 269.2 L 364.0 271.1 L 369.0 270.5 L 375.0 267.5 L 380.2 261.0
               L 381.7 255.0 Z"/>
-    </g>'''
+    </g>"""

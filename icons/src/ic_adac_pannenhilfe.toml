@@ -22,7 +22,7 @@ components = [
     "de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.splash.SplashActivity",
     "de.adac.mobile.pannenhilfe/de.adac.mobile.pannenhilfe.presentation.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.545) translate(-262.9, -234)">
+glyph = """<g transform="translate(96, 96) scale(0.545) translate(-262.9, -234)">
         <path fill="#D6DDF7" d="M 194 166 L 284 166 Q 291.9 166 294.5 173.6 L 311 221 L 311 288 Q 311 294 305 294 L 293 294 Q 287 294 287 288 L 287 278 L 191 278 L 191 288 Q 191 294 185 294 L 173 294 Q 167 294 167 288 L 167 221 L 183.5 173.6 Q 186.1 166 194 166 Z"/>
         <path fill="#313133" d="M 195 178 L 283 178 L 295 214.5 L 183 214.5 Z"/>
         <circle cx="203" cy="241.5" r="12" fill="#313133"/>
@@ -30,4 +30,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.545) translate(-262.9, -234)"
         <path fill="#313133" d="M 307 181.9 L 386.2 317.9 L 227.8 317.9 Z"/>
         <path fill="#D6DDF7" d="M 307 213.5 L 358.5 302 L 255.5 302 Z"/>
         <path fill="#313133" d="M 303 246 L 311 246 L 311 270 L 303 270 Z M 303 278 L 311 278 L 311 286 L 303 286 Z"/>
-    </g>'''
+    </g>"""

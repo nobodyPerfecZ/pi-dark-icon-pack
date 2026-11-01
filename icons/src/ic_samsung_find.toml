@@ -3,6 +3,6 @@ category = "System"
 components = [
     "com.samsung.android.app.find/com.samsung.android.app.find.MainActivity",
 ]
-glyph = '''<path d="M 96 42 C 77 42 62 57 62 76 C 62 99 96 130 96 130 C 96 130 130 99 130 76 C 130 57 115 42 96 42 Z" fill="#D6DDF7"/>
+glyph = """<path d="M 96 42 C 77 42 62 57 62 76 C 62 99 96 130 96 130 C 96 130 130 99 130 76 C 130 57 115 42 96 42 Z" fill="#D6DDF7"/>
     <circle cx="96" cy="76" r="13" fill="#313133"/>
-    <rect x="78" y="140" width="36" height="9" rx="4.5" fill="#D6DDF7"/>'''
+    <rect x="78" y="140" width="36" height="9" rx="4.5" fill="#D6DDF7"/>"""

@@ -17,6 +17,6 @@ components = [
     "taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity",
     "taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(5.2000) translate(-12.0, -12.0)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(5.2000) translate(-12.0, -12.0)" fill="#D6DDF7">
         <path d="M20.835,3C21.011,3.198 21.172,3.41 21.313,3.636C21.792,4.402 21.947,5.352 22,6.828L11.684,21H10.261C9.337,21 8.547,20.997 7.863,20.98L6.357,12.246C6.009,10.315 5.197,9.482 3.189,9.482H2V9.461C2,8.185 2.001,7.17 2.05,6.338H3.189C6.898,6.338 8.908,8.042 9.525,11.678L10.452,17.247L20.835,3Z"/>
-    </g>'''
+    </g>"""

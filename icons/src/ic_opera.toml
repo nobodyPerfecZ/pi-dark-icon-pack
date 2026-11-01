@@ -19,5 +19,5 @@ components = [
     "com.opera.browser/com.opera.Launcher10",
     "com.opera.browser/com.opera.Launcher11",
 ]
-glyph = '''<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
-    <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>'''
+glyph = """<circle cx="96" cy="96" r="52" fill="#D6DDF7"/>
+    <ellipse cx="96.6" cy="96" rx="27.2" ry="38.2" fill="#313133"/>"""

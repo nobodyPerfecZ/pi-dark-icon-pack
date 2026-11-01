@@ -30,8 +30,8 @@ components = [
     # moved under .app. and no longer exists, so it is left out. Confirm on a device.
     "com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity",
 ]
-glyph = '''<g fill="#D6DDF7" transform="translate(96, 96) scale(0.84) translate(-77, -43)">
+glyph = """<g fill="#D6DDF7" transform="translate(96, 96) scale(0.84) translate(-77, -43)">
         <path d="M27.42,71.45L38.86,86L80.99,71.45H59.38L103.15,23.82L86.62,0L27.42,71.45Z"/>
         <path d="M69.19,67.27H154L113.32,20L69.19,67.27Z"/>
         <path d="M24.88,67.45H0L47.94,28L52.67,33.82L24.88,67.45Z"/>
-    </g>'''
+    </g>"""

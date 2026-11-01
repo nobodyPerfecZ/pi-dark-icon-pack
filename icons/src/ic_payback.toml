@@ -20,9 +20,9 @@ components = [
     # SM-S931B, Android 16); the only one Arcticons carries. The four above are older names.
     "de.payback.client.android/de.payback.app.ui.main.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.4315) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.4315) translate(-255.5, -255.5)">
         <circle cx="195" cy="195" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
         <circle cx="316" cy="195" r="53.5" fill="#D6DDF7"/>
         <circle cx="195" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
         <circle cx="316" cy="316" r="48" fill="none" stroke="#D6DDF7" stroke-width="11"/>
-    </g>'''
+    </g>"""

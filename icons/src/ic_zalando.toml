@@ -20,4 +20,4 @@ components = [
     "de.zalando.mobile/de.zalando.mobile.ui.splash.SplashActivity",
     "de.zalando.mobile/de.zalando.mobile.MainActivity",
 ]
-glyph = '''<path fill="#D6DDF7" d="M134.04 122.18A37.45 37.45 0 0 1 172.81 96.80A326.05 326.05 0 0 1 411.02 233.95A37.45 37.45 0 0 1 411.02 277.05A326.05 326.05 0 0 1 172.81 414.20A37.45 37.45 0 0 1 134.04 388.82A418.75 418.75 0 0 1 134.04 122.18Z" transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)"/>'''
+glyph = """<path fill="#D6DDF7" d="M134.04 122.18A37.45 37.45 0 0 1 172.81 96.80A326.05 326.05 0 0 1 411.02 233.95A37.45 37.45 0 0 1 411.02 277.05A326.05 326.05 0 0 1 172.81 414.20A37.45 37.45 0 0 1 134.04 388.82A418.75 418.75 0 0 1 134.04 122.18Z" transform="translate(96, 96) scale(0.29) translate(-255.5, -255.5)"/>"""

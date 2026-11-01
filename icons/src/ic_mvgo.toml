@@ -78,7 +78,7 @@ components = [
     # Confirm on a device the next time MVGO is installed.
     "de.mvg.more/de.swm.mvgo.main.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.29367) translate(-255.98, -256.00)">
+glyph = """<g transform="translate(96, 96) scale(0.29367) translate(-255.98, -256.00)">
         <!-- the G's ring, furthest back -->
         <circle cx="157.005" cy="256" r="95.92" fill="none" stroke="#D6DDF7" stroke-width="35.44"/>
         <!-- the O in front of it, its background halo biting the G's ring twice -->
@@ -88,4 +88,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.29367) translate(-255.98, -25
              round cap is buried inside the G's ring wall -->
         <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#313133" stroke-width="67.44" stroke-linecap="round"/>
         <path d="M 171.93 256 L 235.20 256" fill="none" stroke="#D6DDF7" stroke-width="35.44" stroke-linecap="round"/>
-    </g>'''
+    </g>"""

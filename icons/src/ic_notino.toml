@@ -19,6 +19,6 @@ components = [
     "com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity",
     "com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.9600) translate(-144.52, -150.16)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.9600) translate(-144.52, -150.16)" fill="#D6DDF7">
         <path d="M166.207 102.593V161.971C166.207 161.971 145.295 132.925 136.643 120.975C134.288 117.511 131.717 114.199 128.946 111.058C125.561 107.155 121.14 104.288 116.195 102.79C111.25 101.293 105.982 101.224 101 102.593V197.697H122.743V138.32C122.743 138.32 143.656 167.365 152.369 179.336C154.725 182.8 157.295 186.112 160.066 189.253C163.449 193.167 167.872 196.039 172.823 197.538C177.774 199.036 183.048 199.099 188.033 197.718V102.593H166.207Z"/>
-    </g>'''
+    </g>"""

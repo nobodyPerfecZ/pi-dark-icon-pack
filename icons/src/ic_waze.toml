@@ -62,7 +62,7 @@ components = [
     # be missing; confirm on the device the next time Waze is installed.
     "com.waze/com.waze.FreeMapAppActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.26815) translate(-257.39, -255.75)">
+glyph = """<g transform="translate(96, 96) scale(0.26815) translate(-257.39, -255.75)">
         <!-- one even-odd path: the silhouette (body + its outline + the two wheels, which
              the source draws as one connected black-and-white mass), then the holes -
              the two eyes as true circles, then the smile -->
@@ -93,4 +93,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.26815) translate(-257.39, -25
               L 316.0 286.4 L 308.0 289.4 L 298.0 291.2 L 290.0 291.4 L 278.0 289.2 L 273.0 287.4
               L 265.0 283.3 L 258.1 278.0 L 253.0 272.9 L 248.5 267.0 L 242.9 258.0 L 239.0 255.6
               L 235.0 255.5 L 234.0 255.7 Z"/>
-    </g>'''
+    </g>"""

@@ -5,7 +5,7 @@ components = [
     "com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity",
     "com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity",
 ]
-glyph = '''<g transform="translate(96.0, 96.0) scale(0.7426) translate(-96.0, -96.0)"><g fill="#D6DDF7">
+glyph = """<g transform="translate(96.0, 96.0) scale(0.7426) translate(-96.0, -96.0)"><g fill="#D6DDF7">
         <!-- inner disc with hole -->
         <circle cx="96" cy="96" r="47"/>
         <circle cx="96" cy="96" r="20" fill="#313133"/>
@@ -17,4 +17,4 @@ glyph = '''<g transform="translate(96.0, 96.0) scale(0.7426) translate(-96.0, -9
             <rect x="94" y="49" width="4" height="94"/>
             <rect x="49" y="94" width="94" height="4"/>
         </g>
-    </g></g>'''
+    </g></g>"""

@@ -22,4 +22,4 @@ components = [
     "com.termux/.app.TermuxActivity",
     "com.termux/com.termux.app.TermuxFailsafeActivity",
 ]
-glyph = '''<path fill="#D6DDF7" transform="translate(96, 96) scale(0.35) translate(-256, -256)" d="M 113.78 142.22 L 156.44 142.22 L 241.78 256.00 L 156.44 369.78 L 113.78 369.78 L 199.11 256.00 Z M 270.22 341.33 L 398.22 341.33 L 398.22 369.78 L 270.22 369.78 Z"/>'''
+glyph = """<path fill="#D6DDF7" transform="translate(96, 96) scale(0.35) translate(-256, -256)" d="M 113.78 142.22 L 156.44 142.22 L 241.78 256.00 L 156.44 369.78 L 113.78 369.78 L 199.11 256.00 Z M 270.22 341.33 L 398.22 341.33 L 398.22 369.78 L 270.22 369.78 Z"/>"""

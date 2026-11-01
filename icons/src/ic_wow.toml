@@ -42,7 +42,7 @@ components = [
     "de.sky.online/com.nowtv.startup.StartupActivity",
     "de.sky.online/com.peacocktv.legacy.monolith.main.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.30474) translate(-259.75, -256.62)">
+glyph = """<g transform="translate(96, 96) scale(0.30474) translate(-259.75, -256.62)">
         <!-- one even-odd path: the merged W-O-W silhouette, then the O counter -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
               M 461.2 213.0 L 459.3 208.0 L 457.0 205.0 L 452.0 201.7 L 448.0 200.6 L 442.0 200.6
@@ -68,4 +68,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.30474) translate(-259.75, -25
               L 272.0 275.4 L 276.5 270.0 L 278.5 266.0 L 280.5 257.0 L 279.2 247.0 L 276.4 241.0
               L 273.3 237.0 L 266.0 231.8 L 256.0 229.9 L 251.1 236.0 L 247.0 239.2 L 242.0 241.0
               L 234.0 241.5 L 230.8 247.0 L 229.7 251.0 L 229.4 258.0 L 230.8 266.0 Z"/>
-    </g>'''
+    </g>"""

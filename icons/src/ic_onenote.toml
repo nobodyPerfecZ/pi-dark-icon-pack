@@ -46,7 +46,7 @@ components = [
     "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMSplashActivity",
     "com.microsoft.office.onenote/com.microsoft.office.onenote.ui.ONMLauncherActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.29024) translate(-229.94, -255.43)">
+glyph = """<g transform="translate(96, 96) scale(0.29024) translate(-229.94, -255.43)">
         <!-- the page: soft corners on the left, tight ones on the right -->
         <path fill="#D6DDF7" d="M 122.00 147.60 A 56.51 56.51 0 0 1 178.51 91.09 L 356.91 91.09 A 32.04 32.04 0 0 1 388.95 123.13 L 388.95 390.04 A 29.72 29.72 0 0 1 359.23 419.76 L 178.56 419.76 A 56.56 56.56 0 0 1 122.00 363.20 Z"/>
         <!-- the gap that holds the badge off the page: the badge outline grown by 22 -->
@@ -59,4 +59,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.29024) translate(-229.94, -25
                   L 169 327.8 L 146.1 292 L 128.3 266 L 107 265.8 L 106 267 L 106 270
                   L 106 357.1 L 107 358 L 125 358.1 L 125.5 357 L 125.5 295 L 126 293.9
                   L 128.7 299 L 168 357.5 L 170 358 Z"/>
-    </g>'''
+    </g>"""

@@ -65,7 +65,7 @@ components = [
     "com.canva.editor/com.canva.app.editor.splash.SplashActivity",
     "com.canva.editor.samsung/com.canva.app.editor.splash.SplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.30737) translate(-260.62, -245.95)">
+glyph = """<g transform="translate(96, 96) scale(0.30737) translate(-260.62, -245.95)">
         <!-- one even-odd path: the wordmark as a single connected outline - the script
              joins C-a-n-v-a into one stroke - then its three counters, the two a bowls
              and the small loop in the v -->
@@ -135,4 +135,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.30737) translate(-260.62, -24
               M 365.0 221.4 L 363.0 223.2 L 361.7 226.0 L 361.0 233.0 L 361.5 238.0 L 362.4 241.0
               L 365.0 245.5 L 366.4 242.0 L 368.5 231.0 L 368.5 224.0 L 367.3 222.0 L 366.0 221.4
               L 365.0 221.4 Z"/>
-    </g>'''
+    </g>"""

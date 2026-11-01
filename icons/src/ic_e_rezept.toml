@@ -23,8 +23,8 @@ category = "Lifestyle"
 components = [
     "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.295) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.295) translate(-255.5, -255.5)">
         <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(45 255.5 255.5)" fill="#D6DDF7"/>
         <rect x="57.65" y="163.35" width="395.7" height="184.3" rx="92.15" transform="rotate(-45 255.5 255.5)" fill="#313133"/>
         <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(-45 255.5 255.5)" fill="#D6DDF7"/>
-    </g>'''
+    </g>"""

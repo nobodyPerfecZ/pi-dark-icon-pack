@@ -31,6 +31,6 @@ components = [
     "org.telegram.messenger/org.telegram.messenger.VintageIcon",
     "org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon",
 ]
-glyph = '''<g transform="translate(96.0, 96.0) scale(0.8319) translate(-93.0, -94.0)">
+glyph = """<g transform="translate(96.0, 96.0) scale(0.8319) translate(-93.0, -94.0)">
         <path d="M 44 92 L 142 44 L 122 144 L 94 116 L 82 132 L 80 110 L 122 68 L 70 100 Z" fill="#D6DDF7"/>
-    </g>'''
+    </g>"""

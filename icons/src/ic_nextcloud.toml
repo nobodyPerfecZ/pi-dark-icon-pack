@@ -75,7 +75,7 @@ components = [
     "com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity",
     "com.nextcloud.client/com.nmc.android.ui.LauncherActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3330) translate(-256.00, -253.00)">
+glyph = """<g transform="translate(96, 96) scale(0.3330) translate(-256.00, -253.00)">
         <!-- the merged outer boundary: big-circle top, right ring, big-circle bottom, left
              ring, meeting at four cusps -->
         <path fill="#D6DDF7" d="
@@ -103,4 +103,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3330) translate(-256.00, -253
         <circle cx="256.29" cy="252.65" r="52.5888" fill="#313133"/>
         <circle cx="124.54" cy="252.65" r="22.8654" fill="#313133"/>
         <circle cx="387.45" cy="252.65" r="22.8684" fill="#313133"/>
-    </g>'''
+    </g>"""

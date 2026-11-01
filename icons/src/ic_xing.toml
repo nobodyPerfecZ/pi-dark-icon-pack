@@ -20,7 +20,7 @@ components = [
     "com.xing.android/com.xing.android.activities.StartActivity",
     "com.xing.android/com.xing.android.core.navigation.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.291) translate(-255.5, -255.5)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.291) translate(-255.5, -255.5)" fill="#D6DDF7">
         <path d="M 126.9 154 L 195.6 154 L 234.5 223 L 176.6 325 L 107.5 325 L 165.8 223 Z"/>
         <path d="M 335.5 89 L 404.6 89 L 291.4 289.4 L 365.4 422 L 295.3 422 L 222.4 289.4 Z"/>
-    </g>'''
+    </g>"""

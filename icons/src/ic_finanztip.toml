@@ -6,7 +6,7 @@ category = "Finance"
 components = [
     "de.finanztip.mobileapp/de.finanztip.mobileapp.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3250) translate(-256.0, -256.0)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.3250) translate(-256.0, -256.0)" fill="#D6DDF7">
         <path d="M 332.3 129.8 H 254.7 V 375.2 L 300.3 382.2 V 401.0 H 131.0 V 383.1 L 164.8 375.2 V 136.8 L 131.0 128.9 V 111.0 H 381.0 V 201.0 H 364.4 L 332.3 129.8 Z
                  M 310.9 297.2 C 333.8 297.2 352.2 279.7 352.2 256.9 C 352.2 234.4 333.8 216.0 310.9 216.0 C 288.6 216.0 271.0 234.4 271.0 256.9 C 271.0 279.7 288.6 297.2 310.9 297.2 Z"/>
-    </g>'''
+    </g>"""

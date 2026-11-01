@@ -9,9 +9,9 @@ components = [
     "com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity",
     "com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity",
 ]
-glyph = '''<rect x="44" y="52" width="104" height="88" rx="12" fill="#D6DDF7"/>
+glyph = """<rect x="44" y="52" width="104" height="88" rx="12" fill="#D6DDF7"/>
     <g fill="none" stroke="#313133">
         <line x1="45" y1="67" x2="147" y2="67" stroke-width="3.5"/>
         <line x1="45" y1="80" x2="147" y2="80" stroke-width="3.5"/>
         <path d="M44 88 C70 92 90 111 113 110 C130 109 141 98 148 91" stroke-width="4"/>
-    </g>'''
+    </g>"""

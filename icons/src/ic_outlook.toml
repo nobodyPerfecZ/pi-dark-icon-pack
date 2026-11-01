@@ -25,7 +25,7 @@ components = [
     "com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity",
     "com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)">
     <path fill="#D6DDF7" d="M224.44,90.25A57.20,57.20 0 0 1 255.53,81.06A57.20,57.20 0 0 1 286.61,90.25L407.17,168.30A49.00,49.00 0 0 1 429.54,209.43L429.54,370.61A59.00,59.00 0 0 1 412.26,412.33A59.00,59.00 0 0 1 370.54,429.61L140.43,429.61A59.00,59.00 0 0 1 98.71,412.33A59.00,59.00 0 0 1 81.43,370.61L81.43,209.49A49.00,49.00 0 0 1 103.80,168.35Z"/>
     <path fill="none" stroke="#313133" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" d="M60.29,200.92L306.52,356.34A39.70,39.70 0 0 1 325.01,388.96A39.70,39.70 0 0 1 308.10,422.43L271.23,448.24 M122.61,240.26L288.42,135.36A26.00,26.00 0 0 0 299.27,121.34A26.00,26.00 0 0 0 298.61,103.62L281.70,61.92 M189.65,282.57L354.61,178.21A26.00,26.00 0 0 0 365.46,164.19A26.00,26.00 0 0 0 364.80,146.47L347.88,104.77 M255.65,324.23L450.67,200.85"/>
-    </g>'''
+    </g>"""

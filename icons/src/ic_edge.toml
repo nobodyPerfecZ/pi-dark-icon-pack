@@ -61,7 +61,7 @@ components = [
     "com.microsoft.emmx/com.microsoft.ruby.Main7",
     "com.microsoft.emmx/com.google.android.apps.chrome.Main",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.27653) translate(-255.55, -255.60)">
+glyph = """<g transform="translate(96, 96) scale(0.27653) translate(-255.55, -255.60)">
         <!-- the swirl: one closed contour, the notch open to the right -->
         <path fill="#D6DDF7" d="
                   M 381 379.2 L 394.4 364 L 404.3 350 L 405.4 348 L 405.5 345 L 403 341.5
@@ -87,4 +87,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.27653) translate(-255.55, -25
                   L 280 430.3 L 295 427.5 L 310 423.4 L 328 416.2 L 340 410.2 L 353 402.3
                   L 363 395.2 L 376 384.2 Z"/>
         <!-- the seam that holds the wave off the sphere it lies on -->
-    </g>'''
+    </g>"""

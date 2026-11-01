@@ -10,11 +10,11 @@ category = "Tools"
 components = [
     "com.siber.roboform/com.siber.roboform.StarterActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.36) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.36) translate(-255.5, -255.5)">
         <rect x="120.5" y="111" width="270" height="201" rx="50" fill="#D6DDF7"/>
         <g fill="#313133">
             <circle cx="197.5" cy="211.5" r="35.5"/>
             <circle cx="313.5" cy="211.5" r="35.5"/>
         </g>
         <rect x="120.5" y="334" width="270" height="66" rx="33" fill="#D6DDF7"/>
-    </g>'''
+    </g>"""

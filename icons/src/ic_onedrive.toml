@@ -52,7 +52,7 @@ components = [
     "com.microsoft.skydrive/com.microsoft.skydrive.MainActivity",
     "com.microsoft.office.skydrive/com.microsoft.skydrive.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.30343) translate(-255.51, -260.76)">
+glyph = """<g transform="translate(96, 96) scale(0.30343) translate(-255.51, -260.76)">
         <!-- one path: up and over the left lobe, the concave fillet, the top lobe, the second
              fillet, down the right lobe, then the flat bottom back to the start -->
         <path fill="#D6DDF7" d="
@@ -61,4 +61,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.30343) translate(-255.51, -26
               A 127.30 127.30 0 0 1 379.45 209.19
               A 16.46 16.46 0 0 0 388.75 217.87
               A 87.66 87.66 0 0 1 350.33 387.37 Z"/>
-    </g>'''
+    </g>"""

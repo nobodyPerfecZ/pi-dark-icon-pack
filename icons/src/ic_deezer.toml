@@ -79,7 +79,7 @@ components = [
     "deezer.android.app/deezer.android.app.DZMidlet",
     "deezer.android.app/dz.ApplicationScreens",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.34299) translate(-255.25, -212.35)">
+glyph = """<g transform="translate(96, 96) scale(0.34299) translate(-255.25, -212.35)">
         <!-- one even-odd path, three disjoint subpaths: the heart, then the two detached
              ellipses the mark sets either side of it -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
@@ -117,4 +117,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.34299) translate(-255.25, -21
               L 389.7 179.0 L 392.7 186.0 L 394.0 187.4 L 396.0 187.7 L 397.4 187.0 L 399.4 184.0
               L 402.2 175.0 L 404.0 158.0 L 404.0 148.0 L 402.4 132.0 L 400.3 124.0 L 398.2 120.0
               L 397.0 118.9 L 395.0 118.4 L 394.0 118.7 Z"/>
-    </g>'''
+    </g>"""

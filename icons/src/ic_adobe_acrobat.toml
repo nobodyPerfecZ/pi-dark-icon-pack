@@ -57,7 +57,7 @@ components = [
     # archived-app stub is left out. Confirm on a device when Acrobat is installed.
     "com.adobe.reader/com.adobe.reader.AdobeReader",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.30096) translate(-255.77, -255.98)">
+glyph = """<g transform="translate(96, 96) scale(0.30096) translate(-255.77, -255.98)">
         <!-- one even-odd path: the Acrobat A swirl and its four counters, then the P, D and
              F of the PDF lockup with the P and D counters -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
@@ -108,4 +108,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.30096) translate(-255.77, -25
               M 255.0 353.0 L 251.0 353.3 L 250.0 354.0 L 250.0 380.0 L 251.0 380.7 L 254.0 381.0
               L 262.0 380.2 L 266.7 378.0 L 270.2 374.0 L 271.5 370.0 L 271.4 363.0 L 269.2 358.0
               L 267.0 355.9 L 262.0 353.6 L 256.0 353.0 L 255.0 353.0 Z"/>
-    </g>'''
+    </g>"""

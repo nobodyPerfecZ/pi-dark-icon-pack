@@ -1,5 +1,5 @@
 category = "Ordner"
-glyph = '''<g transform="translate(96.0, 96.0) scale(1.1744) translate(-96.0, -98.0)">
+glyph = """<g transform="translate(96.0, 96.0) scale(1.1744) translate(-96.0, -98.0)">
     <path d="M74 76 C74 54 118 54 118 76" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linecap="round"/>
     <path d="M58 74 L134 74 L139 130 C139.5 136 135 140 129 140 L63 140 C57 140 52.5 136 53 130 Z" fill="#D6DDF7"/>
-    <path d="M74 74 C74 60 118 60 118 74" fill="none" stroke="#313133" stroke-width="6"/></g>'''
+    <path d="M74 74 C74 60 118 60 118 74" fill="none" stroke="#313133" stroke-width="6"/></g>"""

@@ -42,7 +42,7 @@ components = [
     "com.apple.android.music/com.apple.android.music.onboarding.activities.SplashActivity",
     "com.apple.android.music/com.google.android.archive.ReactivateActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28887) translate(-237.50, -252.05)">
+glyph = """<g transform="translate(96, 96) scale(0.28887) translate(-237.50, -252.05)">
         <!-- the beamed pair: one closed contour, no counters -->
         <path fill="#D6DDF7" d="
                   M 360 376.1 L 365.3 370 L 370.3 361 L 373.3 351 L 374.3 343 L 374.5 168
@@ -59,4 +59,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.28887) translate(-237.50, -25
                   L 290 319.8 L 282.9 327 L 277.7 336 L 274.8 347 L 274.7 355 L 275.8 361
                   L 277.8 367 L 281.7 374 L 284.8 378 L 288 381.2 L 295 386.2 L 306 390.4
                   L 312 391.2 L 319 391.1 L 337 388.3 L 344 386.1 L 350 383.4 L 355 380.3 Z"/>
-    </g>'''
+    </g>"""

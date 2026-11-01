@@ -23,9 +23,9 @@ components = [
     # corroborated by Arcticons.
     "de.combirisk.katwarn/de.combirisk.katwarn.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.2350) translate(-256.00, -255.25)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.2350) translate(-256.00, -255.25)" fill="#D6DDF7">
         <path d="M 279.23 440 A 66.5 66.5 0 0 1 411.77 440 Z"/>
         <path d="M 175.09 440 A 170.5 170.5 0 0 1 482 343.33 L 482 371.02 A 155.5 155.5 0 0 0 190.10 440 Z"/>
         <path d="M 76.56 440 A 269 269 0 0 1 482 213.71 L 482 231.30 A 254 254 0 0 0 91.56 440 Z"/>
         <path d="M 30 242.81 A 375 375 0 0 1 482 96.23 L 482 112.38 A 360 360 0 0 0 30 272.12 Z"/>
-    </g>'''
+    </g>"""

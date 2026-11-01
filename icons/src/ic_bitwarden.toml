@@ -55,7 +55,7 @@ components = [
     "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity",
     "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28123) translate(-255.58, -270.60)">
+glyph = """<g transform="translate(96, 96) scale(0.28123) translate(-255.58, -270.60)">
         <!-- one even-odd path: the shield outline, then the wedge the source cuts out of
              its right half, which becomes a hole in the background colour -->
         <path fill-rule="evenodd" fill="#D6DDF7" d="
@@ -69,4 +69,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.28123) translate(-255.58, -27
               M 256.0 142.6 L 255.5 144.0 L 255.5 394.0 L 256.0 395.4 L 282.0 380.1 L 300.0 367.1
               L 316.0 354.1 L 328.4 342.0 L 336.2 333.0 L 342.1 325.0 L 349.0 313.0 L 351.3 308.0
               L 354.3 298.0 L 355.6 286.0 L 355.3 143.0 L 355.0 142.6 L 257.0 142.6 L 256.0 142.6 Z"/>
-    </g>'''
+    </g>"""

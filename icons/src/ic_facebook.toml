@@ -25,7 +25,7 @@ components = [
     "com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic",
     "com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.257) translate(-257.9, -303.5)">
+glyph = """<g transform="translate(96, 96) scale(0.257) translate(-257.9, -303.5)">
         <path fill="#D6DDF7" d="
             M 286.5 512.0 L 195.5 512.0 L 194.1 511.5 L 193.9 334.5 L 142.5 334.2 L 141.2 333.5 L 141.2 256.5 L 142.5 256.0 L 193.5 256.0 L 194.1 255.5 L 194.2 213.5 L 195.2 197.5 L 198.2 178.5 L 201.3 166.5 L 206.1 153.5 L 214.3 138.5 L 222.0 128.5 L 229.5 121.1 L 235.5 116.4 L 247.5 109.1 L 261.5 103.1 L 275.5 99.1 L 292.5 96.2 L 305.5 95.1 L 329.5 95.1 L 352.5 97.2 L 366.5 99.2 L 374.7 101.5 L 374.7 171.5 L 373.5 172.0 L 361.5 171.2 L 335.5 171.3 L 322.5 173.1 L 312.5 176.2 L 306.5 179.2 L 302.5 182.1 L 296.5 188.5 L 291.2 198.5 L 288.2 209.5 L 287.0 222.5 L 286.9 255.5 L 287.5 256.0 L 369.5 256.0 L 370.5 256.5 L 356.3 333.5 L 355.5 334.2 L 287.2 334.5 L 287.0 511.5 Z"/>
-    </g>'''
+    </g>"""

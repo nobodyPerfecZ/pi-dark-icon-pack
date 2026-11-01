@@ -89,7 +89,7 @@ components = [
     "com.wetter.androidclient/com.wetter.androidclient.EntryActivity",
     "com.wetter.androidclient/com.wetter.androidclient.entry.EntryActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.28988) translate(-253.18, -219.07)">
+glyph = """<g transform="translate(96, 96) scale(0.28988) translate(-253.18, -219.07)">
         <!-- sun: a circular segment, not a disc - the source does not draw it below the
              cloud bank, so it is cut at y 326.5, the left cloud's baseline -->
         <path fill="#D6DDF7" d="M 157.94 326.5 A 119.62 119.62 0 1 1 354.40 326.5 Z"/>
@@ -122,4 +122,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.28988) translate(-253.18, -21
         <rect x="186.9" y="339.8" width="124.8" height="58.7" rx="33.0" fill="#313133"/>
         <circle cx="246.0" cy="354.8" r="30.6" fill="#D6DDF7"/>
         <rect x="201.9" y="354.8" width="94.8" height="28.7" rx="18.0" fill="#D6DDF7"/>
-    </g>'''
+    </g>"""

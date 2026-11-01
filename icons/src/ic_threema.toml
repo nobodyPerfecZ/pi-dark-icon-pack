@@ -7,10 +7,10 @@ components = [
     "ch.threema.app/ch.threema.app.activities.MainActivity",
     "ch.threema.app/ch.threema.app.activities.HomeActivity",
 ]
-glyph = '''<circle cx="96" cy="83.3" r="44.6" fill="#D6DDF7"/>
+glyph = """<circle cx="96" cy="83.3" r="44.6" fill="#D6DDF7"/>
     <path d="M 59.9 109.4 L 54.2 126.5 L 70.7 120.2 Z" fill="#D6DDF7"/>
     <path d="M 85.8 80 L 85.8 72.3 A 10.2 10.2 0 0 1 106.2 72.3 L 106.2 80" fill="none" stroke="#313133" stroke-width="5.1"/>
     <rect x="78.8" y="79.1" width="34.5" height="24" rx="3.6" fill="#313133"/>
     <circle cx="71.7" cy="146.1" r="7.35" fill="#D6DDF7"/>
     <circle cx="96" cy="146.1" r="7.35" fill="#D6DDF7"/>
-    <circle cx="120.3" cy="146.1" r="7.35" fill="#D6DDF7"/>'''
+    <circle cx="120.3" cy="146.1" r="7.35" fill="#D6DDF7"/>"""

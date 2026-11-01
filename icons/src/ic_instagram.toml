@@ -13,6 +13,6 @@ components = [
     "com.instagram.android/com.instagram.android.iconone",
     "com.instagram.android/com.instagram.mainactivity.LauncherActivity",
 ]
-glyph = '''<rect x="52" y="52" width="88" height="88" rx="24" stroke="#D6DDF7" stroke-width="10" fill="none"/>
+glyph = """<rect x="52" y="52" width="88" height="88" rx="24" stroke="#D6DDF7" stroke-width="10" fill="none"/>
     <circle cx="96" cy="96" r="22" stroke="#D6DDF7" stroke-width="8" fill="none"/>
-    <circle cx="118" cy="74" r="6" fill="#D6DDF7"/>'''
+    <circle cx="118" cy="74" r="6" fill="#D6DDF7"/>"""

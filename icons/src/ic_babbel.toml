@@ -38,7 +38,7 @@ components = [
     "com.babbel.mobile.android.en/com.babbel.mobile.android.en.BabbelAppStartPage",
     "com.babbel.mobile.android.en/com.babbel.mobile.android.SplashScreen",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3079) translate(-256.24, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.3079) translate(-256.24, -255.5)">
         <!-- one even-odd path, subpaths in order: B, e, b2, a, b1, l, the "+" bar and its
              descender, then the counters of b1, b2, B (lower), B (upper), e, a, and last
              the "+" teardrop -->
@@ -83,4 +83,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3079) translate(-256.24, -255
               L 208.7 284.0 L 210.0 285.4 L 215.0 287.3 L 221.0 287.1 L 227.0 285.0 Z M 80.0 241.5
               L 80.5 231.0 L 82.8 227.0 L 88.0 224.6 L 90.0 224.7 L 93.9 227.0 L 95.4 230.0 L 95.5 233.0
               L 93.2 238.0 L 87.0 241.4 Z"/>
-    </g>'''
+    </g>"""

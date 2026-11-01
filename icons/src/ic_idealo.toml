@@ -4,8 +4,8 @@ category = "Shopping"
 components = [
     "de.idealo.android/de.idealo.android.MainActivity",
 ]
-glyph = '''<text x="96" y="72" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="34" fill="#D6DDF7">idealo</text>
+glyph = """<text x="96" y="72" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="34" fill="#D6DDF7">idealo</text>
     <rect x="50" y="82" width="92" height="9" rx="4.5" fill="#D6DDF7"/>
     <circle cx="78" cy="110" r="11" stroke="#D6DDF7" stroke-width="7" fill="none"/>
     <circle cx="114" cy="148" r="11" stroke="#D6DDF7" stroke-width="7" fill="none"/>
-    <path d="M 74 152 L 118 106" stroke="#D6DDF7" stroke-width="9" stroke-linecap="round"/>'''
+    <path d="M 74 152 L 118 106" stroke="#D6DDF7" stroke-width="9" stroke-linecap="round"/>"""

@@ -3,7 +3,7 @@ category = "System"
 components = [
     "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity",
 ]
-glyph = '''<g fill="#D6DDF7">
+glyph = """<g fill="#D6DDF7">
     <ellipse cx="96" cy="64" rx="11.5" ry="20"/>
     <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(60 96 96)"/>
     <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(120 96 96)"/>
@@ -11,4 +11,4 @@ glyph = '''<g fill="#D6DDF7">
     <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(240 96 96)"/>
     <ellipse cx="96" cy="64" rx="11.5" ry="20" transform="rotate(300 96 96)"/>
     <circle cx="96" cy="96" r="7.5"/>
-    </g>'''
+    </g>"""

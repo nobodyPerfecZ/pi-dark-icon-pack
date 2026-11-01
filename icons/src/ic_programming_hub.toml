@@ -8,7 +8,7 @@ components = [
     "com.freeit.java/com.freeit.java.modules.start.OnBoardingActivity",
     "com.freeit.java/com.freeit.java.onboarding.ActivityStart",
 ]
-glyph = '''<g transform="translate(96.0, 96.0) scale(0.8938) translate(-98.5, -100.5)"><g fill="#D6DDF7">
+glyph = """<g transform="translate(96.0, 96.0) scale(0.8938) translate(-98.5, -100.5)"><g fill="#D6DDF7">
     <!-- P: top band + bowl ring (open left) -->
     <path d="M 75 44 L 106 44 C 133 44 154 61 154 86 C 154 111 133 128 106 128 L 89 128 L 89 114 L 104 114 C 122 114 140 103 140 86 C 140 69 122 58 104 58 L 75 58 Z"/>
     <!-- P: wide leg, merges into bowl bottom band -->
@@ -23,4 +23,4 @@ glyph = '''<g transform="translate(96.0, 96.0) scale(0.8938) translate(-98.5, -1
     <rect x="66" y="78" width="31" height="10" rx="2"/>
     <rect x="66" y="93" width="22" height="10" rx="2"/>
     <rect x="52" y="93" width="10" height="10" rx="2"/>
-    </g></g>'''
+    </g></g>"""

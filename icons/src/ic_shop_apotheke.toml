@@ -76,7 +76,7 @@ components = [
     "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivityIT",
     "shop.shop_apotheke.com.shopapotheke/com.shopapotheke.activities.splash.AliasSplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.25740) translate(-255.50, -255.50)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.25740) translate(-255.50, -255.50)" fill="#D6DDF7">
         <!-- the arrow: four straight edges joined by four arcs, the third of which
              (r 30.60) is the concave notch where the tail tucks in -->
         <path d="M 145.16 128.59 A 52.32 52.32 0 0 0 143.87 230.44
@@ -85,4 +85,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.25740) translate(-255.50, -25
                  L 432.28 142.03 A 52.96 52.96 0 0 0 369.10 78.96 Z"/>
         <!-- the detached dot, a true circle in the source -->
         <circle cx="141.19" cy="370.19" r="62.99"/>
-    </g>'''
+    </g>"""

@@ -38,7 +38,7 @@ components = [
     # which is left out because the pack maps no other app's archive stub.
     "com.adsk.sketchbook/com.adsk.sketchbook.SketchBook",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.26) translate(-255, -288.5)">
+glyph = """<g transform="translate(96, 96) scale(0.26) translate(-255, -288.5)">
         <!-- pencil silhouette: circular tip cap, cone flanks, parallel barrel, flat bottom crop -->
         <path fill="#D6DDF7" d="M 245.8 71.7 A 9.67 9.67 0 0 1 264.2 71.7 L 353 347.5 L 353 512
               L 157 512 L 157 347.5 Z"/>
@@ -51,4 +51,4 @@ L 294 359 L 304 329 L 311 314 L 319 305 L 324 303 L 331 305 L 336 310 L 341 318 
               L 352 353 L 355 365"/>
         <!-- facet dividers, from the arch valleys to the crop -->
         <path fill="none" stroke="#313133" stroke-width="7" d="M 213 359 L 213 512 M 294 359 L 294 512"/>
-    </g>'''
+    </g>"""

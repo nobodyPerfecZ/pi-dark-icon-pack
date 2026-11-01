@@ -10,7 +10,7 @@ components = [
     "tv.arte.plus7/tv.arte.plus7.mobile.presentation.home.HomeActivityMobile",
     "tv.arte.plus7/tv.arte.plus7.leanback.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3341) translate(-255.5, -255.5)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.3341) translate(-255.5, -255.5)" fill="#D6DDF7">
         <!-- a -->
         <path d="M 119.50 225.38 L 136.75 225.88 L 150.75 228.88 L 161.25 233.88 L 167.75 240.38 L 170.75 248.62
               L 170.50 301.12 L 134.75 301.12 L 133.50 279.88 L 115.50 285.88 L 111.50 289.12 L 109.75 295.12
@@ -32,4 +32,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3341) translate(-255.5, -255.
               L 341.00 293.38 L 336.75 281.38 L 336.00 267.12 L 340.00 251.12 L 345.00 243.12 L 355.50 234.12
               L 366.50 229.12 Z M 387.25 248.62 L 380.25 249.88 L 375.75 253.12 L 373.00 258.62 L 372.75
               263.88 L 404.25 263.62 L 403.50 257.62 L 399.50 251.88 L 392.75 248.88 Z"/>
-    </g>'''
+    </g>"""

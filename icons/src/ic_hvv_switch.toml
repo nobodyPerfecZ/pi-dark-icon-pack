@@ -75,7 +75,7 @@ components = [
     "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity",
     "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.31953) translate(-256.50, -262.00)">
+glyph = """<g transform="translate(96, 96) scale(0.31953) translate(-256.50, -262.00)">
         <!-- the mark is a rectilinear staircase rotated 17.9211 degrees; all the
              geometry below is measured in that rotated frame -->
         <g transform="rotate(17.9211 256 256)">
@@ -95,4 +95,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.31953) translate(-256.50, -26
             <rect x="251.24" y="334.09" width="19.124" height="64.535" fill="#D6DDF7"/>
             <rect x="346.93" y="361.60" width="19.124" height="64.535" fill="#D6DDF7"/>
         </g>
-    </g>'''
+    </g>"""

@@ -1,5 +1,5 @@
 category = "Ordner"
-glyph = '''<g transform="translate(96.0, 96.0) scale(0.8707) translate(-96.0, -96.5)">
+glyph = """<g transform="translate(96.0, 96.0) scale(0.8707) translate(-96.0, -96.5)">
     <g transform="translate(0,-5)">
         <path d="M96 76 C104 72 110 71 118 71 C130 71 140 74 146 84 C153 95 156 112 150 124 C145 133 133 133 124 128 C117 124 112 120 106 116 C102 113 100 113 96 113 C92 113 90 113 86 116 C80 120 75 124 68 128 C59 133 47 133 42 124 C36 112 39 95 46 84 C52 74 62 71 74 71 C82 71 88 72 96 76 Z" fill="#D6DDF7"/>
         <rect x="56" y="91" width="8" height="20" rx="2.5" fill="#313133"/>
@@ -8,4 +8,4 @@ glyph = '''<g transform="translate(96.0, 96.0) scale(0.8707) translate(-96.0, -9
         <circle cx="132" cy="112" r="5.2" fill="#313133"/>
         <circle cx="121" cy="101" r="5.2" fill="#313133"/>
         <circle cx="143" cy="101" r="5.2" fill="#313133"/>
-    </g></g>'''
+    </g></g>"""

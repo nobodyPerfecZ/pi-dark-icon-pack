@@ -68,7 +68,7 @@ components = [
     # time it is installed.
     "de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.1209) translate(-512.00, -512.00)">
+glyph = """<g transform="translate(96, 96) scale(0.1209) translate(-512.00, -512.00)">
         <!-- one closed subpath: the rim ellipse, then the star, whose two right-hand arms
              break out through the rim so nothing here is a cutout -->
         <path fill="#D6DDF7" d="
@@ -86,4 +86,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.1209) translate(-512.00, -512
               A 418.131 403.985 -179.929 0 1 485.59 110.99
               A 418.131 403.985 -179.929 0 1 865.07 262.63
               Z"/>
-    </g>'''
+    </g>"""

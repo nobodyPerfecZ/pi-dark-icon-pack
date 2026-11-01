@@ -18,7 +18,7 @@ category = "Finance"
 components = [
     "eu.epicompany.wero.wallet/eu.epicompany.wero.wallet.MainActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.26966) translate(-255.5, -255.5)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.26966) translate(-255.5, -255.5)" fill="#D6DDF7">
         <!-- w -->
         <path d="M 28 205.75 L 63.5 304.75 L 89.5 304.25 L 105.5 252.5 L 122.25 304.75 L 147.75 304.75
               L 183.25 205.75 L 152.5 205.75 L 135.5 263 L 117.5 205.75 L 94.5 205.25
@@ -42,4 +42,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.26966) translate(-255.5, -255
               230.75 L 432.5 230.25 L 441.5 233.5 L 447.5 239 L 451.75 247.75 L 452.75
               258.75 L 450 267.75 L 443.5 276 L 435.5 280 L 423.5 280.25 L 410.25
               271.75 L 406.25 264.75 L 405 251.75 L 407.25 243.75 L 413.5 235.5 Z"/>
-    </g>'''
+    </g>"""

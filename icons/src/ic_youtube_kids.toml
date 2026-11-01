@@ -18,7 +18,7 @@ components = [
     "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.activities.SplashScreenActivity",
     "com.google.android.apps.youtube.kids/com.google.android.apps.youtube.kids.browse.BrowseActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.3188) translate(-255.5, -255.5)">
+glyph = """<g transform="translate(96, 96) scale(0.3188) translate(-255.5, -255.5)">
         <!-- body: outer edge of the hand-drawn outline -->
         <path fill="#D6DDF7" d="M 338.5 114.5 L 349.5 114.5 L 364.5 116.5 L 376.5 120.5 L 386 125.5 L 394.5 131.5 L 406 144
               L 411.5 153 L 417.5 166.5 L 423.5 196.5 L 429.5 243 L 432 272 L 432 296 L 428.5 319
@@ -32,4 +32,4 @@ glyph = '''<g transform="translate(96, 96) scale(0.3188) translate(-255.5, -255.
               L 319.5 253.5 L 306.5 261.5 L 303.5 264.5 L 293.5 270.5 L 290.5 273.5 L 280.5 279.5
               L 277.5 282.5 L 267.5 288.5 L 237 310.5 L 229 314.5 L 225 314.5 L 221.5 308 L 216.5 272
               L 209.5 212 L 209.5 203.5 Z"/>
-    </g>'''
+    </g>"""

@@ -50,9 +50,9 @@ components = [
     # Confirm on a device the next time DeutschlandCard is installed.
     "de.deutschlandcard.app/de.deutschlandcard.app.ui.LaunchActivity",
 ]
-glyph = '''<g transform="translate(96, 96) scale(0.31922) translate(-255.26, -255.98)" fill="#D6DDF7">
+glyph = """<g transform="translate(96, 96) scale(0.31922) translate(-255.26, -255.98)" fill="#D6DDF7">
         <!-- three disjoint discs, small to large, stepping down the tile; measured, not traced -->
         <circle cx="245.47" cy="102.53" r="36.517"/>
         <circle cx="311.04" cy="220.82" r="56.184"/>
         <circle cx="218.19" cy="371.04" r="74.904"/>
-    </g>'''
+    </g>"""
