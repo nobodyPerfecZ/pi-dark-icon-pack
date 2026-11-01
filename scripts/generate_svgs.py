@@ -40,9 +40,9 @@ def main(requested: list[str]) -> None:
         sys.exit(f"Unknown icon names: {', '.join(unknown)}")
     for name in names:
         (svg_dir / f"{name}.svg").write_text(make_svg(icons[name]))
-        logger.info("Created {}.svg", name)
+        logger.info(f"Created {name}.svg")
 
-    logger.success("{} SVG icons successfully generated!", len(names))
+    logger.success(f"{len(names)} SVG icons successfully generated!")
 
 
 if __name__ == "__main__":
