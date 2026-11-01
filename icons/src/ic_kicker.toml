@@ -1,0 +1,33 @@
+# kicker (the app icon is NOT the "kicker" wordmark -- it is a single
+# lowercase k, white on red. Traced off the Play Store icon on its 512
+# tile, where all four diagonals fit straight lines to within 0.09:
+# the stem is a plain rect x 133.48-216.72 (83.2 wide), y 97.65-410.37;
+# the arm is cut flat on top at y=204.47 and the leg flat on the baseline
+# y=410.37; the arm and leg meet the stem at y=280.27 and y=329.50 and
+# meet each other at the notch vertex (292.42, 302.25). The two inner
+# edges run at dx/dy = -0.8410 and +0.8385 -- the same angle mirrored --
+# but the two outer edges do not match them or each other (-0.9680 and
+# +0.9257), so the arm is a shade heavier than the leg; that asymmetry is
+# the face's and is kept rather than regularised. Drawn as ONE closed
+# outline rather than a stem plus a separate arm/leg polygon, so the
+# shared edge at x=216.72 leaves no antialiasing seam.
+# The mark loses only its colour in monochrome -- it is a single solid
+# shape with no parts to hold apart -- so no cutout or outline is needed.
+# Scale: the glyph is angular and throws three of its four bbox corners to
+# the full half-diagonal r=203.03, so per the pack's rule for angular
+# marks it sits at the low end of the 58-66 band rather than the middle:
+# S = 59/203.03 = 0.2906 puts those corners at a geometric r = 59, which
+# measured the way the rest of the pack was (opaque glyph-coloured pixels
+# only, so the antialiased corner is not counted) reads as 57.6 -- level
+# with the pack median of 57.8. Recentred on the glyph's own bbox centre
+# (262.99, 254.01), not the tile's, since the k sits right of centre there.
+category = "Media"
+components = [
+    "com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity",
+    "com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity",
+    "com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity",
+    "com.netbiscuits.kicker/de.kicker.news.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.2906) translate(-262.99, -254.01)">
+        <path fill="#D6DDF7" d="M 133.48 97.65 L 216.72 97.65 L 216.72 280.27 L 280.46 204.47 L 387.08 204.47 L 292.42 302.25 L 392.50 410.37 L 284.53 410.37 L 216.72 329.50 L 216.72 410.37 L 133.48 410.37 Z"/>
+    </g>'''

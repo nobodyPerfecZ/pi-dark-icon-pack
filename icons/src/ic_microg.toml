@@ -1,0 +1,15 @@
+# Microg
+category = "System"
+components = [
+    "com.google.android.gms/org.microg.gms.ui.SettingsActivity",
+    "com.google.android.gms/com.google.android.gms.app.settings.GoogleSettingsActivity",
+    "com.google.android.gms/com.google.android.gms.bugreport.BugreportActivity",
+    "com.google.android.gms/com.google.android.gms.common.settings.GoogleSettingsActivity",
+    "com.google.android.gms/com.google.android.gms.mdm.RingMyPhoneActivity",
+    "com.google.android.gms/com.google.android.gms.org.microg.nlp.ui.SettingsLauncherActivity",
+    "com.google.android.gms/org.microg.gms.ui.SettingsActivityLauncher",
+    "com.google.android.gms/org.microg.nlp.ui.SettingsLauncherActivity",
+    "app.revanced.android.gms/org.microg.gms.ui.SettingsActivity",
+]
+glyph = '''<g transform="translate(95.5, 95.5) scale(0.7795) translate(-95.5, -95.5)"><circle cx="96" cy="96" r="58" fill="none" stroke="#D6DDF7" stroke-width="12"/>
+    <path d="M114.4 69.8 A32 32 0 1 0 114.4 122.2" fill="none" stroke="#D6DDF7" stroke-width="14" stroke-linecap="round"/></g>'''

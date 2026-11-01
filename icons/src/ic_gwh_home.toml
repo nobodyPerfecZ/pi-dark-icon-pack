@@ -1,0 +1,29 @@
+# GWH home (com.gwh.home.saas). Traced off the Play 512 tile: a square outline frame, a
+#   solid square in its top-right corner, and the "GWH" wordmark, all white on a teal
+#   gradient. Coverage field = min(R,G,B) against a locally estimated background, because
+#   the tile's yellow-green glow lifts the background's min channel as high as 128.
+#   Measured (SVG coords): frame outer 102-409.5, inner 109.13-402.38 (a 7.13 wall, the
+#   same on all four sides); corner square 312.5-369.5 x 142-199 (57 x 57); H stems
+#   315.5-329.87 and 354.87-369.5, cap height 292.75-359.38, crossbar 319.38-330.25.
+#   The G and W were traced from the coverage contour (subpixel-lifted, Douglas-Peucker
+#   at 0.35 px). Whole glyph against the tile: coverage L1 166 over ~3,900 units of edge
+#   (0.04 px average edge error), area 19,515 vs 19,585, IoU 0.991 (thresholding bias on
+#   the many axis-aligned edges, not a shape error - the diff is clean).
+#   Scale 0.33, centred on the frame (255.75): the frame's half-width lands at 50.7 in the
+#   192 tile, next to Kaufland's square outline (50), corner reach 71.8. The frame wall
+#   comes out at 2.4 px - thin, but it still reads at 48 px.
+category = "Lifestyle"
+components = [
+    # GWH home: the app is built on immomio's white-label resident app, so the launcher
+    # activity sits in immomio's namespace. Observed on a device (SM-S931B, Android 16) via
+    # the app's own icon request (#344). The three earlier rows were guesses.
+    "com.gwh.home.saas/com.immomio.resident.saas.app.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.33) translate(-255.75, -255.75)" fill="#D6DDF7">
+        <!-- frame (inner ring wound the other way, so nonzero fill leaves it open) -->
+        <path d="M 102 102 H 409.5 V 409.5 H 102 Z M 109.13 109.13 V 402.38 H 402.38 V 109.13 Z"/>
+        <path d="M 312.5 142 H 369.5 V 199 H 312.5 Z"/>
+        <path d="M 165.04 291.46 L 170 291 L 177.97 291.29 L 182.89 292.33 L 189.80 295.27 L 193.71 298.29 L 196.74 302.18 L 198.74 307.05 L 199.27 312.19 L 198.22 313.30 L 184.94 313.08 L 184.33 312.54 L 183.83 309.08 L 181.69 305.31 L 178.92 303.15 L 175.99 302.03 L 171 301.50 L 166.02 302.11 L 161.20 304.27 L 156.38 309.27 L 154.10 314.03 L 153.03 318.01 L 152.24 323.02 L 152.23 329.98 L 153.20 335.93 L 155.14 340.90 L 157.16 343.89 L 160.15 346.78 L 164.04 348.87 L 167.06 349.71 L 179 349.97 L 183.79 348.85 L 183.81 335.19 L 171.32 334.68 L 171.30 324.30 L 172.96 323.93 L 197.94 324.09 L 198.50 324.50 L 198.50 355.75 L 197.52 357.52 L 188.98 359.81 L 180.98 360.77 L 169.02 360.83 L 161.04 359.80 L 154.11 357.67 L 147.34 353.53 L 143.43 349.40 L 140.14 343.95 L 138.36 338.88 L 137.38 333.97 L 137 325 L 138.13 316.04 L 141.08 308.04 L 145.10 302.07 L 150.21 297.29 L 158.05 293.15 Z"/>
+        <path d="M 212.17 293.17 L 224.96 293.07 L 226.23 293.77 L 235.22 336.96 L 236.14 340.86 L 236.73 341.18 L 249.30 293.42 L 263.96 293.07 L 265.66 293.47 L 276.25 338.85 L 277.15 340.56 L 277.77 340.30 L 287.87 293.87 L 289.04 293.07 L 300.83 293.17 L 301.38 293.75 L 300.75 297.03 L 284.58 359.41 L 270.15 359.70 L 269.31 359.57 L 268.50 358.50 L 257.81 313.08 L 256.78 310.66 L 256.26 310.77 L 243.65 359.51 L 229.15 359.70 L 227.80 359.28 L 227.29 358.71 L 212.23 297.03 L 211.62 293.75 Z"/>
+        <path d="M 315.5 292.75 H 329.87 V 319.38 H 354.87 V 292.75 H 369.5 V 359.38 H 354.87 V 330.25 H 329.87 V 359.38 H 315.5 Z"/>
+    </g>'''

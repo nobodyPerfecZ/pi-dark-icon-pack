@@ -1,0 +1,21 @@
+# Google Authenticator (com.google.android.apps.authenticator2). Retraced for #383: the
+#   entry was three identical 124 x 21 rounded bars at 0/60/120 deg, not measured off
+#   the artwork -- arms too short and a third too thin.
+#   Traced off the Play 512 tile: six round-ended arms in Google's four colours on
+#   white, meeting at the tile centre -- one horizontal bar x 64..448, 64 thick
+#   (y 224..287), and an X whose arms end at y 85 and y 427. Coverage taken on the
+#   minimum channel, which reads all four colours as ink; contour at the 0.5 level,
+#   eps 0.4 px: 1 ring, 101 nodes, IoU 0.9968.
+#   Monochrome: the colours are what separate the arms in the source, but the arms
+#   only meet at the hub, so one ink leaves the asterisk intact.
+#   Scale 0.312, centred (256.0, 256.0): arm tips at r 60. Six thick arms carry a lot
+#   of ink, so it is held at the low end of the 58-66 band.
+category = "Tools"
+components = [
+    "com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity",
+    "com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.312) translate(-256.0, -256.0)">
+        <path fill="#D6DDF7" d="
+            M 338.5 426.6 L 334.5 426.7 L 328.5 425.8 L 322.5 423.8 L 315.8 419.5 L 310.0 413.5 L 256.5 320.9 L 255.0 321.5 L 203.9 410.5 L 199.5 416.4 L 191.5 422.8 L 183.5 425.8 L 177.5 426.7 L 172.8 426.5 L 165.5 424.9 L 160.5 422.8 L 152.5 416.4 L 149.3 412.5 L 146.1 406.5 L 144.0 397.5 L 144.1 390.5 L 145.1 385.5 L 148.1 378.5 L 200.1 288.5 L 199.5 288.0 L 91.5 287.8 L 83.5 285.6 L 78.5 283.0 L 71.2 276.5 L 67.3 270.5 L 65.3 265.5 L 64.0 258.5 L 64.2 251.5 L 66.4 243.5 L 71.2 235.5 L 75.5 231.2 L 81.5 227.3 L 86.5 225.3 L 94.5 224.0 L 199.5 224.0 L 200.0 223.5 L 149.1 135.5 L 145.0 126.5 L 144.0 121.5 L 144.0 113.5 L 146.0 105.5 L 149.1 99.5 L 152.4 95.5 L 160.5 89.1 L 168.5 86.0 L 174.5 85.1 L 179.5 85.4 L 184.5 86.3 L 191.5 89.1 L 199.6 95.5 L 205.8 104.5 L 255.2 190.5 L 256.5 190.9 L 308.0 101.5 L 312.5 95.5 L 320.5 89.1 L 328.5 86.1 L 334.5 85.2 L 339.5 85.4 L 344.5 86.4 L 351.5 89.1 L 359.5 95.5 L 362.8 99.5 L 365.9 105.5 L 368.0 114.5 L 367.9 121.5 L 366.9 126.5 L 362.8 135.5 L 312.0 223.5 L 312.5 224.0 L 420.5 224.1 L 428.5 226.3 L 435.5 230.4 L 440.9 235.5 L 444.8 241.5 L 446.8 246.5 L 448.0 253.5 L 447.8 261.5 L 445.7 268.5 L 440.9 276.5 L 436.5 280.9 L 430.5 284.8 L 425.5 286.8 L 418.5 288.0 L 312.5 288.0 L 311.9 288.5 L 363.9 378.5 L 365.8 382.5 L 367.8 389.5 L 368.0 397.5 L 366.9 403.5 L 364.9 408.5 L 362.0 413.5 L 357.3 418.5 L 351.5 422.8 L 343.5 425.8 Z"/>
+    </g>'''

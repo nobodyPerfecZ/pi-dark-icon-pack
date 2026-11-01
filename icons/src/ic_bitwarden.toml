@@ -1,0 +1,72 @@
+# 334. Bitwarden (com.x8bit.bitwarden). Traced off the Play 512 tile: the white shield on
+#   a flat blue (23, 93, 220) ground, with a blue wedge cut out of the shield's right half
+#   and a Material long-shadow running off to the bottom-right.
+#   The plainest translation of this batch, because both parts map onto idioms the pack
+#   already has: the shield becomes the glyph and the wedge becomes a hole in the
+#   background colour, which is exactly the cutout the style guide describes. The
+#   long-shadow is dropped - the guide allows no effects, and it is tile decoration rather
+#   than part of the mark.
+#   No inpainting needed either, unlike ic_canva and ic_strava: this ground is flat, so bg
+#   is the constant 23. The long-shadow is the only variation and it only pulls the
+#   min-channel down to 19, which at the 0.5 isoline is worth 2 units against an edge
+#   gradient of 232 per pixel - 0.008 px, far below anything that matters.
+#   Contours at the 0.5 isoline by marching squares, reduced by Douglas-Peucker at 0.4
+#   units - the pack standard, not the 0.3 ic_canva needed, because nothing here is thin:
+#   shield 38 points at IoU 0.9994, wedge 18 at 0.9955, 0.9974 for the pair. At scale
+#   0.28123 that tolerance is 0.112 px in the 192 tile. One even-odd path, two subpaths.
+#   Worth recording from the measurement: the wedge's left edge lands on x 255.50, the
+#   tile centreline to two decimals. The mark is a shield split exactly down its middle,
+#   which is why the cutout reads as the shield standing half open rather than as a notch
+#   cut into it - and why the cutout must keep its full height when it is redrawn in the
+#   background colour.
+#   Measured bbox x 119.69..391.48, y 107.79..433.41 (271.8 x 325.6, aspect 0.83), centre
+#   (255.58, 270.60): dead on the tile centreline horizontally, 15 low vertically.
+#   The ink centroid is (237.11, 249.28) - 18.5 left and 21.3 high, the widest bbox-versus-
+#   centroid split of any icon added in this batch, because the cutout takes its ink out of
+#   the right side and the lower half. Both centrings were rendered before choosing: the
+#   centroid one visibly pushes the shield right and down in the circle, because the eye
+#   centres the shield's silhouette and reads the wedge as interior negative space, not as
+#   missing mass. The bbox centre ships, as everywhere else in the pack.
+#   Furthest point is the shield's top-left corner at (123.8, 112.0), r 206.23. Scale
+#   0.28123 lands it at a nominal r 58.0, measured 57.6 with 4259 lit px - which is the
+#   middle of its weight class twice over: of the 45 icons in the pack at density
+#   0.36-0.46 the median reach is 57.6 and the median ink 4345.
+#   Checked at 48 px: the wedge stays open and the shield keeps its shoulders, so the mark
+#   still reads as Bitwarden's half-shield rather than as a plain shield.
+#   Components come from published appfilters, not `adb ... query-activities` - no device
+#   was reachable. com.x8bit.bitwarden.MainActivity and
+#   md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity are each corroborated by Arcticons,
+#   snow and frost; md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity is Arcticons-only.
+#   The md5-prefixed names are Xamarin/Mono generated activity names from before the app's
+#   Kotlin rewrite - installs old enough still expose them, so all three are mapped. Not
+#   mapped: com.x8bit.bitwarden.beta and com.bitwarden.authenticator, which are separate
+#   apps carrying their own icons. Arcticons lists no archive stub for this package.
+category = "Tools"
+components = [
+    # Bitwarden: not installed here and no device was reachable, so the components
+    # come from published appfilters. MainActivity and the md5b95ad... SplashActivity
+    # are each corroborated by Arcticons, snow and frost; the md5fb78b... one is
+    # Arcticons-only. The md5-prefixed names are Xamarin/Mono generated activity names
+    # from before the app's Kotlin rewrite, and installs old enough still expose them,
+    # so all three are mapped. Not mapped: com.x8bit.bitwarden.beta and
+    # com.bitwarden.authenticator, which are separate apps with their own icons.
+    # Confirm on a device the next time Bitwarden is installed.
+    "com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity",
+    "com.x8bit.bitwarden/md5b95ad25b85f158431f24aa9fc17a1c1e.SplashActivity",
+    "com.x8bit.bitwarden/md5fb78b69c5ddbc157f4db38fd738139a6.SplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.28123) translate(-255.58, -270.60)">
+        <!-- one even-odd path: the shield outline, then the wedge the source cuts out of
+             its right half, which becomes a hole in the background colour -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 132.0 107.9 L 128.0 109.0 L 123.8 112.0 L 120.5 117.0 L 119.7 122.0 L 119.7 285.0
+              L 121.6 303.0 L 126.6 320.0 L 135.0 337.9 L 140.0 346.0 L 147.5 356.0 L 162.0 372.1
+              L 180.0 388.3 L 190.0 396.5 L 208.0 409.1 L 230.0 422.3 L 239.0 427.1 L 253.0 433.4
+              L 258.0 433.4 L 261.0 432.4 L 283.0 421.3 L 303.0 409.2 L 320.0 397.4 L 342.0 379.0
+              L 355.0 366.0 L 367.6 351.0 L 376.0 338.0 L 384.3 321.0 L 389.3 304.0 L 391.5 285.0
+              L 391.5 122.0 L 390.5 117.0 L 388.0 113.0 L 385.0 110.1 L 381.0 108.3 L 377.0 107.8
+              L 133.0 107.8 L 132.0 107.9 Z
+              M 256.0 142.6 L 255.5 144.0 L 255.5 394.0 L 256.0 395.4 L 282.0 380.1 L 300.0 367.1
+              L 316.0 354.1 L 328.4 342.0 L 336.2 333.0 L 342.1 325.0 L 349.0 313.0 L 351.3 308.0
+              L 354.3 298.0 L 355.6 286.0 L 355.3 143.0 L 355.0 142.6 L 257.0 142.6 L 256.0 142.6 Z"/>
+    </g>'''

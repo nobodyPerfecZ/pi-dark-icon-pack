@@ -1,0 +1,21 @@
+# MeinELSTER+ (de.elster.elsterapp.release)
+# Traced off the 512 Play tile: white disc with top-right circular cutout badge,
+# green 5-point asterisk knocked out of the center, and a white plus sign in the badge.
+# Measured on the 512 tile:
+# - Main disc: centred (256, 256), r = 154.5.
+# - Cutout badge: centred (355.5, 126.5), r = 59.0.
+# - Intersections of main disc and cutout circle: (299.55, 107.77) and (388.01, 175.73).
+# - Asterisk: regular 5-pointed star centred at (256, 256), arm width W = 38, arm length L = 97,
+#   5 arms at angles -90°, -18°, 54°, 126°, 198°.
+# - Plus sign: cross centred at (355.5, 126.5), bar thickness 20, bar length 76.
+# Scale S = 0.35 places the main disc at r = 54.1 and the furthest tip of the plus badge at r = 66.1.
+category = "System"
+components = [
+    "de.elster.elsterapp.release/de.elster.elsterapp.MainActivity",
+    "de.elster.elsterapp.release/de.elster.elsterapp.release.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.35) translate(-256, -256)" fill="#D6DDF7" fill-rule="evenodd">
+        <path d="M 388.01 175.73 A 154.5 154.5 0 1 1 299.55 107.77 A 59 59 0 0 0 388.01 175.73 Z
+                 M 237.00 229.85 L 237.00 159.00 L 275.00 159.00 L 275.00 229.85 L 342.38 207.96 L 354.12 244.10 L 286.74 265.99 L 328.39 323.31 L 297.64 345.64 L 256.00 288.32 L 214.36 345.64 L 183.61 323.31 L 225.26 265.99 L 157.88 244.10 L 169.62 207.96 Z
+                 M 345.50 88.50 L 365.50 88.50 L 365.50 116.50 L 393.50 116.50 L 393.50 136.50 L 365.50 136.50 L 365.50 164.50 L 345.50 164.50 L 345.50 136.50 L 317.50 136.50 L 317.50 116.50 L 345.50 116.50 Z"/>
+    </g>'''

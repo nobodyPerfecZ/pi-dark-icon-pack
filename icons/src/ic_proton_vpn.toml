@@ -1,0 +1,22 @@
+# Proton VPN (the official mark: two rounded, downward-pointing triangles —
+# a large one with a smaller 0.66x copy laid over it, flush along the left
+# edge so the band only shows along the top and right — over the "VPN"
+# wordmark; all traced from the Play Store icon. The inner triangle is
+# separated by a hairline of the circle colour so the two layers still read
+# in monochrome.)
+category = "Tools"
+components = [
+    "ch.protonvpn.android/com.protonvpn.android.ui.onboarding.SplashActivity",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingActivity",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingCalculator",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingDark",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingNotes",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingRetro",
+    "ch.protonvpn.android/ch.protonvpn.android.RoutingWeather",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.2977) translate(-255.5, -252.75)">
+        <path d="M 108.9 112.1 A 32 32 0 0 1 140.4 64.6 L 377.9 91.5 A 32 32 0 0 1 400.9 141 L 279.2 323.7 A 31 31 0 0 1 226.3 321.7 Z" fill="#D6DDF7"/>
+        <path d="M 125.9 142.4 A 18 18 0 0 1 143.7 115.8 L 312.2 134.9 A 18 18 0 0 1 325.1 162.7 L 231.2 303.6 A 9 9 0 0 1 215.8 303 Z" fill="none" stroke="#313133" stroke-width="16"/>
+        <path d="M 125.9 142.4 A 18 18 0 0 1 143.7 115.8 L 312.2 134.9 A 18 18 0 0 1 325.1 162.7 L 231.2 303.6 A 9 9 0 0 1 215.8 303 Z" fill="#D6DDF7"/>
+        <path fill="#D6DDF7" fill-rule="evenodd" d="M 178 382.5 L 190 382.5 L 204.5 427.6 L 219 382.5 L 231 382.5 L 210.9 440.5 L 199.6 440.5 Z M 234.5 382.5 L 263 382.5 A 17.5 19.5 0 0 1 263 421.5 L 246.5 421.5 L 246.5 440.5 L 234.5 440.5 Z M 246.5 393 L 260 393 A 9.8 8 0 0 1 260 409 L 246.5 409 Z M 283.5 382.5 L 295.5 382.5 L 322.5 420 L 322.5 382.5 L 334.5 382.5 L 334.5 440.5 L 322.5 440.5 L 295.5 403 L 295.5 440.5 L 283.5 440.5 Z"/>
+    </g>'''

@@ -1,0 +1,35 @@
+# 70. ARD Mediathek
+# Traced off the 512 Play tile: the ARD wordmark plus the Das-Erste ring-and-1, all white,
+# so nothing needs a monochrome workaround. Measured -- cap height y 217-295 (78), stems 15
+# wide; A x 71-143 with its crossbar at y 266-279, R x 153-213 (bowl out to x 209 at y 241,
+# counter 168-192, leg from (177,265) to (213,295)), D x 224-288 (counter 239-271).
+# The ring is centred (356.5, 255.5), r 84.5 outer / 69 inner, with ONE gap on the left
+# closed by radial cuts at +/-144.2 deg -- outer ends (288, 206) and (288, 305) -- which is
+# the notch the D nests into. The 1 is two parallelograms sharing a -2.875 dx/dy slant: body
+# x 337-383 (verticals y 228-297 and 212-281) and the flag out to x 314 at y 236-253.
+# The old glyph packed the lockup into 99 x 28 and the 1 collapsed into a blob; scale 0.34
+# gives 124 x 56 and a 26 px cap height. Furthest pixel is the A's bottom-left corner at
+# r = 62.8, level with the pack's other wordmarks (sim.de 63.0, zdf 58.1, bild 69.3).
+category = "Media"
+components = [
+    "de.swr.avp.ard/de.ard.ardmediathek.ui.main.MainActivity",
+    "de.swr.avp.ard/de.swr.avp.ard.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.34) translate(-256, -255.5)"><g fill="#D6DDF7">
+        <!-- A: silhouette with the two counters knocked out around the crossbar -->
+        <path fill-rule="evenodd" d="M 97 217 L 117 217 L 143 295 L 71 295 Z
+                 M 106 232 L 117 266 L 95 266 Z
+                 M 92 279 L 121 279 L 126 295 L 86 295 Z"/>
+        <!-- R: stem, bowl, leg; counter knocked out -->
+        <path fill-rule="evenodd" d="M 153 217 L 190 217 C 202 217 210 227 210 241
+                 C 210 255 203 265 194 265 L 213 295 L 194 295 L 177 265 L 168 265 L 168 295 L 153 295 Z
+                 M 168 230 L 180 230 C 187 230 192 234 192 241 C 192 248 187 252 180 252 L 168 252 Z"/>
+        <!-- D -->
+        <path fill-rule="evenodd" d="M 224 217 L 260 217 C 275 217 288 230 288 256
+                 C 288 282 275 295 257 295 L 224 295 Z
+                 M 239 230 L 252 230 C 263 230 271 240 271 256 C 271 271 263 281 252 281 L 239 281 Z"/>
+        <!-- Ring, open on the left where the D sits -->
+        <path d="M 288 206 A 84.5 84.5 0 1 1 288 305 L 300.6 295.9 A 69 69 0 1 0 300.6 215.1 Z"/>
+        <!-- The 1: body plus flag -->
+        <path d="M 314 236 L 383 212 L 383 281 L 337 297 L 337 245 L 314 253 Z"/>
+    </g></g>'''

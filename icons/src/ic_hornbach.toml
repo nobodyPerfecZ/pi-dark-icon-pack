@@ -1,0 +1,27 @@
+# HORNBACH (de.hornbach). Redrawn for #412. The herringbone -- four "/" planks that turn 90
+#   degrees into four "\\" planks -- used to sit in a small r 50 disc in the middle of the tile,
+#   on an older 192-unit trace with only half a plank at the corner. The app icon is the pattern
+#   run edge to edge with no border, so the pack's own r 84 circle now stands in for the tile,
+#   as ic_spritpreise and ic_clever_tanken do: the tile's inscribed circle (r 255.5 about its
+#   centre) maps onto the canvas circle, scale 84 / 255.5 = 0.3288, and the planks are clipped
+#   at the rim. The tile's four corners fall outside and are lost.
+#   Measured off the Play 512 tile (orange planks on magenta, orange mapped to the light tone):
+#   the design is regular -- planks 70 wide along the axes (49.5 across), pitch 105. "/" planks
+#   span x+y = 160.5 + 105k .. +70 (k = 0..3; the fourth runs the full diagonal through the
+#   centre); "\\" planks span x-y = -202.5 + 105k .. +70 and start on x+y = 581, one gap past the
+#   fourth "/" plank. Coverage L1 against the tile 1,335 px over ~6,000 units of edge = 0.2 px.
+#   The polygons run past the tile (y to 560) so the clip, not the path, makes the rim.
+#   Tested at 48 px: planks 4 px, gaps 2 px, the turn in the weave still reads.
+#   Shrunk the same day on Dennis's review ("a bit smaller"): rim to rim the pattern was the
+#   heaviest glyph in the pack. The clip is now r 66 -- the outer end of the pack's reach band,
+#   between the rejected r 50 disc and the full r 84 -- and the scale follows it, 66 / 255.5 =
+#   0.2583, so the SAME part of the tile shows, just smaller, with an 18 px dark margin. The
+#   0.3288 / r 84 figures above describe the first #412 placement. At 48 px: planks 3.2 px,
+#   gaps 1.6 px.
+category = "Shopping"
+components = [
+    "de.hornbach/com.hbapp.MainActivity",
+    "de.hornbach/de.hornbach.MainActivity",
+]
+glyph = '''<defs><clipPath id="hornbachClip"><circle cx="96" cy="96" r="66"/></clipPath></defs>
+    <g clip-path="url(#hornbachClip)"><path fill="#D6DDF7" transform="translate(96, 96) scale(0.2583) translate(-255.5, -255.5)" d="M160.5,0 L230.5,0 L0,230.5 L0,160.5Z M265.5,0 L335.5,0 L0,335.5 L0,265.5Z M370.5,0 L440.5,0 L0,440.5 L0,370.5Z M475.5,0 L545.5,0 L0,545.5 L0,475.5Z M189.25,391.75 L224.25,356.75 L427.5,560 L357.5,560Z M241.75,339.25 L276.75,304.25 L532.5,560 L462.5,560Z M294.25,286.75 L329.25,251.75 L637.5,560 L567.5,560Z M346.75,234.25 L381.75,199.25 L742.5,560 L672.5,560Z"/></g>'''

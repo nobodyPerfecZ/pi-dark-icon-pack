@@ -1,0 +1,21 @@
+# Proton Drive (the folder, traced from the Play Store icon on its 512 tile.
+# Two layers: the whole folder behind -- 324 x 268, x 94..418, y 122..390,
+# tab along the top left dropping 28 units to the main top edge -- and a
+# front panel over it, flush along the left edge and the bottom, whose top
+# sits 39 units lower (y 161 at its own tab, 189 beyond it) and whose right
+# edge stops at x 348, 70 short of the back. The artwork holds the two
+# apart by opacity, so the back is an outline and the front filled, as in
+# ic_proton_mail. Both contours are the tile's own, lifted at subpixel
+# level and simplified to 0.15 px; the silhouette scores IoU 0.992 against
+# the tile. Scale 0.29 and the 18-unit stroke are ic_proton_mail's, so the
+# family matches: the corners reach r = 60.)
+category = "Productivity"
+components = [
+    # Proton Drive: observed on a device (SM-S931B, Android 16) via query-activities and
+    # the app's own icon request (#364); Arcticons carries the same single component.
+    "me.proton.android.drive/me.proton.android.drive.ui.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.29) translate(-255.9, -256.0)">
+        <path fill="none" stroke="#D6DDF7" stroke-width="18" stroke-linejoin="round" d="M 388.5 389.9 L 383.5 390.2 L 347.5 390.4 L 125.5 390.3 L 123.5 390.2 L 122.5 389.5 L 118.5 389.1 L 117.9 388.5 L 116.5 388.4 L 115.1 387.5 L 113.5 387.2 L 112.8 386.5 L 111.1 385.5 L 108.5 384.3 L 105.5 381.5 L 104.5 380.9 L 103.5 379.5 L 99.8 375.5 L 99.5 374.5 L 98.7 373.5 L 97.5 371.2 L 96.8 370.5 L 96.5 368.5 L 95.7 367.5 L 95.5 365.5 L 94.7 364.5 L 94.5 360.9 L 94.1 360.5 L 93.7 357.5 L 93.7 154.5 L 93.8 152.5 L 94.2 151.5 L 94.5 151.2 L 94.8 147.5 L 95.5 146.2 L 95.7 144.5 L 98.7 138.5 L 99.5 137.5 L 99.8 136.5 L 103.2 132.5 L 108.5 127.8 L 109.5 127.5 L 111.5 125.8 L 112.8 125.5 L 113.5 124.8 L 114.9 124.5 L 115.5 123.9 L 117.8 123.5 L 118.5 122.8 L 122.2 122.5 L 123.5 121.8 L 193.5 121.7 L 195.5 122.0 L 196.0 122.5 L 198.5 122.7 L 199.5 123.0 L 200.0 123.5 L 201.5 123.7 L 202.8 124.5 L 203.5 124.7 L 204.8 125.5 L 205.5 125.7 L 206.7 126.5 L 207.5 126.8 L 209.3 128.5 L 210.7 129.5 L 211.5 129.7 L 214.7 132.5 L 215.5 132.7 L 220.3 136.5 L 221.7 137.5 L 222.5 137.8 L 224.3 139.5 L 225.7 140.5 L 226.5 140.8 L 229.6 143.5 L 230.5 143.7 L 231.5 144.6 L 232.5 144.8 L 233.2 145.5 L 234.5 145.8 L 235.2 146.5 L 236.5 146.7 L 237.6 147.5 L 241.5 148.0 L 242.0 148.5 L 242.5 148.6 L 387.5 148.7 L 389.5 149.0 L 390.5 149.6 L 393.5 149.9 L 394.1 150.5 L 396.5 151.0 L 397.0 151.5 L 398.5 151.8 L 399.2 152.5 L 400.5 152.8 L 402.5 154.5 L 403.5 154.8 L 406.5 157.5 L 411.3 162.5 L 412.5 164.6 L 414.0 166.5 L 414.5 168.0 L 415.0 168.5 L 415.4 170.5 L 416.2 171.5 L 416.5 173.7 L 417.1 174.5 L 417.5 178.6 L 418.0 179.5 L 418.1 180.5 L 418.0 357.5 L 417.0 364.5 L 416.5 365.2 L 416.0 367.5 L 415.5 368.3 L 415.2 369.5 L 414.4 370.5 L 414.2 371.5 L 413.4 372.5 L 413.1 373.5 L 411.1 376.5 L 409.3 378.5 L 404.5 383.1 L 400.5 385.8 L 395.5 388.1 L 393.8 388.5 L 392.5 389.1 L 389.2 389.5 Z"/>
+        <path fill="#D6DDF7" d="M 347.5 388.8 L 122.5 388.8 L 121.5 388.6 L 120.5 387.9 L 117.6 387.5 L 116.5 386.8 L 115.1 386.5 L 114.5 385.9 L 113.1 385.5 L 112.5 384.9 L 111.2 384.5 L 110.5 383.8 L 109.6 383.5 L 104.6 379.5 L 100.5 374.3 L 100.3 373.5 L 99.5 372.7 L 99.1 371.5 L 98.5 370.9 L 98.3 369.5 L 97.4 368.5 L 97.1 366.5 L 96.2 365.5 L 96.3 363.5 L 95.4 361.5 L 95.3 161.5 L 95.5 160.7 L 139.5 160.8 L 144.5 161.5 L 149.5 163.4 L 152.5 165.3 L 161.5 171.9 L 162.5 172.3 L 168.5 176.8 L 169.5 177.3 L 171.5 178.9 L 172.5 179.5 L 175.5 181.9 L 176.5 182.3 L 178.5 184.0 L 179.5 184.4 L 182.5 186.8 L 187.5 189.1 L 189.5 189.5 L 190.5 190.0 L 197.5 190.4 L 323.5 190.1 L 328.5 190.4 L 329.0 190.5 L 329.5 190.9 L 332.0 191.5 L 332.5 192.0 L 334.5 192.5 L 336.5 194.1 L 337.5 194.5 L 338.8 195.5 L 343.5 200.4 L 344.0 201.5 L 345.5 203.5 L 346.1 205.5 L 346.5 205.9 L 346.8 207.5 L 347.5 208.5 L 348.1 214.5 L 348.3 276.5 L 348.2 381.5 L 348.2 388.5 Z"/>
+    </g>'''

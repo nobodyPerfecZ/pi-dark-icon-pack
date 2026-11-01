@@ -1,0 +1,34 @@
+# 413. Tchibo: Lifestyle & Kaffee (de.tchibo.app). App of the German coffee and consumer-goods retailer.
+#   Launcher component de.tchibo.app/de.tchibo.beta.MainActivity observed from the official APK's
+#   AndroidManifest.xml (10.29.0, versionCode 100000196, apkpure XAPK): the only activity with MAIN +
+#   LAUNCHER, no activity-aliases. The "beta" class name in the production app is real, as issue #334
+#   says; it matches Arcticons and TapTrap.
+#   Source: the APK has no usable vector of the mark. Its launcher foreground is a PNG, and the Flutter
+#   asset icons/tchibo_s.svg is a 16-unit UI redraw that does not match the tile (IoU 0.747 uniform,
+#   0.8705 even with free x/y scales), so it was rejected. The paths are instead the official Tchibo
+#   logo from Wikimedia Commons, "Tchibo Logo Kachel Ohne Schutzzone 2017.svg": its path368 carries the
+#   whole lockup as four relative subpaths, and the FIRST subpath alone is the bean-and-steam mark, crack
+#   included. It is used verbatim with the file's own transform chain,
+#   matrix(1.3333333,0,0,-1.3333333,-372.57332,1089.5107) translate(317.9065,788.5817).
+#   Checked against the Play Store 512 tile: the aspect agrees exactly (0.9515 vs 0.9510), IoU 0.9515
+#   at 8.208 px/unit, area 47,385 vs 45,644 px. The residual is one localised sliver along the lower
+#   edge of the steam tail where it joins the bean — the app's artwork draws that stretch a few px
+#   thinner — plus a thin rim on the crack; it is ~1 px at pack size. Everything else coincides.
+#   Monochrome: one colour on a plain ground; the crack is a hole in the path, so no cutouts are needed.
+#   In document space the mark spans x=[51.30, 91.77], y=[26.11, 68.64] and is centred on its bounds
+#   (71.538, 47.375).
+#   Scale 2.35 gives a 96 x 100 px glyph with its furthest reach at r = 61.1 px and 3,881 px of ink,
+#   both on the pack medians. 2.2 (r 57.4, ink 3,401) read small beside ic_thalia; 2.5 (r 65.2, ink
+#   4,392) heavy.
+#   Tested at 48 px: the bean, the crack and the steam loop read.
+category = "Shopping"
+components = [
+    # Tchibo (de.tchibo.app): App of the German coffee and consumer-goods retailer.
+    # de.tchibo.beta.MainActivity -- the "beta" class name is real in the production app -- is observed
+    # from the official APK manifest (10.29.0): the only activity with MAIN + LAUNCHER, no aliases;
+    # matches Arcticons and TapTrap (issue #334). Confirm on a device.
+    "de.tchibo.app/de.tchibo.beta.MainActivity",
+]
+glyph = '''<g fill="#D6DDF7" transform="translate(96, 96) scale(2.35) translate(-71.538, -47.375)">
+        <path transform="matrix(1.3333333,0,0,-1.3333333,-372.57332,1089.5107) translate(317.9065,788.5817)" d="m 0,0 c 0,-1.951 1.976,-3.091 5.27,-3.091 7.095,0 12.846,3.573 19.384,3.573 2.153,0 3.217,-0.634 3.217,-1.951 0,-2.661 -5.599,-4.688 -10.54,-5.017 -0.887,1.343 -2.787,2.052 -5.144,2.052 -6.765,0 -11.833,-6.714 -11.833,-12.694 0,-3.699 2.154,-5.802 5.904,-5.802 6.74,0 11.199,6.79 11.478,11.706 -5.143,-0.304 -8.615,-2.585 -10.135,-7.576 -0.33,-1.064 -0.608,-1.774 -1.318,-1.774 -0.38,0 -0.835,0.178 -0.835,1.014 0,1.52 2.432,3.901 3.597,6.461 0.938,2.052 1.14,6.309 2.787,6.309 0.482,0 0.761,-0.127 0.761,-0.811 0,-1.444 -1.748,-3.927 -2.382,-5.22 1.621,1.47 4.408,2.458 7.398,2.559 6.284,0.254 12.745,3.472 12.745,8.64 -0.05,3.193 -2.407,5.068 -6.334,5.068 -5.347,0 -10.11,-3.877 -15.253,-3.877 -1.293,0 -1.977,0.431 -1.977,1.217 0,3.319 12.923,0.583 12.923,5.954 0,1.571 -2.154,2.052 -3.015,2.23 C 16.977,8.691 17.204,8.311 17.204,7.905 17.204,2.458 0,6.081 0,0"/>
+    </g>'''

@@ -1,0 +1,30 @@
+# Das E-Rezept (the official mark: two rounded bars crossed at right angles
+# into an X, like a sticking plaster -- NOT a prescription sheet with a
+# medical cross, which is what this icon used to be and was never the app's
+# artwork. Traced off the Play Store 512 tile. Both bars are true stadiums:
+# fitting the unoccluded upper bar gives radius 78.15 and cap centres 105.7
+# from the tile centre along the diagonal, and its area matches the stadium
+# formula to 0.02%, so the caps really are semicircular rather than a
+# squircle. The bars sit at exactly +/-45 degrees on the tile centre, and the
+# two-stadium union reaches 0.991 IoU against the artwork -- the residual is
+# the antialiased edge, so this is the real geometry.
+# In the source the bars are separated by transparency, the top one showing
+# lighter where they overlap. Flat monochrome cannot do that, and the plain
+# union reads as a four-lobed blob with the crossing lost entirely, so the
+# upper bar is held apart by a 14-unit cutout in the background colour -- the
+# narrowest gap that still reads at 48px without severing the lower bar.
+# Scaled to S=0.295, putting the furthest point at r=54.2. The mark fills
+# 0.752 of its circumscribed circle, which is unusually solid for its span:
+# sizing it to the pack's usual 58-66 reach band would have put its area at
+# 7970, above the pack's 90th percentile. Matching icons of the SAME fill
+# instead -- YouTube is 0.751 -- gives reach 54.2 and area 6938, and sizing
+# by reach and by area then agree on S=0.295 to four decimals.)
+category = "Lifestyle"
+components = [
+    "de.gematik.ti.erp.app/de.gematik.ti.erp.app.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.295) translate(-255.5, -255.5)">
+        <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(45 255.5 255.5)" fill="#D6DDF7"/>
+        <rect x="57.65" y="163.35" width="395.7" height="184.3" rx="92.15" transform="rotate(-45 255.5 255.5)" fill="#313133"/>
+        <rect x="71.65" y="177.35" width="367.7" height="156.3" rx="78.15" transform="rotate(-45 255.5 255.5)" fill="#D6DDF7"/>
+    </g>'''

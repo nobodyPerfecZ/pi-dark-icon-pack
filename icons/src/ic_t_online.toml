@@ -1,0 +1,10 @@
+# t-online (wordmark, matching the ic_magentatv treatment)
+category = "News"
+components = [
+    "de.telekom.t_online_de/de.telekom.t_online_de.MainActivity",
+    "de.telekom.t_online_de/de.telekom.t_online_de.ui.MainActivity",
+    "de.telekom.t_online_de/de.telekom.t_online_de.SplashActivity",
+]
+glyph = '''<g fill="#D6DDF7" font-family="Arial,Helvetica,sans-serif" font-weight="bold" text-anchor="middle">
+        <text x="96" y="108" font-size="34">t-online.</text>
+    </g>'''

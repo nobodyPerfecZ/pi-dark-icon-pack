@@ -1,0 +1,15 @@
+# 44. Recorder
+category = "System"
+components = [
+    "com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity",
+    "com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder",
+]
+glyph = '''    <rect x="47" y="86" width="10" height="20" rx="5" fill="#D6DDF7"/>
+    <rect x="59" y="79" width="10" height="34" rx="5" fill="#D6DDF7"/>
+    <rect x="71" y="68" width="10" height="56" rx="5" fill="#D6DDF7"/>
+    <rect x="83" y="82" width="10" height="28" rx="5" fill="#D6DDF7"/>
+    <rect x="95" y="74" width="10" height="44" rx="5" fill="#D6DDF7"/>
+    <rect x="107" y="52" width="10" height="88" rx="5" fill="#D6DDF7"/>
+    <rect x="119" y="64" width="10" height="64" rx="5" fill="#D6DDF7"/>
+    <rect x="131" y="76" width="10" height="40" rx="5" fill="#D6DDF7"/>
+    <rect x="143" y="85" width="10" height="22" rx="5" fill="#D6DDF7"/>'''

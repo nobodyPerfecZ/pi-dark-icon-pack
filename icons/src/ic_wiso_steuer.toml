@@ -1,0 +1,24 @@
+# WISO Steuer (the official mark: three stacked rounded bars reading as the
+# lines of a tax form -- a full-width bar, a short one, and a bottom row
+# split into a long bar and a detached stub. Traced from the Play Store
+# icon on its 512 tile, whose artwork is a seasonal "Abgabefrist" promo;
+# only the bar glyph at the top is the persistent brand mark, so the
+# campaign lettering below it is dropped. Bars at x=156.5..354.5, rows on a
+# pitch of 66 starting at y=57.5, each 39.5 tall with r=8 ends. The colour
+# artwork makes the bottom row orange against the blue of the upper two,
+# which monochrome cannot hold apart -- but unlike the Proton marks these
+# bars never overlap, so the silhouette still reads and all four are drawn
+# filled rather than splitting them into outline and fill.)
+category = "Finance"
+components = [
+    "de.buhl.steuerphone/de.buhl.steuer.MainActivity",
+    "de.buhl.steuerphone/de.buhl.steuer.ui.MainActivity",
+    "de.buhl.steuerphone/de.buhl.steuer.SplashActivity",
+    "de.buhl.steuerphone/de.buhl.wiso.steuer.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.5) translate(-255.5, -143.5)">
+        <rect fill="#D6DDF7" x="156.5" y="57.5" width="198" height="39.5" rx="8"/>
+        <rect fill="#D6DDF7" x="156.5" y="123.5" width="118" height="39.5" rx="8"/>
+        <rect fill="#D6DDF7" x="156.5" y="189.5" width="119" height="40" rx="8"/>
+        <rect fill="#D6DDF7" x="301.5" y="189.5" width="53" height="40" rx="8"/>
+    </g>'''

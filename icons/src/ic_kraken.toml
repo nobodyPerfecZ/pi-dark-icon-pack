@@ -1,0 +1,24 @@
+# 420. Kraken (com.kraken.invest.app). Traced off the Play
+#   512 tile of the Kraken app: the white mark on purple -- a semicircular dome standing on
+#   four round-ended legs, with three round-topped slots between them.
+#   Coverage field = (G - 80) / 175. The mark is built from six fitted numbers rather than a
+#   traced contour: dome centre (255.45, 275.99), r 151.96; legs 43.14 wide, their end caps
+#   centred at y 344.19; slots (2r - 4 legs) / 3 = 43.78 wide, their arcs centred at y 277.68.
+#   Fitted by Nelder-Mead on coverage L1: L1 398 (~0.27 px average edge error), IoU 0.990,
+#   area 48,941 vs 49,086.
+#   Kraken Pro's tile carries the SAME mark at 0.9375 the size on a darker gradient (IoU
+#   0.989 after rescaling), which one colour cannot tell apart -- see ic_kraken_pro.
+#   Scale 0.31: a solid, heavy mark, so it is held to reach r 56.3 (bottom corners) rather
+#   than pushed to the pack's outer band.
+#   Component observed on a device (SM-S931B, Android 16) via query-activities and the
+#   app's own icon request (#366).
+category = "Finance"
+components = [
+    # Kraken and Kraken Pro: both observed on a device (SM-S931B, Android 16) via
+    # query-activities and the app's own icon requests (#366, #367). The two tiles carry
+    # the same mark on different purples, so Kraken Pro gets the brand's Pro lockup.
+    "com.kraken.invest.app/com.kraken.invest.app.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.31) translate(-255.45, -244.89)">
+        <path fill="#D6DDF7" d="M 103.49 275.99 A 151.96 151.96 0 0 1 407.42 275.99 L 407.42 344.19 A 21.57 21.57 0 0 1 364.28 344.19 L 364.28 277.68 A 21.90 21.90 0 0 0 320.49 277.68 L 320.49 344.19 A 21.57 21.57 0 0 1 277.35 344.19 L 277.35 277.68 A 21.90 21.90 0 0 0 233.56 277.68 L 233.56 344.19 A 21.57 21.57 0 0 1 190.42 344.19 L 190.42 277.68 A 21.90 21.90 0 0 0 146.63 277.68 L 146.63 344.19 A 21.57 21.57 0 0 1 103.49 344.19 Z"/>
+    </g>'''

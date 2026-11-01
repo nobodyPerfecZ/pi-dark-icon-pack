@@ -1,0 +1,15 @@
+# Lightroom (com.adobe.lrmobile, #427).
+#   Traced off the Play 512 tile: blue "Lr" on a navy rounded block, built as ic_premiere is. The
+#   block stands in for the pack's dark circle and the letters are the ink. Coverage from G
+#   (ground 30, ink 168): 2 rings, 37 nodes, IoU 0.9995, area within 0.1 %, bbox exact
+#   (x 110..420, y 131..372, aspect 1.29).
+#   Centred on the bbox (265, 251.5); scale 0.34, the same as ic_premiere so the Adobe letters
+#   match -> 105 x 82, reach 65.7, ink 4248. Tested at 48 px: reads cleanly.
+category = "Media"
+components = [
+    # Adobe Lightroom: photo editor. Component observed on the device (SM-S931B, Android 17) by the
+    # icon request (#427): one launcher activity, also in Arcticons. Arcticons' older
+    # LrMobileActivity is not exposed now, so it is not mapped.
+    "com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity",
+]
+glyph = '''<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.34) translate(-265, -251.5)" d="M287.5,371.7 110.5,371.5 110.2,370.5 110.2,131.5 110.5,130.9 112.5,130.6 176.5,130.5 177.5,130.9 177.8,131.5 177.8,313.5 178.5,314.4 287.5,314.4 288.2,315.5 288.2,370.5ZM372.5,371.5 310.5,371.8 309.4,371.5 309.3,196.5 326.5,189.4 333.5,187.3 346.5,184.2 360.5,182.0 374.5,180.7 392.5,180.6 402.5,181.1 416.5,183.2 419.7,184.5 419.5,232.9 418.5,233.2 413.5,232.3 404.5,231.8 403.5,231.5 395.5,231.5 383.5,232.4 374.5,234.5 372.9,235.5 372.8,370.5Z"/>'''

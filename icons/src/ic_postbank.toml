@@ -1,0 +1,95 @@
+# 347. Postbank (de.postbank.banking). The tile is three curved bands - a big navy one,
+#   a red one and a small navy one - on the brand's yellow. Traced off the Play 512 tile,
+#   which is opaque RGB in three flat colours: yellow #FFCC00 (223,485 px), navy #0A3478
+#   (28,036) and red #E10014 (8,896), everything else antialias. Two ink tones again, and
+#   again monochrome costs nothing: the bands never touch, nearest approach 16.12 and
+#   15.92 units, so this is three separate filled subpaths and no cutout anywhere.
+#   Coverage for a two-ink-tone image on one ground: project each pixel onto the
+#   yellow-to-ink axis, clip(((p - Y) . (I - Y)) / |I - Y|^2, 0, 1), once per ink colour,
+#   and take the larger. Total ink 37,736 px.
+#   Every band is the same four-part construction - an outer arc, a straight top edge, an
+#   inner arc, and a flat bottom edge - so twelve pieces in all, and the interesting part
+#   is what those arcs actually are.
+#   THE FINDING: they are ELLIPSES, not circles. A circle fit to the big band's outer edge
+#   leaves rms 0.46 and max 1.64, and - the real tell - its radius DRIFTS with the support,
+#   356.2 then 361.3 then 368.2 as the ends are trimmed back, which is what a wrong
+#   primitive does rather than a noisy one. Conic fits land all six arcs at max 0.13-0.23
+#   px and rms 0.05-0.07. They are emitted as elliptical SVG arcs with an x-axis-rotation,
+#   which makes the whole glyph twelve arc commands and three lines - no Beziers at all.
+#   The six major axes cluster: reduced mod 90 degrees they are -64.1, -67.0, -67.6, -63.0,
+#   -65.4 and -59.1, five of them within 4 degrees of -65, so the mark is built on one
+#   shared tilt of about 25 degrees off vertical. Do not over-read the sixth: where an
+#   ellipse is nearly round (the big band's inner arc has axis ratio 0.89) its angle is
+#   weakly determined.
+#   The three bottom edges are EXACTLY horizontal - line fit rms 0.0000, not rounded - but
+#   at three different heights, y 365.500, 351.756 and 342.715. The three top edges are
+#   straight to 0.1 px and PARALLEL: fitted with a shared slope they give m = -0.02775
+#   (178.41 degrees) with a max residual of 0.14 px across all three, against individual
+#   fits of 178.43 / 178.27 / 178.69. One slope, three intercepts.
+#   THE TRAP, and it is the useful half of this trace. Fitting each arc on a heavily
+#   trimmed support (15 points off each end) and then EXTRAPOLATING it to the corners is
+#   wrong, and it fails quietly. The small band's outer ellipse then did not reach its own
+#   top line at all, so the Newton solve for that corner never converged and the corner
+#   landed 8 px past the source's - a sliver so thin that IoU still read 0.99643. What
+#   caught it was comparing the model's BBOX with the source's: 418 against 410. Trimming
+#   only 2 points instead drops the residual measured over the FULL arc from 1.29 px to
+#   0.13-0.16, and every intersection then converges. The lesson is to score a fitted
+#   primitive over the whole run it has to cover, not over the run it was fitted on, and
+#   to check bbox as well as IoU, because IoU hides a thin overshoot.
+#   Arcs are still split at 60 degrees each, for the reason recorded on
+#   ic_hvb_mobile_banking - here the sweeps are 55 to 97 degrees and single commands would
+#   have been safe, but the habit is cheap and the failure is not.
+#   IoU 0.99854, 28 model-only against 27 source-only px out of 37,736. Coordinates carry
+#   the usual +0.5 for pixel centres to pixel corners.
+#   Measured bbox x 99.54..410.58, y 146.53..365.50 - 311.04 x 218.97, aspect 1.420,
+#   centre (256.0, 256.5), the tile centre to within a pixel. Furthest point is the big
+#   band's bottom-left corner (100, 365) at r 189.9 - a SHARP corner.
+#   Density is 0.552, but the plain density band does not settle the scale here: it wants
+#   0.3107 on reach and 0.3482 on ink, 12% apart, because the mark is WIDE - at aspect
+#   1.42 a corner throws the reach out while the ink stays put. Selecting the comparison
+#   family by aspect as well fixes that: of the 10 icons at aspect 1.30-1.60 AND density
+#   0.45-0.66 the median reach is 61.32 and the median ink 4,196, and those two now agree
+#   to 3% (0.3229 against 0.3335). Scale 0.3280 splits them - reach 61.73 (+0.7%) and ink
+#   3,926 (-6.4%) - and a contact sheet against ic_hbo_max, ic_mydealz and ic_adac_drive
+#   confirms it.
+#   At 48 px the two gaps between the bands are 1.32 px wide and they stay open - checked,
+#   and it is the only thing in this glyph that could have closed.
+category = "Finance"
+components = [
+    # Postbank: not installed here and no device was reachable, so the component comes
+    # from published appfilters; Arcticons, Lawnicons and Delta-Icons all carry exactly
+    # this one and nothing else. The activity sits under com.db.dbmobile -- Deutsche
+    # Bank's shared mobile shell, which Postbank runs on since the merger -- and
+    # de.postbank.bestsign exposes the SAME class name, so the package qualifier is what
+    # makes this mapping specific; do not shorten it. Not mapped: de.postbank.bestsign
+    # (BestSign), de.postbank.finanzassistent (Finanzassistent) and com.postbank.wallet,
+    # separate apps with their own icons, and the bg.postbank.* packages, which are the
+    # unrelated Bulgarian Postbank. Confirm on a device the next time it is installed.
+    "de.postbank.banking/com.db.dbmobile.unity.feature.splash.SplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3280) translate(-256.00, -256.50)" fill="#D6DDF7">
+        <!-- the big band; outer and inner arcs are ellipses sharing the mark's ~25 degree
+             tilt, the bottom edge is exactly horizontal -->
+        <path d="
+              M 99.90 366.00
+              A 168.515 68.382 -64.057 0 1 146.32 239.34
+              A 168.515 68.382 -64.057 0 1 224.79 150.53
+              L 353.60 146.99
+              A 280.988 249.515 -67.033 0 0 211.18 366.00 Z"/>
+        <!-- the middle band, red in the source -->
+        <path d="
+              M 232.78 352.26
+              A 135.506 65.196 -67.644 0 1 262.15 265.85
+              A 135.506 65.196 -67.644 0 1 313.50 202.93
+              L 389.44 200.65
+              A 87.901 142.907 -152.998 0 0 324.63 262.25
+              A 87.901 142.907 -152.998 0 0 290.31 352.26 Z"/>
+        <!-- the small band -->
+        <path d="
+              M 309.72 343.21
+              A 90.577 40.032 -65.440 0 1 331.43 282.01
+              A 90.577 40.032 -65.440 0 1 368.66 237.15
+              L 412.57 236.15
+              A 74.790 112.440 -149.057 0 0 367.03 281.97
+              A 74.790 112.440 -149.057 0 0 343.08 343.21 Z"/>
+    </g>'''

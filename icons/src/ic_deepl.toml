@@ -1,0 +1,16 @@
+# 291. DeepL. Traced off the 512 Play tile and official vector asset for
+#   com.deepl.mobiletranslator. The mark is a stylized hexagonal speech bubble /
+#   origami "d" with three interconnected neural network nodes inside.
+#   Outer contour spans x 103.5..408.5, y 63.0..448.0, centered on (256.0, 255.5).
+#   Furthest point from center is the bottom tail at r 199.6; scale 0.3150 lands it
+#   at r 62.9 in the 192 tile.
+category = "Tools"
+components = [
+    "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MainActivity",
+    "com.deepl.mobiletranslator/com.deepl.mobiletranslator.MiniTranslatorActivity",
+    "com.deepl.mobiletranslator/com.deepl.mobiletranslator.ui.MainActivity",
+    "com.deepl.mobiletranslator/com.deepl.mobiletranslator.SplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3150) translate(-256.0, -255.5)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M 103.5 314.7 V 162.2 C 103.5 154.5 107.7 147.3 114.4 143.3 L 245.1 67.0 C 251.9 63.0 260.1 63.0 266.9 67.0 L 397.6 143.1 C 404.3 147.0 408.5 154.3 408.5 162.2 V 314.7 C 408.5 322.6 404.3 329.9 397.6 333.8 L 321.2 378.3 L 321.3 378.3 L 319.3 379.4 L 315.1 381.8 C 312.3 383.9 310.4 387.2 310.4 390.8 V 397.0 L 310.4 396.7 L 310.2 415.0 L 310.5 448.0 L 246.1 410.5 C 245.8 410.3 245.4 410.1 245.1 409.9 L 114.4 333.8 C 107.7 329.9 103.5 322.6 103.5 314.7 Z M 234.6 169.1 C 225.9 160.5 212.0 160.5 203.3 169.1 C 193.9 178.1 193.9 193.0 203.3 202.0 C 212.0 210.6 225.9 210.6 234.6 202.0 C 234.9 201.8 235.2 201.5 235.5 201.2 L 295.2 235.9 L 295.4 235.8 C 292.8 243.9 294.7 253.1 301.3 259.5 C 310.0 268.0 324.0 268.0 332.7 259.5 C 342.0 250.5 342.0 235.5 332.7 226.5 C 324.0 217.9 310.0 217.9 301.3 226.5 C 301.2 226.6 301.1 226.7 301.0 226.8 L 240.9 191.6 C 243.0 183.8 240.9 175.1 234.6 169.1 Z M 299.6 263.9 L 241.0 298.1 C 242.9 305.8 240.8 314.3 234.6 320.2 C 225.9 328.8 212.0 328.8 203.3 320.2 C 193.9 311.2 193.9 296.2 203.3 287.2 C 212.0 278.6 225.9 278.6 234.6 287.2 C 235.0 287.6 235.4 288.0 235.8 288.4 L 288.7 257.7 L 299.6 263.9 Z"/>
+    </g>'''

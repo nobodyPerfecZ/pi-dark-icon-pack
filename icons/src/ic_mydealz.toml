@@ -1,0 +1,58 @@
+# Mydealz
+# Traced off the 512 Play tile (the green croc head). Measured: head+fins bbox
+# x 93-427, y 130-374, centre (260.5, 252.5). Cranium dome peaks y130 at x206 with a
+# second lump at x266; two dark back fins at x116-156/y144-188 and x93-118/y195-250 are
+# merged into the silhouette as bumps (a second tone is not available in monochrome).
+# Snout lobe joins the head through a notch at (322, 216), carries two humps peaking at
+# (352, 192) and (405, 202), and reaches x427 at y248; the lower jaw ends in a tip at
+# (316, 358), tucked under the snout. Eyes: left sclera 163-243 x 163-253, right 251-299
+# x 167-235, pupils 191-219/191-229 and 265-284/192-218 -- both are white-on-green in the
+# source, so each gets a dark surround ring (sclera pulled in 6, ring pushed out 3) to keep
+# it off the light head. Mouth hole x181-289, y279-353; grown ~5 outward along its lower
+# lip so the tongue (traced band, thinned to 13) keeps a dark gap instead of fusing with the jaw.
+# The tooth is left touching the upper lip, as in the source, so it reads as a hanging fang.
+# Widest half-extent is 166.5, so scale 0.3724 puts the snout tip at r = 62 -- the middle of
+# the pack's 58-66 band, which a shape this wide and flat needs to carry its weight.
+category = "Shopping"
+components = [
+    "com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.app.activity.MainActivity",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityDarkIcon",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityEventThemingBlackFridayIcon",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityLightIcon",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivitySilverIcon",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityV2",
+    "com.tippingcanoe.mydealz/com.tippingcanoe.launchpad.Launcher",
+    "com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3724) translate(-260.5, -252.5)"><g>
+    <!-- Head: cranium, back fins, snout lobe with its two humps, lower jaw -->
+    <path d="M 206 130 C 220 130 232 132 241 139 C 250 135 262 134 272 137 C 284 140 292 145 298 154
+             C 306 168 311 187 314 205 C 316 212 319 216 322 216 C 325 215 329 210 332 204
+             C 337 195 344 191 351 192 C 361 194 373 200 380 207 C 383 209 386 210 389 206
+             C 394 201 400 200 405 203 C 414 206 421 214 425 224 C 429 236 428 252 424 265
+             C 419 281 409 296 396 306 C 383 316 353 325 320 326 C 319 338 318 348 317 356
+             C 316 362 313 366 308 368 C 292 374 274 375 258 373 C 240 371 222 367 206 361
+             C 190 355 176 346 164 336 C 150 324 136 309 126 288 C 120 275 116 264 116 255
+             C 112 248 102 242 96 233 C 93 228 94 222 98 216 C 103 208 110 202 120 196
+             C 121 186 120 172 116 160 C 126 154 139 148 152 144 C 166 140 186 133 206 130 Z" fill="#D6DDF7"/>
+    <!-- Open mouth -->
+    <path d="M 197 279 C 209 282 221 289 233 298 C 249 309 269 316 288 322 C 292 329 292 344 289 351
+             C 275 356 258 357 244 355 C 229 352 211 344 197 332 C 187 324 178 310 176 298
+             C 178 288 186 281 197 279 Z" fill="#313133"/>
+    <!-- Fang hanging from the upper lip -->
+    <path d="M 200 277 C 212 283 224 291 233 298 C 235 301 232 306 226 307 C 216 308 206 300 202 290
+             C 199 284 198 279 200 277 Z" fill="#D6DDF7"/>
+    <!-- Tongue -->
+    <path d="M 204 324 Q 218 333 237 341" fill="none" stroke="#D6DDF7" stroke-width="13" stroke-linecap="round"/>
+    <!-- Eyes: dark surround, sclera, pupil -->
+    <ellipse cx="203" cy="208" rx="43" ry="48" fill="#313133"/>
+    <ellipse cx="275" cy="201" rx="27" ry="37" fill="#313133"/>
+    <ellipse cx="203" cy="208" rx="34" ry="39" fill="#D6DDF7"/>
+    <ellipse cx="275" cy="201" rx="18.5" ry="28" fill="#D6DDF7"/>
+    <ellipse cx="205" cy="212" rx="14" ry="17" fill="#313133"/>
+    <ellipse cx="274.5" cy="205" rx="10" ry="13" fill="#313133"/>
+    <!-- Nostrils on the snout humps -->
+    <ellipse cx="358" cy="224" rx="12" ry="8.5" transform="rotate(-45 358 224)" fill="#313133"/>
+    <ellipse cx="404" cy="225" rx="9.5" ry="6.5" transform="rotate(-45 404 225)" fill="#313133"/>
+    </g></g>'''

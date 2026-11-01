@@ -1,0 +1,27 @@
+# mobile.de (the brand mark, traced from the Play Store icon on its 512
+# tile: an orange bar with rounded left corners standing beside the
+# lowercase "m" of the wordmark. The bar is a plain rect, x 57.8-169.5,
+# with r=37.7 rounds on the left corners only. The "m" is one continuous
+# outline over a skeleton of three upright stems (200.33, 307.33, 412.67,
+# each ~39.5 wide) and two connecting strokes slanted at dx/dy = -0.4127;
+# the stems are cut flat at y=169.20 and y=341.67 and the curves overshoot
+# both by ~3, as the source does. The two shoulders and the bowl are
+# cubics, not arcs -- a circle tangent to the same edges runs 2.5 wide of
+# the artwork at the apexes. Re-rendered at 512 the trace holds a mean
+# edge deviation of 0.19 against the source. Colour separates bar from
+# stem in the original and cannot here, so the 30.8 gap between them
+# carries that on its own -- 0.77 of a stem width, which holds at 192.
+# Scale: the pack normalises wordmarks to 100 wide (otto, uber, bolt,
+# magentatv, booking, hbo_max, dkb all land at 99-100), so
+# S = 100/394.8 = 0.2533, putting the furthest corner at r = 55.
+category = "Shopping"
+components = [
+    "de.mobile.android.app/de.mobile.android.app.ui.activity.HomeActivity",
+    "de.mobile.android.app/de.mobile.android.app.ui.activity.SplashActivity",
+    "de.mobile.android.app/de.mobile.android.app.SplashActivity",
+    "de.mobile.android.app/de.mobile.android.app.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.2533) translate(-255.20, -255.54)" fill="#D6DDF7">
+        <path d="M 95.50 169.20 L 169.50 169.20 L 169.50 341.67 L 95.50 341.67 A 37.70 37.70 0 0 1 57.80 303.97 L 57.80 206.90 A 37.70 37.70 0 0 1 95.50 169.20 Z"/>
+        <path d="M 200.33 169.20 L 240.20 169.20 L 240.20 284.76 L 279.94 188.48 C 293.74 155.06 346.20 157.74 346.20 203.35 L 346.20 283.18 L 385.32 188.22 C 398.85 155.44 452.60 157.91 452.60 202.91 L 452.60 341.67 L 412.67 341.67 L 412.67 216.43 L 369.23 321.86 C 354.40 357.78 307.33 350.33 307.33 312.27 L 307.33 216.21 L 255.55 341.67 L 200.33 341.67 Z"/>
+    </g>'''

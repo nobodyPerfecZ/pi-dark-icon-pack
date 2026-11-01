@@ -1,0 +1,30 @@
+# 289. Solo Launcher. Traced off the 512 Play tile for home.solo.launcher.free (delisted;
+#   tile via the Wayback snapshot of its Play page) by masking the saturated ring on the
+#   white tile, then vectorising that mask - the geometry is measured from the artwork, not
+#   eyeballed. Traced outline spans x 49-464, y 51-465, centred on (256.6, 258.3); its
+#   furthest point is at r 209, so scale 0.2826 lands it at r 59 in the 192 tile.
+category = "Launchers"
+components = [
+    # The Apply screen draws one of these next to every launcher it offers, installed or not,
+    # so the pack has to carry them all. Picker-only: launcher components can only be read off
+    # a device that has the launcher installed, and guessing one would map the icon to nothing
+    # at best. List them in `components` once verified with `adb ... query-activities`.
+]
+glyph = '''<g transform="translate(96, 96) scale(0.2826) translate(-256.6, -258.3)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M242.5 465.4C216.0 463.9 184.6 454.8 159.2 441.4C110.2 415.6 71.5 368.1 57.0 316.0
+              C56.3 313.5 55.4 310.4 55.0 309.0C54.0 305.8 52.3 297.2 51.1 289.0
+              C47.8 267.3 47.2 254.4 48.9 242.2C49.5 238.5 50.4 231.7 51.0 227.0
+              C51.7 222.3 52.6 216.9 53.0 215.0C53.5 213.1 54.4 209.2 55.1 206.5
+              C66.6 157.5 100.7 110.7 145.9 81.6C159.2 73.1 184.7 61.6 198.5 58.0
+              C200.2 57.5 204.0 56.5 207.0 55.7C210.0 54.9 215.9 53.7 220.0 53.1
+              C224.1 52.4 228.6 51.6 230.0 51.2C233.4 50.4 279.7 50.5 284.0 51.4
+              C285.9 51.8 290.2 52.6 293.5 53.2C307.7 55.8 323.4 60.5 338.0 66.7
+              C397.1 91.6 446.6 150.2 459.1 210.0C463.6 231.8 464.3 237.9 464.3 258.0
+              C464.3 311.6 444.5 361.4 408.1 399.3C373.0 435.9 334.8 455.7 283.5 464.0
+              C276.7 465.0 251.6 465.9 242.5 465.4ZM270.5 372.6C331.4 365.4 374.0 318.0 374.0 257.3
+              C374.0 242.7 372.6 233.3 368.4 220.2C367.6 217.8 367.3 214.7 367.6 213.2
+              C368.4 209.7 377.7 179.9 384.1 160.6C394.3 129.6 389.2 123.0 361.1 131.1
+              C349.4 134.5 321.2 143.0 311.0 146.3C303.7 148.6 300.2 148.8 295.0 147.2
+              C244.4 131.8 194.0 148.3 163.5 190.2C139.7 222.9 135.7 270.6 153.7 307.8
+              C170.8 343.5 204.3 367.3 244.5 372.5C257.6 374.2 256.7 374.2 270.5 372.6Z"/>
+    </g>'''

@@ -1,0 +1,25 @@
+# 372. Termux (com.termux). Terminal emulator and Linux environment for Android.
+#   Launcher components observed directly from official GitHub repository AndroidManifest.xml
+#   (termux/termux-app) and corroborated by Arcticons: com.termux.app.TermuxActivity (and
+#   relative alias .app.TermuxActivity), plus com.termux.app.TermuxFailsafeActivity.
+#   Traced from the official Termux adaptive icon vector definition (ic_foreground.xml) and Play Store 512 tile.
+#   The terminal prompt mark consists of a chevron (>) and underscore (_).
+#   In 512x512 tile space, the chevron spans x=[113.78, 241.78], y=[142.22, 369.78] and underscore
+#   spans x=[270.22, 398.22], y=[341.33, 369.78]. Overall bounds: x=[113.78, 398.22], y=[142.22, 369.78]
+#   (284.44 x 227.56 px), inherently centered at (256.0, 256.0).
+#   Centered with transform="translate(96, 96) scale(0.35) translate(-256, -256)", scale 0.35 places
+#   the furthest corner reaches (chevron top-left and underscore bottom-right) at r = 62.55 px from
+#   center (21.45 px margin to the r=84 canvas circle), squarely within the pack's standard r ≈ 58–66 band.
+#   Tested at 48 px: the prompt glyph remains crisp, sharp, and instantly recognizable.
+category = "Tools"
+components = [
+    # Termux (com.termux): Terminal emulator and Linux environment for Android.
+    # Launcher components observed directly from official GitHub repository
+    # AndroidManifest.xml (termux/termux-app) and corroborated by Arcticons:
+    # com.termux.app.TermuxActivity and relative alias .app.TermuxActivity, plus
+    # com.termux.app.TermuxFailsafeActivity.
+    "com.termux/com.termux.app.TermuxActivity",
+    "com.termux/.app.TermuxActivity",
+    "com.termux/com.termux.app.TermuxFailsafeActivity",
+]
+glyph = '''<path fill="#D6DDF7" transform="translate(96, 96) scale(0.35) translate(-256, -256)" d="M 113.78 142.22 L 156.44 142.22 L 241.78 256.00 L 156.44 369.78 L 113.78 369.78 L 199.11 256.00 Z M 270.22 341.33 L 398.22 341.33 L 398.22 369.78 L 270.22 369.78 Z"/>'''

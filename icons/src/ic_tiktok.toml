@@ -1,0 +1,9 @@
+# 19. Tiktok
+category = "Social"
+components = [
+    "com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity",
+    "com.zhiliaoapp.musically/com.ss.android.ugc.trill.splash.I18nSplashActivity",
+    "com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity",
+    "com.zhiliaoapp.musically/com.zhiliaoapp.musically.activity.SplashActivity",
+]
+glyph = '''<path d="M 124 52 C 114 52 106 60 106 70 L 106 112 C 106 122 98 130 88 130 C 78 130 70 122 70 112 C 70 102 78 94 88 94 L 88 78 C 69 78 54 93 54 112 C 54 131 69 146 88 146 C 107 146 122 131 122 112 L 122 76 C 130 82 138 86 146 86 L 146 70 C 136 70 128 62 124 52 Z" fill="#D6DDF7"/>'''

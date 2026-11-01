@@ -1,0 +1,27 @@
+# 363. Omio (com.goeuro.rosie). Travel booking platform for trains, buses, flights & ferries.
+#   Launcher component com.goeuro.rosie.app.TopLevelActivity observed from maintained
+#   appfilters (Arcticons and Lawnicons); legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity.
+#   Traced from the official Play Store 512 tile and the app's own vector assets
+#   (res/drawable/ic_launcher_foreground.xml in the official APK).
+#   Features Omio's iconic brand monogram: the signature coral dot in the upper-left and the 'O' ring
+#   in the center/lower-right, sized to sit completely inside the canvas with generous padding away
+#   from the background border.
+#   In 108x108 vector space, the combined mark spans [30.54..119.00] x [29.00..122.00] (88.46 x 93.00),
+#   centered at (74.77, 75.50) with bounding corners equidistant at r = 64.18 units.
+#   Scale 0.9500 lands the furthest reach at r = 57.49 px from center (26.51 px margin to the r=84
+#   canvas boundary), seating the mark completely within the circle without touching the border.
+#   Ink weight (3,858 px) matches the pack median of 3,867 px almost exactly.
+#   Tested at 48 px: the dot, dark separation channel, and 'O' counter remain bold, distinct, and legible.
+category = "Lifestyle"
+components = [
+    # Omio (com.goeuro.rosie): Travel booking platform for trains, buses, flights & ferries.
+    # Launcher components observed from maintained appfilters (Arcticons and Lawnicons:
+    # com.goeuro.rosie.app.TopLevelActivity; legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity).
+    # Confirm on a device the next time Omio is installed.
+    "com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity",
+    "com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.9500) translate(-74.77, -75.50)" fill="#D6DDF7">
+        <path d="M41.401,29.001C46.914,28.946 51.534,33.145 51.992,38.624C52.483,44.483 48.126,49.632 42.252,50.136L41.288,50.136C35.75,50.192 31.086,46.02 30.54,40.524C30.283,37.689 31.186,34.871 33.043,32.71C34.9,30.548 37.555,29.227 40.403,29.045C40.735,29.029 41.068,29.029 41.401,29.045"/>
+        <path fill-rule="evenodd" d="M80.078,101.874C90.777,101.874 96.36,93.979 96.36,85C96.36,75.866 90.777,68.126 80.078,68.126C69.378,68.126 63.64,75.866 63.64,85C63.64,93.979 69.378,101.874 80.078,101.874M80.078,48C102.563,48 119,63.636 119,85C119,106.364 102.718,122 80.078,122C57.127,122 41,106.828 41,85C41,63.326 57.127,48 80.078,48"/>
+    </g>'''

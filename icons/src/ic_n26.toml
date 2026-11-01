@@ -1,0 +1,25 @@
+# N26 (the official mark: a single thin-stroke capital N held between a bar
+# above and a bar below -- not the "N26" wordmark, which the app icon does
+# not use. Traced off the Play Store icon on its 512 tile: stroke weight is
+# a uniform 26 throughout. Both bars run x=183..329 (w=146), the top one
+# y=89..115 and the bottom y=396..422. The N sits at y=162..350 with stems
+# at x=183..209 and x=303..329; its diagonal is a parallelogram with
+# vertical cuts, left edge (190.5,162)->(294.5,350) and right edge 27 to
+# the right of it, which is why it meets the left stem at y=195.44 and the
+# right stem at y=316.56. The gap above and below the N is 48 either side,
+# so the whole mark is symmetric about the tile centre. Drawn as one closed
+# outline for the N plus a rect per bar. S=0.335 puts the bar corners --
+# the furthest points, at r=182 on the tile -- at r=61, mid-range for the
+# pack and a match for the other bank marks it sits beside.)
+category = "Finance"
+components = [
+    "de.number26.android/de.number26.android.MainActivity",
+    "de.number26.android/de.number26.android.splash.SplashActivity",
+    "de.number26.android/com.n26.MainActivity",
+    "de.number26.android/de.number26.android.ui.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.335) translate(-255.5, -255.5)">
+        <path fill="#D6DDF7" d="M 183 89 L 329 89 L 329 115 L 183 115 Z"/>
+        <path fill="#D6DDF7" d="M 183 396 L 329 396 L 329 422 L 183 422 Z"/>
+        <path fill="#D6DDF7" d="M 183 162 L 217.5 162 L 303 316.56 L 303 162 L 329 162 L 329 350 L 294.5 350 L 209 195.44 L 209 350 L 183 350 Z"/>
+    </g>'''

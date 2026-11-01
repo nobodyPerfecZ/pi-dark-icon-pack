@@ -1,0 +1,26 @@
+# 283. Lawnchair. Traced off the 512 Play tile for ch.deletescape.lawnchair.plah by masking
+#   the white deckchair plus the yellow sun; the green hill is background, then vectorising
+#   that mask - the geometry is measured from the artwork, not eyeballed. Traced outline
+#   spans x 136-473, y 41-382, centred on (304.5, 211.4); its furthest point is at r 240, so
+#   scale 0.2669 lands it at r 64 in the 192 tile.
+category = "Launchers"
+components = [
+    # The Apply screen draws one of these next to every launcher it offers, installed or not,
+    # so the pack has to carry them all. Picker-only: launcher components can only be read off
+    # a device that has the launcher installed, and guessing one would map the icon to nothing
+    # at best. List them in `components` once verified with `adb ... query-activities`.
+]
+glyph = '''<g transform="translate(96, 96) scale(0.2669) translate(-304.5, -211.4)" fill="#D6DDF7">
+        <path fill-rule="evenodd" d="M148.7 381.0C136.9 377.3 130.9 362.5 136.5 350.7C137.6 348.3 154.3 331.4 183.1 303.4
+              C207.8 279.4 228.0 259.5 228.0 259.1C228.0 258.8 207.7 238.2 182.9 213.5
+              C152.8 183.5 137.2 167.2 135.9 164.5C127.7 147.0 147.0 127.7 164.5 135.9
+              C167.2 137.2 190.3 159.6 236.5 205.9C273.9 243.4 305.0 274.0 305.6 274.0
+              C306.2 274.0 317.4 269.5 330.6 264.0C343.7 258.4 356.5 253.7 359.0 253.4
+              C379.1 250.8 391.0 275.1 376.8 289.7C374.6 292.0 368.7 295.0 356.6 300.1
+              C347.2 304.1 339.3 307.5 339.0 307.7C338.8 307.9 347.7 317.2 358.8 328.3
+              C380.0 349.6 382.0 352.4 382.0 360.5C382.0 372.4 372.6 381.9 360.7 382.0
+              C352.1 382.0 350.0 380.4 321.9 352.3L295.2 325.8L228.9 353.5C159.3 382.6 156.6 383.6 148.7 381.0
+              ZM393.1 193.0C327.6 179.3 298.7 102.8 338.9 49.8C371.4 7.0 435.0 2.8 473.1 40.9
+              C513.9 81.7 505.4 152.0 456.2 181.4C441.5 190.1 430.2 193.3 412.5 193.6
+              C404.2 193.8 395.5 193.5 393.1 193.0Z"/>
+    </g>'''

@@ -1,0 +1,24 @@
+# MeinMagenta (de.telekom.android.customercenter). Retraced for #387: the old trace had
+#   dropped the "DE" and kept the bite it leaves in the T's top-right corner.
+#   Traced off the Play 512 tile: white on magenta (226, 0, 116) -- the Telekom T
+#   (x 139..372, y 118..401) with its two squares (55 wide, x 139..193 and x 317..372,
+#   y 249..305) and a bold "DE" at the top right (x 352..431, y 77..129), for which the
+#   T's bar is notched. Coverage taken on G; contour at the 0.5 level, eps 0.4 px,
+#   counter of the D closed by evenodd: 6 rings, 139 nodes, IoU 0.9818.
+#   Monochrome: white on a flat ground, so it goes in as ink unchanged.
+#   Scale 0.283, centred on the bbox of T and DE together (285.3, 239.6), which sets
+#   the T 8 px left of centre to make room for the DE: furthest point at r 62, mid-band.
+category = "System"
+components = [
+    "de.telekom.android.customercenter/com.telekom.oneapp.launcher.components.launcher.LauncherActivity",
+    "de.telekom.android.customercenter/de.telekom.android.customercenter.ui.activities.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.283) translate(-285.3, -239.6)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M 375.5 129.6 L 352.5 130.1 L 351.7 129.5 L 351.7 77.5 L 352.5 76.8 L 372.5 76.9 L 378.5 78.1 L 384.5 81.5 L 387.5 84.7 L 389.8 88.5 L 391.9 94.5 L 392.8 102.5 L 392.5 108.5 L 390.7 116.5 L 388.7 120.5 L 385.5 124.5 L 380.5 128.0 Z
+            M 373.5 119.5 L 378.0 116.5 L 380.7 111.5 L 381.7 103.5 L 380.9 96.5 L 378.8 91.5 L 375.5 88.3 L 372.5 87.1 L 363.5 86.8 L 362.3 87.5 L 362.3 119.5 L 363.5 120.1 Z
+            M 431.5 130.1 L 401.5 130.1 L 400.7 129.5 L 400.7 77.5 L 401.5 76.8 L 431.5 76.8 L 432.0 77.5 L 432.0 85.5 L 431.5 86.8 L 412.5 86.8 L 411.3 87.5 L 411.5 97.7 L 430.5 98.0 L 431.2 98.5 L 431.2 107.5 L 430.5 108.0 L 412.5 108.0 L 411.3 108.5 L 411.3 119.5 L 412.5 120.1 L 431.5 120.1 L 432.0 121.5 L 432.0 129.5 Z
+            M 328.5 401.8 L 327.5 402.3 L 184.5 402.3 L 183.5 401.8 L 183.5 383.1 L 184.5 382.5 L 202.5 381.9 L 211.5 379.8 L 217.5 376.8 L 220.5 374.5 L 224.9 369.5 L 227.9 363.5 L 229.8 356.5 L 230.9 345.5 L 230.9 138.5 L 230.5 137.6 L 229.5 137.5 L 215.5 138.1 L 204.5 140.2 L 190.5 145.2 L 178.5 153.0 L 171.5 160.0 L 168.1 164.5 L 161.2 177.5 L 158.2 186.5 L 156.3 196.5 L 155.3 213.5 L 154.5 214.3 L 139.5 214.3 L 138.7 213.5 L 138.7 118.5 L 139.5 117.5 L 328.5 117.5 L 330.5 118.4 L 331.0 119.5 L 331.1 131.5 L 332.2 135.5 L 335.5 141.4 L 339.7 145.5 L 346.5 148.8 L 351.5 149.7 L 370.5 149.7 L 373.0 150.5 L 373.3 213.5 L 372.5 214.3 L 357.5 214.3 L 356.7 213.5 L 355.9 198.5 L 354.8 191.5 L 350.8 177.5 L 345.8 167.5 L 340.8 160.5 L 337.1 156.5 L 333.5 153.0 L 326.5 148.1 L 319.5 144.3 L 311.5 141.3 L 297.5 138.2 L 282.5 137.5 L 281.5 137.6 L 281.1 138.5 L 281.1 346.5 L 282.2 356.5 L 284.1 363.5 L 286.5 368.5 L 289.5 372.5 L 294.5 376.8 L 300.5 379.7 L 308.5 381.8 L 327.5 382.5 L 328.5 383.1 Z
+            M 193.5 305.7 L 139.3 305.5 L 138.8 304.5 L 138.8 249.5 L 139.5 248.7 L 193.5 248.7 L 194.5 249.5 L 194.5 304.5 Z
+            M 372.5 305.7 L 318.5 305.7 L 317.5 305.0 L 317.5 249.2 L 318.5 248.7 L 372.5 248.7 L 373.2 249.5 L 373.2 304.5 Z"/>
+    </g>'''

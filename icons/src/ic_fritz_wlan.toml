@@ -1,0 +1,41 @@
+# 416. FRITZ!App WLAN (de.avm.android.wlanapp). AVM's Wi-Fi companion: signal strength, channel
+#   and mesh diagnostics for a FRITZ!Box.
+#   Launcher component de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity
+#   comes from appfilters, not a device: Arcticons and Lawnicons both carry exactly this one and
+#   nothing else. The name reads like a permission prompt rather than a launcher, but that is what
+#   the app declares -- a Wi-Fi scan needs location, so the permission gate is the entry point.
+#   Confirm on a device when the app is installed.
+#   Third tile in the same two-band lockup as ic_myfritz and ic_fritz_smart_home. Its red FRITZ!
+#   mask matches ic_myfritz's to a single pixel out of 13,893 -- one antialiased pixel straddling
+#   the mask threshold -- so the wordmark literal is reused verbatim and all three are scaled 0.28,
+#   which keeps the wordmark identical across the family.
+#   The fan is three concentric round-capped arcs plus a dot, modelled on the centreline rather
+#   than traced as boundaries. Measured with rays from the fitted centre: stroke width is flat
+#   along every arc (23.2 to 23.9 px, no taper) and the radii are evenly spaced, so one width and
+#   one spacing are fitted for all three. Centre (257.05, 445.83); centreline radii 198.9, 143.45
+#   and 88.0 (spacing 55.45); stroke 23.54; half-spans 31.23, 30.21 and 26.55 deg about straight up
+#   (the outer arc's midline sits at -90.38, which is the artwork's own asymmetry). The dot is
+#   centred (257.8, 419.9) with r = 20.1, a touch right of the fan's axis, again as drawn.
+#   Coordinates carry the +0.5 px shift from pixel-centre measurement into SVG user space.
+#   Verified against the tile's coverage field: L1 339.6 over ~1,250 units of boundary = 0.27 px
+#   average edge error, area within 0.22%, IoU 0.9744. Most of that residual is the source's own
+#   wobble -- its arcs drift up to 0.5 px off a true circle (mid radius runs 198.9 to 199.9 around
+#   the outer arc), so the model is a clean circle rather than a copy of the drift. Letting each
+#   arc keep its own width and radius only reached 339.6 -> 313.9, i.e. the extra parameters buy
+#   8% and fit that noise.
+#   Scale 0.28 gives a 78 x 102 px glyph reaching r = 63.5 px, the same reach as its two siblings.
+#   Ink 1,843 px is far under the 3,849 median, which is what an outline mark weighs.
+#   Tested at 48 px: all three arcs stay separate and the dot stays clear of the innermost arc.
+category = "Tools"
+components = [
+    # FRITZ!App WLAN (de.avm.android.wlanapp): AVM's Wi-Fi companion -- signal strength,
+    # channel and mesh diagnostics. Arcticons and Lawnicons both carry exactly this one
+    # component and nothing else; no device. The activity is the location-permission gate
+    # (a Wi-Fi scan needs location), which is what the app declares as its launcher.
+    # Confirm on a device when the app is installed.
+    "de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity",
+]
+glyph = '''<g fill="#D6DDF7" transform="translate(96, 96) scale(0.28) translate(-256, -255.5)">
+        <path d="M251,89L314,89L314,71L371,72L343,124L343,126L348,127L369,126L369,146L315,146L310,146L310,144L338,91L315,91L314,109L294,109L294,164L271,164L271,109L251,109ZM114,73L158,72L158,91L137,91L137,106L156,105L156,124L150,124L137,124L137,153L114,153ZM164,90L187,89L203,91L211,94L218,102L219,115L209,130L225,147L225,88L233,86L231,75L248,75L248,115L248,147L225,147L226,151L208,166L188,131L186,131L186,164L164,164ZM379,82L398,84L393,118L393,121L377,121ZM187,105L186,127L188,127L191,123L196,117L196,110L193,106ZM373,137L385,128L395,141L384,150L381,150Z"/>
+        <path d="M146.64,266.4A210.67,210.67 0 0 1 255.67,235.16A210.67,210.67 0 0 1 365.09,264.97A11.77,11.77 0 0 1 370.82,275.25A11.77,11.77 0 0 1 364.79,285.36A11.77,11.77 0 0 1 353.02,285.18A187.13,187.13 0 0 0 255.82,258.7A187.13,187.13 0 0 0 158.98,286.45A11.77,11.77 0 0 1 147.21,286.78A11.77,11.77 0 0 1 141.05,276.76A11.77,11.77 0 0 1 146.64,266.4ZM178.96,311.68A155.22,155.22 0 0 1 257.05,290.6A155.22,155.22 0 0 1 335.14,311.68A11.77,11.77 0 0 1 340.99,321.89A11.77,11.77 0 0 1 335.06,332.07A11.77,11.77 0 0 1 323.29,332.02A131.68,131.68 0 0 0 257.05,314.14A131.68,131.68 0 0 0 190.8,332.02A11.77,11.77 0 0 1 179.03,332.07A11.77,11.77 0 0 1 173.11,321.89A11.77,11.77 0 0 1 178.96,311.68ZM212.51,356.55A99.77,99.77 0 0 1 301.7,356.61A11.77,11.77 0 0 1 308.18,366.43A11.77,11.77 0 0 1 302.91,376.96A11.77,11.77 0 0 1 291.16,377.66A76.23,76.23 0 0 0 223.02,377.61A11.77,11.77 0 0 1 211.27,376.9A11.77,11.77 0 0 1 206.02,366.36A11.77,11.77 0 0 1 212.51,356.55ZM237.7,419.9A20.1,20.1 0 0 1 247.75,402.49A20.1,20.1 0 0 1 267.85,402.49A20.1,20.1 0 0 1 277.9,419.9A20.1,20.1 0 0 1 267.85,437.31A20.1,20.1 0 0 1 247.75,437.31A20.1,20.1 0 0 1 237.7,419.9Z"/>
+    </g>'''

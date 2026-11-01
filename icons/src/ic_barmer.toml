@@ -1,0 +1,23 @@
+# 353. Meine Barmer (de.barmergek.serviceapp). The brand's distinctive 'B' lettermark,
+#   traced off the Play Store 512 tile.
+#   Component de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity
+#   observed from published appfilters (Arcticons) rather than a live device; confirm
+#   on a device the next time the app is installed.
+#   Flat #FFFFFF glyph on Barmer emerald green #24C268, cleanly separated by the red channel.
+#   The official geometry matches the Play Store tile to IoU 0.99863 across 55,602 px ink.
+#   Measured bbox in 512 frame: x 138.34..397.57 (w 259.23), y 105.33..406.67 (h 301.34),
+#   centre of mass at (256.21, 257.79), placed at tile centre (255.50, 255.50).
+#   Furthest point from centre is at radius 190.32 px on the top-left / bottom-left corners.
+#   Scale 0.3200 lands reach at 60.90 px and ink at 5,694 px, well-aligned with similar
+#   lettermarks (ic_kicker, ic_postbank, ic_tk) and leaving a 23 px margin to the r=84 circle.
+#   Checked at 48 px: the inner counter curve and waist stay crisp and legible.
+category = "Lifestyle"
+components = [
+    # Meine Barmer: not installed here and no device was reachable, so the component
+    # comes from published appfilters (Arcticons) rather than `adb ... query-activities`.
+    # Confirm on a device the next time Meine Barmer is installed.
+    "de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3200) translate(-255.50, -255.50)" fill="#D6DDF7">
+        <path d="M 138.34 105.33 L 138.34 406.67 L 291.76 406.67 C 348.82 406.67 397.57 384.52 397.57 323.59 C 397.57 284.26 377.63 263.20 349.93 251.02 L 349.93 249.92 C 370.98 234.96 383.17 211.69 383.17 186.76 C 383.17 139.68 341.63 105.33 271.83 105.33 L 138.34 105.33 z M 213.11 166.27 L 263.52 166.27 C 291.21 166.27 307.28 178.45 307.28 198.39 C 307.28 229.41 274.05 226.09 274.05 251.02 C 274.05 280.37 321.69 272.63 321.69 314.73 C 321.69 337.99 306.73 345.75 281.25 345.75 L 213.11 345.75 L 213.11 166.27 z"/>
+    </g>'''

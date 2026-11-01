@@ -1,0 +1,18 @@
+# TK (Die Techniker: the wordmark's blocky T beside the K, whose diagonals
+# are drawn as one solid left-pointing chevron with no upright stem --
+# traced from the Play Store icon on its 512 tile. The T bar runs x=83..281
+# with a stem x=143..221 dropping to y=250; the chevron's outer point sits
+# at (234, 247.5) with 100-wide arms at 45 degrees. There the upper arm is
+# about a degree shallower than the lower one, which reads as an error at
+# icon size, so both are squared to 45. The "Die Techniker" line under the
+# mark is dropped -- it is unreadable this small and the letters carry the
+# brand on their own.)
+category = "Lifestyle"
+components = [
+    "de.tk.tkapp/de.tk.tkapp.start.StartActivity",
+    "de.tk.tkapp/de.tk.tkapp.StartActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3362) translate(-255.5, -215)">
+        <path fill="#D6DDF7" d="M 83 88 L 281 88 L 281 154 L 221 154 L 221 250 L 143 250 L 143 154 L 83 154 Z"/>
+        <path fill="#D6DDF7" d="M 428 153 L 328 153 L 234 247.5 L 328 342 L 428 342 L 334 247.5 Z"/>
+    </g>'''

@@ -1,0 +1,14 @@
+# 69. Airbnb
+category = "Lifestyle"
+components = [
+    "com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity",
+    "com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias",
+    "com.airbnb.android/com.airbnb.android.activities.MainActivity",
+    "com.airbnb.android/com.airbnb.android.activities.SplashActivity",
+    "com.airbnb.android/com.airbnb.android.feat.chinahomescreen.activity.ChinaLauncherActivity",
+    "com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity",
+    "com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity",
+    "com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity",
+    "com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity",
+]
+glyph = '''<path d="M 96 48 C 88 48 80 60 72 76 L 56 108 C 52 116 52 128 60 136 C 68 144 80 144 88 136 L 96 120 L 104 136 C 112 144 124 144 132 136 C 140 128 140 116 136 108 L 120 76 C 112 60 104 48 96 48 Z M 96 80 L 108 104 C 108 104 104 112 96 112 C 88 112 84 104 84 104 Z" fill="none" stroke="#D6DDF7" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>'''

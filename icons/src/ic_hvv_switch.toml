@@ -1,0 +1,98 @@
+# 343. hvv switch (de.hochbahn.hvvswitch). Traced off the Play 512 tile: three flat
+#   colours - the red ground #FA1E41, a cyan #00D2FA outline and three white bars -
+#   classified by nearest tone, 243,964 / 14,530 / 3,650 px. Two ink tones again, as in
+#   ic_mvgo, but here monochrome costs nothing: the outline and the bars are 21.84 units
+#   apart at their closest, so nothing merges and this glyph needs no cutout anywhere.
+#   The cyan mark is a closed STROKED outline with a hollow middle (34,707 px of enclosed
+#   background), so it is emitted as a stroked path, as ic_bvg_fahrinfo was.
+#   The finding that makes this icon tractable: its 19 long straight edges fall into
+#   exactly two families, 17.90 and 107.90 degrees, perpendicular to within 0.0. It is a
+#   plain rectilinear STAIRCASE, rotated. The angle, as a length-weighted 4-fold circular
+#   mean, is 17.9211 degrees; every run sits within 0.49 of a family and the two
+#   165-point runs within 0.065. Rotating the contour by -theta about the tile centre
+#   makes every edge axis-aligned with 0.04-0.10 scatter, so all the geometry below is
+#   measured in that frame and the glyph is emitted inside a rotate(). Segmenting the
+#   rotated contour gives 20 edges alternating V,H,V,H the whole way round - a closed
+#   20-vertex staircase whose vertices are the intersections of the edge lines offset
+#   inward by half the stroke.
+#   Stroke width was the trap, and it is worth recording because the wrong number looked
+#   entirely convincing. Axis-aligned cuts in the ORIGINAL frame give 12.945 at every one
+#   of eight places sampled - but a horizontal cut is not perpendicular to a stroke tilted
+#   17.9211 degrees, so that figure is inflated by 1/cos(theta). The true width is
+#   12.945 * cos(17.9211) = 12.3213. Built at 12.945 the model came out 847 px FAT against
+#   only 16 px thin - a one-sided residual, which is the signature of a systematic width
+#   error rather than a rim mismatch - and IoU stalled at 0.9439. A control render settled
+#   where the fault lay: a nominal 12.95 stroke rasterises at 12.917, so the renderer was
+#   faithful and the geometry was not. At 12.3213 the residual turns symmetric and IoU
+#   jumps to 0.9946 for the outline alone.
+#   Corners are rounded on the PATH, not by a round linejoin, and the contours prove it:
+#   the outer contour's convex corners fit arcs of r 14.61-14.74 and the inner contour's
+#   concave corners r 14.57-14.88 - the same radius on both sides. A sharp path with round
+#   joins would instead give 6.16 outside and a hard corner inside. Those arc fits imply a
+#   path radius near 8.5, but they are short arcs and noisy; sweeping the radius against
+#   the whole source puts the optimum at 9.10, where the residual is symmetric (42 model
+#   only against 37 source only), so 9.10 is used.
+#   The three bars are congruent rectangles in the SAME rotated frame, 19.124 x 64.535, at
+#   x0 155.471 / 251.243 / 346.926 - steps of 95.77 and 95.68 - and y0 361.344 / 334.088 /
+#   361.595, so the middle bar rides 27.4 higher than its neighbours. Their corners are
+#   sharp: adding rx 1.0 to 2.0 moves IoU by 0.0001, so they stay square.
+#   Whole-mark IoU is 0.9926, 101 model-only and 35 source-only pixels out of 18,180.
+#   Measured bbox x 109..404, y 73..451 (295 x 378, aspect 0.78), centre (256.50, 262.00).
+#   The x-centre is the tile centre; the y-centre sits 6 below it because the bars hang
+#   past the bottom of the outline, and the glyph is centred on the mark's own bbox as
+#   usual.
+#   Furthest point is (308.5, 450.5), the bottom corner of the third bar, at r 195.54 - a
+#   SHARP corner, precisely the case the style guide says needs a smaller S.
+#   Density is 0.153, the sparsest mark the pack has taken: of the 34 icons at 0.12-0.20
+#   the median reach is 62.04 and the median ink 1971. Scale 0.31953 gives reach 61.75 and
+#   ink 1855 - just under the reach median and 6% under on ink. Both gaps are left alone on
+#   purpose; closing them would mean growing a glyph whose reach is already set by a sharp
+#   corner. Note the measured reach QUANTISES here for that same reason - it steps between
+#   61.75 and 62.71 with nothing in between, because the furthest point is a single corner
+#   pixel that either crosses the 0.5 coverage threshold or does not, so 62.04 is not
+#   reachable and 61.75 is the nearer of the two.
+#   At 48 px this is a delicate glyph and the numbers belong on the record: the outline
+#   stroke lands at 0.99 px and the bars at 1.52 px. The silhouette and the three-bar
+#   rhythm still read, but the individual steps of the staircase blur into the outline.
+#   Thickening the stroke would fix that at the cost of the proportion measured most
+#   precisely here, so it is left faithful.
+#   Components de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity and
+#   .../de.hochbahn.hvvswitch.ui.splash.SplashActivity both come from published appfilters
+#   rather than `adb ... query-activities` - no device was reachable - and Arcticons and
+#   Lawnicons carry the same two and no others, Lawnicons naming it "hvv switch" in lower
+#   case, which matches the brand. Not mapped: de.eos.uptrade.android.fahrinfo.hamburg,
+#   the separate HVV timetable app - note it is the Hamburg sibling of ic_bvg_fahrinfo's
+#   de.eos.uptrade.android.fahrinfo.berlin, same vendor and the same shell, so it will
+#   want its own icon later. Confirm on a device the next time hvv switch is installed.
+category = "Tools"
+components = [
+    # hvv switch: not installed here and no device was reachable, so the components
+    # come from published appfilters, corroborated by Arcticons and Lawnicons, which
+    # carry the same two and no others. Not mapped:
+    # de.eos.uptrade.android.fahrinfo.hamburg, the separate HVV timetable app - the
+    # Hamburg sibling of the de.eos.uptrade...berlin entry above, same vendor, so it
+    # will want its own icon. Confirm on a device the next time it is installed.
+    "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.home.MainActivity",
+    "de.hochbahn.hvvswitch/de.hochbahn.hvvswitch.ui.splash.SplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.31953) translate(-256.50, -262.00)">
+        <!-- the mark is a rectilinear staircase rotated 17.9211 degrees; all the
+             geometry below is measured in that rotated frame -->
+        <g transform="rotate(17.9211 256 256)">
+            <path fill="none" stroke="#D6DDF7" stroke-width="12.3213" d="
+                  M 229.83 120.86 A 9.10 9.10 0 0 1 220.73 129.96 L 189.11 129.96 A 9.10 9.10 0 0 0 180.01 139.06
+                  L 180.01 177.35 A 9.10 9.10 0 0 1 170.91 186.45 L 145.79 186.45 A 9.10 9.10 0 0 0 136.69 195.55
+                  L 136.69 324.54 A 9.10 9.10 0 0 0 145.79 333.64 L 185.22 333.64 A 9.10 9.10 0 0 0 194.32 324.54
+                  L 194.32 267.08 A 9.10 9.10 0 0 1 203.42 257.98 L 221.73 257.98 A 9.10 9.10 0 0 1 230.83 267.08
+                  L 230.83 296.61 A 9.10 9.10 0 0 0 239.93 305.71 L 281.86 305.71 A 9.10 9.10 0 0 0 290.96 296.61
+                  L 290.96 267.18 A 9.10 9.10 0 0 1 300.06 258.08 L 318.39 258.08 A 9.10 9.10 0 0 1 327.49 267.18
+                  L 327.49 324.81 A 9.10 9.10 0 0 0 336.59 333.91 L 376.07 333.91 A 9.10 9.10 0 0 0 385.17 324.81
+                  L 385.17 195.87 A 9.10 9.10 0 0 0 376.07 186.77 L 351.27 186.77 A 9.10 9.10 0 0 1 342.17 177.67
+                  L 342.17 139.24 A 9.10 9.10 0 0 0 333.07 130.14 L 301.57 130.14 A 9.10 9.10 0 0 1 292.47 121.04
+                  L 292.47 84.98 A 9.10 9.10 0 0 0 283.37 75.88 L 238.93 75.88 A 9.10 9.10 0 0 0 229.83 84.98 Z"/>
+            <!-- the three motion bars, congruent rectangles in the same frame -->
+            <rect x="155.47" y="361.34" width="19.124" height="64.535" fill="#D6DDF7"/>
+            <rect x="251.24" y="334.09" width="19.124" height="64.535" fill="#D6DDF7"/>
+            <rect x="346.93" y="361.60" width="19.124" height="64.535" fill="#D6DDF7"/>
+        </g>
+    </g>'''

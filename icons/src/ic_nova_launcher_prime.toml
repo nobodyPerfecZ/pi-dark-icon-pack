@@ -1,0 +1,31 @@
+# 58b. Nova Launcher Prime (official mark from the 512px Play Store artwork:
+# three layered hexagonal swatches/ribbons with the central vertical swatch flanked by
+# two angled swatches, carrying the house mark with chimney and bold "PRIME" wordmark.
+# Geometry in 512 space: central ribbon width 204 (x 154-358), height 466 (y 18-484) with apex points;
+# angled swatches tilted at ~38.6° with tips at (22, 204), (490, 292), (489, 204), and (23, 292);
+# house roof apex (256, 163), stroke width 14, chimney (280-294, y 176-201), U-shaped body (x 219-293,
+# y 230-269); bold geometric "PRIME" wordmark (x 181-331, y 296-332, cap height 36).
+# Scale 0.285 centred at (256, 251) places the furthest points at r ≈ 65.5 inside the r = 84 circle.)
+category = "Launchers"
+components = [
+    "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.prime.NovaLauncherPrimeActivity",
+    "com.teslacoilsw.launcher.prime/android.app.AppDetailsActivity",
+    "com.teslacoilsw.launcher.prime/com.teslacoilsw.launcher.preferences.SettingsActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.285) translate(-256, -251)">
+        <polygon points="115,133 22,204 110,275 397,363 490,292 402,221" fill="#D6DDF7"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="miter"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="#D6DDF7"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="none" stroke="#313133" stroke-width="16" stroke-linejoin="miter"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="#D6DDF7"/>
+        <path d="M 256 163 L 310 217 L 300 227 L 256 183 L 212 227 L 202 217 Z" fill="#313133"/>
+        <polygon points="280,176 294,176 294,201 280,187" fill="#313133"/>
+        <path d="M 219 230 L 233 230 L 233 255 L 279 255 L 279 230 L 293 230 L 293 269 L 219 269 Z" fill="#313133"/>
+        <g fill="#313133">
+            <path d="M 181 296 H 201 C 206.5 296 208.5 299.5 208.5 306.5 C 208.5 313.5 206.5 317 201 317 H 189 V 332 H 181 Z M 189 303 V 310 H 200 C 201.5 310 202.5 309 202.5 306.5 C 202.5 304 201.5 303 200 303 Z"/>
+            <path d="M 214 296 H 234 C 239.5 296 241.5 299.5 241.5 306.5 C 241.5 312.5 239.5 315.5 235.5 316.5 L 242.5 332 H 234.5 L 228.5 317 H 222 V 332 H 214 Z M 222 303 V 310 H 233 C 234.5 310 235.5 309 235.5 306.5 C 235.5 304 234.5 303 233 303 Z"/>
+            <rect x="248" y="296" width="8" height="36"/>
+            <path d="M 263 296 H 271 L 281.5 320.5 L 292 296 H 300 V 332 H 293 V 305 L 284 326.5 H 279 L 270 305 V 332 H 263 Z"/>
+            <path d="M 307 296 H 331 V 303 H 315 V 310.5 H 329 V 317.5 H 315 V 325 H 331 V 332 H 307 Z"/>
+        </g>
+    </g>'''

@@ -1,0 +1,11 @@
+# Samsung Creative Studio (easel/canvas with brush stroke)
+category = "Tools"
+components = [
+    "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.MainActivity",
+    "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.ui.MainActivity",
+    "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity",
+]
+glyph = '''<g transform="translate(0, -8) translate(95.5, 102.5) scale(0.9252) translate(-95.5, -102.5)"><circle cx="96" cy="54" r="5" fill="#D6DDF7"/>
+    <path d="M 86 120 L 72 154 M 106 120 L 120 154 M 80 152 L 112 152" stroke="#D6DDF7" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <rect x="52" y="58" width="88" height="66" rx="10" fill="#D6DDF7"/>
+    <path d="M 70 112 C 78 72, 91 72, 95 106 C 99 78, 113 78, 117 104" stroke="#313133" stroke-width="11" stroke-linecap="round" fill="none"/></g>'''

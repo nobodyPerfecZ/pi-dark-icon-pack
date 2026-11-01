@@ -1,0 +1,67 @@
+# 314. RTL+ (de.rtli.tvnow). Traced off the Play 512 tile: three flat coloured tiles - blue
+#   (#0C39ED), cyan (#0CAAED), magenta (#9629BC) - each with a white letter knocked out of
+#   it, spelling R T L, followed by a white "+" standing directly on the black ground.
+#   This is the pack's three-level case: white letters, coloured tiles, black ground, and
+#   only two tones to spend. The ground is already near the circle's own #313133, so it
+#   becomes the circle; the tiles become the lit blocks; and the letters, which are the
+#   LIGHTEST thing in the source, become the holes. That is a polarity flip on the letters
+#   alone - they end up reading as the ground rather than as the brightest element - but it
+#   is the flip the style guide prescribes (cutouts in the background colour), it is the only
+#   one that keeps all three levels distinguishable, and the letterforms survive as counters.
+#   The "+" needs no flip: white on black is already lit on dark.
+#   The tiles are exact rectangles with square corners - no rounding at all, confirmed on the
+#   corner pixels - so they are not polygonised but measured by integrating coverage across a
+#   row and a column clear of the lettering. That gives widths 92.37 / 92.38 / 92.50 and a
+#   pitch of 101.62 / 101.69, i.e. a uniform grid to within 0.13, so it is regularised to
+#   width 92.42 on a 101.66 pitch; every drawn edge is then within 0.09 of its measurement.
+#   Height is 52.00 on all three, y 229.0..281.0, centred on the tile's own y.
+#   The letters and the "+" are polygonised from the 0.5 coverage isoline, each normalised
+#   against its own tile colour (the letters blend white into the tile, not into the ground,
+#   so a single global threshold would sit at a different alpha on each tile). Douglas-
+#   Peucker at 0.6 units: R 24 points including its bowl counter, T 12, L 11, + 15. Against a
+#   sub-pixel reference rebuilt from the source coverage fields the whole glyph scores IoU
+#   0.9871, with the residual spread evenly over the four polygonised parts and none of it on
+#   the tiles. One even-odd path throughout, so the letters stay holes on any launcher
+#   background and the "+", which no rectangle encloses, stays filled.
+#   Measured bbox x 83.00..428.33, y 229.00..281.00 (345.3 x 52.0, aspect 6.64 - as wide and
+#   thin as ic_momox), centre (255.67, 255.00), essentially on the tile centre already.
+#   Furthest point is a corner of the left-hand tile at r 174.61 - a square corner, which
+#   throws further than a letter terminal, so this mark carries more ink at the same reach
+#   than the pack's wordmarks do. Scale 0.35965 lands that corner at r 62.8, the shared
+#   wordmark reach (arte 62.8, Wero 62.8, Babbel 62.8, momox 62.8, WOW 62.8). That comes out
+#   at 1600 lit px - solid blocks, but a band only 18.7 tall in the 192 tile, so it lands
+#   between momox (1045) and Babbel (1247) rather than anywhere near the pack median of 3867.
+#   A variant at r 65.5, the top of the band, was rendered and compared: at 48 px the knocked
+#   out letters mush either way, so the extra reach buys nothing and 62.8 is kept.
+#   Components came from the Arcticons appfilter, not a device - RTL+ is not installed here,
+#   and none of CandyBar, MaterialOS, snow or frost carry it, so this is a single-source
+#   entry rather than the usual two. Note the package: the ticket guessed de.cbc.tvnow, but
+#   the Play listing and every attested component say de.rtli.tvnow. Three activities, from
+#   the three generations of the app (RTL's own, the Bedrock platform, and the RTL+ rename).
+category = "Media"
+components = [
+    "de.rtli.tvnow/de.rtli.everest.activity.SplashActivity",
+    "de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity",
+    "de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.35965) translate(-255.67, -255.0)">
+        <!-- one even-odd path: the three tiles, then R and its bowl counter, T, L, and the + -->
+        <path fill-rule="evenodd" fill="#D6DDF7" d="
+              M 83.00 229.00 L 175.42 229.00 L 175.42 281.00 L 83.00 281.00 Z M 184.66 229.00
+              L 277.08 229.00 L 277.08 281.00 L 184.66 281.00 Z M 286.32 229.00 L 378.74 229.00
+              L 378.74 281.00 L 286.32 281.00 Z
+              M 110.00 241.00 L 110.00 269.00 L 115.00 269.00 L 115.67 260.00 L 117.00 259.33
+              L 129.00 259.50 L 140.00 268.80 L 147.00 269.00 L 148.00 268.00 L 137.73 259.00
+              L 142.00 257.27 L 145.33 253.00 L 145.33 247.00 L 142.00 242.80 L 136.00 241.00 Z
+              M 115.67 247.00 L 115.67 253.00 L 117.00 254.00 L 135.00 253.80 L 138.00 252.58
+              L 139.20 250.00 L 138.46 248.00 L 136.00 246.50 L 117.00 246.33 Z
+              M 211.43 242.00 L 212.00 246.50 L 227.57 247.00 L 227.57 268.00 L 229.00 269.00
+              L 233.00 269.00 L 234.00 268.00 L 234.00 247.00 L 250.33 246.00 L 250.33 242.00
+              L 249.00 241.00 L 212.00 241.00 Z
+              M 350.20 268.00 L 349.00 269.00 L 316.00 269.00 L 315.20 268.00 L 315.20 242.00
+              L 316.00 241.00 L 321.00 241.00 L 321.50 242.00 L 322.00 263.50 L 349.00 263.50
+              L 350.20 264.00 Z
+              M 393.33 253.00 L 394.00 258.20 L 407.00 258.20 L 408.00 269.11 L 413.33 269.00
+              L 414.00 258.67 L 427.00 258.20 L 428.33 257.00 L 427.67 252.00 L 414.00 251.33
+              L 413.80 242.00 L 413.00 240.80 L 407.89 241.00 L 407.00 251.80 L 394.00 251.80 Z"/>
+    </g>'''

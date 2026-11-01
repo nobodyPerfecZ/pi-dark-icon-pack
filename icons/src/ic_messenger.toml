@@ -1,0 +1,23 @@
+# 438. Messenger (com.facebook.orca). Meta's Messenger.
+#   Traced off the Play 512 tile: a flat blue (8, 102, 255) speech bubble on white --
+#   a disc of d 348 (x 82..430, y 87..435, centre (256, 261)) with a small tail at the
+#   lower left -- carrying a white lightning zigzag. The current mark is flat blue; the
+#   older gradient is gone. Coverage taken on R; contour at the 0.5 level, eps 0.4 px:
+#   2 rings (bubble and bolt), 109 nodes, IoU 0.9979, area exact.
+#   Monochrome: the bubble is the ink and the bolt is its hole, closed by evenodd.
+#   Scale 0.287, centred on the bbox (256.0, 261.2): a solid disc, so it is sized on the
+#   disc and not on reach -- r 50, as ic_chrome's 49.7 -- and the ink runs over the median.
+#   Components: auth.StartScreenActivity from the app's own icon request (#401, SM-S931B,
+#   Android 16); MainActivity from Arcticons, not confirmed on a device.
+category = "Messaging"
+components = [
+    # Messenger (Meta): auth.StartScreenActivity from the app's own icon request (#401,
+    # SM-S931B, Android 16); MainActivity from Arcticons -- not confirmed on a device.
+    "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity",
+    "com.facebook.orca/com.facebook.orca.MainActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.287) translate(-256.0, -261.2)">
+        <path fill="#D6DDF7" fill-rule="evenodd" d="
+            M 160.5 434.8 L 155.5 435.3 L 151.5 434.7 L 147.5 432.5 L 144.0 428.5 L 142.1 422.5 L 141.2 391.5 L 139.9 385.5 L 138.0 382.5 L 127.5 372.3 L 117.2 360.5 L 111.2 352.5 L 104.2 341.5 L 97.0 327.5 L 93.2 318.5 L 89.0 306.5 L 86.1 295.5 L 83.4 280.5 L 82.1 267.5 L 82.0 246.5 L 83.2 232.5 L 85.2 220.5 L 89.3 204.5 L 94.3 190.5 L 103.1 172.5 L 114.1 155.5 L 122.5 145.0 L 137.5 130.1 L 148.5 121.2 L 165.5 110.2 L 178.5 103.5 L 194.5 97.1 L 211.5 92.1 L 232.5 88.4 L 248.5 87.1 L 265.5 87.2 L 285.5 89.2 L 301.5 92.4 L 317.5 97.1 L 332.5 103.1 L 348.5 111.3 L 360.5 119.0 L 374.5 130.0 L 384.3 139.5 L 395.6 152.5 L 402.8 162.5 L 410.0 174.5 L 416.8 188.5 L 423.8 208.5 L 427.9 226.5 L 429.9 244.5 L 430.0 265.5 L 428.8 279.5 L 426.8 291.5 L 422.7 307.5 L 417.7 321.5 L 408.9 339.5 L 394.9 360.5 L 384.5 372.3 L 373.5 382.8 L 360.5 393.0 L 346.5 401.8 L 333.5 408.5 L 323.5 412.8 L 308.5 417.8 L 292.5 421.6 L 278.5 423.8 L 263.5 424.9 L 245.5 424.8 L 233.5 423.8 L 215.5 420.8 L 205.5 418.2 L 199.5 418.0 L 195.5 419.2 Z
+            M 159.7 316.5 L 164.5 313.8 L 224.5 272.2 L 229.5 270.2 L 233.3 271.5 L 289.5 307.9 L 291.5 308.9 L 294.5 309.2 L 297.5 309.0 L 299.5 308.1 L 301.9 306.5 L 306.7 299.5 L 364.8 209.5 L 365.7 204.5 L 364.5 200.6 L 361.5 197.1 L 357.5 195.2 L 353.5 195.1 L 350.5 196.2 L 287.5 239.8 L 282.5 241.8 L 278.7 240.5 L 222.5 204.1 L 220.5 203.1 L 217.5 202.8 L 214.5 203.0 L 212.5 203.9 L 210.2 205.5 L 205.3 212.5 L 147.2 302.5 L 146.3 307.5 L 147.0 310.5 L 149.0 313.5 L 150.5 314.9 L 154.5 316.8 Z"/>
+    </g>'''

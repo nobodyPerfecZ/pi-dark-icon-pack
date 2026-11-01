@@ -1,0 +1,14 @@
+# Mein Vodafone (the app mark is the Vodafone "speechmark": a thick ring
+# whose top arc tapers to a point where it meets the comma head, leaving a
+# red wedge that spirals from the inner counter out to the rim; traced from
+# the Play Store icon)
+category = "Tools"
+components = [
+    "com.appseleration.android.selfcare/com.appseleration.android.selfcare.ui.base.VodafoneSplashActivity",
+    "com.appseleration.android.selfcare/com.vis.meinvodafone.ui.activity.StartActivity",
+    "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.launch.VfLaunchBaseActivity",
+    "com.appseleration.android.selfcare/com.vis.meinvodafone.view.activity.load.VfLoadPhoneActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.36208) translate(-255.22, -255.25)">
+        <path fill-rule="evenodd" fill="#D6DDF7" d="M 117.13 255.25 A 138.09 138.09 0 1 0 393.31 255.25 A 138.09 138.09 0 1 0 117.13 255.25 Z M 305 128.66 C 246.2 130.24 188.74 171.99 179.66 232.15 C 173.61 272.25 192.74 314.02 232.19 328.32 C 238.8 330.72 245.95 332.28 253 332.49 C 261.2 332.72 269.41 331.99 277.32 329.74 C 324.37 316.41 349.98 252.63 316 213.5 C 307.65 203.89 296.95 196.97 285.13 192.37 C 281.5 190.96 271.07 189.62 269.77 185.76 C 268.19 181.08 270.47 173.94 271.81 169.38 C 277.29 150.88 292.17 137.14 310.12 131 Z"/>
+    </g>'''

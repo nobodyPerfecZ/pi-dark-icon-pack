@@ -1,0 +1,26 @@
+# Lufthansa (the Kranich in its ring, traced from the Play Store icon on its
+# 512 tile. The ring is a true circle centred on the tile -- outer edge at
+# r=190.5, stroke 14, so a mid-radius of 183.5 -- and the crane sits inside
+# it, spanning x=99..413, y=209..337, i.e. noticeably below the tile centre
+# and reaching only r=163 at its furthest, well clear of the ring. The crane
+# is one connected shape with no holes: the gaps between the four wing
+# feathers open out to the right edge rather than being enclosed, so it
+# needs no cutouts and no fill-rule. Its outline is a polygon traced off the
+# artwork at a 1.2-unit tolerance -- 69 points holding 96.8% of the source
+# mask -- which keeps the beak's notch, the step in the neck and the feather
+# tips while staying legible as source. The stroke is widened from the
+# measured 14 to 17 for the same reason as ic_duckduckgo: a thin outline
+# reads lighter than a solid disc, and at 48 px the honest width nearly
+# disappears. Scale 0.3255 puts the ring's outer edge at r=62, in the middle
+# of the pack's 58-66 band, since a ring throws no corners past its edge.)
+category = "Lifestyle"
+components = [
+    "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.SplashActivity",
+    "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.MainActivity",
+    "de.lufthansa.android.lufthansa/de.lufthansa.android.lufthansa.ui.activity.MainActivity",
+    "de.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.SplashActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.3255) translate(-255.5, -255.5)">
+        <circle cx="255.5" cy="255.5" r="183.5" fill="none" stroke="#D6DDF7" stroke-width="17"/>
+        <path fill="#D6DDF7" d="M 99 209 L 124 219 L 128 218 L 134 212 L 139 211 L 190 235 L 193 235 L 211 244 L 205 250 L 199 249 L 170 235 L 165 235 L 162 239 L 190 255 L 214 262 L 233 261 L 254 252 L 271 236 L 279 225 L 285 212 L 289 210 L 364 210 L 411 216 L 414 217 L 414 219 L 411 220 L 406 226 L 366 220 L 321 219 L 317 227 L 364 228 L 396 232 L 397 234 L 390 241 L 356 237 L 312 236 L 308 242 L 308 245 L 354 245 L 380 248 L 381 250 L 373 257 L 348 254 L 302 254 L 299 255 L 293 263 L 346 262 L 364 264 L 358 272 L 314 271 L 294 273 L 274 278 L 257 286 L 257 288 L 272 301 L 295 313 L 324 321 L 357 323 L 342 338 L 340 338 L 286 324 L 262 315 L 231 300 L 191 275 L 185 269 L 148 244 L 142 242 L 131 234 L 100 220 Z"/>
+    </g>'''

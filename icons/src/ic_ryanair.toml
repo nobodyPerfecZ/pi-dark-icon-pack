@@ -1,0 +1,59 @@
+# 398. Ryanair (com.ryanair.cheapflights). Airline booking and boarding passes.
+#   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
+#   security-research dataset (beerphilipp/taptrap, results 2025-05-20,
+#   com.ryanair.cheapflights.json). Of its 122 activities exactly ONE carries MAIN + LAUNCHER, with no
+#   activity-aliases: com.ryanair.cheapflights.ui.SplashScreenActivity, which all three packs also
+#   carry. (ui.biometrics.AutoLoginSplashActivity exists too but declares no launcher filter.)
+#   The second mapped entry needs a caveat. Arcticons and Lawnicons both list
+#   com.ryanair.cheapflights/com.ryanair.cheapflights — a class string identical to the package. That
+#   parses as class "cheapflights" in package "com.ryanair", which is legal Java but an unusual
+#   lowercase class name, and it is absent from the 2024-12-18 build. It is therefore EITHER a genuine
+#   legacy launcher OR a malformed icon-request submission that recorded the package twice; unlike
+#   ic_tier's app.LaunchActivity, nothing independent corroborates it. It is mapped anyway on the
+#   asymmetry: a component that does not exist costs nothing, while omitting one that does loses the
+#   icon silently. Left out: com.google.android.archive.ReactivateActivity, the Play archived-app
+#   stub, on the ic_sketchbook/ic_waze precedent. Confirm on the device when the app is installed.
+#   Traced from the official Play Store 512 tile (com.ryanair.cheapflights); Ryanair publishes no
+#   vector and simple-icons has no entry, so this is a bitmap trace, verified against the tile's own
+#   golden pixels at IoU 0.9815.
+#   Extracted by CHANNEL CONTRAST rather than brightness or saturation: the mark is gold (~240,200,40)
+#   on a blue gradient, so the mask is red > 150 AND blue < 150. The blue ground is a gradient, which
+#   is irrelevant to a flat one-colour glyph and is dropped.
+#   Traced at the tile's NATIVE 512 px. All four resolutions were rendered at 192 px and give
+#   2,699 / 2,694 / 2,703 / 2,708 px of ink for 512 / 768 / 1024 / 1536 — the same picture, differing
+#   only by ~40 px of scattered antialiasing — while IoU climbs 0.9815 -> 0.9879 -> 0.9916 -> 0.9945
+#   and the path grows 3.5x. Eighth time the native trace has won on this precedent.
+#   The emblem is Ryanair's harp-and-angel mark: a winged figure forming the harp's pillar, with the
+#   soundboard sweeping down to a point and six strings across the opening.
+#   Monochrome: one path, no cutouts — the mark is a single colour on a plain ground, and
+#   fill-rule="evenodd" opens the gaps between the harp strings.
+#   NOTE THE OFF-CENTRE TRANSLATE: the mark's bounds centre on (264.75, 274.75), not the tile centre —
+#   the harp sits low and to the right in the artwork. Same principle as ic_clever_tanken and
+#   ic_blablacar: the glyph centres on the mark, not on the tile it was cut from.
+#   In the tile's 512 coordinate space, the mark bounds span x=[102.00, 427.50] (width 325.50) and
+#   y=[110.50, 439.00] (height 328.50) — very nearly square.
+#   Centered with transform="translate(96, 96) scale(0.3) translate(-264.75, -274.75)".
+#   Scale 0.3 places the furthest reach at r = 63.2 px from center (leaving a 20.8 px margin to the
+#   r=84 canvas circle), inside the pack's r ≈ 58–66 band and above the median. The upper half of the
+#   band is deliberate: the six strings are the thinnest features in this batch and need the size to
+#   stay separate. Ink weight: 2,699 px, well under the median (~3,893), which is what an openwork
+#   mark should weigh — so reach governs here, not weight.
+#   0.28 (r 58.2) and 0.32 (r 66.7) were both rendered; 0.28 tightened the strings for no gain and
+#   0.32 pushes past the band.
+#   Tested at 48 px: the strings blur into a hatched field rather than six countable lines, but the
+#   harp silhouette and the angel's wing still read clearly.
+category = "Lifestyle"
+components = [
+    # Ryanair (com.ryanair.cheapflights): Airline booking and boarding passes.
+    # ui.SplashScreenActivity is observed from the real APK manifest (beerphilipp/taptrap dump,
+    # results 2025-05-20): of 122 activities it is the only one with MAIN + LAUNCHER, no aliases;
+    # all three packs carry it too. The second entry, whose class string equals the package, parses
+    # as class "cheapflights" in package "com.ryanair" -- legal but unusual, absent from that build,
+    # and carried only by Arcticons and Lawnicons. It is either a genuine legacy launcher or a
+    # malformed icon request; mapped anyway, since a component that does not exist costs nothing
+    # while omitting a real one loses the icon silently. Left out: the Play archived-app stub.
+    # APK was the 2024-12-18 build; confirm on a device.
+    "com.ryanair.cheapflights/com.ryanair.cheapflights.ui.SplashScreenActivity",
+    "com.ryanair.cheapflights/com.ryanair.cheapflights",
+]
+glyph = '''<path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(0.3) translate(-264.75, -274.75)" d="M282.7,433.8C280.9,430.9 277.5,425.1 275.4,421C258.8,389.1 231.8,357.1 204.9,337.4C154.4,300.4 147.9,294.7 141.1,281.9C138.7,277.3 133.6,268.5 129.9,262.4C117.5,242 113.2,231.5 111.4,217.4C110.9,212.7 110.1,211 106.4,206.9C98.7,198.2 100.4,194.1 115.7,185C127.5,178 136,170.8 136,167.8C136,162.5 132.6,159.5 124,157.3C119.8,156.3 118.6,148.7 121.4,140.2C122.3,137.6 123.2,133.5 123.5,131C124.6,123.1 124.9,122.3 127.7,121.2C142.8,115.3 166.9,119.8 169.3,129C170.4,133.2 168.7,142.9 165.9,148.3C158,163.7 176.6,153.8 198.7,130.7C225,103.1 231.5,103.2 336.5,134.1C370.6,144.2 395.1,146 414.8,139.9C437.3,133 429.9,142.9 402.9,156C387.1,163.6 363.7,170.2 346.4,171.9C329.6,173.6 318,172.4 283.5,165.5C218.7,152.5 184.8,163.8 165,205.1C155.4,225.2 156.1,230.1 170,241C179.1,248.2 181.8,252 186.1,263.4C190.8,276.2 211,309.2 217.5,314.9C219.6,316.7 224.5,320.2 228.4,322.7C247.4,334.9 257.5,349.1 271.3,383.1C287.9,423.9 294,450.9 282.7,433.8ZM286.7,390.9C278.1,378.7 296.8,320.3 331.3,251.3C342,230 352.8,207.5 355.4,201.4C360.9,188.5 364.6,184.1 370.6,183.4C392.6,180.7 386,205.1 348.9,263.6C322.2,305.8 308.7,334.4 294.1,380.2C290.1,392.4 288.9,394.2 286.7,390.9ZM263,341.4C257.7,327.6 272.5,270 290.3,235C313.9,188.7 317.1,184 324.9,184C342.2,184 339.5,193.9 307.6,248.5C287.6,282.6 279.6,300.6 271,331C267.2,344.3 265.1,347.1 263,341.4ZM236.1,304.1C230.1,293 245,240.1 265.7,198.5C274,182 274.9,181 281.4,181C295.2,181.1 294.2,186.4 272.5,229.4C254.3,265.4 249.5,276.1 243.5,293.4C239.4,305.6 238,307.7 236.1,304.1ZM210.3,265.3C206,252.7 223,189 233.6,178C239.5,171.9 251,173.8 251,180.9C251,181.8 248.1,187.8 244.5,194.2C236.6,208.4 232.9,217.2 223.1,245.5C214.9,268.9 212.7,272.3 210.3,265.3Z"/>'''

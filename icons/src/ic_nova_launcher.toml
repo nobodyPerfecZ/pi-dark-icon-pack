@@ -1,0 +1,32 @@
+# 58. Nova Launcher (official mark from the 512px Play Store artwork:
+# three layered hexagonal swatches/ribbons with the central vertical swatch flanked by
+# two angled swatches, carrying the house mark with chimney.
+# Geometry in 512 space: central ribbon width 204 (x 154-358), height 466 (y 18-484) with apex points;
+# angled swatches tilted at ~38.6° with tips at (22, 204), (490, 292), (489, 204), and (23, 292);
+# house vertically centred on ribbon (x 185-327, y 176-315, apex 256, 176, stroke width 16, chimney 290-306,
+# U-shaped body x 207-305, y 263-315).
+# Scale 0.285 centred at (256, 251) places the furthest points at r ≈ 65.5 inside the r = 84 circle.)
+category = "Launchers"
+components = [
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaLauncher",
+    "com.teslacoilsw.launcher/com.android.launcher2.Launcher",
+    "com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity",
+    "com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.ActivitiesShortcutActivity",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.IconThemePrompt",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutCreateActivity",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.NovaShortcutHandler",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.RestoreBackupFileHandler",
+    "com.teslacoilsw.launcher/com.teslacoilsw.launcher.preferences.SettingsActivity",
+    "com.teslacoilsw.launcher/preferences.SettingsActivity",
+]
+glyph = '''<g transform="translate(96, 96) scale(0.285) translate(-256, -251)">
+        <polygon points="115,133 22,204 110,275 397,363 490,292 402,221" fill="#D6DDF7"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="none" stroke="#313133" stroke-width="14" stroke-linejoin="miter"/>
+        <polygon points="397,133 489,204 402,275 115,363 23,292 110,221" fill="#D6DDF7"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="none" stroke="#313133" stroke-width="16" stroke-linejoin="miter"/>
+        <polygon points="256,18 358,94 358,408 256,484 154,408 154,94" fill="#D6DDF7"/>
+        <path d="M 256 176 L 327 247 L 315 259 L 256 200 L 197 259 L 185 247 Z" fill="#313133"/>
+        <polygon points="290,194 306,194 306,226 290,210" fill="#313133"/>
+        <path d="M 207 263 H 223 V 299 H 289 V 263 H 305 V 315 H 207 Z" fill="#313133"/>
+    </g>'''

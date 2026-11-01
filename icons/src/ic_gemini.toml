@@ -1,0 +1,6 @@
+# 81. Gemini
+category = "AI"
+components = [
+    "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity",
+]
+glyph = '''<g transform="translate(95.5, 95.5) scale(0.9252) translate(-95.5, -95.5)"><path d="M 96 32 C 96 72 72 96 32 96 C 72 96 96 120 96 160 C 96 120 120 96 160 96 C 120 96 96 72 96 32 Z" fill="#D6DDF7"/></g>'''

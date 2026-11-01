@@ -1,0 +1,27 @@
+# 406. Volkswagen (com.volkswagen.weconnect). The carmaker's connected-vehicle app, formerly We Connect.
+#   Launcher component com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity observed from the
+#   official APK's AndroidManifest.xml (4.3.2, versionCode 403020, apkpure XAPK): the only activity with
+#   MAIN + LAUNCHER, no activity-aliases. Matches Arcticons (issue #326).
+#   Paths are the app's own vector, not a trace: res/drawable/vw_launcher_foreground_full.xml (the
+#   launcher foreground ic_launcher shows at 50% through a <scale> wrapper), dumped with aapt2 — one
+#   nonzero path in a 107 viewport: a disc of radius 53.33 centred on (53.335, 53.335) with the four
+#   blue fields between ring, "V" and "W" wound the other way, so they are holes.
+#   Checked against the Play Store 512 tile: the same artwork at 3.450 px/unit centred on the tile,
+#   IoU 0.9893, area 49,260 vs 49,841 px.
+#   Monochrome: the logo is already white on one colour, so the white becomes the light glyph and the
+#   holes show the #313133 background. The issue's concern about the outer ring is answered by the
+#   artwork itself — the ring is an outline by construction, separated from the letters by the holes,
+#   and needs no extra outline against the pack circle.
+#   Sized as a disc, like ic_fc_bayern: radius 53.335 set to ic_chrome's measured 49.68, scale 0.9315
+#   (reach 49.7 px, 100 px wide). Ink is 3,629 px — light for a disc, since the mark is all thin strokes;
+#   the disc sets the scale, as for the other roundels.
+#   Tested at 48 px: the ring stays closed and the V over W reads; the strokes are about 1.5 px wide.
+category = "Tools"
+components = [
+    # Volkswagen (com.volkswagen.weconnect): The carmaker's connected-vehicle app, formerly We Connect.
+    # SingleActivity is observed from the official APK manifest (4.3.2): the only activity with MAIN +
+    # LAUNCHER, no aliases; matches Arcticons (issue #326). Confirm on a device the next time the app
+    # is installed.
+    "com.volkswagen.weconnect/com.volkswagen.weconnect.SingleActivity",
+]
+glyph = '''<path fill="#D6DDF7" transform="translate(96, 96) scale(0.9315) translate(-53.335, -53.335)" d="M53.33,100.38C27.62,100.38 6.48,79.05 6.48,53.33C6.48,48 7.43,42.86 9.14,37.9L36.57,91.24C36.95,92 37.33,92.57 38.29,92.57C39.24,92.57 39.62,92 40,91.24L52.76,62.86C52.95,62.48 53.14,62.29 53.33,62.29C53.71,62.29 53.71,62.67 53.9,62.86L66.86,91.24C67.24,92 67.62,92.57 68.57,92.57C69.52,92.57 69.9,92 70.29,91.24L97.71,37.9C99.43,42.67 100.38,47.81 100.38,53.33C100.19,79.05 79.05,100.38 53.33,100.38ZM53.33,41.14C52.95,41.14 52.95,40.76 52.76,40.57L38.1,8.95C42.86,7.24 48,6.29 53.33,6.29C58.67,6.29 63.81,7.24 68.57,8.95L53.9,40.57C53.71,40.76 53.71,41.14 53.33,41.14ZM37.9,75.43C37.52,75.43 37.52,75.05 37.33,74.86L13.33,28.76C17.52,21.9 23.62,16.19 30.67,12.19L47.62,48.76C48,49.52 48.38,49.71 48.95,49.71H57.71C58.29,49.71 58.67,49.52 59.05,48.76L75.81,12.19C82.86,16.19 88.95,21.9 93.14,28.76L69.33,74.86C69.14,75.24 68.95,75.43 68.76,75.43C68.38,75.43 68.38,75.05 68.19,74.86L59.05,54.67C58.67,53.9 58.29,53.71 57.71,53.71H48.95C48.38,53.71 48,53.9 47.62,54.67L38.48,74.86C38.29,75.05 38.29,75.43 37.9,75.43ZM53.33,106.67C82.86,106.67 106.67,82.86 106.67,53.33C106.67,23.81 82.86,0 53.33,0C23.81,0 0,23.81 0,53.33C0,82.86 23.81,106.67 53.33,106.67Z"/>'''
