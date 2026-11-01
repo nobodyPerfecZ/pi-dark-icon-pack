@@ -115,7 +115,6 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 - [Icon change](.github/ISSUE_TEMPLATE/icon_change.md)
 - [Chore](.github/ISSUE_TEMPLATE/chore.md)
 - [Question](.github/ISSUE_TEMPLATE/question.md)
-- [Icon request](.github/ISSUE_TEMPLATE/icon_request.md)
 
 ## Coding Standards
 
