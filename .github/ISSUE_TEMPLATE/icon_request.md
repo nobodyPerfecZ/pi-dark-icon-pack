@@ -24,15 +24,18 @@ assignees: ""
 
 ## Launcher activities
 
-> One `<item>` line per launcher activity of the app, in the form the generator's
-> `categories` table expects. Get them with
+> One `components` entry per launcher activity of the app, in the form `icons/src/<drawable>.toml`
+> expects. Get them with
 > `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`.
 > List every one: an app often exposes several, and a missing one means the icon silently does
 > not apply there.
 
-```xml
-<!-- Signal -->
-<item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity}" drawable="ic_signal" />
+```toml
+# icons/src/ic_signal.toml
+components = [
+    # Signal
+    "org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity",
+]
 ```
 
 ## Device and pack version

@@ -68,11 +68,12 @@ The APK lands in `app/build/outputs/apk/debug/`.
 
 ## Icon Workflow 🎨
 
-Icons are authored as SVGs and converted for the app with the scripts in `scripts/`:
+Each icon is one file in `icons/src/`, holding its glyph, category, launcher components and trace
+notes. The scripts in `scripts/` build everything else from those files:
 
 | Script                                | Purpose                                                                                                          |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/` (⚠️ a full regeneration overwrites hand-edited SVGs — see the script) |
+| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/`                                                                        |
 | `convert_icons.py` / `convert-icons.sh` | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                             |
 | `generate_xmls.py`                    | Regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `res/xml/` and `assets/`            |
 

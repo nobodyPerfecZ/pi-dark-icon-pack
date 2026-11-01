@@ -19,18 +19,18 @@ import com.nobodyperfecz.nobodydark.data.model.InstalledApp
  * the template's own text. The headings written here therefore have to mirror the template's, so a
  * prefilled issue and a hand-filed one read the same in the issue list.
  *
- * The Launcher activities section carries `<item>` lines written in exactly the form
- * `scripts/generate_xmls.py` expects, so they paste straight into the generator's `categories`
- * table with no reformatting. No icons are attached — a prefilled URL cannot carry attachments, and
- * the pack traces from the app's Play Store artwork anyway, so each app is linked to its Play
- * listing instead. The link is built from the package name alone, so an app that is not on Play
- * (F-Droid, sideloaded) gets a dead link; that is harmless, and still names the package.
+ * The Launcher activities section carries a `components` array and the path of its file, so it
+ * pastes straight into a new `icons/src/<drawable>.toml` with no reformatting. No icons are
+ * attached — a prefilled URL cannot carry attachments, and the pack traces from the app's Play
+ * Store artwork anyway, so each app is linked to its Play listing instead. The link is built from
+ * the package name alone, so an app that is not on Play (F-Droid, sideloaded) gets a dead link;
+ * that is harmless, and still names the package.
  */
 object IconRequestBuilder {
 
     /**
      * [app] names the request — its label is the issue title. [activities] are all of that app's
-     * unthemed launcher activities, [app] included, and each becomes one `<item>` line.
+     * unthemed launcher activities, [app] included, and each becomes one `components` entry.
      */
     fun issueRequest(
         context: Context,
@@ -61,8 +61,8 @@ object IconRequestBuilder {
         appendLine()
         appendLine("## Launcher activities")
         appendLine()
-        appendLine("```xml")
-        append(appfilterFragment(activities))
+        appendLine("```toml")
+        append(componentsFragment(app, activities))
         appendLine("```")
         appendLine()
         appendLine("## Device and pack version")
@@ -93,15 +93,16 @@ object IconRequestBuilder {
     internal fun playStoreUrl(packageName: String): String =
         "https://play.google.com/store/apps/details?id=$packageName"
 
-    private fun appfilterFragment(activities: List<InstalledApp>): String = buildString {
-        for (app in activities) {
-            appendLine("<!-- ${app.label} -->")
-            appendLine(
-                "<item component=\"ComponentInfo{${app.component}}\" " +
-                    "drawable=\"${app.suggestedDrawableName}\" />"
-            )
+    private fun componentsFragment(app: InstalledApp, activities: List<InstalledApp>): String =
+        buildString {
+            appendLine("# icons/src/${app.suggestedDrawableName}.toml")
+            appendLine("components = [")
+            for (activity in activities) {
+                appendLine("    # ${activity.label}")
+                appendLine("    \"${activity.component}\",")
+            }
+            appendLine("]")
         }
-    }
 
     internal fun deviceInfo(): String = buildString {
         appendLine("Manufacturer : ${Build.MANUFACTURER}")
