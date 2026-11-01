@@ -40,6 +40,7 @@ class ViewModelsTest {
     private fun loadedRequestViewModel(): RequestViewModel {
         val viewModel = RequestViewModel(context, installedApps)
         viewModel.state.await { !it.loading }
+        viewModel.awaitIdle()
         return viewModel
     }
 
@@ -64,6 +65,7 @@ class ViewModelsTest {
         device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
         val viewModel = HomeViewModel(iconPack, installedApps)
         viewModel.state.await { it.loaded }
+        viewModel.awaitIdle()
 
         device.addLauncherActivity("Unthemed", UNTHEMED_PACKAGE, UNTHEMED_ACTIVITY)
         viewModel.refresh(showIndicator = true)

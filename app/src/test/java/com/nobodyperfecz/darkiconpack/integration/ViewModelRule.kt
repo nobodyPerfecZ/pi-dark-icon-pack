@@ -1,9 +1,13 @@
 package com.nobodyperfecz.darkiconpack.integration
 
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.job
+import kotlinx.coroutines.joinAll
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
@@ -26,4 +30,12 @@ class ViewModelRule : TestWatcher() {
 /** The first value matching [predicate], which arrives from a background thread. */
 fun <T> Flow<T>.await(predicate: (T) -> Boolean): T = runBlocking {
     withTimeout(10_000) { first(predicate) }
+}
+
+/**
+ * Waits for the view model's jobs to end. A new state arrives just before its job does, and a
+ * `refresh()` in that gap is dropped as a duplicate.
+ */
+fun ViewModel.awaitIdle() = runBlocking {
+    withTimeout(10_000) { viewModelScope.coroutineContext.job.children.toList().joinAll() }
 }
