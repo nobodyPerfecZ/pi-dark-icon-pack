@@ -4,19 +4,8 @@ This file provides guidance to AI systems when working on the code in this repos
 
 ## Project Overview
 
-**nobodyPerfecZ Dark Icon Pack** — an Android icon pack: flat charcoal circles with soft periwinkle
+**nobodyperfecz-dark-icon-pack** is an Android icon pack: flat charcoal circles with soft periwinkle
 glyphs, Android 7.0+ (API 24), targeting SDK 36.
-
-The app is a self-contained **Kotlin + Jetpack Compose (Material 3)** dashboard, ~2000 lines, with no
-dashboard library behind it. It has one activity, one Compose `NavHost`, and three repositories held
-by a hand-rolled `AppContainer` — no DI framework, no tests. It previously reskinned a third-party
-dashboard library; that dependency is gone, and with it the ~25 transitive libraries it pulled in for
-features this pack never used.
-
-The icons are the actual product. They are **not drawn in a vector editor** — every glyph is a path
-literal in that icon's own `icons/src/ic_<app>.toml`, alongside its category, launcher components and
-trace notes. Those files are the source of truth; the SVGs, PNGs and XMLs in `app/` are build output
-that happens to be committed.
 
 ## Project Structure
 
@@ -33,7 +22,7 @@ that happens to be committed.
 │       │   ├── appfilter.xml, drawable.xml, theme_resources.xml  # GENERATED — see scripts/
 │       │   ├── themecfg.xml, desk.xml, app_func_theme.xml    # GO Launcher stock, still
 │       │   └── READ_ME_IMPORTANT.txt                         #   placeholder values
-│       ├── java/com/nobodyperfecz/nobodydark/
+│       ├── java/com/nobodyperfecz/darkiconpack/
 │       │   ├── IconPackApplication.kt / AppContainer.kt  # Application + the repository holder
 │       │   ├── activities/MainActivity.kt  # The ONLY activity. Its FQCN is part of the
 │       │   │                               #   launcher contract — never rename it.
@@ -101,30 +90,35 @@ that happens to be committed.
 
 ## Commands
 
-- **Build:** `./gradlew assembleDebug` → `app/build/outputs/apk/debug/` · **Release:** `./gradlew :app:assembleRelease :app:bundleRelease` (what CI builds)
-- **Format:** `./gradlew spotlessApply` · **Check:** `./gradlew spotlessCheck` (Kotlin = ktfmt kotlinlang style, plus `*.gradle` whitespace)
-- **Python setup:** `uv sync` (creates `.venv/` from `uv.lock`)
-- **Python lint:** `uv run ruff check scripts` · **Format:** `uv run ruff format scripts`
-- **All Python checks:** `uv run tox` — ruff, rumdl, ty, deptry and bandit. Applies ruff and rumdl fixes to your files, and stops at the first failing tool
-- **Python types and audit:** `uv run ty check` · `uv run bandit -q -r scripts` · `uv run deptry scripts`
-- **Markdown lint:** `uv run rumdl check .`
-- **Android lint:** `./gradlew lint` (`abortOnError = false` — it does not gate the build)
-- **Regenerate mappings:** `uv run python scripts/generate_xmls.py`
-- **Regenerate icons:** `uv run python scripts/generate_svgs.py ic_foo ic_bar` — no names regenerates every icon
-- **Render PNGs:** `uv run python scripts/convert_icons.py ic_foo ic_bar` — no names re-renders every icon
 - **Verify components on a device:** `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER`
-- **Look a component up when the app is not installed:** fetch a maintained pack's appfilter and
-  grep the package — `curl -sL https://raw.githubusercontent.com/Donnnno/Arcticons/main/app/src/main/assets/appfilter.xml | grep -i '<pkg>'`
+- **Look a component up when the app is not installed:** `curl -sL https://raw.githubusercontent.com/Donnnno/Arcticons/main/app/src/main/assets/appfilter.xml | grep -i '<pkg>'`
 
-Requires **JDK 17** (JDK 21 also works locally) and the Android SDK. There are no tests —
-`app/src/test` and `app/src/androidTest` do not exist, so there is no test command; changes are
-verified by building and installing.
+### Java (Gradle)
+
+- **Build:** `./gradlew assembleDebug`
+- **Release:** `./gradlew :app:assembleRelease :app:bundleRelease`
+- **Format:** `./gradlew spotlessApply`
+- **Check:** `./gradlew spotlessCheck`
+- **Lint:** `./gradlew lint`
+
+There are no tests — `app/src/test` and `app/src/androidTest` do not exist, so there is no test
+command; changes are verified by building and installing.
+
+### Python
+
+- **Setup:** `uv sync`
+- **All Checks:** `uv run tox`
+- **Lint:** `uv run ruff check scripts`
+- **Format:** `uv run ruff format scripts`
+- **Type check:** `uv run ty check`
+- **Security audit:** `uv run bandit -q -r scripts`
+- **Dependency check:** `uv run deptry scripts`
+- **Markdown lint:** `uv run rumdl check .`
+- **Regenerate mappings:** `uv run python scripts/generate_xmls.py`
+- **Regenerate icons:** `uv run python scripts/generate_svgs.py ic_foo ic_bar`
+- **Render PNGs:** `uv run python scripts/convert_icons.py ic_foo ic_bar`
 
 ## CI/CD Pipelines
-
-Building and linting run on JDK 17 (Temurin) and trigger on push/PR against `main` and `develop`.
-Publishing a GitHub release triggers the release workflow, which signs with the secrets of the
-`release` environment: it attaches the `github` APK and the Play `.aab` to the release.
 
 - [Building](.github/workflows/build.yml)
 - [Linting](.github/workflows/lint.yml)
@@ -142,78 +136,43 @@ Publishing a GitHub release triggers the release workflow, which signs with the 
 
 ## Coding Standards
 
-- **Generated Code:** NEVER hand-edit `icons/svg/*.svg`, `res/drawable-nodpi/ic_*.png`, or the six
-  `appfilter.xml` / `drawable.xml` / `theme_resources.xml` files. ALWAYS edit `icons/src/` and re-run
-  the generators — an edit to the output is silently reverted by the next run.
-- **Icon sources:** `icons/src/ic_<app>.toml` has three keys, read by `scripts/icon_defs.py`:
-  `category` (one of `CATEGORIES`; absent = in no XML), `components` (absent = picker-only) and
-  `glyph` (absent = PNG with no SVG). ALWAYS add a new icon as a new file. NEVER put per-icon data
-  back in a shared file — that is what makes parallel icon PRs conflict. On a merge conflict in a
-  generated XML, take either side and re-run `generate_xmls.py`.
-- **PNG regeneration:** For a one-icon change, pass that icon's name to `convert_icons.py`. NEVER run
-  it without names for one icon — that rewrites 200+ PNGs and buries the change.
-- **cairosvg limits:** masks are alpha-only, so a black-on-white `<mask>` has no effect — cut with
-  shapes in the background colour instead. `<text>` uses cairo's own text layout, so legacy text
-  glyphs come out slightly different from their committed PNGs. Check any re-render by eye.
-- **Both directories:** `appfilter.xml`, `drawable.xml` and `theme_resources.xml` live in BOTH
-  `res/xml/` and `assets/`. `generate_xmls.py` writes all six; launchers read the `assets/` copies and
-  the app reads the `res/xml/` ones. NEVER sync them by hand and NEVER add a Gradle task to copy them
-  — the generator already does it, and a build-time copy into a source directory breaks Gradle's
-  up-to-date checking.
-- **Components:** Component names MUST be observed, never guessed or inferred from a package name.
-  One app usually needs SEVERAL launcher activities — missing one means the icon silently does not
-  apply. Two sources count as observed, in this order:
-  1. **The device** — install the app and run `adb ... query-activities` (see Commands). Always
-     preferred: it is authoritative, current, and returns the complete set in one shot.
-  2. **Published appfilters** — when the app is not installed and installing it is not practical.
-     Take the component out of a maintained icon pack's `appfilter.xml`, which records real
-     `ComponentInfo{…}` strings submitted by device icon requests. Fetch the raw file and grep the
-     package, rather than trusting a search-result summary. Cross-check at least two packs where
-     the app is old enough to appear in several, and prefer entries from actively-maintained ones:
-     - [Arcticons](https://github.com/Donnnno/Arcticons) `app/src/main/assets/appfilter.xml` — the
-       broadest and most current; carries new apps the others miss. Too large for GitHub code
-       search to index, so fetch the raw file directly.
-     - [CandyBar](https://github.com/zixpo/candybar), [MaterialOS](https://github.com/materialos/android-icon-pack),
-       [snow](https://github.com/baitmooth/snow), [frost](https://github.com/dkanada/frost) — useful
-       for corroboration, and for the legacy aliases an app still exposes.
+### Kotlin
 
-     Record in the icon's comment that the component came from appfilters rather than a device, and
-     note that a launcher activity added since could be missing. Confirm on the device the next time
-     the app is installed.
-- **The launcher contract:** `applicationId`, `@string/iconpack`, the ~24 launcher `<intent-filter>`
-  blocks, and the activity's fully-qualified name
-  `com.nobodyperfecz.nobodydark.activities.MainActivity` are all baked into launchers that have
-  applied the pack. NEVER rename or move any of them.
-- **`<queries>`:** the MAIN/LAUNCHER entry in `AndroidManifest.xml` is load-bearing. Without it
-  `queryIntentActivities` returns a filtered subset on API 30+, and the coverage percentage and the
-  icon-request list both go silently wrong — no crash, just wrong numbers.
-- **Icon requests:** the app has no network access, so a request is not posted through the GitHub
-  API — `IconRequestBuilder` builds an `issues/new` URL whose `body` is the finished issue and the
-  GitHub app, or without it the browser, takes it from there. Open it with `openIssueRequest`, NEVER
-  `openUrl`: the two need different URLs (`IssueRequest`) — given `template=`, the GitHub app discards
-  `body` and shows the bare template. Keep those headings in step with
-  `.github/ISSUE_TEMPLATE/icon_request.md`, and keep the `components` array in the exact shape
-  `icons/src/` expects — pasteability into a new icon file is the whole point of the format.
-  Change requests for an existing icon work the same way: `IconChangeRequestBuilder` mirrors
-  `.github/ISSUE_TEMPLATE/icon_change.md` and lists the packages the drawable themes.
-- **Apply screen:** `data/LauncherCatalog.kt` holds one entry per launcher. Only add a
-  `DIRECT_INTENT` entry whose apply intent you have verified on a device — a wrong action string
-  fails silently and reads as a broken pack. Unverified launchers belong in `MANUAL`.
-- **Compose, not XML:** the app is themed and laid out entirely in `ui/theme/` and the screen
-  packages. `res/layout/` and `res/menu/` do not exist. `values/themes.xml` holds ONLY the splash and
-  window themes; add colours to `ui/theme/Color.kt`, not to `colors.xml`.
-- **Localization:** German strings go in `values-de/` (no region qualifier, so it covers de-AT and
-  de-CH too). NEVER add a user-facing string without its German counterpart. The two arrays in
-  `arrays_faq.xml` MUST stay index-aligned, in every locale.
-- **Kotlin:** formatted by Spotless (ktfmt, kotlinlang style). ALWAYS run `./gradlew spotlessApply`
-  before committing — `spotlessCheck` gates CI. AGP 9 provides Kotlin support itself; do NOT add the
-  `org.jetbrains.kotlin.android` plugin, it is rejected.
-- **Python:** Linted and formatted by ruff.
-- **Comments:** An icon file MUST carry a comment recording what was measured off the source artwork
-  and why its scale was chosen, above `category`, plus where each component was observed, inside
-  `components`. This is the only record of the trace; it is what makes a later retrace possible.
-- **Secrets:** the app has no licence checker, billing, or network access of any kind.
-  `local.properties` is untracked and stays that way.
+- **Formatting:** ALWAYS run `./gradlew spotlessApply` before committing.
+- **Kotlin Plugin:** ALWAYS use AGP's built-in Kotlin support. NEVER add `org.jetbrains.kotlin.android`.
+- **Compose:** ALWAYS build UI in Compose, in `ui/theme/` and the screen packages. NEVER add `res/layout/` or `res/menu/`.
+- **Themes and Colours:** `values/themes.xml` holds ONLY the splash and window themes. ALWAYS add colours to `ui/theme/Color.kt`, NEVER to `colors.xml`.
+- **Localization:** NEVER add a user-facing string without its German counterpart in `values-de/`. NEVER add a region qualifier, `values-de/` covers de-AT and de-CH too.
+- **FAQ Arrays:** The two arrays in `arrays_faq.xml` MUST stay index-aligned, in every locale.
+- **Launcher Contract:** NEVER rename or move `applicationId`, `@string/iconpack`, the ~24 launcher `<intent-filter>` blocks or `com.nobodyperfecz.darkiconpack.activities.MainActivity`, launchers that applied the pack depend on them.
+- **Queries:** NEVER remove the MAIN/LAUNCHER entry of `<queries>` in `AndroidManifest.xml`. Without it the coverage percentage and the icon-request list silently go wrong on API 30+.
+- **Issue Links:** ALWAYS open icon and change requests with `openIssueRequest`, NEVER `openUrl`. The GitHub app and the browser need different URLs (`IssueRequest`).
+- **Issue Templates:** ALWAYS keep `IconRequestBuilder` in step with `.github/ISSUE_TEMPLATE/icon_request.md` and `IconChangeRequestBuilder` with `icon_change.md`.
+- **Components Array:** ALWAYS keep the array in an icon request in the exact shape `icons/src/` expects, so it pastes into a new icon file.
+- **Apply Screen:** `data/LauncherCatalog.kt` holds one entry per launcher. ONLY add a `DIRECT_INTENT` entry whose apply intent was verified on a device, everything else belongs in `MANUAL`.
+- **No Network:** NEVER add network access, billing or a licence checker to the app.
+- **Secrets:** NEVER track `local.properties`.
+
+### Python
+
+- **Type Hints:** All functions and methods MUST include complete type hints for arguments and return values.
+- **Function Docstrings:** All functions and methods MUST include `Google Python Style Guide` docstring format. Keep them concise, short and human-readable.
+- **Module Docstrings:** NEVER write module docstrings.
+- **Logging:** ALWAYS use `loguru` for logging.
+- **Logging Message:** ALWAYS use f-strings for the logging message.
+- **Modern Python:** ALWAYS use modern Python features and best practices, e.g. `pathlib` over `os` for file operations.
+- **Comments:** Good code is self-documenting, avoid comments unless absolutely necessary. Keep them concise, short and human-readable.
+- **Generated Code:** NEVER hand-edit `icons/svg/*.svg`, `res/drawable-nodpi/ic_*.png` or the six generated XMLs. ALWAYS edit `icons/src/` and re-run the generators.
+- **Icon Sources:** ALWAYS add a new icon as a new `icons/src/ic_<app>.toml`. NEVER put per-icon data in a shared file.
+- **Icon Keys:** `category` must be one of `CATEGORIES` (absent = in no XML), `components` absent = picker-only, `glyph` absent = PNG with no SVG.
+- **Icon Comments:** An icon file MUST record what was measured off the source artwork and why its scale was chosen, above `category`, and where each component was observed, inside `components`.
+- **Merge Conflicts:** On a conflict in a generated XML, take either side and re-run `generate_xmls.py`.
+- **PNG Regeneration:** For a one-icon change, ALWAYS pass the icon's name to `convert_icons.py`. NEVER re-render every PNG.
+- **Masks:** NEVER use `<mask>` in a glyph, cairosvg masks by alpha only. ALWAYS cut with shapes in the background colour.
+- **Text Glyphs:** ALWAYS check a re-rendered `<text>` glyph by eye, cairosvg lays out text differently from the committed PNGs.
+- **Both Directories:** NEVER copy the generated XMLs between `res/xml/` and `assets/`, by hand or in a Gradle task. `generate_xmls.py` writes both.
+- **Components:** Component names MUST be observed, NEVER guessed or inferred from a package name. ALWAYS list every launcher activity of an app, a missing one means the icon silently does not apply.
+- **Component Sources:** ALWAYS prefer a device (`adb ... query-activities`, see Commands). If the app is not installed, grep the raw `appfilter.xml` of [Arcticons](https://github.com/Donnnno/Arcticons) and cross-check a second pack ([CandyBar](https://github.com/zixpo/candybar), [MaterialOS](https://github.com/materialos/android-icon-pack), [snow](https://github.com/baitmooth/snow), [frost](https://github.com/dkanada/frost)). ALWAYS record in the icon's comment that the component came from appfilters.
 
 ## Icon Style Guide
 
