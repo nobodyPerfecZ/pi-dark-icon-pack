@@ -6,13 +6,13 @@ from loguru import logger
 from banner import print_banner
 from icon_defs import CATEGORIES, load_icons
 
-main_dir = Path(__file__).resolve().parent.parent / "app" / "src" / "main"
-xml_dir = main_dir / "res" / "xml"
-assets_dir = main_dir / "assets"
+MAIN_DIR = Path(__file__).resolve().parent.parent / "app" / "src" / "main"
+XML_DIR = MAIN_DIR / "res" / "xml"
+ASSETS_DIR = MAIN_DIR / "assets"
 
 
 def write_both(filename: str, content: str) -> None:
-    for directory in (xml_dir, assets_dir):
+    for directory in (XML_DIR, ASSETS_DIR):
         (directory / filename).write_text(content)
 
 
@@ -21,8 +21,8 @@ def main() -> None:
         "~ DARK ICON PACK",
         subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
     )
-    xml_dir.mkdir(parents=True, exist_ok=True)
-    assets_dir.mkdir(parents=True, exist_ok=True)
+    XML_DIR.mkdir(parents=True, exist_ok=True)
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
     # Every row is sorted, not appended: two PRs that each add an icon then touch
     # different lines of these files instead of both growing the end of a category.

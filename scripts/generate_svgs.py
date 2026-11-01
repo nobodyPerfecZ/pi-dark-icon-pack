@@ -7,7 +7,7 @@ from loguru import logger
 from banner import print_banner
 from icon_defs import load_icons
 
-svg_dir = Path(__file__).resolve().parent.parent / "icons" / "svg"
+SVG_DIR = Path(__file__).resolve().parent.parent / "icons" / "svg"
 
 SVG_TAG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" '
@@ -27,7 +27,7 @@ def main(requested: list[str]) -> None:
     print_banner(
         "~ DARK ICON PACK", subtitle="generate_svgs.py - icons/src/ -> icons/svg/"
     )
-    svg_dir.mkdir(parents=True, exist_ok=True)
+    SVG_DIR.mkdir(parents=True, exist_ok=True)
 
     icons = {
         name: icon["glyph"] for name, icon in load_icons().items() if "glyph" in icon
@@ -39,7 +39,7 @@ def main(requested: list[str]) -> None:
     if unknown:
         sys.exit(f"Unknown icon names: {', '.join(unknown)}")
     for name in names:
-        (svg_dir / f"{name}.svg").write_text(make_svg(icons[name]))
+        (SVG_DIR / f"{name}.svg").write_text(make_svg(icons[name]))
         logger.info(f"Created {name}.svg")
 
     logger.success(f"{len(names)} SVG icons successfully generated!")

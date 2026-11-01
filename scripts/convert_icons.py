@@ -6,9 +6,9 @@ from loguru import logger
 
 from banner import print_banner
 
-project_dir = Path(__file__).resolve().parent.parent
-svg_dir = project_dir / "icons" / "svg"
-out_dir = project_dir / "app" / "src" / "main" / "res" / "drawable-nodpi"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+SVG_DIR = PROJECT_DIR / "icons" / "svg"
+OUT_DIR = PROJECT_DIR / "app" / "src" / "main" / "res" / "drawable-nodpi"
 
 
 def main() -> None:
@@ -22,11 +22,11 @@ def main() -> None:
         logger.error("cairosvg not found. Please run within the virtual environment.")
         sys.exit(1)
 
-    out_dir.mkdir(parents=True, exist_ok=True)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    svg_files = sorted(svg_dir.glob("*.svg"))
+    svg_files = sorted(SVG_DIR.glob("*.svg"))
     if not svg_files:
-        logger.warning(f"No SVG files found in {svg_dir}")
+        logger.warning(f"No SVG files found in {SVG_DIR}")
         sys.exit(0)
 
     logger.info(
@@ -37,7 +37,7 @@ def main() -> None:
 
     for svg_file in svg_files:
         name_without_ext = svg_file.stem
-        png_file = out_dir / f"{name_without_ext}.png"
+        png_file = OUT_DIR / f"{name_without_ext}.png"
 
         try:
             cairosvg.svg2png(
@@ -53,7 +53,7 @@ def main() -> None:
             failed += 1
 
     logger.info(f"Done: {converted} converted, {failed} failed.")
-    logger.info(f"Output: {out_dir}")
+    logger.info(f"Output: {OUT_DIR}")
 
 
 if __name__ == "__main__":

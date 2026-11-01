@@ -34,7 +34,7 @@ CATEGORIES = (
 
 KNOWN_KEYS = {"category", "components", "glyph"}
 
-src_dir = Path(__file__).resolve().parent.parent / "icons" / "src"
+SRC_DIR = Path(__file__).resolve().parent.parent / "icons" / "src"
 
 
 def _problems(name, icon):
@@ -54,7 +54,7 @@ def _problems(name, icon):
 def load_icons():
     """Returns {drawable: icon}, sorted by drawable, so output order is stable."""
     icons = {}
-    for path in sorted(src_dir.glob("*.toml")):
+    for path in sorted(SRC_DIR.glob("*.toml")):
         with path.open("rb") as f:
             icons[path.stem] = tomllib.load(f)
 
