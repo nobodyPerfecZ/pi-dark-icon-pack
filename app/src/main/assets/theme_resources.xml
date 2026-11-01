@@ -1708,7 +1708,7 @@
 
     <!-- Launchers -->
     <AppIcon name="bitpit.launcher/bitpit.launcher.ui.HomeActivity" image="ic_niagara_launcher" />
-    <AppIcon name="com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity" image="ic_nobodyperfecz" />
+    <AppIcon name="com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity" image="ic_nobodyperfecz" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher2.Launcher" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity" image="ic_nova_launcher" />

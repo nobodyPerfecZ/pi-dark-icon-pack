@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        A launcher activity the pack does not theme, so the Request flow has a known app to select
+        on any device, even one where every installed app is already covered. It lives in the test
+        APK, so it is gone once that is uninstalled.
+    -->
+    <application>
+        <activity
+            android:name="com.nobodyperfecz.darkiconpack.fixture.UnthemedActivity"
+            android:exported="true"
+            android:label="Zz Unthemed Fixture">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

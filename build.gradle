@@ -18,7 +18,7 @@ plugins {
 // Run `./gradlew spotlessApply` to auto-format.
 spotless {
     kotlin {
-        target 'app/src/main/java/**/*.kt'
+        target 'app/src/*/java/**/*.kt'
         ktfmt('0.54').kotlinlangStyle()
         trimTrailingWhitespace()
         endWithNewline()

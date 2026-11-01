@@ -56,7 +56,7 @@ Build the APK with Gradle:
 
 The APK lands in `app/build/outputs/apk/debug/`.
 
-> ⚠️ **Important**: Requires JDK 17 and the Android SDK (target SDK 36).
+> ⚠️ **Important**: Requires JDK 21 and the Android SDK (target SDK 36).
 
 ## Usage 🚀
 

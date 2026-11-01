@@ -1711,7 +1711,7 @@
 
     <!-- Launchers -->
     <item component="ComponentInfo{bitpit.launcher/bitpit.launcher.ui.HomeActivity}" drawable="ic_niagara_launcher" />
-    <item component="ComponentInfo{com.nobodyperfecz.nobodydark/com.nobodyperfecz.nobodydark.activities.MainActivity}" drawable="ic_nobodyperfecz" />
+    <item component="ComponentInfo{com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity}" drawable="ic_nobodyperfecz" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher2.Launcher}" drawable="ic_nova_launcher" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity}" drawable="ic_nova_launcher" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity}" drawable="ic_nova_launcher" />
