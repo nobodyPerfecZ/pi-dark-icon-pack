@@ -57,7 +57,8 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 │   └── fonts/                  # Space Grotesk licence
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Issue templates, headings are a contract with the app
-│   └── workflows/              # CI pipelines
+│   ├── workflows/              # CI pipelines
+│   └── pull_request_template.md
 ├── build.gradle                # Spotless config, shared SDK levels
 ├── settings.gradle
 ├── gradle.properties
@@ -115,6 +116,7 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 - [Icon change](.github/ISSUE_TEMPLATE/icon_change.md)
 - [Chore](.github/ISSUE_TEMPLATE/chore.md)
 - [Question](.github/ISSUE_TEMPLATE/question.md)
+- [Pull request](.github/pull_request_template.md)
 
 ## Coding Standards
 
