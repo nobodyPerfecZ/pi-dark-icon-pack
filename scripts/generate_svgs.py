@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import argparse
 import sys
 from pathlib import Path
 
@@ -21,6 +22,17 @@ def make_svg(glyph_content: str) -> str:
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     {glyph_content}
 </svg>"""
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Generate icons/svg/ from icons/src/.")
+    parser.add_argument(
+        "icons",
+        nargs="*",
+        metavar="ICON",
+        help="drawable names to generate, e.g. ic_aqua (default: every icon)",
+    )
+    return parser.parse_args()
 
 
 def main(requested: list[str]) -> None:
@@ -46,4 +58,4 @@ def main(requested: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main(parse_args().icons)
