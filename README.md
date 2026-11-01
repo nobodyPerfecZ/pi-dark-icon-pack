@@ -88,6 +88,6 @@ emulator before submitting.
 
 ## License 📜
 
-The icon designs, wallpapers, branding, vector files, and custom configuration are **proprietary** — see [LICENSE](LICENSE). You may not redistribute or reuse the artwork.
+The app, source code, icon designs, vector files, PNGs, and branding are licensed under [CC BY-NC-SA 4.0](LICENSE). You may use, share, and fork this project, including its icons, as long as you credit nobodyPerfecZ, do not use it commercially, and release your version under the same license. See [NOTICE](NOTICE) for attribution details and exclusions. App names and logos shown in the icons belong to their respective owners and are not covered by this license.
 
 The app is built with [Jetpack Compose](https://developer.android.com/jetpack/compose) and [Material 3](https://m3.material.io), licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). It uses [Space Grotesk](https://floriankarsten.github.io/space-grotesk/), licensed under the [SIL Open Font License 1.1](docs/fonts).
