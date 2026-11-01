@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 from pathlib import Path
 
+from loguru import logger
+
 from banner import print_banner
 from icon_defs import CATEGORIES, load_icons
 
@@ -84,7 +86,7 @@ def main() -> None:
     theme_resources_content += "</Theme>\n"
     write_both("theme_resources.xml", theme_resources_content)
 
-    print(
+    logger.success(
         "Successfully generated appfilter.xml, drawable.xml, and theme_resources.xml!"
     )
 

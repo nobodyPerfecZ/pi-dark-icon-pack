@@ -2,6 +2,8 @@
 import sys
 from pathlib import Path
 
+from loguru import logger
+
 from banner import print_banner
 from icon_defs import load_icons
 
@@ -38,9 +40,9 @@ def main(requested: list[str]) -> None:
         sys.exit(f"Unknown icon names: {', '.join(unknown)}")
     for name in names:
         (svg_dir / f"{name}.svg").write_text(make_svg(icons[name]))
-        print(f"Created {name}.svg")
+        logger.info("Created {}.svg", name)
 
-    print(f"{len(names)} SVG icons successfully generated!")
+    logger.success("{} SVG icons successfully generated!", len(names))
 
 
 if __name__ == "__main__":

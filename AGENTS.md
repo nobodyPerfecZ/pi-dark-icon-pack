@@ -93,7 +93,7 @@ that happens to be committed.
 ├── build.gradle                # Spotless config + shared SDK levels (ext block)
 ├── settings.gradle
 ├── gradle.properties
-├── pyproject.toml, uv.lock     # Python env for scripts/ (cairosvg, ruff). .venv/ is untracked
+├── pyproject.toml, uv.lock     # Python env for scripts/ (cairosvg, loguru, ruff). .venv/ is untracked
 ├── README.md
 ├── CLAUDE.md                   # Points at this file
 └── AGENTS.md
