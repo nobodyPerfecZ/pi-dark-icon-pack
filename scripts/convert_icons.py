@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import argparse
 import sys
 from pathlib import Path
 from types import ModuleType
@@ -13,6 +14,18 @@ OUT_DIR = PROJECT_DIR / "app" / "src" / "main" / "res" / "drawable-nodpi"
 ICON_SIZE = 192
 
 
+def parse_args() -> argparse.Namespace:
+    """Parse the icon names from the command line."""
+    parser = argparse.ArgumentParser(description="Render icons/svg/ to PNG drawables.")
+    parser.add_argument(
+        "icons",
+        nargs="*",
+        metavar="ICON",
+        help="drawable names to render, e.g. ic_aqua (default: every icon)",
+    )
+    return parser.parse_args()
+
+
 def load_cairosvg() -> ModuleType:
     """Import cairosvg, exiting with a hint when it is not installed."""
     try:
@@ -23,8 +36,14 @@ def load_cairosvg() -> ModuleType:
     return cairosvg
 
 
-def find_svgs() -> list[Path]:
-    """Return every SVG in icons/svg/, exiting when there are none."""
+def find_svgs(requested: list[str]) -> list[Path]:
+    """Return the requested SVGs, or all of them, exiting when there are none."""
+    if requested:
+        svg_files = [SVG_DIR / f"{name}.svg" for name in requested]
+        unknown = [svg.stem for svg in svg_files if not svg.is_file()]
+        if unknown:
+            sys.exit(f"Unknown icon names: {', '.join(unknown)}")
+        return svg_files
     svg_files = sorted(SVG_DIR.glob("*.svg"))
     if not svg_files:
         logger.warning(f"No SVG files found in {SVG_DIR}")
@@ -58,17 +77,18 @@ def convert_svgs(cairosvg: ModuleType, svg_files: list[Path]) -> int:
     return sum(convert_svg(cairosvg, svg_file) for svg_file in svg_files)
 
 
-def main() -> None:
-    """Render every SVG in icons/svg/ to a PNG drawable."""
+def main(requested: list[str]) -> None:
+    """Render the requested SVGs, or every SVG when none are requested."""
     print_banner(
         "~ DARK ICON PACK", subtitle="convert_icons.py - icons/svg/ -> drawable-nodpi/"
     )
     cairosvg = load_cairosvg()
-    svg_files = find_svgs()
+    svg_files = find_svgs(requested)
     converted = convert_svgs(cairosvg, svg_files)
     logger.info(f"Done: {converted} converted, {len(svg_files) - converted} failed.")
     logger.info(f"Output: {OUT_DIR}")
 
 
 if __name__ == "__main__":
-    main()
+    args = parse_args()
+    main(args.icons)
