@@ -74,7 +74,7 @@ notes. The scripts in `scripts/` build everything else from those files:
 | Script                                | Purpose                                                                                                          |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/`                                                                        |
-| `convert_icons.py` / `convert-icons.sh` | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                             |
+| `convert_icons.py`                    | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                              |
 | `generate_xmls.py`                    | Regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `res/xml/` and `assets/`            |
 
 ## Development 🔧
