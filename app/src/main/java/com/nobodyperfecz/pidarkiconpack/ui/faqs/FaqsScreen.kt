@@ -23,7 +23,6 @@ private val FAQS =
         R.string.faq_apply_question to R.string.faq_apply_answer,
         R.string.faq_old_icon_question to R.string.faq_old_icon_answer,
         R.string.faq_missing_app_question to R.string.faq_missing_app_answer,
-        R.string.faq_icon_changed_question to R.string.faq_icon_changed_answer,
         R.string.faq_logo_mismatch_question to R.string.faq_logo_mismatch_answer,
         R.string.faq_launcher_support_question to R.string.faq_launcher_support_answer,
     )
