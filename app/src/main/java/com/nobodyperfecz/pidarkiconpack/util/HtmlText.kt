@@ -2,6 +2,7 @@ package com.nobodyperfecz.pidarkiconpack.util
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.AnnotatedString
 import androidx.core.text.HtmlCompat
@@ -13,7 +14,9 @@ import androidx.core.text.HtmlCompat
 @Composable
 fun rememberHtmlText(resId: Int): AnnotatedString {
     val context = LocalContext.current
-    return remember(resId) {
+    // Keyed on the configuration too: a language switch updates it in place without a recreate.
+    val configuration = LocalConfiguration.current
+    return remember(resId, configuration) {
         val spanned =
             HtmlCompat.fromHtml(context.getString(resId), HtmlCompat.FROM_HTML_MODE_LEGACY)
         AnnotatedString(spanned.toString().trimEnd())

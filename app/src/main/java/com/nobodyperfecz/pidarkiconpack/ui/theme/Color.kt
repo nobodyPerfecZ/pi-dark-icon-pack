@@ -33,6 +33,14 @@ private val DarkSelected = Color(0x1FD6DDF7)
 /** The charcoal circle every pack glyph is drawn on — used as the icon-tile backdrop. */
 val IconTileCharcoal = Color(0xFF313133)
 
+/** Official flag colours for the language previews in Settings; fixed in both themes. */
+val FlagUkBlue = Color(0xFF012169)
+val FlagUkRed = Color(0xFFC8102E)
+val FlagWhite = Color(0xFFFFFFFF)
+val FlagGermanyBlack = Color(0xFF000000)
+val FlagGermanyRed = Color(0xFFDD0000)
+val FlagGermanyGold = Color(0xFFFFCE00)
+
 val LightColors =
     lightColorScheme(
         primary = LightAccent,

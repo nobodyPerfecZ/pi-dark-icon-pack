@@ -1,13 +1,35 @@
 package com.nobodyperfecz.pidarkiconpack.data
 
+import android.app.LocaleManager
 import android.app.UiModeManager
 import android.content.Context
+import android.content.res.Configuration
 import android.os.Build
+import android.os.LocaleList
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
+import java.util.Locale
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+
+/** The languages the app ships strings for; [tag] is empty for "follow the system". */
+enum class AppLanguage(val tag: String, val labelRes: Int) {
+    SYSTEM("", R.string.language_system),
+    ENGLISH("en", R.string.language_english),
+    GERMAN("de", R.string.language_german);
+
+    companion object {
+        val DEFAULT = SYSTEM
+
+        /** Matches on the language alone, so a regional tag such as `de-AT` still picks German. */
+        fun fromTag(tag: String?): AppLanguage {
+            if (tag.isNullOrEmpty()) return DEFAULT
+            val language = Locale.forLanguageTag(tag).language
+            return entries.firstOrNull { it.tag.isNotEmpty() && it.tag == language } ?: DEFAULT
+        }
+    }
+}
 
 enum class ThemeMode(val labelRes: Int) {
     SYSTEM(R.string.theme_system),
@@ -22,16 +44,19 @@ enum class ThemeMode(val labelRes: Int) {
     }
 }
 
-/** Two scalars in SharedPreferences — DataStore would be more machinery than this needs. */
+/** A few scalars in SharedPreferences — DataStore would be more machinery than this needs. */
 class SettingsRepository(private val context: Context) {
 
-    private val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
     private val _themeMode = MutableStateFlow(ThemeMode.fromName(prefs.getString(KEY_THEME, null)))
     val themeMode: StateFlow<ThemeMode> = _themeMode.asStateFlow()
 
     private val _iconShape = MutableStateFlow(IconShape.fromName(prefs.getString(KEY_SHAPE, null)))
     val iconShape: StateFlow<IconShape> = _iconShape.asStateFlow()
+
+    private val _language = MutableStateFlow(readLanguage())
+    val language: StateFlow<AppLanguage> = _language.asStateFlow()
 
     init {
         // Also catches up installs that picked their theme before the splash followed it.
@@ -67,8 +92,57 @@ class SettingsRepository(private val context: Context) {
         _iconShape.value = shape
     }
 
-    private companion object {
-        const val KEY_THEME = "theme_mode"
-        const val KEY_SHAPE = "icon_shape"
+    /**
+     * On API 33+ the choice goes to the system's per-app language, which persists it, hands the
+     * activity the new locale (it declares `locale` in configChanges, so Compose just recomposes)
+     * and shows it under the app's language in system settings. Older versions only store it; the
+     * caller recreates the activity and [localizedContext] applies it.
+     */
+    fun setLanguage(language: AppLanguage) {
+        prefs.edit().putString(KEY_LANGUAGE, language.tag).apply()
+        _language.value = language
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            context.getSystemService(LocaleManager::class.java)?.applicationLocales =
+                LocaleList.forLanguageTags(language.tag)
+        }
+    }
+
+    /** Picks up a language chosen in the system's per-app language screen instead of here. */
+    fun refreshLanguage() {
+        _language.value = readLanguage()
+    }
+
+    private fun readLanguage(): AppLanguage {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            val locales =
+                context.getSystemService(LocaleManager::class.java)?.applicationLocales
+                    ?: return AppLanguage.DEFAULT
+            return AppLanguage.fromTag(locales.takeUnless { it.isEmpty }?.get(0)?.toLanguageTag())
+        }
+        return AppLanguage.fromTag(prefs.getString(KEY_LANGUAGE, null))
+    }
+
+    companion object {
+        private const val PREFS = "settings"
+        private const val KEY_THEME = "theme_mode"
+        private const val KEY_SHAPE = "icon_shape"
+        private const val KEY_LANGUAGE = "language"
+
+        /**
+         * Below API 33 there is no per-app language, so the activity wraps its base context in the
+         * stored one. From 33 on the system does this itself and [base] is returned unchanged.
+         */
+        fun localizedContext(base: Context): Context {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) return base
+            val tag =
+                base.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY_LANGUAGE, null)
+            val language = AppLanguage.fromTag(tag)
+            if (language == AppLanguage.SYSTEM) return base
+            val config =
+                Configuration(base.resources.configuration).apply {
+                    setLocales(LocaleList(Locale.forLanguageTag(language.tag)))
+                }
+            return base.createConfigurationContext(config)
+        }
     }
 }
