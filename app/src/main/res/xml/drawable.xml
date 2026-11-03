@@ -469,14 +469,23 @@
 
     <category title="Ordner" />
     <item drawable="ic_folder" />
+    <item drawable="ic_folder_arbeit" />
     <item drawable="ic_folder_bildung" />
     <item drawable="ic_folder_chatbots" />
+    <item drawable="ic_folder_essen" />
     <item drawable="ic_folder_finanzen" />
+    <item drawable="ic_folder_fotos" />
     <item drawable="ic_folder_gaming" />
     <item drawable="ic_folder_gesundheit" />
+    <item drawable="ic_folder_musik" />
+    <item drawable="ic_folder_navigation" />
+    <item drawable="ic_folder_news" />
     <item drawable="ic_folder_reisen" />
     <item drawable="ic_folder_shopping" />
+    <item drawable="ic_folder_smarthome" />
     <item drawable="ic_folder_social" />
+    <item drawable="ic_folder_system" />
     <item drawable="ic_folder_tools" />
+    <item drawable="ic_folder_video" />
 
 </resources>
