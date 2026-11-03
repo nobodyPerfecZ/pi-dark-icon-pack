@@ -1,0 +1,22 @@
+package com.nobodyperfecz.pidarkiconpack.ui
+
+import com.nobodyperfecz.pidarkiconpack.R
+
+/** Every screen the app can navigate to. Bottom-bar entries are the ones with an [iconRes]. */
+enum class Destination(val route: String, val titleRes: Int, val iconRes: Int? = null) {
+    HOME("home", R.string.nav_home, R.drawable.ic_nav_home),
+    ICONS("icons", R.string.nav_icons, R.drawable.ic_nav_icons),
+    APPLY("apply", R.string.nav_apply, R.drawable.ic_nav_apply),
+    REQUEST("request", R.string.nav_request, R.drawable.ic_nav_request),
+    SETTINGS("settings", R.string.nav_settings),
+    FAQS("faqs", R.string.nav_faqs),
+    ABOUT("about", R.string.nav_about),
+    LICENSES("licenses", R.string.nav_licenses);
+
+    companion object {
+        val bottomBar = listOf(HOME, ICONS, APPLY, REQUEST)
+
+        /** Resolves the `nd_destination` extra carried by the launcher shortcuts. */
+        fun fromShortcut(value: String?): Destination? = entries.firstOrNull { it.route == value }
+    }
+}

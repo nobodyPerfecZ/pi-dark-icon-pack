@@ -1,5 +1,5 @@
 # No glyph: this icon is the PNG in res/drawable-nodpi/, it has no SVG source.
 category = "Launchers"
 components = [
-    "com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity",
+    "com.nobodyperfecz.pidarkiconpack/com.nobodyperfecz.pidarkiconpack.activities.MainActivity",
 ]

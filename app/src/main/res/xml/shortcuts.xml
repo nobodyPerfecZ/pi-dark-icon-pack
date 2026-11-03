@@ -13,8 +13,8 @@
         android:shortcutShortLabel="@string/shortcut_apply">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="com.nobodyperfecz.darkiconpack.activities.MainActivity"
-            android:targetPackage="com.nobodyperfecz.darkiconpack">
+            android:targetClass="com.nobodyperfecz.pidarkiconpack.activities.MainActivity"
+            android:targetPackage="com.nobodyperfecz.pidarkiconpack">
             <extra
                 android:name="nd_destination"
                 android:value="apply" />
@@ -29,8 +29,8 @@
         android:shortcutShortLabel="@string/shortcut_request">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="com.nobodyperfecz.darkiconpack.activities.MainActivity"
-            android:targetPackage="com.nobodyperfecz.darkiconpack">
+            android:targetClass="com.nobodyperfecz.pidarkiconpack.activities.MainActivity"
+            android:targetPackage="com.nobodyperfecz.pidarkiconpack">
             <extra
                 android:name="nd_destination"
                 android:value="request" />

@@ -2,10 +2,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
     <!-- YOUR ICON PACK NAME -->
-    <string name="app_name">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="app_name">Pi Dark - Icon Pack</string>
 
-    <string name="theme_title">nobodyPerfecZ Dark Icon Pack</string>
-    <string name="theme_name">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="theme_title">Pi Dark - Icon Pack</string>
+    <string name="theme_name">Pi Dark - Icon Pack</string>
 
     <string name="theme_author">nobodyPerfecZ</string>
     <string name="developer_name">nobodyPerfecZ</string>
@@ -24,6 +24,6 @@
     <string name="theme_preview1">preview1</string>
     <string name="theme_preview2">preview2</string>
 
-    <string name="iconpack">com.nobodyperfecz.darkiconpack</string>
+    <string name="iconpack">com.nobodyperfecz.pidarkiconpack</string>
 
 </resources>

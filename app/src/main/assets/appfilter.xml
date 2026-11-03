@@ -257,6 +257,22 @@
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.BackgroundedLauncherBrokenHeart}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.ExtendedLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.FixedRetentionChallengeLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncherEyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlobFishLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBoneLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBoneLauncherBone}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveBufferingLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveChickenLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveChickenLauncherChicken}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveHorrorLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveHorrorLauncherScream}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveRockLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveRockLauncherRock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveScreamLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.InactiveScreamLauncherScream}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.LaunchActivity}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.LoginActivity}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver1Launcher}" drawable="ic_duolingo" />
@@ -269,63 +285,188 @@
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver8Launcher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver9Launcher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher1}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher10}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher2}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher3}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher4}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher5}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher6}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher7}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher8}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher9}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1ExclamationMarks}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1FrozenFace}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1IceCube}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1Siren}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1Snowflake}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2EmojiQuestionMark}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2ExclamationMarks}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2FrozenFace}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2IceCube}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2Siren}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2Snowflake}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3FrozenFace}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3IceCube}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3Siren}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3Snowflake}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4FrozenFace}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4IceCube}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher4Snowflake}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5FrozenFace}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5IceCube}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher5Snowflake}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6FrozenFace}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6IceCube}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher6Snowflake}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakRepairLauncher1}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakRepairLauncher2}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakRepairLauncher3}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2AlarmClockPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2EmojiQuestionMark}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarks}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarksPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Eyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Hourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Interrobang}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClockPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3EmojiQuestionMark}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarksPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Eyes}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Hourglass}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Interrobang}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClockPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4ExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Eyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLighting}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingAlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingAlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingEmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingEyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingHourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingInterrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingSiren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingSirenPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Hourglass}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Interrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5AlarmClockPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5ExclamationMarksPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Eyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLighting}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingAlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingAlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingEmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingEyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingHourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingInterrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingSiren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingSirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Hourglass}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Interrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6AlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarks}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6Eyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLighting}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingAlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingAlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingEmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingEyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingHourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingInterrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingSiren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingSirenPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6Hourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6Interrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7AlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7AlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7EmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7ExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7ExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7Eyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLighting}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingAlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingAlarmClockPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingEmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingExclamationMarksPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingEyes}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingHourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingInterrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingSiren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingSirenPrefix}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7Hourglass}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7Interrobang}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7Siren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7SirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClock}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClockPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherEmojiQuestionMark}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherExclamationMarks}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherExclamationMarksPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherEyes}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherHourglass}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherInterrobang}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherSiren}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherSirenPrefix}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.StreakSocietyLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedCryLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedCryLauncherBrokenHeart}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedSickLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncher}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncherDroplet}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.adobe.captivateprime/com.adobe.captivateprime.MainActivity}" drawable="ic_learning_manager" />
     <item component="ComponentInfo{com.leetcode.android/com.lc.leetcode.MainActivity}" drawable="ic_leetcode" />
     <item component="ComponentInfo{com.leetcode.android/com.leetcode.android.MainActivity}" drawable="ic_leetcode" />
@@ -1713,7 +1854,7 @@
 
     <!-- Launchers -->
     <item component="ComponentInfo{bitpit.launcher/bitpit.launcher.ui.HomeActivity}" drawable="ic_niagara_launcher" />
-    <item component="ComponentInfo{com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity}" drawable="ic_nobodyperfecz" />
+    <item component="ComponentInfo{com.nobodyperfecz.pidarkiconpack/com.nobodyperfecz.pidarkiconpack.activities.MainActivity}" drawable="ic_nobodyperfecz" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher2.Launcher}" drawable="ic_nova_launcher" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity}" drawable="ic_nova_launcher" />
     <item component="ComponentInfo{com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity}" drawable="ic_nova_launcher" />

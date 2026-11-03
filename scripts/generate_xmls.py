@@ -18,7 +18,7 @@ def write_both(filename: str, content: str) -> None:
 
 def main() -> None:
     print_banner(
-        "~ DARK ICON PACK",
+        "~ PI DARK",
         subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
     )
     XML_DIR.mkdir(parents=True, exist_ok=True)
@@ -73,7 +73,7 @@ def main() -> None:
     # 3. Generate theme_resources.xml
     theme_resources_content = """<?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
-    <Label value="nobodyPerfecZ Dark Icon Pack" />
+    <Label value="Pi Dark - Icon Pack" />
 
 """
     for category in mapped:

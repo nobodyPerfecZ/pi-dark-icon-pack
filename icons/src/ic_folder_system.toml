@@ -1,0 +1,10 @@
+category = "Ordner"
+glyph = """<rect x="46" y="60" width="100" height="8" rx="4" fill="#D6DDF7"/>
+    <rect x="46" y="92" width="100" height="8" rx="4" fill="#D6DDF7"/>
+    <rect x="46" y="124" width="100" height="8" rx="4" fill="#D6DDF7"/>
+    <circle cx="72" cy="64" r="16" fill="#313133"/>
+    <circle cx="72" cy="64" r="11" fill="#D6DDF7"/>
+    <circle cx="120" cy="96" r="16" fill="#313133"/>
+    <circle cx="120" cy="96" r="11" fill="#D6DDF7"/>
+    <circle cx="86" cy="128" r="16" fill="#313133"/>
+    <circle cx="86" cy="128" r="11" fill="#D6DDF7"/>"""

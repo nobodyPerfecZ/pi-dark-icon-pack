@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
-    <Label value="nobodyPerfecZ Dark Icon Pack" />
+    <Label value="Pi Dark - Icon Pack" />
 
     <!-- Google -->
     <AppIcon name="com.android.chrome/com.android.chrome.Main" image="ic_chrome" />
@@ -254,6 +254,22 @@
     <AppIcon name="com.duolingo/com.duolingo.app.BackgroundedLauncherBrokenHeart" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.ExtendedLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.FixedRetentionChallengeLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncherEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBlobFishLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBoneLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBoneLauncherBone" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveBufferingLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveChickenLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveChickenLauncherChicken" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveDarkLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveHorrorLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveHorrorLauncherScream" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveRockLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveRockLauncherRock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveScreamLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.InactiveScreamLauncherScream" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.LaunchActivity" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.LoginActivity" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver1Launcher" image="ic_duolingo" />
@@ -266,63 +282,188 @@
     <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver8Launcher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.PreStreakSaver9Launcher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher1" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher10" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher2" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher3" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher4" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher5" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher6" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher7" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher8" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.SeasonalLauncher9" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1ExclamationMarks" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1IceCube" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1Siren" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher1Snowflake" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2EmojiQuestionMark" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2ExclamationMarks" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2FrozenFace" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2IceCube" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2Siren" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher2Snowflake" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3FrozenFace" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3IceCube" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3Siren" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher3Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4IceCube" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher4Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5IceCube" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher5Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6FrozenFace" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6IceCube" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakFrozenLauncher6Snowflake" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakRepairLauncher1" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakRepairLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakRepairLauncher3" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2AlarmClockPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2EmojiQuestionMark" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarks" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarksPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Hourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Interrobang" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher2SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClockPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3EmojiQuestionMark" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarksPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Eyes" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Hourglass" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Interrobang" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher3SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClockPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4ExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLighting" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingAlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingHourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingSiren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4FixedLightingSirenPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4Hourglass" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher4SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5AlarmClockPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5ExclamationMarksPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLighting" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingAlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingHourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingSiren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5FixedLightingSirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Hourglass" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher5SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6AlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarks" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLighting" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingAlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingHourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingSiren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6FixedLightingSirenPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6Hourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6Interrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher6SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7AlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7AlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7EmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7ExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7ExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7Eyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLighting" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingAlarmClockPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingExclamationMarksPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingEyes" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingHourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingSiren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7FixedLightingSirenPrefix" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7Hourglass" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7Interrobang" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7Siren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncher7SirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClock" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClockPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherEmojiQuestionMark" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherExclamationMarks" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherExclamationMarksPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherEyes" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherHourglass" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherInterrobang" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherSiren" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.StreakSaverLauncherSirenPrefix" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.StreakSocietyLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedCryLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedCryLauncherBrokenHeart" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedSickLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedStuffLauncher" image="ic_duolingo" />
+    <AppIcon name="com.duolingo/com.duolingo.app.UnhingedStuffLauncherDroplet" image="ic_duolingo" />
     <AppIcon name="com.adobe.captivateprime/com.adobe.captivateprime.MainActivity" image="ic_learning_manager" />
     <AppIcon name="com.leetcode.android/com.lc.leetcode.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.leetcode.android/com.leetcode.android.MainActivity" image="ic_leetcode" />
@@ -1710,7 +1851,7 @@
 
     <!-- Launchers -->
     <AppIcon name="bitpit.launcher/bitpit.launcher.ui.HomeActivity" image="ic_niagara_launcher" />
-    <AppIcon name="com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity" image="ic_nobodyperfecz" />
+    <AppIcon name="com.nobodyperfecz.pidarkiconpack/com.nobodyperfecz.pidarkiconpack.activities.MainActivity" image="ic_nobodyperfecz" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher2.Launcher" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity" image="ic_nova_launcher" />

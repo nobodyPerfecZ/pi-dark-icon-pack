@@ -62,9 +62,7 @@ def write_svgs(names: list[str], glyphs: dict[str, str]) -> None:
 
 def main(requested: list[str]) -> None:
     """Generate the requested icons, or every icon when none are requested."""
-    print_banner(
-        "~ DARK ICON PACK", subtitle="generate_svgs.py - icons/src/ -> icons/svg/"
-    )
+    print_banner("~ PI DARK", subtitle="generate_svgs.py - icons/src/ -> icons/svg/")
     glyphs = load_glyphs()
     names = select_names(requested, glyphs)
     write_svgs(names, glyphs)

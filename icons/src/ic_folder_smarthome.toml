@@ -1,0 +1,5 @@
+category = "Ordner"
+glyph = """<path d="M96 50 L148 96 L138 96 L138 138 L54 138 L54 96 L44 96 Z" fill="#D6DDF7" stroke="#D6DDF7" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M74.8 108.8 A30 30 0 0 1 117.2 108.8" fill="none" stroke="#313133" stroke-width="7" stroke-linecap="round"/>
+    <path d="M84.7 118.7 A16 16 0 0 1 107.3 118.7" fill="none" stroke="#313133" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="96" cy="129" r="5" fill="#313133"/>"""

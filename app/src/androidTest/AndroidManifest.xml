@@ -8,7 +8,7 @@
     -->
     <application>
         <activity
-            android:name="com.nobodyperfecz.darkiconpack.fixture.UnthemedActivity"
+            android:name="com.nobodyperfecz.pidarkiconpack.fixture.UnthemedActivity"
             android:exported="true"
             android:label="Zz Unthemed Fixture">
             <intent-filter>

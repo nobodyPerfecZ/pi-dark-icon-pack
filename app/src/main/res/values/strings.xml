@@ -14,7 +14,7 @@
     <string name="close">Close</string>
 
     <!-- ==== Home ==== -->
-    <string name="home_title" translatable="false">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="home_title" translatable="false">Pi Dark - Icon Pack</string>
     <string name="home_description">A sleek, dark icon pack for Android with a striking blue undertone.</string>
     <string name="start_icon_count">icons in the pack</string>
     <string name="start_coverage">of the apps on your device are covered</string>
@@ -37,7 +37,7 @@
     <string name="apply_how_to">How to apply</string>
     <string name="apply_open_launcher">Open launcher</string>
     <string name="apply_other_title">Another launcher?</string>
-    <string name="apply_manual_generic">Open your launcher\'s settings and look for “Icon pack”, “Theme” or “Look and feel”, then pick nobodyPerfecZ Dark Icon Pack.</string>
+    <string name="apply_manual_generic">Open your launcher\'s settings and look for “Icon pack”, “Theme” or “Look and feel”, then pick Pi Dark - Icon Pack.</string>
     <string name="apply_manual_nova">In Nova Launcher: Settings → Look &amp; feel → Icon style → Icon theme.</string>
     <string name="apply_manual_apex">In Apex Launcher: Settings → Theme settings → Select theme.</string>
     <string name="apply_manual_lawnchair">In Lawnchair: Home settings → General → Icon style → Icon pack.</string>
@@ -70,22 +70,24 @@
     <string name="icon_shape_rounded">Rounded square</string>
     <string name="icon_shape_square">Square</string>
     <string name="icon_shape_teardrop">Teardrop</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_english">English</string>
+    <string name="language_german">German</string>
     <string name="settings_version">Version</string>
     <string name="settings_about_desc">About the app</string>
 
     <!-- ==== FAQs ==== -->
     <string name="faq_apply_question">How do I apply the icon pack?</string>
-    <string name="faq_apply_answer">Open the Apply tab and pick your launcher. If it is listed as installed, one tap is usually enough; otherwise the app shows you where the setting lives.</string>
-    <string name="faq_old_icon_question">I applied the pack, but some apps still have their old icon.</string>
-    <string name="faq_old_icon_answer">That app is not in the pack yet. The Home tab shows how many of your apps are covered, and the Request tab lets you ask for the missing ones.</string>
-    <string name="faq_missing_app_question">Can I get an icon for an app that is missing?</string>
-    <string name="faq_missing_app_answer">Yes. Open the Request tab, pick the app and tap Request icon. It opens as a prefilled GitHub issue in your browser, with the entries needed to add the icon — review it and submit.</string>
-    <string name="faq_icon_changed_question">An icon changed after an update. Why?</string>
-    <string name="faq_icon_changed_answer">Icons are traced from an app\'s current artwork. When a brand redesigns its logo, the icon is retraced to match.</string>
+    <string name="faq_apply_answer">Open the Apply tab and pick your launcher. One tap usually does it; otherwise the app shows you where to find the setting.</string>
+    <string name="faq_old_icon_question">Why do some apps still show their old icon after applying the pack?</string>
+    <string name="faq_old_icon_answer">The pack has no icon for that app yet, or the app changed its home-screen entry. Request it in the Request tab. If it is not listed there, apply the pack again.</string>
+    <string name="faq_missing_app_question">How do I request an icon for a missing app?</string>
+    <string name="faq_missing_app_answer">Open the Request tab, select the app and tap Request icon. Review the prefilled GitHub issue and submit it.</string>
     <string name="faq_logo_mismatch_question">An icon does not match the app\'s current logo.</string>
-    <string name="faq_logo_mismatch_answer">Open the Icons tab, tap the icon and choose Request change. It opens a prefilled GitHub issue — describe what differs and submit it, and the icon is retraced from the app\'s current artwork.</string>
+    <string name="faq_logo_mismatch_answer">Tap the icon in the Icons tab and choose Request change. Describe what differs in the prefilled GitHub issue and submit it.</string>
     <string name="faq_launcher_support_question">Does the pack work on my launcher?</string>
-    <string name="faq_launcher_support_answer">Any launcher that supports third-party icon packs will work — Nova, Lawnchair, Niagara, Apex, Action, Smart and many more. Some stock launchers, including the Pixel and Nothing launchers, do not support icon packs at all.</string>
+    <string name="faq_launcher_support_answer">Yes, if your launcher supports third-party icon packs, such as Nova, Lawnchair or Niagara. The Pixel and Nothing launchers do not.</string>
 
     <!-- ==== About ==== -->
     <string name="about_title" translatable="false">NobodyPerfecZ</string>
@@ -100,7 +102,7 @@
             If my work has made your day a little easier, feel free to support the journey! ☕
         ]]>
     </string>
-    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack</string>
+    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/pi-dark-icon-pack</string>
     <string name="about_github">GitHub</string>
     <string name="about_github_desc">View the project on GitHub</string>
     <string name="about_rate">Rate and review</string>
@@ -112,7 +114,7 @@
     <string name="about_licenses_desc">About the licenses</string>
     <string name="about_privacy">Privacy</string>
     <string name="about_privacy_desc">Contact for privacy questions</string>
-    <string name="privacy_policy_link" translatable="false">mailto:nobodyperfecz@outlook.de</string>
+    <string name="privacy_policy_link" translatable="false">mailto:kontakt@nobodyperfecz.de</string>
     <string name="rate_and_review_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="share_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="licenses_description">This app uses the following open-source projects.</string>

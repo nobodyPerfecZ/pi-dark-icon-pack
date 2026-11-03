@@ -2,9 +2,12 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.6</item>
-        <item>• Neuer Paketname: Diese Version wird als neue App installiert, wende das Pack also erneut an.</item>
-        <item>• 2 neue App-Icons — 444 im Pack.</item>
+        <item>1.0.7</item>
+        <item>• Neuer Name und Paketname: Pi Dark - Icon Pack wird als neue App installiert, wende das Pack also erneut an.</item>
+        <item>• Wähle die App-Sprache in den Einstellungen: Deutsch oder Englisch, mit Flaggen-Vorschau.</item>
+        <item>• 10 neue Ordner-Icons, darunter ein schlichter Ordner als Standard — 454 im Pack.</item>
+        <item>• Das Duolingo-Icon erscheint jetzt auch bei seinen saisonalen App-Icons.</item>
+        <item>• Kürzere, klarere FAQ-Antworten.</item>
     </string-array>
 
 </resources>

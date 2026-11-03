@@ -27,7 +27,7 @@ jobs:
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     - name: Run the unit and contract tests
-      run: ./gradlew :app:testDebugUnitTest --tests '*.darkiconpack.unit.*' --tests '*.darkiconpack.contract.*' --build-cache --stacktrace
+      run: ./gradlew :app:testDebugUnitTest --tests '*.pidarkiconpack.unit.*' --tests '*.pidarkiconpack.contract.*' --build-cache --stacktrace
 
   integration:
 
@@ -49,7 +49,7 @@ jobs:
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     - name: Run the integration tests
-      run: ./gradlew :app:testDebugUnitTest --tests '*.darkiconpack.integration.*' --build-cache --stacktrace
+      run: ./gradlew :app:testDebugUnitTest --tests '*.pidarkiconpack.integration.*' --build-cache --stacktrace
 
   e2e:
 

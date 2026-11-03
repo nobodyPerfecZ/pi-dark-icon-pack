@@ -2,9 +2,12 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.6</item>
-        <item>• New package name: this version installs as a new app, so apply the pack again.</item>
-        <item>• 2 new app icons — 444 in the pack.</item>
+        <item>1.0.7</item>
+        <item>• New name and package: Pi Dark - Icon Pack installs as a new app, so apply the pack again.</item>
+        <item>• Choose the app language in Settings: English or German, with a flag preview.</item>
+        <item>• 10 new folder icons, among them a plain folder as the default — 454 in the pack.</item>
+        <item>• The Duolingo icon now also shows for its seasonal app icons.</item>
+        <item>• Shorter, clearer FAQ answers.</item>
     </string-array>
 
 </resources>
