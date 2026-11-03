@@ -1,5 +1,5 @@
 [project]
-name = "nobodyperfecz-dark-icon-pack"
+name = "pi-dark-icon-pack"
 version = "0.1.0"
 description = "A hand-crafted dark icon pack for Android"
 authors = [{ name = "Dennis Jabs" }]
@@ -24,8 +24,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack"
-Issues = "https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues"
+Homepage = "https://github.com/nobodyPerfecZ/pi-dark-icon-pack"
+Issues = "https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues"
 
 [tool.ruff]
 line-length = 88

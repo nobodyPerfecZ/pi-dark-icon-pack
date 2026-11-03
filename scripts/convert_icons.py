@@ -80,7 +80,7 @@ def convert_svgs(cairosvg: ModuleType, svg_files: list[Path]) -> int:
 def main(requested: list[str]) -> None:
     """Render the requested SVGs, or every SVG when none are requested."""
     print_banner(
-        "~ DARK ICON PACK", subtitle="convert_icons.py - icons/svg/ -> drawable-nodpi/"
+        "~ PI DARK", subtitle="convert_icons.py - icons/svg/ -> drawable-nodpi/"
     )
     cairosvg = load_cairosvg()
     svg_files = find_svgs(requested)

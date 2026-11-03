@@ -14,7 +14,7 @@
     <string name="close">Close</string>
 
     <!-- ==== Home ==== -->
-    <string name="home_title" translatable="false">nobodyPerfecZ Dark Icon Pack</string>
+    <string name="home_title" translatable="false">Pi Dark - Icon Pack</string>
     <string name="home_description">A sleek, dark icon pack for Android with a striking blue undertone.</string>
     <string name="start_icon_count">icons in the pack</string>
     <string name="start_coverage">of the apps on your device are covered</string>
@@ -37,7 +37,7 @@
     <string name="apply_how_to">How to apply</string>
     <string name="apply_open_launcher">Open launcher</string>
     <string name="apply_other_title">Another launcher?</string>
-    <string name="apply_manual_generic">Open your launcher\'s settings and look for “Icon pack”, “Theme” or “Look and feel”, then pick nobodyPerfecZ Dark Icon Pack.</string>
+    <string name="apply_manual_generic">Open your launcher\'s settings and look for “Icon pack”, “Theme” or “Look and feel”, then pick Pi Dark - Icon Pack.</string>
     <string name="apply_manual_nova">In Nova Launcher: Settings → Look &amp; feel → Icon style → Icon theme.</string>
     <string name="apply_manual_apex">In Apex Launcher: Settings → Theme settings → Select theme.</string>
     <string name="apply_manual_lawnchair">In Lawnchair: Home settings → General → Icon style → Icon pack.</string>
@@ -100,7 +100,7 @@
             If my work has made your day a little easier, feel free to support the journey! ☕
         ]]>
     </string>
-    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack</string>
+    <string name="about_github_url" translatable="false">https://github.com/nobodyPerfecZ/pi-dark-icon-pack</string>
     <string name="about_github">GitHub</string>
     <string name="about_github_desc">View the project on GitHub</string>
     <string name="about_rate">Rate and review</string>

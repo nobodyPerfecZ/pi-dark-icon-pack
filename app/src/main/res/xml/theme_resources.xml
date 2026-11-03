@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
-    <Label value="nobodyPerfecZ Dark Icon Pack" />
+    <Label value="Pi Dark - Icon Pack" />
 
     <!-- Google -->
     <AppIcon name="com.android.chrome/com.android.chrome.Main" image="ic_chrome" />
@@ -1710,7 +1710,7 @@
 
     <!-- Launchers -->
     <AppIcon name="bitpit.launcher/bitpit.launcher.ui.HomeActivity" image="ic_niagara_launcher" />
-    <AppIcon name="com.nobodyperfecz.darkiconpack/com.nobodyperfecz.darkiconpack.activities.MainActivity" image="ic_nobodyperfecz" />
+    <AppIcon name="com.nobodyperfecz.pidarkiconpack/com.nobodyperfecz.pidarkiconpack.activities.MainActivity" image="ic_nobodyperfecz" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher2.Launcher" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.LauncherWallpaperPickerActivity" image="ic_nova_launcher" />
     <AppIcon name="com.teslacoilsw.launcher/com.android.launcher3.WallpaperCropActivity" image="ic_nova_launcher" />

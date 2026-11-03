@@ -182,4 +182,4 @@ def print_banner(
 
 
 if __name__ == "__main__":
-    print_banner("~ DARK ICON PACK", subtitle="banner preview")
+    print_banner("~ PI DARK", subtitle="banner preview")

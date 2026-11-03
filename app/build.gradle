@@ -6,10 +6,10 @@ plugins {
 android {
     compileSdk = rootProject.ext.CompileSdk
 
-    namespace 'com.nobodyperfecz.darkiconpack'
+    namespace 'com.nobodyperfecz.pidarkiconpack'
 
     defaultConfig {
-        applicationId 'com.nobodyperfecz.darkiconpack'
+        applicationId 'com.nobodyperfecz.pidarkiconpack'
         minSdkVersion rootProject.ext.MinSdk
         targetSdkVersion rootProject.ext.TargetSdk
         versionCode 1

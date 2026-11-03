@@ -4,7 +4,7 @@ This file provides guidance to AI systems when working on the code in this repos
 
 ## Project Overview
 
-**nobodyperfecz-dark-icon-pack** is an Android icon pack: flat charcoal circles with soft periwinkle
+**pi-dark-icon-pack** is an Android icon pack: flat charcoal circles with soft periwinkle
 glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
 ## Project Structure
@@ -19,7 +19,7 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 │       │   ├── appfilter.xml, drawable.xml, theme_resources.xml  # GENERATED
 │       │   ├── themecfg.xml, desk.xml, app_func_theme.xml        # GO Launcher placeholders
 │       │   └── READ_ME_IMPORTANT.txt
-│       ├── java/com/nobodyperfecz/darkiconpack/
+│       ├── java/com/nobodyperfecz/pidarkiconpack/
 │       │   ├── IconPackApplication.kt, AppContainer.kt  # Application, repository holder
 │       │   ├── activities/MainActivity.kt               # The ONLY activity
 │       │   ├── ui/             # AppRoot, navigation, theme, components, one package per screen
@@ -51,8 +51,6 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 │   ├── brand/                  # Hand-authored dashboard artwork
 │   └── ic_launcher.svg
 ├── docs/
-│   ├── superpowers/specs/      # Original design spec, colours are historical
-│   ├── superpowers/plans/
 │   ├── images/                 # README logo and preview
 │   └── fonts/                  # Space Grotesk licence
 ├── .github/
@@ -85,8 +83,8 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 - **Device tests (emulator):** `./gradlew :app:connectedDebugAndroidTest`
   - **Device tests (real device):**
   1. `./gradlew :app:installDebug :app:installDebugAndroidTest`
-  2. `adb shell am instrument -w com.nobodyperfecz.darkiconpack.test/androidx.test.runner.AndroidJUnitRunner`
-  3. `adb uninstall com.nobodyperfecz.darkiconpack.test`
+  2. `adb shell am instrument -w com.nobodyperfecz.pidarkiconpack.test/androidx.test.runner.AndroidJUnitRunner`
+  3. `adb uninstall com.nobodyperfecz.pidarkiconpack.test`
 
 ### Python
 

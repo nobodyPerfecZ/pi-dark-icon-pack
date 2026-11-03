@@ -1,17 +1,17 @@
 <div align="center">
   <img src="docs/images/logo.png" alt="Logo" height="300" />
-  <h3>nobodyPerfecZ Dark Icon Pack 🌑</h3>
+  <h3>Pi Dark - Icon Pack 🌑</h3>
 </div>
 
 ---
 
 <div align="center">
     <h4> A hand-crafted dark icon pack for Android </h4>
-    <a href="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/build.yml">
-        <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/build.yml/badge.svg" alt="Build">
+    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yml">
+        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yml/badge.svg" alt="Build">
     </a>
-    <a href="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml">
-        <img src="https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
+    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yml">
+        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
     <img src="https://img.shields.io/badge/icons-444-d6def8" alt="Icon Count">
@@ -50,9 +50,9 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
 ## Installation ⚙️
 
 Download the signed APK from the
-[latest release](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/releases/latest).
+[latest release](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/releases/latest).
 
-> ⚠️ **Important**: v1.0.6 changed the app ID to `com.nobodyperfecz.darkiconpack`, so older versions
+> ⚠️ **Important**: the app ID changed to `com.nobodyperfecz.pidarkiconpack` after v1.0.6, so older versions
 > do not update. Install the new version separately, apply the pack again, then uninstall the old app.
 
 Or build the APK yourself with Gradle:
@@ -68,9 +68,9 @@ The APK lands in `app/build/outputs/apk/debug/`.
 ## Usage 🚀
 
 1. Install the APK on your device
-2. Open your launcher's settings and select **nobodyPerfecZ Dark Icon Pack** as the icon pack.
+2. Open your launcher's settings and select **Pi Dark - Icon Pack** as the icon pack.
 3. Missing an icon? Open the app, pick the apps under **Request**, and it opens a prefilled
-   [icon request issue](https://github.com/nobodyPerfecZ/nobodyperfecz-dark-icon-pack/issues/new?template=icon_request.md) for you
+   [icon request issue](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues/new?template=icon_request.md) for you
 
 ## Icon Workflow 🎨
 
