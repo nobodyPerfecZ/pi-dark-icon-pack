@@ -1,6 +1,8 @@
 package com.nobodyperfecz.pidarkiconpack.activities
 
+import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -13,6 +15,7 @@ import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.splashscreen.SplashScreenViewProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.appContainer
+import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.ThemeMode
 import com.nobodyperfecz.pidarkiconpack.ui.AppRoot
 import com.nobodyperfecz.pidarkiconpack.ui.Destination
@@ -35,6 +38,10 @@ class MainActivity : ComponentActivity() {
      */
     private var keepSplash = true
 
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(SettingsRepository.localizedContext(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
@@ -42,10 +49,14 @@ class MainActivity : ComponentActivity() {
 
         startDestination = shortcutDestination(intent)
         val settings = appContainer.settings
+        // A language change recreates the activity; the repository outlives it and may be stale.
+        settings.refreshLanguage()
 
         // A shortcut into another tab has nothing on Home to wait for; everything else waits, but
         // never past the timeout — a slow PackageManager must not strand the user on the splash.
-        if (startDestination != Destination.HOME) keepSplash = false
+        // A recreate (e.g. the language change below API 33) shows no splash, but the condition
+        // would still hold back the first frame — a black screen until the timeout.
+        if (startDestination != Destination.HOME || savedInstanceState != null) keepSplash = false
         window.decorView.postDelayed({ keepSplash = false }, SPLASH_TIMEOUT_MS)
         splash.setKeepOnScreenCondition { keepSplash }
         splash.setOnExitAnimationListener(::animateSplashExit)
@@ -62,6 +73,13 @@ class MainActivity : ComponentActivity() {
                 AppRoot(startDestination = startDestination, onHomeLoaded = { keepSplash = false })
             }
         }
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        // `locale` is handled in place, so a change from the system's app-language screen lands
+        // here rather than in onCreate.
+        appContainer.settings.refreshLanguage()
     }
 
     override fun onNewIntent(intent: Intent) {

@@ -70,6 +70,10 @@
     <string name="icon_shape_rounded">Rounded square</string>
     <string name="icon_shape_square">Square</string>
     <string name="icon_shape_teardrop">Teardrop</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_english">English</string>
+    <string name="language_german">German</string>
     <string name="settings_version">Version</string>
     <string name="settings_about_desc">About the app</string>
 

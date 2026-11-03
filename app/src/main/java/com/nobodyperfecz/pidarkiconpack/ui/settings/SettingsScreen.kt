@@ -1,5 +1,9 @@
 package com.nobodyperfecz.pidarkiconpack.ui.settings
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
+import android.os.Build
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -46,12 +50,19 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.BuildConfig
 import com.nobodyperfecz.pidarkiconpack.R
+import com.nobodyperfecz.pidarkiconpack.data.AppLanguage
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.ThemeMode
 import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceDivider
 import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceGroup
 import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceRow
 import com.nobodyperfecz.pidarkiconpack.ui.theme.DarkColors
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagGermanyBlack
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagGermanyGold
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagGermanyRed
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagUkBlue
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagUkRed
+import com.nobodyperfecz.pidarkiconpack.ui.theme.FlagWhite
 import com.nobodyperfecz.pidarkiconpack.ui.theme.IconTileCharcoal
 import com.nobodyperfecz.pidarkiconpack.ui.theme.LightColors
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
@@ -59,7 +70,7 @@ import com.nobodyperfecz.pidarkiconpack.util.openUrl
 
 /**
  * A grouped settings list: every entry sits under the heading it belongs to, carries its own icon
- * and shows its current value as the subtitle. The two pickers open as dialogs rather than as
+ * and shows its current value as the subtitle. The pickers open as dialogs rather than as
  * sub-screens — with a handful of options each, a screen per setting would be emptier than the row
  * that led to it. About holds only the author and the build; the project links and the legal ones
  * live here, one tap from anywhere in the app rather than two.
@@ -83,6 +94,7 @@ fun SettingsScreen(
 
     val themeMode by settings.themeMode.collectAsStateWithLifecycle()
     val iconShape by settings.iconShape.collectAsStateWithLifecycle()
+    val language by settings.language.collectAsStateWithLifecycle()
 
     var picker by remember { mutableStateOf<Picker?>(null) }
 
@@ -109,6 +121,14 @@ fun SettingsScreen(
                 subtitle = stringResource(iconShape.labelRes),
                 onClick = { picker = Picker.SHAPE },
                 trailing = { IconShapePreview(iconShape) },
+            )
+            PreferenceDivider()
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_language,
+                title = stringResource(R.string.settings_language),
+                subtitle = stringResource(language.labelRes),
+                onClick = { picker = Picker.LANGUAGE },
+                trailing = { LanguagePreview(language) },
             )
         }
 
@@ -210,6 +230,30 @@ fun SettingsScreen(
                     )
                 }
             }
+        Picker.LANGUAGE ->
+            PickerDialog(
+                title = stringResource(R.string.settings_language),
+                onDismiss = { picker = null },
+            ) {
+                for (option in AppLanguage.entries) {
+                    OptionRow(
+                        label = stringResource(option.labelRes),
+                        selected = option == language,
+                        onClick = {
+                            picker = null
+                            if (option != language) {
+                                settings.setLanguage(option)
+                                // API 33+ updates the configuration in place; older versions
+                                // need the activity rebuilt around the stored locale.
+                                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+                                    context.findActivity()?.recreate()
+                                }
+                            }
+                        },
+                        preview = { LanguagePreview(option) },
+                    )
+                }
+            }
         null -> Unit
     }
 }
@@ -218,7 +262,15 @@ fun SettingsScreen(
 private enum class Picker {
     THEME,
     SHAPE,
+    LANGUAGE,
 }
+
+private tailrec fun Context.findActivity(): Activity? =
+    when (this) {
+        is Activity -> this
+        is ContextWrapper -> baseContext.findActivity()
+        else -> null
+    }
 
 @Composable
 private fun PickerDialog(
@@ -312,6 +364,50 @@ private fun ThemePreview(mode: ThemeMode) {
             }
         }
         drawRect(color = outline, style = Stroke(width = 1.dp.toPx()))
+    }
+}
+
+/**
+ * The flag of [language], cropped to the preview square. SYSTEM shows the Union Jack on the left
+ * and the German flag on the right, because that mode can be either — like [ThemePreview].
+ */
+@Composable
+private fun LanguagePreview(language: AppLanguage) {
+    val outline = MaterialTheme.colorScheme.outlineVariant
+    Canvas(modifier = Modifier.size(PREVIEW_SIZE).clip(MaterialTheme.shapes.small)) {
+        when (language) {
+            AppLanguage.ENGLISH -> drawUnionJack()
+            AppLanguage.GERMAN -> drawGermanFlag()
+            AppLanguage.SYSTEM -> {
+                clipRect(right = size.width / 2f) { drawUnionJack() }
+                clipRect(left = size.width / 2f) { drawGermanFlag() }
+            }
+        }
+        drawRect(color = outline, style = Stroke(width = 1.dp.toPx()))
+    }
+}
+
+/** Proportions of the 30-unit-high flag: white saltire 6, red saltire 2, white cross 10, red 6. */
+private fun DrawScope.drawUnionJack() {
+    val w = size.width
+    val h = size.height
+    val unit = h / 30f
+    drawRect(color = FlagUkBlue)
+    for ((color, stroke) in listOf(FlagWhite to 6f, FlagUkRed to 2f)) {
+        drawLine(color, Offset(0f, 0f), Offset(w, h), strokeWidth = stroke * unit)
+        drawLine(color, Offset(0f, h), Offset(w, 0f), strokeWidth = stroke * unit)
+    }
+    for ((color, stroke) in listOf(FlagWhite to 10f, FlagUkRed to 6f)) {
+        val half = stroke * unit / 2f
+        drawRect(color, topLeft = Offset(w / 2f - half, 0f), size = Size(half * 2f, h))
+        drawRect(color, topLeft = Offset(0f, h / 2f - half), size = Size(w, half * 2f))
+    }
+}
+
+private fun DrawScope.drawGermanFlag() {
+    val stripe = size.height / 3f
+    listOf(FlagGermanyBlack, FlagGermanyRed, FlagGermanyGold).forEachIndexed { i, color ->
+        drawRect(color, topLeft = Offset(0f, stripe * i), size = Size(size.width, stripe))
     }
 }
 
