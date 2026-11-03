@@ -112,7 +112,7 @@
     <string name="about_licenses_desc">About the licenses</string>
     <string name="about_privacy">Privacy</string>
     <string name="about_privacy_desc">Contact for privacy questions</string>
-    <string name="privacy_policy_link" translatable="false">mailto:nobodyperfecz@outlook.de</string>
+    <string name="privacy_policy_link" translatable="false">mailto:kontakt@nobodyperfecz.de</string>
     <string name="rate_and_review_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="share_link" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="licenses_description">This app uses the following open-source projects.</string>
