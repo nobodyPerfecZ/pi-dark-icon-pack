@@ -468,6 +468,7 @@
     <item drawable="ic_solo_launcher" />
 
     <category title="Ordner" />
+    <item drawable="ic_folder" />
     <item drawable="ic_folder_bildung" />
     <item drawable="ic_folder_chatbots" />
     <item drawable="ic_folder_finanzen" />
