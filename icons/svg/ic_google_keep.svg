@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <g transform="translate(95.5, 95.5) scale(1.1379) translate(-95.5, -95.5)"><rect x="56" y="52" width="80" height="88" rx="16" fill="#D6DDF7"/>
-    <circle cx="96" cy="86" r="22" fill="#313133"/>
-    <rect x="88" y="102" width="16" height="8" rx="4" fill="#313133"/>
-    <rect x="91" y="112" width="10" height="4" rx="2" fill="#313133"/></g>
+    <g transform="translate(96, 96) scale(0.352) translate(-256, -258.2)">
+        <!-- the bulb: circle (256, 220.31) r 138.34 cut flat at y 343 -->
+        <path fill="#D6DDF7" d="M 192.08 343 A 138.34 138.34 0 1 1 319.92 343 Z"/>
+        <!-- the base -->
+        <path fill="#D6DDF7" d="M 193 343 L 319 343 L 319 371.4 A 63 63 0 0 1 193 371.4 Z"/>
+        <!-- seam between bulb and base -->
+        <rect x="150" y="337" width="212" height="12" fill="#313133"/>
+        <!-- the filament pill -->
+        <path fill="#313133" d="M 246.13 291.57 L 265.87 291.57 A 25.72 25.72 0 0 1 265.87 343.01
+              L 246.13 343.01 A 25.72 25.72 0 0 1 246.13 291.57 Z"/>
+    </g>
 </svg>
