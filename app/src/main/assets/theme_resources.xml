@@ -793,6 +793,7 @@
     <AppIcon name="com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity" image="ic_adobe_express_beta" />
     <AppIcon name="com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity" image="ic_adobe_firefly" />
     <AppIcon name="com.adobe.psmobile/com.adobe.psmobile.SplashScreen" image="ic_adobe_photoshop_express" />
+    <AppIcon name="com.oakever.arrows/com.beatles.unity.delegate.unity.DelegateActivity" image="ic_amaze_go" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.android.client.HomeActivity" image="ic_amazon_music" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity" image="ic_amazon_music" />
     <AppIcon name="com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity" image="ic_amazon_music" />
@@ -845,6 +846,7 @@
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity" image="ic_joyn" />
     <AppIcon name="de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.view.SplashScreenActivity" image="ic_joyn" />
+    <AppIcon name="jp.pokemon.koiking/org.cocos2dx.cpp.AppActivity" image="ic_karpador" />
     <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity" image="ic_kicker" />
     <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity" image="ic_kicker" />
     <AppIcon name="com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity" image="ic_kicker" />
@@ -865,9 +867,11 @@
     <AppIcon name="de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity" image="ic_onefootball" />
     <AppIcon name="de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity" image="ic_onefootball" />
     <AppIcon name="de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity" image="ic_onefootball" />
+    <AppIcon name="com.mattel163.phase10/com.netease.uno.CustomOverrideActivity" image="ic_phase_10" />
     <AppIcon name="com.adobe.photoshop.retail/com.adobe.photoshop.LoadingActivity" image="ic_photoshop" />
     <AppIcon name="tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity" image="ic_pluto_tv" />
     <AppIcon name="tv.pluto.android/tv.pluto.android.EntryPoint" image="ic_pluto_tv" />
+    <AppIcon name="jp.pokemon.pokemontcgp/com.unity3d.player.UnityPlayerActivity" image="ic_pokemon_tcgp" />
     <AppIcon name="com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity" image="ic_premiere" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
@@ -880,6 +884,7 @@
     <AppIcon name="de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity" image="ic_rtl_plus" />
     <AppIcon name="de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity" image="ic_rtl_plus" />
     <AppIcon name="de.rtli.tvnow/de.rtli.everest.activity.SplashActivity" image="ic_rtl_plus" />
+    <AppIcon name="com.chess/com.chess.splash.SplashActivity" image="ic_schach" />
     <AppIcon name="com.shazam.android/com.shazam.android.Home" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.Splash" image="ic_shazam" />
     <AppIcon name="com.shazam.android/com.shazam.android.activities.Splash" image="ic_shazam" />

@@ -130,6 +130,7 @@
     <item drawable="ic_adobe_express_beta" />
     <item drawable="ic_adobe_firefly" />
     <item drawable="ic_adobe_photoshop_express" />
+    <item drawable="ic_amaze_go" />
     <item drawable="ic_amazon_music" />
     <item drawable="ic_apple_music" />
     <item drawable="ic_apple_tv" />
@@ -146,6 +147,7 @@
     <item drawable="ic_fire_tv" />
     <item drawable="ic_hbo_max" />
     <item drawable="ic_joyn" />
+    <item drawable="ic_karpador" />
     <item drawable="ic_kicker" />
     <item drawable="ic_kindle" />
     <item drawable="ic_kodi" />
@@ -153,12 +155,15 @@
     <item drawable="ic_magentatv" />
     <item drawable="ic_netflix" />
     <item drawable="ic_onefootball" />
+    <item drawable="ic_phase_10" />
     <item drawable="ic_photoshop" />
     <item drawable="ic_pluto_tv" />
+    <item drawable="ic_pokemon_tcgp" />
     <item drawable="ic_premiere" />
     <item drawable="ic_prime_video" />
     <item drawable="ic_radio_de" />
     <item drawable="ic_rtl_plus" />
+    <item drawable="ic_schach" />
     <item drawable="ic_shazam" />
     <item drawable="ic_soundcloud" />
     <item drawable="ic_sportschau" />
