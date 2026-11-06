@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # HP (com.hp.printercontrol, #420).
 #   Traced off the Play 512 tile: white ring and "hp" on blue, so white is the ink and the
 #   whole logo is kept. Coverage from the red channel (ground R 2, ink 255): 3 rings, 184

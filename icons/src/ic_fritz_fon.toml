@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 417. FRITZ!App Fon (de.avm.android.fritzapp). Turns the phone into a DECT handset on the
 #   FRITZ!Box -- calls over the home line, call list, answering machine.
 #   Components come from appfilters, not a device. Arcticons carries two:

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 403. Storytel – Hörbücher & Bücher (grit.storytel.app). Audiobook and e-book subscription app.
 #   Launcher component grit.storytel.app/grit.storytel.app.MainActivity observed from the official APK's
 #   AndroidManifest.xml (26.35, versionCode 2289319, apkpure XAPK): the only activity with MAIN +

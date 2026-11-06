@@ -1,3 +1,9 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     <defs><clipPath id="spritpreiseClip"><circle cx="96" cy="96" r="84"/></clipPath></defs>

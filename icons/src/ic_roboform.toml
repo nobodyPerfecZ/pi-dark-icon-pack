@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # RoboForm (traced from the Play Store 512 tile for com.siber.roboform).
 # The robot head is a 270x201 rounded rectangle (x 120.5-390.5, y 111-312, rx 50).
 # Two circular eyes (r = 35.5, diameter 71) sit centered vertically in the head at

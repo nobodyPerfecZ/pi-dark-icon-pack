@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 413. Tchibo: Lifestyle & Kaffee (de.tchibo.app). App of the German coffee and consumer-goods retailer.
 #   Launcher component de.tchibo.app/de.tchibo.beta.MainActivity observed from the official APK's
 #   AndroidManifest.xml (10.29.0, versionCode 100000196, apkpure XAPK): the only activity with MAIN +

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 70. ARD Mediathek
 # Traced off the 512 Play tile: the ARD wordmark plus the Das-Erste ring-and-1, all white,
 # so nothing needs a monochrome workaround. Measured -- cap height y 217-295 (78), stems 15

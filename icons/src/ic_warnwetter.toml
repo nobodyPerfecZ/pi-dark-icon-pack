@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 357. WarnWetter (de.dwd.warnapp). Deutscher Wetterdienst official weather & warning app.
 #   Launcher components de.dwd.warnapp.base.MainActivity observed directly from the official
 #   APK's AndroidManifest.xml; legacy aliases (com.min.n.MainActivity, de.dwd.warnapp.MainActivity)

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 430. Untis Mobile (com.grupet.web.app). School timetable app.
 #   Traced off the Play 512 tile: white on orange (255, 96, 51) -- a bold "U" (x 181..330,
 #   y 172..351) inside a ring of 16 radial ticks 20 wide, evenly spaced at 22.5 deg. All

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 362. Bring! (ch.publisheria.bring). Grocery shopping list & recipe companion app.
 #   Launcher component ch.publisheria.bring.activities.BringMainActivity observed directly
 #   from the official APK's AndroidManifest.xml (corroborated by Arcticons).

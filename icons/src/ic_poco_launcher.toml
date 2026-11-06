@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 287. Poco Launcher. Traced off the 512 Play tile for com.mi.android.globallauncher by
 #   masking the saturated P on the white tile; the '2.0' banner below y=385 is release
 #   chrome, not part of the mark, then vectorising that mask - the geometry is measured from

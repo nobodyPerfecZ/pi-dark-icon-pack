@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Generic folder: the default some launchers (e.g. Niagara) pick when they search the pack for "folder"
 category = "Ordner"
 glyph = """<path d="M46 70 A8 8 0 0 1 54 62 L80 62 L90 72 L138 72 A8 8 0 0 1 146 80 L146 80 L46 80 Z" fill="#D6DDF7"/>

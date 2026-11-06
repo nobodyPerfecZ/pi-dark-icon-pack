@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
+<!--
     Splash icon, from icons/brand/ic_splash_screen.svg. The platform splash draws its icon on a
     288dp canvas and masks it to the central 192dp circle, so the disc is r = 96 and the glyph keeps
     its ratio to the disc from the brand SVG (scale 1.5567 on a 576 canvas = 0.7784 here).

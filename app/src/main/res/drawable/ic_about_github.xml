@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
+<!--
   The GitHub mark, the same path the pack's own ic_github glyph is generated from
   (scripts/generate_svgs.py). It is already drawn on a 24-unit grid; the group only shrinks it to
   the inset the other rows' outline icons sit at.

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 363. Omio (com.goeuro.rosie). Travel booking platform for trains, buses, flights & ferries.
 #   Launcher component com.goeuro.rosie.app.TopLevelActivity observed from maintained
 #   appfilters (Arcticons and Lawnicons); legacy splash alias com.goeuro.rosie.activity.SplashScreenActivity.

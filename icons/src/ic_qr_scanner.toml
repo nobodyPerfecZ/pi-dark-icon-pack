@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 435. QR-Scanner (com.teacapps.barcodescanner). TeaCapps' QR & barcode scanner.
 #   Traced off the Play 512 tile: a black QR code on a white rounded card on teal
 #   (0, 150, 136). The code is a 17 x 17 grid of 20 px modules, x 86..426, y 86..426,

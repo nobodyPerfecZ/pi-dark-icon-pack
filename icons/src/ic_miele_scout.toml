@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 447. Miele Scout (de.miele.ScoutRX2, #415). Companion app for the Scout RX2/RX3 robot vacuum.
 #   Traced off the Play 512 tile: white on a red gradient (G 8..26, so the background is
 #   estimated locally before taking coverage). The lockup is the "Miele" wordmark on top

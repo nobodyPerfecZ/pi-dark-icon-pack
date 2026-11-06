@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 418. FRITZ!App TV (de.avm.android.fritzapptv). Streams the FRITZ!Box's live TV (DVB-C/S over
 #   the cable connection) to the phone.
 #   Launcher component de.avm.android.fritzapptv/de.avm.android.fritzapptv.main.MainActivity comes

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 category = "Ordner"
 glyph = """<g transform="translate(96.0, 96.0) scale(1.1744) translate(-96.0, -98.0)">
     <path d="M74 76 C74 54 118 54 118 76" fill="none" stroke="#D6DDF7" stroke-width="7" stroke-linecap="round"/>

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # C&A (com.canda.mobileapp, #419).
 #   Traced off the Play 512 tile: black serif "C&A" wordmark on white, no block or badge, so
 #   the letters are the ink. Coverage from grey (ground 255, ink 0): 6 rings, 246 nodes,

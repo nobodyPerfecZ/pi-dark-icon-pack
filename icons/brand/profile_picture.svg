@@ -1,3 +1,8 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
     <clipPath id="av2"><circle cx="256" cy="256" r="256"/></clipPath>
     <circle cx="256" cy="256" r="256" fill="#313133"/>

@@ -11,7 +11,16 @@ XML_DIR = MAIN_DIR / "res" / "xml"
 ASSETS_DIR = MAIN_DIR / "assets"
 
 
+LICENSE_COMMENT = """<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
+"""
+
+
 def write_both(filename: str, content: str) -> None:
+    content = content.replace("?>\n", f"?>\n{LICENSE_COMMENT}", 1)
     for directory in (XML_DIR, ASSETS_DIR):
         (directory / filename).write_text(content)
 

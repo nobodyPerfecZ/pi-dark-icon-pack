@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 426. TikTok Lite (com.zhiliaoapp.musically.go). Traced off the Play 512 tile: the TikTok
 #   note with a lightning bolt (x 93..167, y 76..194) off its top-left shoulder. The note is
 #   the tile's CYAN layer plus the white (min(G, B)), x 92..398, y 91..429 -- the white

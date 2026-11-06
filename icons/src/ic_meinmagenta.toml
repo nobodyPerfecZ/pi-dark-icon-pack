@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # MeinMagenta (de.telekom.android.customercenter). Retraced for #387: the old trace had
 #   dropped the "DE" and kept the bite it leaves in the T's top-right corner.
 #   Traced off the Play 512 tile: white on magenta (226, 0, 116) -- the Telekom T

@@ -10,6 +10,13 @@ from icon_defs import load_icons
 
 SVG_DIR = Path(__file__).resolve().parent.parent / "icons" / "svg"
 
+LICENSE_COMMENT = """<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->"""
+
 SVG_TAG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" '
     'width="192" height="192">'
@@ -18,7 +25,8 @@ SVG_TAG = (
 
 def make_svg(glyph_content: str) -> str:
     """Wrap a glyph in the full SVG, with the dark circle behind it."""
-    return f"""{SVG_TAG}
+    return f"""{LICENSE_COMMENT}
+{SVG_TAG}
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     {glyph_content}
 </svg>"""

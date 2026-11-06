@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 415. MyFRITZ! (de.avm.android.myfritz2). AVM's app for reaching a FRITZ!Box from outside the
 #   home network -- remote access, call list, answering machine, smart-home status.
 #   Launcher component de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity comes from

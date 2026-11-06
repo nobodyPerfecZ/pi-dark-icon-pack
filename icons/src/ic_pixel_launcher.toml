@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 284. Pixel Launcher. Traced off the 512 Play tile for
 #   com.google.android.apps.nexuslauncher (no public Play page; tile via the Wayback
 #   snapshot) by masking the white ring and G on the blue tile, then vectorising that mask -

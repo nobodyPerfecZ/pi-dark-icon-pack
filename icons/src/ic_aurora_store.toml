@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 371. Aurora Store (org.shopage.demo). Boutique clothing store demo app featuring the "Aurora Since 2019" brand lockup.
 #   Launcher components observed directly from the official APK AndroidManifest.xml:
 #   com.shopage.app.MainActivity (default launcher activity) and fallback alias org.shopage.demo.MainActivity.

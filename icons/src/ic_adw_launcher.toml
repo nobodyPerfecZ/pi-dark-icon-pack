@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 281. Adw Launcher. Traced off the 512 Play tile for org.adw.launcher by masking the
 #   neutral mark on the orange disc: low saturation, mid-to-high value, which keeps the
 #   shaded right roof face the pure-white cut drops, then vectorising that mask - the

@@ -1,3 +1,9 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     <path fill="#D6DDF7" fill-rule="evenodd" transform="translate(96, 96) scale(1.2) translate(-60.000, -59.847)" d="M99.853,87.197L98.53,85.895L71.889,59.719L65.753,65.742L86.295,85.895L33.756,85.895L87.784,33.542L88.838,32.521C91.58,29.864 89.664,25.28 85.812,25.28L38.127,25.28L30.236,32.962C30.017,33.175 30.171,33.542 30.479,33.542L75.453,33.542L21.486,85.895L20.168,87.174C17.429,89.833 19.347,94.414 23.199,94.414L24.962,94.414L94.973,94.414L96.803,94.414C100.639,94.414 102.562,89.862 99.853,87.197"/>

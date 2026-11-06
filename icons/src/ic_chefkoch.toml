@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Chefkoch (official chef's hat mark from the app logo, measured off 512px
 # Play Store tile: bbox [127, 90, 384, 421] -> 258x332 centred on 255.5, 255.5;
 # S=0.35 places the furthest point at r=64.5 in the 192 tile)

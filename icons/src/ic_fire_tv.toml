@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 450. Fire TV (com.amazon.storm.lightning.client.aosp, #418). The Fire TV remote app.
 #   Traced off the Play 512 tile: white "fire tv" over a white smile on an orange-to-red
 #   gradient -- one ink already. Coverage from the blue channel (ground B ~1, ink 255):

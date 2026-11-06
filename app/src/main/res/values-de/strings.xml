@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
+<!--
     Deutsche Übersetzung. Deckt alle deutschsprachigen Regionen ab (de, de-AT, de-CH …) — deshalb
     ohne Regions-Qualifier. Jeder neue Text in values/strings.xml gehört auch hierher.
 -->

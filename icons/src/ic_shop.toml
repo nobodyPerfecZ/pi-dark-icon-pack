@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 434. Shop (com.shopify.arrive). Shopify's shopping and order-tracking app.
 #   Traced off the Play 512 tile: the white "shop" wordmark on violet (84, 51, 235),
 #   x 51..461, y 174..342 -- the h's ascender to y 174, the p's descender to y 342, and

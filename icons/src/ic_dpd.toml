@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 391. DPD (de.dpd.mobile). German parcel shipping and tracking.
 #   Launcher component observed from published appfilters: there is no manifest dump for this package
 #   in the beerphilipp/taptrap dataset (404), no device was reachable, and a Sourcegraph search for

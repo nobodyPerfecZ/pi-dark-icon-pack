@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Google Authenticator (com.google.android.apps.authenticator2). Retraced for #383: the
 #   entry was three identical 124 x 21 rounded bars at 0/60/120 deg, not measured off
 #   the artwork -- arms too short and a third too thin.

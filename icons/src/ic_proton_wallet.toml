@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 423. Proton Wallet (me.proton.wallet.android). Traced off the Play 512 tile and rebuilt
 #   from measured geometry: the wallet is x 99..412.3, y 114.6..386 with three r 32.8
 #   corners and a large r 133.3 round on the top right. Front panel flush left and bottom,
