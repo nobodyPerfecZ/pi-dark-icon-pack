@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 443. Mobiles Bezahlen (com.s_payment.mobiles_bezahlen). The Sparkassen's NFC pay app.
 #   Traced off the Play 512 tile: white on Sparkasse red (238, 0, 0) -- the Sparkasse "S"
 #   with its dot at the upper left (dot x 122..151, y 65..94; S x 92..181, y 104..181) and

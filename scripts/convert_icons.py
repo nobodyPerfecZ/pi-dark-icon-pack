@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 import argparse
 import sys
 from pathlib import Path

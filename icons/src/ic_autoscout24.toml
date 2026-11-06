@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 399. AutoScout24: Autos kaufen (com.autoscout24). Online marketplace for buying and selling cars.
 #   Launcher component com.autoscout24/com.autoscout24.splash.ui.StartUpActivity observed from the
 #   official APK's AndroidManifest.xml (26.36.9, apkpure XAPK): of 60 activities it is the only one with

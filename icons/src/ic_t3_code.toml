@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # T3 Code (com.t3tools.t3code). Traced off the Play 512 tile: a white "T3" wordmark on flat
 #   black, so the ground becomes the circle and the lettering the glyph.
 #   Coverage is the red channel of the tile. Sides whose middle sat within 0.25 units of a

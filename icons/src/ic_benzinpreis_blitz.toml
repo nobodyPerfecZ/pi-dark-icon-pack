@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 444. Benzinpreis-Blitz (de.mwwebwork.benzinpreisblitz). Fuel price comparison.
 #   Traced off the Play 512 tile: blue on yellow (255, 221, 75) -- a solid fuel pump
 #   (x 77..440, y 75..429 with its ground line) carrying a yellow label panel that reads

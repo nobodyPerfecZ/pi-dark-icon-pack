@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 64. Dott (com.ridedott.rider), retraced for #350. The old glyph was a generic sans-serif
 #   "dott" set as <text>; the real mark is Dott's own rounded wordmark. Traced off the Play
 #   512 tile: white ink on blue (0, 168, 233), coverage field = R / 255. Four letters plus

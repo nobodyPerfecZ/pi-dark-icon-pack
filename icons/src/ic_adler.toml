@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 442. ADLER (com.point4more.android.adl.user.prod). Adler Modemaerkte's customer app.
 #   Traced off the Play 512 tile: the white "ADLER" wordmark on magenta (229, 0, 125),
 #   x 72..440, y 201..312 -- a tall crossbar-less A (to y 201) followed by DLER at cap

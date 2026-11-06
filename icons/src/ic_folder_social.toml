@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 category = "Ordner"
 glyph = """<g transform="translate(-3,2)"><path d="M96 52 h44 a12 12 0 0 1 12 12 v20 a12 12 0 0 1 -12 12 l0 14 -16 -14 h-28 a12 12 0 0 1 -12 -12 v-20 a12 12 0 0 1 12 -12 z" fill="#D6DDF7"/>
     <path d="M52 82 h44 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-24 l-16 14 0 -14 a12 12 0 0 1 -12 -12 v-22 a12 12 0 0 1 12 -12 z" fill="#D6DDF7" stroke="#313133" stroke-width="6" stroke-linejoin="round"/>

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # FRITZ!App Smart Home (de.avm.android.smarthome). Retraced from the Play Store 512 tile; it
 #   replaces a <text> FRITZ! plus a hand-drawn house, which depended on whatever font the build
 #   machine resolved and matched neither the logotype nor the app's own house mark.

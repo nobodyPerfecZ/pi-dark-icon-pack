@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 282. Smart Launcher. Traced off the 512 Play tile for ginlemon.flowerfree by masking any
 #   lit stroke on the black tile, then vectorising that mask - the geometry is measured from
 #   the artwork, not eyeballed. Traced outline spans x 94-407, y 86-430, centred on (250.8,

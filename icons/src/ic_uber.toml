@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Uber (com.ubercab). Retraced for #392: the entry was <text> in Arial, i.e. whatever
 #   font the build machine substitutes, and smaller than the pack's other wordmarks.
 #   Traced off the Play 512 tile: the white "Uber" wordmark on black, x 89..424,

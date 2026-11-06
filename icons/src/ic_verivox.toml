@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 344. Verivox (de.verivox.contractmanager). Traced off the Play 512 tile: a white mark on
 #   an orange gradient ground, so the BLUE channel is a clean coverage axis on its own -
 #   background B sits at 1..7 and the ink at 255 - and coverage is (B - 4) / 251 with no

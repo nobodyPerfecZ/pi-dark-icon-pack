@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 323. Microsoft OneDrive (com.microsoft.skydrive). Traced off the Play 512 tile: the cloud.
 #   There is nothing inside it to cut - the tile's swoosh is pure shading. Every interior
 #   transition is a smooth gradient: the interior gradient magnitude runs 0.37 lum/px at the

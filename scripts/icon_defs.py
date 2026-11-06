@@ -1,3 +1,7 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 """Loads the per-icon source files in icons/src/, shared by both generators.
 
 One file, icons/src/<drawable>.toml, describes one icon:

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 359. Freenow (taxi.android.client). Ride-hailing, taxi & multi-mobility platform by Lyft.
 #   Launcher component com.mytaxi.passenger.startup.impl.ui.RouterActivity observed directly
 #   from the official APK's AndroidManifest.xml; legacy alias taxi.android.client.feature.startup.ui.StartupActivity

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 290. Ecosia. Traced off the 512 Play tile for com.ecosia.android by extracting
 #   the dark green tree silhouette and its rectilinear block "E" cutout. The "E"
 #   geometry is measured directly (bbox spans x 185.0..326.5, y 149.5..381.5,

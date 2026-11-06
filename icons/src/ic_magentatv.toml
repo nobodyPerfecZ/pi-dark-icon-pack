@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # MagentaTV (de.telekom.magentatv.mobile). Retraced for #465: the entry was the legacy <text>
 #   shortcut - stock Arial at font-size 30, centred, reach 50.9 and 746 lit px, about a fifth
 #   of the pack median and far smaller than the wordmark the app shows.

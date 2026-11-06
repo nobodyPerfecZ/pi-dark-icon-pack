@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # ING (the lion's head, traced from the Play Store icon on its 512 tile). The
 # tile is not a clean source: it puts a "DE" country tag at the left (x < 135,
 # dropped -- it is a localisation tag, not part of the mark) and runs the head

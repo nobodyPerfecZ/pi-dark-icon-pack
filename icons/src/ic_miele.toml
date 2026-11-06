@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 446. Miele (de.miele.infocontrol, #414). The appliance remote-control app.
 #   Traced off the Play 512 tile: white on Miele red (140, 0, 20), so one ink and no monochrome
 #   decisions to make -- the whole lockup is drawn as it stands: a house (x 145..377, y 71..318)

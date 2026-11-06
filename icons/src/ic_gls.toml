@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 390. GLS Pakete (com.gls.glsappde.consumer). German parcel shipping and tracking.
 #   Launcher components are SINGLE-SOURCED, which is weaker evidence than the rest of this file:
 #   there is no manifest dump for this package in the beerphilipp/taptrap dataset (404), no device was

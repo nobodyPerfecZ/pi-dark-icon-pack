@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 375. Aegis Authenticator (com.beemdevelopment.aegis). Free, secure, open-source 2FA authenticator for Android.
 #   Launcher components observed from upstream AndroidManifest.xml and maintained appfilters (Arcticons, snow):
 #   com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity, AuthActivity, and debug build.

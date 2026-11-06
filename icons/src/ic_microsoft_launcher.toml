@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 285. Microsoft Launcher. Traced off the 512 Play tile for com.microsoft.launcher by
 #   masking the saturated blue mark on the white tile, then vectorising that mask - the
 #   geometry is measured from the artwork, not eyeballed. Traced outline spans x 117-390, y

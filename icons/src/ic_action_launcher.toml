@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 279. Action Launcher. Traced off the 512 Play tile for com.actionlauncher.playstore by
 #   masking the white house on the violet/blue tile, then vectorising that mask - the geometry
 #   is measured from the artwork, not eyeballed. Traced outline spans x 101-409, y 106-380,

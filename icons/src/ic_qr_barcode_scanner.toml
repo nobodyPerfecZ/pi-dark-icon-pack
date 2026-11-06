@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 441. QR & Barcode Scanner (com.gamma.scan). Gamma Play's scanner.
 #   Traced off the Play 512 tile: a black QR code (25 x 25 modules of ~13.7 px, x 83..425,
 #   y 86..428) on white, framed by four blue (66, 134, 245) corner brackets (outer bbox

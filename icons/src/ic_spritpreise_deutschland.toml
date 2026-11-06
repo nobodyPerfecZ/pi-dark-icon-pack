@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Spritpreise Deutschland (tech.pertiller.spritpreise.de). Retraced for #465: the entry was the
 #   generic fuel pump kept when ic_spritpreise was split off in #349, not a trace. The app icon
 #   is an illustration on a dark tile: a white map of Germany, a teal pump with a white price

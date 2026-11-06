@@ -1,3 +1,7 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 """Startup banner for the scripts in this directory.
 
 Block letters under a horizontal gradient in the app's two accent colours, with a

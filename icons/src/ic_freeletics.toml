@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 365. Freeletics: Fitness Workouts (com.freeletics.lite). AI-powered personal trainer & bodyweight fitness.
 #   Launcher component com.freeletics.lite/com.freeletics.activities.StartActivity (activity-alias)
 #   and targetActivity com.freeletics.feature.appmain.KhonshuAppMainUiActivity observed directly from the

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 374. Vivaldi Browser (com.vivaldi.browser). Fast, privacy-focused browser with built-in ad blocker.
 #   Launcher components observed from maintained appfilters (Arcticons and snow):
 #   com.vivaldi.browser/com.google.android.apps.chrome.Main, icon aliases IconAlt0, IconAlt17,

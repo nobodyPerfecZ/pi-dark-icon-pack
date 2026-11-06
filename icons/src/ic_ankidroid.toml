@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # AnkiDroid (com.ichi2.anki). Retraced for #465: the entry was two loose stars, while the app
 #   icon is an index card with one star overlapping it.
 #   Taken from upstream rather than traced: AnkiDroid ships the full card-and-star logo as a

@@ -1,3 +1,9 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
     <path d="M 96 42 C 77 42 62 57 62 76 C 62 99 96 130 96 130 C 96 130 130 99 130 76 C 130 57 115 42 96 42 Z" fill="#D6DDF7"/>

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 438. Messenger (com.facebook.orca). Meta's Messenger.
 #   Traced off the Play 512 tile: a flat blue (8, 102, 255) speech bubble on white --
 #   a disc of d 348 (x 82..430, y 87..435, centre (256, 261)) with a small tail at the

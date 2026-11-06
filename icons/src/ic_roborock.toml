@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 409. Roborock (com.roborock.smart). Companion app for Roborock robot vacuums and mops.
 #   Launcher component com.roborock.smart/com.roborock.smart.refactor.ui.splash.SplashActivity observed
 #   from the official APK's AndroidManifest.xml (4.74.04, versionCode 100932, apkpure APK): the only

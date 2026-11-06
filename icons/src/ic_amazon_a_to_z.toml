@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 449. Amazon A to Z (com.amazon.atozm, #417). Amazon's employee app.
 #   Traced off the Play 512 tile: white "amazon" / "a to z" on a navy gradient, over the
 #   orange smile. Same treatment as ic_amazon_business: text and smile both ink. Coverage from

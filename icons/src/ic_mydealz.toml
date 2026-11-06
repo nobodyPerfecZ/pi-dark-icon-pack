@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # Mydealz
 # Traced off the 512 Play tile (the green croc head). Measured: head+fins bbox
 # x 93-427, y 130-374, centre (260.5, 252.5). Cranium dome peaks y130 at x206 with a

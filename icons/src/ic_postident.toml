@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 437. Postident (de.deutschepost.postident). Deutsche Post's identity check.
 #   Traced off the Play 512 tile: black on Post yellow (255, 204, 0) -- an ID card drawn
 #   as a rounded outline (x 75..437, y 101..360) holding a person (head x 141..200,

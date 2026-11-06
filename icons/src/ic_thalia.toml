@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 400. Thalia – Bücher entdecken (eu.thalia.app). App from the German bookseller Thalia.
 #   Launcher component eu.thalia.app/eu.thalia.app.ui.MainActivity observed from the official APK's
 #   AndroidManifest.xml (7.15.1, apkpure XAPK): it is the only activity with MAIN + LAUNCHER, no

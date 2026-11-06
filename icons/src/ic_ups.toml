@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 389. UPS (com.ups.mobile.android). Parcel shipping and tracking.
 #   Launcher components observed from published appfilters rather than a device — unlike the other
 #   recent additions there is NO manifest dump for this package in the beerphilipp/taptrap dataset

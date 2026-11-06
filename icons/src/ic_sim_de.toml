@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # sim.de (the sim.de wordmark off the 512 store tile, replacing the old <text>
 # placeholder. The tag is a plain rectangle 184.5,31.5-274.5,90.5 with a 13-unit
 # 45-degree chamfer on the bottom-right corner, measured off the orange mask. The

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 54. Authenticator (com.azure.authenticator) -- Microsoft Authenticator, which the
 #   launcher labels just "Authenticator". Retraced for #378: the entry used to be a
 #   generic clock dial drawn from memory and was mapped to no component at all.

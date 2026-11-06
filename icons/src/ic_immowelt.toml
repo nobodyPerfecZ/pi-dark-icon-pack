@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 407. immowelt – Immobilien Suche (de.immowelt.android.immobiliensuche). German property portal.
 #   Launcher component de.immowelt.android.immobiliensuche/com.avivgroup.seeker.common.MainActivity
 #   observed from the official APK's AndroidManifest.xml (11.51.0, versionCode 1462, apkpure XAPK): the

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 382. radio.de (de.radio.android). German internet-radio and podcast streaming app.
 #   Launcher components observed from published appfilters rather than a device. Arcticons and
 #   Delta-Icons do NOT agree for the free package and carry no component in common:

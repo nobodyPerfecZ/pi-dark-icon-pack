@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 364. rebuy (de.rebuy.android). Recommerce marketplace for used electronics and media.
 #   Launcher component de.rebuy.android.app.activities.MainActivity observed directly from the
 #   official APK's AndroidManifest.xml; legacy launcher alias rebuyapp.android.MainActivity.

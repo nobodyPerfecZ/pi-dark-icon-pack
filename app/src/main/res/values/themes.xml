@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+-->
+<!--
     Only the window themes live in XML — everything the app draws is themed by Compose in
     ui/theme/. `Theme.App.Starting` is referenced from AndroidManifest.xml and used to be supplied
     by the dashboard library; it is now the app's own, backed by androidx.core:core-splashscreen.

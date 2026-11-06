@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # idealo (current app icon: "idealo" wordmark over an orange underline with a
 # big % below; the wordmark needs a system font at conversion time)
 category = "Shopping"

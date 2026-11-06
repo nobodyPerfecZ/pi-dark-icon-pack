@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 305. Apple TV (com.apple.atve.androidtv.appletv). Traced off the Play 512 tile: the
 #   Apple mark plus the "tv" wordmark, masked at L > 110 to drop the tile's dark
 #   background and the glyph's own gradient. Measured at x 77.0-435.0, y 152.0-332.0

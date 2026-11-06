@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 383. flaconi (de.flaconi.shop). German beauty and fragrance online shop.
 #   Launcher component observed from the app's real APK manifest: no icon pack carries flaconi at
 #   all (Arcticons, Delta-Icons, Lawnicons, snow all miss it) and no device was reachable, so the

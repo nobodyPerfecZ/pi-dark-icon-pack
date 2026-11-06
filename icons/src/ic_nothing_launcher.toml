@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 288. Nothing Launcher. Traced off the 512 Play tile for com.nothing.launcher by masking
 #   the three dots on the black tile, then vectorising that mask - the geometry is measured
 #   from the artwork, not eyeballed. Traced outline spans x 164-382, y 129-390, centred on

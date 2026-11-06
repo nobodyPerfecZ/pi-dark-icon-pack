@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 397. BlaBlaCar (com.comuto). Long-distance carpooling and bus marketplace.
 #   Launcher components: the current one is observed from the app's real APK manifest, dumped in a
 #   security-research dataset (beerphilipp/taptrap, results 2025-05-20, com.comuto.json). Of its 274

@@ -1,3 +1,7 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 # Template for the signing credentials. Copy these lines to ~/.gradle/gradle.properties and fill in
 # the passwords. NEVER put real values here or in the repo's gradle.properties: both are tracked.
 

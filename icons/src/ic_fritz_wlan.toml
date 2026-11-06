@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 416. FRITZ!App WLAN (de.avm.android.wlanapp). AVM's Wi-Fi companion: signal strength, channel
 #   and mesh diagnostics for a FRITZ!Box.
 #   Launcher component de.avm.android.wlanapp/de.avm.android.wlanapp.permissions.LocationPermissionActivity

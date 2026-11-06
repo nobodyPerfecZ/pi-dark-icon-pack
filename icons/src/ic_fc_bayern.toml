@@ -1,3 +1,8 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
 # 404. FC Bayern München (de.fcbayern.android). Official app of the German football club.
 #   Launcher component de.fcbayern.android/com.omnigon.fcb.screens.splash.FlavorSplashActivity observed
 #   from the official APK's AndroidManifest.xml (5.11.1, versionCode 32630, apkpure XAPK): the only
