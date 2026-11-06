@@ -7,8 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.8</item>
-        <item>• 7 App-Icons neu gezeichnet, passend zu den aktuellen Icons der Apps: AnkiDroid, Google Keep, KFC, Lidl Plus, MagentaTV, Notino und Spritpreise Deutschland.</item>
+        <item>1.0.9</item>
+        <item>• 5 neue App-Icons: Schach, Phase 10, Amaze GO!, Karpador Jump und Pokémon TCG Pocket — 459 im Paket.</item>
     </string-array>
 
 </resources>
