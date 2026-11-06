@@ -796,6 +796,7 @@
     <item component="ComponentInfo{com.adobe.spark.post.beta/com.adobe.express.app.view.RoutingActivity}" drawable="ic_adobe_express_beta" />
     <item component="ComponentInfo{com.adobe.firefly/com.adobe.firefly.home.FFHomeActivity}" drawable="ic_adobe_firefly" />
     <item component="ComponentInfo{com.adobe.psmobile/com.adobe.psmobile.SplashScreen}" drawable="ic_adobe_photoshop_express" />
+    <item component="ComponentInfo{com.oakever.arrows/com.beatles.unity.delegate.unity.DelegateActivity}" drawable="ic_amaze_go" />
     <item component="ComponentInfo{com.amazon.mp3/com.amazon.mp3.android.client.HomeActivity}" drawable="ic_amazon_music" />
     <item component="ComponentInfo{com.amazon.mp3/com.amazon.mp3.client.activity.HomeActivity}" drawable="ic_amazon_music" />
     <item component="ComponentInfo{com.amazon.mp3/com.amazon.mp3.client.activity.LauncherActivity}" drawable="ic_amazon_music" />
@@ -848,6 +849,7 @@
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.playerpluggable.testapp.splash.SplashActivity}" drawable="ic_joyn" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.MainActivity}" drawable="ic_joyn" />
     <item component="ComponentInfo{de.prosiebensat1digital.seventv/de.prosiebensat1digital.seventv.view.SplashScreenActivity}" drawable="ic_joyn" />
+    <item component="ComponentInfo{jp.pokemon.koiking/org.cocos2dx.cpp.AppActivity}" drawable="ic_karpador" />
     <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.MainActivity}" drawable="ic_kicker" />
     <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.activity.SplashActivity}" drawable="ic_kicker" />
     <item component="ComponentInfo{com.netbiscuits.kicker/com.netbiscuits.kicker.home.HomeActivity}" drawable="ic_kicker" />
@@ -868,9 +870,11 @@
     <item component="ComponentInfo{de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity}" drawable="ic_onefootball" />
     <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity}" drawable="ic_onefootball" />
     <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity}" drawable="ic_onefootball" />
+    <item component="ComponentInfo{com.mattel163.phase10/com.netease.uno.CustomOverrideActivity}" drawable="ic_phase_10" />
     <item component="ComponentInfo{com.adobe.photoshop.retail/com.adobe.photoshop.LoadingActivity}" drawable="ic_photoshop" />
     <item component="ComponentInfo{tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity}" drawable="ic_pluto_tv" />
     <item component="ComponentInfo{tv.pluto.android/tv.pluto.android.EntryPoint}" drawable="ic_pluto_tv" />
+    <item component="ComponentInfo{jp.pokemon.pokemontcgp/com.unity3d.player.UnityPlayerActivity}" drawable="ic_pokemon_tcgp" />
     <item component="ComponentInfo{com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity}" drawable="ic_premiere" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="ic_prime_video" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="ic_prime_video" />
@@ -883,6 +887,7 @@
     <item component="ComponentInfo{de.rtli.tvnow/com.bedrockstreaming.shared.mobile.activity.SplashActivity}" drawable="ic_rtl_plus" />
     <item component="ComponentInfo{de.rtli.tvnow/de.rtl.plus.RtlPlusLauncherActivity}" drawable="ic_rtl_plus" />
     <item component="ComponentInfo{de.rtli.tvnow/de.rtli.everest.activity.SplashActivity}" drawable="ic_rtl_plus" />
+    <item component="ComponentInfo{com.chess/com.chess.splash.SplashActivity}" drawable="ic_schach" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.Home}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.Splash}" drawable="ic_shazam" />
     <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}" drawable="ic_shazam" />
