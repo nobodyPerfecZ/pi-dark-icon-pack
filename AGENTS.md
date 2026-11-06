@@ -123,7 +123,7 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 - **Conventional Commits:** ALWAYS write commits as `<type>: <summary>` in the past tense:
   - `<type>`: `feat`, `fix`, `refactor`, `chore` or `minor`
   - `<summary>`: one-line text which summarizes the commit changes.
-- **Copyright Headers:** ALWAYS start a new source file with the CC BY-NC-SA 4.0 header used by its neighbours. Icon sources add the trademark line, see any `icons/src/ic_*.toml`.
+- **Copyright Headers:** ALWAYS start a new source file with the CC BY-NC-SA 4.0 header.
 
 ### Kotlin
 
