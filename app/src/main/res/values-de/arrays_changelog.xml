@@ -7,8 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.9</item>
-        <item>• 5 neue App-Icons: Schach, Phase 10, Amaze GO!, Karpador Jump und Pokémon TCG Pocket — 459 im Paket.</item>
+        <item>1.0.10</item>
+        <item>• idealo Shopping wird wieder angepasst, auch während das Black-Friday-App-Icon aktiv ist.</item>
     </string-array>
 
 </resources>
