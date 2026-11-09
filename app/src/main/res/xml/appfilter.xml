@@ -1549,6 +1549,7 @@
     <item component="ComponentInfo{de.hornbach/com.hbapp.MainActivity}" drawable="ic_hornbach" />
     <item component="ComponentInfo{de.hornbach/de.hornbach.MainActivity}" drawable="ic_hornbach" />
     <item component="ComponentInfo{de.idealo.android/de.idealo.android.MainActivity}" drawable="ic_idealo" />
+    <item component="ComponentInfo{de.idealo.android/de.idealo.android.MainActivityBlackFriday}" drawable="ic_idealo" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity}" drawable="ic_ikea" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity}" drawable="ic_ikea" />
     <item component="ComponentInfo{com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity}" drawable="ic_ikea" />

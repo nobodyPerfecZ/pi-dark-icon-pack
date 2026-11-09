@@ -1546,6 +1546,7 @@
     <AppIcon name="de.hornbach/com.hbapp.MainActivity" image="ic_hornbach" />
     <AppIcon name="de.hornbach/de.hornbach.MainActivity" image="ic_hornbach" />
     <AppIcon name="de.idealo.android/de.idealo.android.MainActivity" image="ic_idealo" />
+    <AppIcon name="de.idealo.android/de.idealo.android.MainActivityBlackFriday" image="ic_idealo" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.SplashActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.FirstEntryActivity" image="ic_ikea" />
     <AppIcon name="com.ingka.ikea.app/com.ingka.ikea.app.splash.SplashActivity" image="ic_ikea" />
