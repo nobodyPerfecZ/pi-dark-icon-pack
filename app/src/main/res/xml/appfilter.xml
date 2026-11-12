@@ -146,6 +146,7 @@
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.MainActivity}" drawable="ic_aok" />
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.onboardingflow.OnboardingFlowActivity}" drawable="ic_aok" />
     <item component="ComponentInfo{de.aoksystems.amg/de.aoksystems.amg.splash.SplashActivity}" drawable="ic_aok" />
+    <item component="ComponentInfo{de.aok.aokident/com.tsystems.idp.aok.ident.MainActivity}" drawable="ic_aok_ident_app" />
     <item component="ComponentInfo{de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity}" drawable="ic_barmer" />
     <item component="ComponentInfo{com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity}" drawable="ic_bergfex_tour" />
     <item component="ComponentInfo{com.booking/com.booking.CityListActivity-Launcher}" drawable="ic_booking" />
