@@ -143,6 +143,7 @@
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.MainActivity" image="ic_aok" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.onboardingflow.OnboardingFlowActivity" image="ic_aok" />
     <AppIcon name="de.aoksystems.amg/de.aoksystems.amg.splash.SplashActivity" image="ic_aok" />
+    <AppIcon name="de.aok.aokident/com.tsystems.idp.aok.ident.MainActivity" image="ic_aok_ident_app" />
     <AppIcon name="de.barmergek.serviceapp/de.barmer.serviceapp.viewlayer.activities.NativeSplashActivity" image="ic_barmer" />
     <AppIcon name="com.bergfex.tour/com.bergfex.tour.app.screen.main.MainActivity" image="ic_bergfex_tour" />
     <AppIcon name="com.booking/com.booking.CityListActivity-Launcher" image="ic_booking" />
