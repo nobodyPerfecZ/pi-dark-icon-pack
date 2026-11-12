@@ -7,8 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.10</item>
-        <item>• idealo Shopping wird wieder angepasst, auch während das Black-Friday-App-Icon aktiv ist.</item>
+        <item>1.0.11</item>
+        <item>• Neues App-Icon: AOK Ident — 460 im Paket.</item>
     </string-array>
 
 </resources>
