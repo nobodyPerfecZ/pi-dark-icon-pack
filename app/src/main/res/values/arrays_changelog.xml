@@ -7,8 +7,10 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.11</item>
-        <item>• New app icon: AOK Ident — 460 in the pack.</item>
+        <item>1.0.12</item>
+        <item>• New app icon: freeCodeCamp — 461 in the pack.</item>
+        <item>• After an update, a notification and a banner on the start page offer to apply the pack again, so the new icons show up.</item>
+        <item>• Tapping the numbers on the start page now opens Icons, Apply or Request.</item>
     </string-array>
 
 </resources>
