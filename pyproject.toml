@@ -4,7 +4,7 @@
 
 [project]
 name = "pi-dark-icon-pack"
-version = "0.1.0"
+version = "1.0.12"
 description = "A hand-crafted dark icon pack for Android"
 authors = [{ name = "Dennis Jabs" }]
 requires-python = ">=3.12"
@@ -20,6 +20,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "bandit>=1.9.4",
+    "commitizen>=4.19.3",
     "deptry>=0.25.1",
     "ruff>=0.17.3",
     "rumdl>=0.3.2",
@@ -30,6 +31,18 @@ dev = [
 [project.urls]
 Homepage = "https://github.com/nobodyPerfecZ/pi-dark-icon-pack"
 Issues = "https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues"
+
+# Mirrors versionName in app/build.gradle; `cz bump` moves both and the CHANGELOG.md.
+[tool.commitizen]
+name = "cz_conventional_commits"
+version_provider = "uv"
+tag_format = "v$version"
+update_changelog_on_bump = true
+ignored_tag_formats = ["backup/*"]
+version_files = [
+    "pyproject.toml:^version = ",
+    "app/build.gradle:versionName",
+]
 
 [tool.ruff]
 line-length = 88
