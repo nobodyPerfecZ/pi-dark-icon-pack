@@ -64,6 +64,15 @@ class SettingsRepositoryTest {
     }
 
     @Test
+    fun theSeenVersionSurvivesARestart() {
+        assertNull(SettingsRepository(context).seenVersion.value)
+
+        SettingsRepository(context).setSeenVersion("1.0.12")
+
+        assertEquals("1.0.12", SettingsRepository(context).seenVersion.value)
+    }
+
+    @Test
     fun aStaleStoredValueFallsBackToTheDefault() {
         context
             .getSharedPreferences("settings", Context.MODE_PRIVATE)

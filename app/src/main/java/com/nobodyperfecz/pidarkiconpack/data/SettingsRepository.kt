@@ -71,6 +71,11 @@ class SettingsRepository(private val context: Context) {
     private val _appliedPack = MutableStateFlow(readAppliedPack())
     val appliedPack: StateFlow<AppliedPack?> = _appliedPack.asStateFlow()
 
+    private val _seenVersion = MutableStateFlow(prefs.getString(KEY_SEEN_VERSION, null))
+
+    /** The last version whose update popup was answered, or null if none ever was. */
+    val seenVersion: StateFlow<String?> = _seenVersion.asStateFlow()
+
     /** Set once the pack has asked for the notification permission, so it never asks twice. */
     var notificationPermissionAsked: Boolean
         get() = prefs.getBoolean(KEY_NOTIFICATIONS_ASKED, false)
@@ -138,6 +143,13 @@ class SettingsRepository(private val context: Context) {
         _appliedPack.value = pack
     }
 
+    fun setSeenVersion(version: String?) {
+        prefs.edit {
+            if (version == null) remove(KEY_SEEN_VERSION) else putString(KEY_SEEN_VERSION, version)
+        }
+        _seenVersion.value = version
+    }
+
     private fun readAppliedPack(): AppliedPack? {
         val launcherId = prefs.getString(KEY_APPLIED_LAUNCHER, null) ?: return null
         val version = prefs.getString(KEY_APPLIED_VERSION, null) ?: return null
@@ -167,6 +179,7 @@ class SettingsRepository(private val context: Context) {
         private const val KEY_APPLIED_LAUNCHER = "applied_launcher"
         private const val KEY_APPLIED_VERSION = "applied_version"
         private const val KEY_NOTIFICATIONS_ASKED = "notifications_asked"
+        private const val KEY_SEEN_VERSION = "seen_version"
 
         /**
          * Below API 33 there is no per-app language, so the activity wraps its base context in the

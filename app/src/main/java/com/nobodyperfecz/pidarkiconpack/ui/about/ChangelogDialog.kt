@@ -57,4 +57,11 @@ fun ChangelogDialog(onDismiss: () -> Unit) {
     )
 }
 
+/**
+ * The bullets listed under [version] in the flat changelog array. Empty when the version has no
+ * entry, e.g. a build whose changelog was not written yet.
+ */
+fun changelogSection(entries: List<String>, version: String): List<String> =
+    entries.dropWhile { it != version }.drop(1).takeWhile { it.startsWith(BULLET) }
+
 private const val BULLET = "\u2022"

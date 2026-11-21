@@ -51,10 +51,12 @@
     <string name="apply_manual_unsupported">Dieser Launcher unterstützt keine Icon Packs von Drittanbietern. Nutze einen Launcher, der das kann — Nova, Lawnchair oder Niagara funktionieren alle.</string>
 
     <!-- ==== Nach einem Update erneut anwenden ==== -->
-    <string name="reapply_title">Icon Pack aktualisiert</string>
-    <string name="reapply_message">Version %1$s bringt neue und überarbeitete Icons. Wende das Pack in %2$s erneut an, damit sie erscheinen.</string>
+    <string name="reapply_title">Aktualisiert auf %1$s</string>
+    <string name="reapply_message">Wende das Pack in %1$s erneut an, damit die neuen Icons erscheinen.</string>
+    <string name="reapply_message_unknown">Wende das Pack in deinem Launcher erneut an, damit die neuen Icons erscheinen.</string>
     <string name="reapply_action">Erneut anwenden</string>
-    <string name="reapply_dismiss">Ausblenden</string>
+    <string name="reapply_open_apply">Zu Anwenden</string>
+    <string name="reapply_dismiss">Später</string>
     <string name="reapply_channel_name">Updates</string>
     <string name="reapply_channel_description">Erinnert dich nach einem Update daran, das Pack erneut anzuwenden</string>
     <string name="reapply_notification_title">Neue Icons sind da</string>
