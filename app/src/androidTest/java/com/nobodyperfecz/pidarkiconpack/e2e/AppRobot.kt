@@ -17,6 +17,7 @@ import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.test.core.app.ApplicationProvider
 import com.nobodyperfecz.pidarkiconpack.R
@@ -59,6 +60,12 @@ class AppRobot(private val rule: ComposeTestRule) {
 
     fun tap(value: String) {
         rule.onNodeWithText(value).performClick()
+    }
+
+    /** Taps a tile on the scrolling home screen once it has loaded. */
+    fun tapOnHome(value: String) {
+        waitForText(value)
+        rule.onNodeWithText(value).performScrollTo().performClick()
     }
 
     /** Taps a row of whichever list is on screen, scrolling to it first. */

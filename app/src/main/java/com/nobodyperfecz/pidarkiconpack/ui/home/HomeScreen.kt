@@ -50,7 +50,13 @@ private val showcase =
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded: () -> Unit = {}) {
+fun HomeScreen(
+    viewModel: HomeViewModel,
+    contentPadding: PaddingValues,
+    onLoaded: () -> Unit = {},
+    onOpenIcons: () -> Unit = {},
+    onOpenRequest: () -> Unit = {},
+) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     LaunchedEffect(state.loaded) { if (state.loaded) onLoaded() }
 
@@ -109,6 +115,7 @@ fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded
                 value = state.iconCount.toString(),
                 description = stringResource(R.string.start_icon_count),
                 modifier = Modifier.fillMaxWidth(),
+                onClick = onOpenIcons,
             )
 
             state.coverage?.let { coverage ->
@@ -116,6 +123,7 @@ fun HomeScreen(viewModel: HomeViewModel, contentPadding: PaddingValues, onLoaded
                     value = coverage.missing.toString(),
                     description = stringResource(R.string.start_missing_apps),
                     modifier = Modifier.fillMaxWidth(),
+                    onClick = onOpenRequest,
                 )
             }
         }

@@ -96,6 +96,20 @@ class AppFlowTest {
     }
 
     @Test
+    fun theIconCountTileOpensTheIconList() {
+        robot.tapOnHome(robot.text(R.string.start_icon_count))
+
+        robot.waitForText(robot.text(R.string.icons_search_hint))
+    }
+
+    @Test
+    fun theMissingAppsTileOpensTheRequestList() {
+        robot.tapOnHome(robot.text(R.string.start_missing_apps))
+
+        robot.waitForListed(UnthemedActivity.LABEL)
+    }
+
+    @Test
     fun settingsDrillsDownAndBackWalksBackUp() {
         robot.openSettings()
 
