@@ -470,6 +470,7 @@
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedStuffLauncher" image="ic_duolingo" />
     <AppIcon name="com.duolingo/com.duolingo.app.UnhingedStuffLauncherDroplet" image="ic_duolingo" />
+    <AppIcon name="org.freecodecamp/com.ryanheise.audioservice.AudioServiceActivity" image="ic_freecodecamp" />
     <AppIcon name="com.adobe.captivateprime/com.adobe.captivateprime.MainActivity" image="ic_learning_manager" />
     <AppIcon name="com.leetcode.android/com.lc.leetcode.MainActivity" image="ic_leetcode" />
     <AppIcon name="com.leetcode.android/com.leetcode.android.MainActivity" image="ic_leetcode" />

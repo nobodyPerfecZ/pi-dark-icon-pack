@@ -473,6 +473,7 @@
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncher}" drawable="ic_duolingo" />
     <item component="ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncherDroplet}" drawable="ic_duolingo" />
+    <item component="ComponentInfo{org.freecodecamp/com.ryanheise.audioservice.AudioServiceActivity}" drawable="ic_freecodecamp" />
     <item component="ComponentInfo{com.adobe.captivateprime/com.adobe.captivateprime.MainActivity}" drawable="ic_learning_manager" />
     <item component="ComponentInfo{com.leetcode.android/com.lc.leetcode.MainActivity}" drawable="ic_leetcode" />
     <item component="ComponentInfo{com.leetcode.android/com.leetcode.android.MainActivity}" drawable="ic_leetcode" />
