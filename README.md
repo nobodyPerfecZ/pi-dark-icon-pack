@@ -35,6 +35,8 @@ Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
   Tools, …), with a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
   instructions for Lawnchair, Microsoft Launcher, One UI Home and POCO Launcher
+- **Update reminder** — after an update, a notification and a banner on the start page offer to
+  re-apply the pack in your launcher, so the new icons show up
 - **Icon requests from inside the app** — missing an icon? Pick the apps and the app opens a
   prefilled GitHub issue for you
 - **Change requests** — not happy with an icon? Its preview opens a prefilled issue for a redraw

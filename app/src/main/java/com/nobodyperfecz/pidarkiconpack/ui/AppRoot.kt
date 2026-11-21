@@ -29,6 +29,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
@@ -38,6 +39,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.appContainer
+import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
 import com.nobodyperfecz.pidarkiconpack.ui.about.AboutScreen
 import com.nobodyperfecz.pidarkiconpack.ui.about.LicensesScreen
 import com.nobodyperfecz.pidarkiconpack.ui.apply.ApplyScreen
@@ -53,13 +55,20 @@ import com.nobodyperfecz.pidarkiconpack.ui.settings.SettingsScreen
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -> Unit = {}) {
+fun AppRoot(
+    startDestination: Destination = Destination.HOME,
+    onHomeLoaded: () -> Unit = {},
+    reapplyRequested: Boolean = false,
+    onReapplyHandled: () -> Unit = {},
+) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val current =
         Destination.entries.firstOrNull { it.route == backStackEntry?.destination?.route }
             ?: Destination.HOME
     val container = LocalContext.current.appContainer
+    val appliedPack by container.settings.appliedPack.collectAsStateWithLifecycle()
+    val reapplyLauncher = ReapplyReminder.pendingLauncher(appliedPack)
 
     val factory = remember {
         viewModelFactory {
@@ -130,6 +139,11 @@ fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -
                 navController.navigateSingleTop(startDestination)
         }
 
+        // The reapply banner lives on Home, so the update notification always lands there.
+        LaunchedEffect(reapplyRequested) {
+            if (reapplyRequested) navController.navigateSingleTop(Destination.HOME)
+        }
+
         NavHost(navController = navController, startDestination = Destination.HOME.route) {
             composable(Destination.HOME.route) {
                 HomeScreen(
@@ -139,6 +153,9 @@ fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -
                     onOpenApply = { navController.navigateSingleTop(Destination.APPLY) },
                     onOpenIcons = { navController.navigateSingleTop(Destination.ICONS) },
                     onOpenRequest = { navController.navigateSingleTop(Destination.REQUEST) },
+                    reapplyLauncher = reapplyLauncher,
+                    reapplyRequested = reapplyRequested,
+                    onReapplyHandled = onReapplyHandled,
                 )
             }
             composable(Destination.ICONS.route) {

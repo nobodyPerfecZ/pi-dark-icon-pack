@@ -24,7 +24,8 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 │       │   ├── activities/MainActivity.kt               # The ONLY activity
 │       │   ├── ui/             # AppRoot, navigation, theme, components, one package per screen
 │       │   ├── data/           # Repositories, LauncherCatalog
-│       │   ├── domain/         # GitHub issue URL builders, LauncherApplier
+│       │   ├── domain/         # GitHub issue URL builders, LauncherApplier, ReapplyReminder
+│       │   ├── receivers/      # PackageReplacedReceiver, reminds to re-apply after an update
 │       │   └── util/           # Drawable lookup, HTML text, icon mask shapes
 │       └── res/
 │           ├── xml/            # appfilter, drawable, theme_resources GENERATED, rest hand-kept

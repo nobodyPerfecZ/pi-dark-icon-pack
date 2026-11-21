@@ -10,10 +10,12 @@ import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nobodyperfecz.pidarkiconpack.data.AppLanguage
+import com.nobodyperfecz.pidarkiconpack.data.AppliedPack
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.ThemeMode
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -50,6 +52,15 @@ class SettingsRepositoryTest {
         val restarted = SettingsRepository(context)
         assertEquals(ThemeMode.SYSTEM, restarted.themeMode.value)
         assertEquals(IconShape.TEARDROP, restarted.iconShape.value)
+    }
+
+    @Test
+    fun theAppliedLauncherSurvivesARestart() {
+        assertNull(SettingsRepository(context).appliedPack.value)
+
+        SettingsRepository(context).setAppliedPack(AppliedPack("nova", "1.0.11"))
+
+        assertEquals(AppliedPack("nova", "1.0.11"), SettingsRepository(context).appliedPack.value)
     }
 
     @Test

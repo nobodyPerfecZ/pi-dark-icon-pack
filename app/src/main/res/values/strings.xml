@@ -50,6 +50,16 @@
     <string name="apply_manual_samsung">One UI Home applies icon packs through Galaxy Themes, not directly. Open Galaxy Themes → Icons and pick an icon pack there.</string>
     <string name="apply_manual_unsupported">This launcher does not support third-party icon packs. To use the pack, install a launcher that does — Nova, Lawnchair or Niagara all work.</string>
 
+    <!-- ==== Reapply after an update ==== -->
+    <string name="reapply_title">Icon pack updated</string>
+    <string name="reapply_message">Version %1$s brings new and updated icons. Apply the pack in %2$s again so they show up.</string>
+    <string name="reapply_action">Apply again</string>
+    <string name="reapply_dismiss">Dismiss</string>
+    <string name="reapply_channel_name">Updates</string>
+    <string name="reapply_channel_description">Reminds you to apply the pack again after an update</string>
+    <string name="reapply_notification_title">New icons are ready</string>
+    <string name="reapply_notification_text">Tap to apply the pack in %1$s again.</string>
+
     <!-- ==== Icon request ==== -->
     <!-- The issue title stays English in every locale, like the template it mirrors. -->
     <string name="request_issue_title" translatable="false">[ICON] Add app icon \'%1$s\'</string>

@@ -6,6 +6,10 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.apply
 
+import android.Manifest
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -20,10 +24,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -37,15 +39,28 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.pidarkiconpack.R
+import com.nobodyperfecz.pidarkiconpack.appContainer
 import com.nobodyperfecz.pidarkiconpack.data.LauncherEntry
-import com.nobodyperfecz.pidarkiconpack.domain.ApplyResult
-import com.nobodyperfecz.pidarkiconpack.domain.LauncherApplier
+import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
 import com.nobodyperfecz.pidarkiconpack.ui.components.Tile
 
 @Composable
 fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
     val context = LocalContext.current
     var instructions by remember { mutableStateOf<Instructions?>(null) }
+    var awaitingPermission by remember { mutableStateOf<LauncherEntry?>(null) }
+
+    fun apply(entry: LauncherEntry) {
+        instructions = Instructions.from(entry, ReapplyReminder.apply(context, entry))
+    }
+
+    // Asked once, on the first apply: that is when a reminder after the next update makes sense.
+    // Whatever the answer, the apply the user tapped goes ahead.
+    val askForNotifications =
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
+            awaitingPermission?.let(::apply)
+            awaitingPermission = null
+        }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize().padding(contentPadding),
@@ -63,10 +78,16 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
             Tile(
                 modifier = Modifier.fillMaxWidth(),
                 onClick = {
-                    val result = LauncherApplier.apply(context, row.entry)
-                    if (result is ApplyResult.ShowInstructions)
-                        instructions =
-                            Instructions(row.entry, result.instructionsRes, result.canOpenLauncher)
+                    if (
+                        Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                            ReapplyReminder.shouldAskForNotifications(context)
+                    ) {
+                        context.appContainer.settings.notificationPermissionAsked = true
+                        awaitingPermission = row.entry
+                        askForNotifications.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    } else {
+                        apply(row.entry)
+                    }
                 },
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -111,38 +132,8 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
         }
     }
 
-    instructions?.let { shown ->
-        AlertDialog(
-            onDismissRequest = { instructions = null },
-            confirmButton = {
-                if (shown.canOpenLauncher) {
-                    TextButton(
-                        onClick = {
-                            instructions = null
-                            LauncherApplier.openLauncher(context, shown.entry)
-                        }
-                    ) {
-                        Text(stringResource(R.string.apply_open_launcher))
-                    }
-                }
-            },
-            dismissButton = {
-                TextButton(onClick = { instructions = null }) {
-                    Text(stringResource(R.string.close))
-                }
-            },
-            title = { Text(stringResource(R.string.apply_how_to)) },
-            text = { Text(stringResource(shown.instructionsRes)) },
-        )
-    }
+    instructions?.let { InstructionsDialog(it, onDismiss = { instructions = null }) }
 }
-
-/** The launcher whose instructions the dialog is showing, plus whether we can open it. */
-private data class Instructions(
-    val entry: LauncherEntry,
-    val instructionsRes: Int,
-    val canOpenLauncher: Boolean,
-)
 
 /**
  * The pack's own icon for this launcher. Not installed launchers get the same treatment as
