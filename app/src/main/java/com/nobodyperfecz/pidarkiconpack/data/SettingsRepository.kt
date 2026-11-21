@@ -12,6 +12,7 @@ import android.content.Context
 import android.content.res.Configuration
 import android.os.Build
 import android.os.LocaleList
+import androidx.core.content.edit
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
 import java.util.Locale
@@ -50,6 +51,9 @@ enum class ThemeMode(val labelRes: Int) {
     }
 }
 
+/** The launcher the pack was last applied to, and the app version that was current then. */
+data class AppliedPack(val launcherId: String, val version: String)
+
 /** A few scalars in SharedPreferences — DataStore would be more machinery than this needs. */
 class SettingsRepository(private val context: Context) {
 
@@ -63,6 +67,14 @@ class SettingsRepository(private val context: Context) {
 
     private val _language = MutableStateFlow(readLanguage())
     val language: StateFlow<AppLanguage> = _language.asStateFlow()
+
+    private val _appliedPack = MutableStateFlow(readAppliedPack())
+    val appliedPack: StateFlow<AppliedPack?> = _appliedPack.asStateFlow()
+
+    /** Set once the pack has asked for the notification permission, so it never asks twice. */
+    var notificationPermissionAsked: Boolean
+        get() = prefs.getBoolean(KEY_NOTIFICATIONS_ASKED, false)
+        set(value) = prefs.edit { putBoolean(KEY_NOTIFICATIONS_ASKED, value) }
 
     init {
         // Also catches up installs that picked their theme before the splash followed it.
@@ -113,6 +125,25 @@ class SettingsRepository(private val context: Context) {
         }
     }
 
+    fun setAppliedPack(pack: AppliedPack?) {
+        prefs.edit {
+            if (pack == null) {
+                remove(KEY_APPLIED_LAUNCHER)
+                remove(KEY_APPLIED_VERSION)
+            } else {
+                putString(KEY_APPLIED_LAUNCHER, pack.launcherId)
+                putString(KEY_APPLIED_VERSION, pack.version)
+            }
+        }
+        _appliedPack.value = pack
+    }
+
+    private fun readAppliedPack(): AppliedPack? {
+        val launcherId = prefs.getString(KEY_APPLIED_LAUNCHER, null) ?: return null
+        val version = prefs.getString(KEY_APPLIED_VERSION, null) ?: return null
+        return AppliedPack(launcherId, version)
+    }
+
     /** Picks up a language chosen in the system's per-app language screen instead of here. */
     fun refreshLanguage() {
         _language.value = readLanguage()
@@ -133,6 +164,9 @@ class SettingsRepository(private val context: Context) {
         private const val KEY_THEME = "theme_mode"
         private const val KEY_SHAPE = "icon_shape"
         private const val KEY_LANGUAGE = "language"
+        private const val KEY_APPLIED_LAUNCHER = "applied_launcher"
+        private const val KEY_APPLIED_VERSION = "applied_version"
+        private const val KEY_NOTIFICATIONS_ASKED = "notifications_asked"
 
         /**
          * Below API 33 there is no per-app language, so the activity wraps its base context in the

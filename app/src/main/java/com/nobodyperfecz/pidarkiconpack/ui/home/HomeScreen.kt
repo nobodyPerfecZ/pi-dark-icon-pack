@@ -24,14 +24,22 @@ import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.R
+import com.nobodyperfecz.pidarkiconpack.data.LauncherEntry
+import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
+import com.nobodyperfecz.pidarkiconpack.ui.apply.Instructions
+import com.nobodyperfecz.pidarkiconpack.ui.apply.InstructionsDialog
 import com.nobodyperfecz.pidarkiconpack.ui.components.StatTile
 import com.nobodyperfecz.pidarkiconpack.util.rememberHtmlText
 
@@ -57,8 +65,26 @@ fun HomeScreen(
     onOpenApply: () -> Unit = {},
     onOpenIcons: () -> Unit = {},
     onOpenRequest: () -> Unit = {},
+    reapplyLauncher: LauncherEntry? = null,
+    reapplyRequested: Boolean = false,
+    onReapplyHandled: () -> Unit = {},
 ) {
+    val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
+    // Held here, not in the banner: applying hides the banner, and the dialog must outlive it.
+    var instructions by remember { mutableStateOf<Instructions?>(null) }
+
+    fun reapply(entry: LauncherEntry) {
+        instructions = Instructions.from(entry, ReapplyReminder.apply(context, entry))
+    }
+
+    // The update notification opens the app with a request to apply straight away.
+    LaunchedEffect(reapplyRequested) {
+        if (reapplyRequested) {
+            reapplyLauncher?.let(::reapply)
+            onReapplyHandled()
+        }
+    }
     LaunchedEffect(state.loaded) { if (state.loaded) onLoaded() }
 
     LifecycleResumeEffect(viewModel) {
@@ -89,6 +115,15 @@ fun HomeScreen(
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+
+            reapplyLauncher?.let { launcher ->
+                ReapplyBanner(
+                    launcher = launcher,
+                    onReapply = { reapply(launcher) },
+                    onDismiss = { ReapplyReminder.dismiss(context) },
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -130,4 +165,6 @@ fun HomeScreen(
             }
         }
     }
+
+    instructions?.let { InstructionsDialog(it, onDismiss = { instructions = null }) }
 }

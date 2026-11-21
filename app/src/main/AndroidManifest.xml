@@ -8,9 +8,11 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:installLocation="auto">
 
+    <!-- Only for the reminder to apply the pack again after an update; asked once, on first apply. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <!--
-        Package visibility. The app has no permissions to declare, but on API 30+ it cannot see other
-        apps without these: the MAIN/LAUNCHER query drives BOTH the themed-coverage percentage on the
+        Package visibility. On API 30+ the app cannot see other apps without these: the MAIN/LAUNCHER query drives BOTH the themed-coverage percentage on the
         home screen AND the icon-request list, and the Apply screen uses it to tell which launchers
         are installed. Without it queryIntentActivities() silently returns a filtered subset — no
         crash, just wrong numbers.
@@ -192,6 +194,15 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+
+        <!-- Sent by the system after the pack itself is updated; no other app can send it. -->
+        <receiver
+            android:name=".receivers.PackageReplacedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
 
     </application>
 

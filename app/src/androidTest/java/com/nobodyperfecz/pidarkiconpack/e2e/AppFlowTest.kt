@@ -23,9 +23,11 @@ import androidx.test.espresso.intent.Intents
 import androidx.test.espresso.intent.Intents.intending
 import androidx.test.espresso.intent.matcher.IntentMatchers.anyIntent
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.nobodyperfecz.pidarkiconpack.BuildConfig
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.activities.MainActivity
 import com.nobodyperfecz.pidarkiconpack.appContainer
+import com.nobodyperfecz.pidarkiconpack.data.AppliedPack
 import com.nobodyperfecz.pidarkiconpack.data.LauncherCatalog
 import com.nobodyperfecz.pidarkiconpack.domain.LauncherApplier
 import com.nobodyperfecz.pidarkiconpack.fixture.UnthemedActivity
@@ -52,10 +54,16 @@ class AppFlowTest {
         get() = rule.activity.appContainer.settings
 
     private lateinit var originalShape: IconShape
+    private var originalAppliedPack: AppliedPack? = null
+    private var originalPermissionAsked = false
 
     @Before
     fun stubOutgoingIntents() {
         originalShape = settings.iconShape.value
+        originalAppliedPack = settings.appliedPack.value
+        originalPermissionAsked = settings.notificationPermissionAsked
+        // The system permission dialog is not part of the app and would block every apply tap.
+        settings.notificationPermissionAsked = true
         Intents.init()
         intending(anyIntent())
             .respondWith(Instrumentation.ActivityResult(Activity.RESULT_OK, Intent()))
@@ -66,6 +74,8 @@ class AppFlowTest {
     fun restore() {
         Intents.release()
         settings.setIconShape(originalShape)
+        settings.setAppliedPack(originalAppliedPack)
+        settings.notificationPermissionAsked = originalPermissionAsked
     }
 
     private fun lastIssueUrl(): Uri {
@@ -205,6 +215,33 @@ class AppFlowTest {
                 .fetchSemanticsNodes()
                 .isNotEmpty()
         )
+        robot.tap(robot.text(R.string.close))
+        robot.waitForGone(robot.text(R.string.apply_how_to))
+        assertEquals(AppliedPack(entry.id, BuildConfig.VERSION_NAME), settings.appliedPack.value)
+    }
+
+    @Test
+    fun afterAnUpdateHomeOffersToApplyAgainAndCanBeDismissed() {
+        settings.setAppliedPack(AppliedPack("nothing", "0.0.1"))
+        robot.waitForText(robot.text(R.string.reapply_title))
+
+        robot.tap(robot.text(R.string.reapply_dismiss))
+
+        robot.waitForGone(robot.text(R.string.reapply_title))
+        assertEquals(BuildConfig.VERSION_NAME, settings.appliedPack.value?.version)
+    }
+
+    @Test
+    fun applyingAgainFromHomeShowsTheLaunchersInstructions() {
+        val entry = LauncherCatalog.entries.single { it.id == "nothing" }
+        assumeTrue(LauncherApplier.installedPackage(rule.activity, entry) == null)
+        settings.setAppliedPack(AppliedPack(entry.id, "0.0.1"))
+        robot.waitForText(robot.text(R.string.reapply_title))
+
+        robot.tap(robot.text(R.string.reapply_action))
+
+        robot.waitForText(robot.text(R.string.apply_how_to))
+        robot.waitForGone(robot.text(R.string.reapply_title))
         robot.tap(robot.text(R.string.close))
         robot.waitForGone(robot.text(R.string.apply_how_to))
     }

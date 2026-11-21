@@ -23,6 +23,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.appContainer
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.ThemeMode
+import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
 import com.nobodyperfecz.pidarkiconpack.ui.AppRoot
 import com.nobodyperfecz.pidarkiconpack.ui.Destination
 import com.nobodyperfecz.pidarkiconpack.ui.theme.PiDarkTheme
@@ -37,6 +38,9 @@ import com.nobodyperfecz.pidarkiconpack.ui.theme.PiDarkTheme
 class MainActivity : ComponentActivity() {
 
     private var startDestination by mutableStateOf(Destination.HOME)
+
+    /** Set when the update notification opened the app, cleared once Home has acted on it. */
+    private var reapplyRequested by mutableStateOf(false)
 
     /**
      * Holds the splash until Home has its numbers, so the first frame is not a row of zeros. Read
@@ -54,6 +58,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
 
         startDestination = shortcutDestination(intent)
+        reapplyRequested = intent.getBooleanExtra(ReapplyReminder.EXTRA_REAPPLY, false)
         val settings = appContainer.settings
         // A language change recreates the activity; the repository outlives it and may be stale.
         settings.refreshLanguage()
@@ -76,7 +81,12 @@ class MainActivity : ComponentActivity() {
                     ThemeMode.DARK -> true
                 }
             PiDarkTheme(darkTheme = dark) {
-                AppRoot(startDestination = startDestination, onHomeLoaded = { keepSplash = false })
+                AppRoot(
+                    startDestination = startDestination,
+                    onHomeLoaded = { keepSplash = false },
+                    reapplyRequested = reapplyRequested,
+                    onReapplyHandled = ::onReapplyHandled,
+                )
             }
         }
     }
@@ -93,6 +103,13 @@ class MainActivity : ComponentActivity() {
         // The activity is singleTop, so a shortcut tap while it is already running lands here.
         setIntent(intent)
         startDestination = shortcutDestination(intent)
+        reapplyRequested = intent.getBooleanExtra(ReapplyReminder.EXTRA_REAPPLY, false)
+    }
+
+    /** Drops the extra too, so a recreate does not apply the pack a second time. */
+    private fun onReapplyHandled() {
+        reapplyRequested = false
+        intent.removeExtra(ReapplyReminder.EXTRA_REAPPLY)
     }
 
     /** Shrinks the icon and fades the splash out, so Home is revealed rather than cut to. */
