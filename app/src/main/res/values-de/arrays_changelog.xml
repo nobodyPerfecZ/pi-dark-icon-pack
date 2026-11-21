@@ -7,10 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.12</item>
-        <item>• Neues App-Icon: freeCodeCamp — 461 im Paket.</item>
-        <item>• Nach einem Update bieten eine Benachrichtigung und ein Hinweis auf der Startseite an, das Pack erneut anzuwenden, damit die neuen Icons erscheinen.</item>
-        <item>• Ein Tippen auf die Zahlen der Startseite öffnet jetzt Icons, Anwenden oder Anfragen.</item>
+        <item>1.0.13</item>
+        <item>• Nach einem Update zeigt ein Popup auf der Startseite, was neu ist, und bietet an, das Pack erneut anzuwenden, damit die neuen Icons erscheinen.</item>
     </string-array>
 
 </resources>
