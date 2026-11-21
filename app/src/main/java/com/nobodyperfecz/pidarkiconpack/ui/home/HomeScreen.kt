@@ -54,6 +54,7 @@ fun HomeScreen(
     viewModel: HomeViewModel,
     contentPadding: PaddingValues,
     onLoaded: () -> Unit = {},
+    onOpenApply: () -> Unit = {},
     onOpenIcons: () -> Unit = {},
     onOpenRequest: () -> Unit = {},
 ) {
@@ -108,6 +109,7 @@ fun HomeScreen(
                     value = "${coverage.percent}%",
                     description = stringResource(R.string.start_coverage),
                     modifier = Modifier.fillMaxWidth(),
+                    onClick = onOpenApply,
                 )
             }
 

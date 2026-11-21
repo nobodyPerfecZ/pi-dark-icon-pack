@@ -136,6 +136,7 @@ fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -
                     viewModel = viewModel(factory = factory),
                     contentPadding = padding,
                     onLoaded = onHomeLoaded,
+                    onOpenApply = { navController.navigateSingleTop(Destination.APPLY) },
                     onOpenIcons = { navController.navigateSingleTop(Destination.ICONS) },
                     onOpenRequest = { navController.navigateSingleTop(Destination.REQUEST) },
                 )

@@ -96,6 +96,13 @@ class AppFlowTest {
     }
 
     @Test
+    fun theCoverageTileOpensTheApplyTab() {
+        robot.tapOnHome(robot.text(R.string.start_coverage))
+
+        robot.waitForText(robot.text(R.string.apply_description))
+    }
+
+    @Test
     fun theIconCountTileOpensTheIconList() {
         robot.tapOnHome(robot.text(R.string.start_icon_count))
 
