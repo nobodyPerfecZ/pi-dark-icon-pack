@@ -1,3 +1,9 @@
+## v1.0.13 (2026-11-21)
+
+### Feat
+
+- replaced the update banner with a popup on Home
+
 ## v1.0.12 (2026-11-21)
 
 ### Feat
