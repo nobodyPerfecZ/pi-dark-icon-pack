@@ -8,17 +8,19 @@ package com.nobodyperfecz.pidarkiconpack.e2e
 
 import android.content.Context
 import androidx.annotation.StringRes
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.test.core.app.ApplicationProvider
 import com.nobodyperfecz.pidarkiconpack.R
 
@@ -62,10 +64,17 @@ class AppRobot(private val rule: ComposeTestRule) {
         rule.onNodeWithText(value).performClick()
     }
 
-    /** Taps a tile on the scrolling home screen once it has loaded. */
+    /**
+     * Taps a tile on the scrolling home screen once it has loaded. Home scrolls behind the bottom
+     * bar, so `performScrollTo` alone can leave the last tile under it, and a swipe starting there
+     * misses the column. Scrolling to the very end lifts every tile clear, as it would for a user.
+     */
     fun tapOnHome(value: String) {
         waitForText(value)
-        rule.onNodeWithText(value).performScrollTo().performClick()
+        rule.onNode(hasScrollAction()).performSemanticsAction(SemanticsActions.ScrollBy) {
+            it(0f, Float.MAX_VALUE)
+        }
+        rule.onNodeWithText(value).performClick()
     }
 
     /** Taps a row of whichever list is on screen, scrolling to it first. */
