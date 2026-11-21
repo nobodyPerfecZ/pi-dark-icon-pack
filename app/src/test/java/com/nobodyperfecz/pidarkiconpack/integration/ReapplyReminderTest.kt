@@ -20,6 +20,7 @@ import com.nobodyperfecz.pidarkiconpack.data.AppliedPack
 import com.nobodyperfecz.pidarkiconpack.data.LauncherCatalog
 import com.nobodyperfecz.pidarkiconpack.domain.ApplyResult
 import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
+import com.nobodyperfecz.pidarkiconpack.domain.UpdateNotice
 import com.nobodyperfecz.pidarkiconpack.receivers.PackageReplacedReceiver
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -77,11 +78,59 @@ class ReapplyReminderTest {
     }
 
     @Test
+    fun aFreshInstallHasNoPopup() {
+        assertNull(ReapplyReminder.pendingNotice(null, null, updated = false, "1.0.1"))
+    }
+
+    @Test
+    fun anUpdateWithAnUnknownLauncherShowsThePopupWithoutOne() {
+        assertEquals(
+            UpdateNotice("1.0.1", null),
+            ReapplyReminder.pendingNotice(null, null, updated = true, "1.0.1"),
+        )
+        assertEquals(
+            UpdateNotice("1.0.1", null),
+            ReapplyReminder.pendingNotice(null, "1.0.0", updated = true, "1.0.1"),
+        )
+    }
+
+    @Test
+    fun anUpdateWithAKnownLauncherShowsThePopupWithIt() {
+        assertEquals(
+            UpdateNotice("1.0.1", niagara),
+            ReapplyReminder.pendingNotice(
+                AppliedPack("niagara", "1.0.0"),
+                "1.0.0",
+                updated = true,
+                "1.0.1",
+            ),
+        )
+    }
+
+    @Test
+    fun anAnsweredPopupStaysHidden() {
+        assertNull(
+            ReapplyReminder.pendingNotice(
+                AppliedPack("niagara", "1.0.1"),
+                "1.0.1",
+                updated = true,
+                "1.0.1",
+            )
+        )
+    }
+
+    @Test
+    fun aFreshInstallIsNotAnUpdate() {
+        assertFalse(ReapplyReminder.wasUpdated(context))
+    }
+
+    @Test
     fun applyingRemembersTheLauncherWithTheCurrentVersion() {
         val result = ReapplyReminder.apply(context, niagara)
 
         assertTrue(result is ApplyResult.ShowInstructions)
         assertEquals(AppliedPack(niagara.id, BuildConfig.VERSION_NAME), settings.appliedPack.value)
+        assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
     }
 
     @Test
@@ -92,6 +141,14 @@ class ReapplyReminderTest {
 
         assertEquals(AppliedPack(niagara.id, BuildConfig.VERSION_NAME), settings.appliedPack.value)
         assertNull(ReapplyReminder.pendingLauncher(settings.appliedPack.value))
+    }
+
+    @Test
+    fun dismissingWithoutAKnownLauncherStillHidesThePopup() {
+        ReapplyReminder.dismiss(context)
+
+        assertNull(settings.appliedPack.value)
+        assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
     }
 
     @Test

@@ -25,11 +25,15 @@ import com.nobodyperfecz.pidarkiconpack.data.LauncherCatalog
 import com.nobodyperfecz.pidarkiconpack.data.LauncherEntry
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 
+/** What the update popup shows: the new [version], and the [launcher] to apply it in, if known. */
+data class UpdateNotice(val version: String, val launcher: LauncherEntry?)
+
 /**
  * Launchers cache an icon pack, and many keep the old icons after the pack updates. The pack cannot
  * make them reload, so it remembers which launcher it was applied to and, after an update, asks the
- * user to apply it there again: as a notification right after the update, and as a banner on Home
- * until they do it or dismiss it.
+ * user to apply it there again: as a notification right after the update, and as a popup on Home
+ * the next time the app is opened. A pack applied from the launcher's own settings is unknown here,
+ * so that popup points to the Apply screen instead.
  */
 object ReapplyReminder {
 
@@ -48,12 +52,38 @@ object ReapplyReminder {
         return LauncherCatalog.entries.firstOrNull { it.id == applied.launcherId }
     }
 
+    /**
+     * The popup to show on Home, or null. It shows while the known launcher still has the old
+     * icons, or once per update that has not been answered yet. A fresh install has nothing new to
+     * tell.
+     */
+    fun pendingNotice(
+        applied: AppliedPack?,
+        seenVersion: String?,
+        updated: Boolean,
+        currentVersion: String = BuildConfig.VERSION_NAME,
+    ): UpdateNotice? {
+        val launcher = pendingLauncher(applied, currentVersion)
+        val unseen = seenVersion != currentVersion && (seenVersion != null || updated)
+        return if (launcher != null || unseen) UpdateNotice(currentVersion, launcher) else null
+    }
+
+    /** True when this install came from an update rather than a fresh install. */
+    fun wasUpdated(context: Context): Boolean {
+        @Suppress("DEPRECATION")
+        val info =
+            runCatching { context.packageManager.getPackageInfo(context.packageName, 0) }
+                .getOrNull() ?: return false
+        return info.firstInstallTime != info.lastUpdateTime
+    }
+
     /** Applies the pack and remembers the launcher with the current version. */
     fun apply(context: Context, entry: LauncherEntry): ApplyResult {
         val result = LauncherApplier.apply(context, entry)
         context.appContainer.settings.setAppliedPack(
             AppliedPack(entry.id, BuildConfig.VERSION_NAME)
         )
+        context.appContainer.settings.setSeenVersion(BuildConfig.VERSION_NAME)
         NotificationManagerCompat.from(context).cancel(NOTIFICATION_ID)
         return result
     }
@@ -64,6 +94,7 @@ object ReapplyReminder {
         settings.appliedPack.value?.let {
             settings.setAppliedPack(it.copy(version = BuildConfig.VERSION_NAME))
         }
+        settings.setSeenVersion(BuildConfig.VERSION_NAME)
         NotificationManagerCompat.from(context).cancel(NOTIFICATION_ID)
     }
 

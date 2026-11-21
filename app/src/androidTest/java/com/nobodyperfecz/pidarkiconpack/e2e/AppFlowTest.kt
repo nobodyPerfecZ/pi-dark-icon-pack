@@ -56,14 +56,24 @@ class AppFlowTest {
     private lateinit var originalShape: IconShape
     private var originalAppliedPack: AppliedPack? = null
     private var originalPermissionAsked = false
+    private var originalSeenVersion: String? = null
+
+    private val updateTitle
+        get() = rule.activity.getString(R.string.reapply_title, BuildConfig.VERSION_NAME)
 
     @Before
     fun stubOutgoingIntents() {
         originalShape = settings.iconShape.value
         originalAppliedPack = settings.appliedPack.value
         originalPermissionAsked = settings.notificationPermissionAsked
+        originalSeenVersion = settings.seenVersion.value
         // The system permission dialog is not part of the app and would block every apply tap.
         settings.notificationPermissionAsked = true
+        // A phone that was updated would open on the update popup, covering every other screen.
+        settings.setSeenVersion(BuildConfig.VERSION_NAME)
+        originalAppliedPack?.let {
+            settings.setAppliedPack(it.copy(version = BuildConfig.VERSION_NAME))
+        }
         Intents.init()
         intending(anyIntent())
             .respondWith(Instrumentation.ActivityResult(Activity.RESULT_OK, Intent()))
@@ -76,6 +86,7 @@ class AppFlowTest {
         settings.setIconShape(originalShape)
         settings.setAppliedPack(originalAppliedPack)
         settings.notificationPermissionAsked = originalPermissionAsked
+        settings.setSeenVersion(originalSeenVersion)
     }
 
     private fun lastIssueUrl(): Uri {
@@ -223,12 +234,26 @@ class AppFlowTest {
     @Test
     fun afterAnUpdateHomeOffersToApplyAgainAndCanBeDismissed() {
         settings.setAppliedPack(AppliedPack("nothing", "0.0.1"))
-        robot.waitForText(robot.text(R.string.reapply_title))
+        robot.waitForText(updateTitle)
 
         robot.tap(robot.text(R.string.reapply_dismiss))
 
-        robot.waitForGone(robot.text(R.string.reapply_title))
+        robot.waitForGone(updateTitle)
         assertEquals(BuildConfig.VERSION_NAME, settings.appliedPack.value?.version)
+        assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
+    }
+
+    @Test
+    fun anUpdateWithoutAKnownLauncherLeadsToTheApplyTab() {
+        settings.setAppliedPack(null)
+        settings.setSeenVersion("0.0.1")
+        robot.waitForText(updateTitle)
+
+        robot.tap(robot.text(R.string.reapply_open_apply))
+
+        robot.waitForGone(updateTitle)
+        robot.waitForText(robot.text(R.string.apply_description))
+        assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
     }
 
     @Test
@@ -236,12 +261,12 @@ class AppFlowTest {
         val entry = LauncherCatalog.entries.single { it.id == "nothing" }
         assumeTrue(LauncherApplier.installedPackage(rule.activity, entry) == null)
         settings.setAppliedPack(AppliedPack(entry.id, "0.0.1"))
-        robot.waitForText(robot.text(R.string.reapply_title))
+        robot.waitForText(updateTitle)
 
         robot.tap(robot.text(R.string.reapply_action))
 
         robot.waitForText(robot.text(R.string.apply_how_to))
-        robot.waitForGone(robot.text(R.string.reapply_title))
+        robot.waitForGone(updateTitle)
         robot.tap(robot.text(R.string.close))
         robot.waitForGone(robot.text(R.string.apply_how_to))
     }

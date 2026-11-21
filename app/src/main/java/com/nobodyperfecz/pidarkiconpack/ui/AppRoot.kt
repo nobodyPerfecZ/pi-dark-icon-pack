@@ -66,9 +66,12 @@ fun AppRoot(
     val current =
         Destination.entries.firstOrNull { it.route == backStackEntry?.destination?.route }
             ?: Destination.HOME
-    val container = LocalContext.current.appContainer
+    val context = LocalContext.current
+    val container = context.appContainer
     val appliedPack by container.settings.appliedPack.collectAsStateWithLifecycle()
-    val reapplyLauncher = ReapplyReminder.pendingLauncher(appliedPack)
+    val seenVersion by container.settings.seenVersion.collectAsStateWithLifecycle()
+    val updated = remember { ReapplyReminder.wasUpdated(context) }
+    val updateNotice = ReapplyReminder.pendingNotice(appliedPack, seenVersion, updated)
 
     val factory = remember {
         viewModelFactory {
@@ -139,7 +142,7 @@ fun AppRoot(
                 navController.navigateSingleTop(startDestination)
         }
 
-        // The reapply banner lives on Home, so the update notification always lands there.
+        // The update popup lives on Home, so the update notification always lands there.
         LaunchedEffect(reapplyRequested) {
             if (reapplyRequested) navController.navigateSingleTop(Destination.HOME)
         }
@@ -153,7 +156,7 @@ fun AppRoot(
                     onOpenApply = { navController.navigateSingleTop(Destination.APPLY) },
                     onOpenIcons = { navController.navigateSingleTop(Destination.ICONS) },
                     onOpenRequest = { navController.navigateSingleTop(Destination.REQUEST) },
-                    reapplyLauncher = reapplyLauncher,
+                    updateNotice = updateNotice,
                     reapplyRequested = reapplyRequested,
                     onReapplyHandled = onReapplyHandled,
                 )

@@ -38,6 +38,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.LauncherEntry
 import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
+import com.nobodyperfecz.pidarkiconpack.domain.UpdateNotice
 import com.nobodyperfecz.pidarkiconpack.ui.apply.Instructions
 import com.nobodyperfecz.pidarkiconpack.ui.apply.InstructionsDialog
 import com.nobodyperfecz.pidarkiconpack.ui.components.StatTile
@@ -65,13 +66,13 @@ fun HomeScreen(
     onOpenApply: () -> Unit = {},
     onOpenIcons: () -> Unit = {},
     onOpenRequest: () -> Unit = {},
-    reapplyLauncher: LauncherEntry? = null,
+    updateNotice: UpdateNotice? = null,
     reapplyRequested: Boolean = false,
     onReapplyHandled: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
-    // Held here, not in the banner: applying hides the banner, and the dialog must outlive it.
+    // Held here, not in the popup: applying hides the popup, and the instructions must outlive it.
     var instructions by remember { mutableStateOf<Instructions?>(null) }
 
     fun reapply(entry: LauncherEntry) {
@@ -81,7 +82,7 @@ fun HomeScreen(
     // The update notification opens the app with a request to apply straight away.
     LaunchedEffect(reapplyRequested) {
         if (reapplyRequested) {
-            reapplyLauncher?.let(::reapply)
+            updateNotice?.launcher?.let(::reapply)
             onReapplyHandled()
         }
     }
@@ -115,15 +116,6 @@ fun HomeScreen(
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-
-            reapplyLauncher?.let { launcher ->
-                ReapplyBanner(
-                    launcher = launcher,
-                    onReapply = { reapply(launcher) },
-                    onDismiss = { ReapplyReminder.dismiss(context) },
-                    modifier = Modifier.fillMaxWidth(),
-                )
-            }
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -166,5 +158,19 @@ fun HomeScreen(
         }
     }
 
+    // Not while the notification's apply request is pending: it answers the popup by itself.
+    if (!reapplyRequested) {
+        updateNotice?.let { notice ->
+            UpdateDialog(
+                notice = notice,
+                onReapply = { notice.launcher?.let(::reapply) },
+                onOpenApply = {
+                    ReapplyReminder.dismiss(context)
+                    onOpenApply()
+                },
+                onDismiss = { ReapplyReminder.dismiss(context) },
+            )
+        }
+    }
     instructions?.let { InstructionsDialog(it, onDismiss = { instructions = null }) }
 }
