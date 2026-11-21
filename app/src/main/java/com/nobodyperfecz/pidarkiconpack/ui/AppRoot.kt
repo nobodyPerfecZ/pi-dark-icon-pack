@@ -132,7 +132,14 @@ fun AppRoot(startDestination: Destination = Destination.HOME, onHomeLoaded: () -
 
         NavHost(navController = navController, startDestination = Destination.HOME.route) {
             composable(Destination.HOME.route) {
-                HomeScreen(viewModel(factory = factory), padding, onLoaded = onHomeLoaded)
+                HomeScreen(
+                    viewModel = viewModel(factory = factory),
+                    contentPadding = padding,
+                    onLoaded = onHomeLoaded,
+                    onOpenApply = { navController.navigateSingleTop(Destination.APPLY) },
+                    onOpenIcons = { navController.navigateSingleTop(Destination.ICONS) },
+                    onOpenRequest = { navController.navigateSingleTop(Destination.REQUEST) },
+                )
             }
             composable(Destination.ICONS.route) {
                 IconsScreen(viewModel(factory = factory), padding)

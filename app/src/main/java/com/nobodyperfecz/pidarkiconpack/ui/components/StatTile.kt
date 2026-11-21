@@ -14,10 +14,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-/** A big accent number over a line of explanatory copy. */
+/** A big accent number over a line of explanatory copy, tappable when [onClick] is given. */
 @Composable
-fun StatTile(value: String, description: String, modifier: Modifier = Modifier) {
-    Tile(modifier = modifier) {
+fun StatTile(
+    value: String,
+    description: String,
+    modifier: Modifier = Modifier,
+    onClick: (() -> Unit)? = null,
+) {
+    Tile(modifier = modifier, onClick = onClick) {
         Text(
             text = value,
             style = MaterialTheme.typography.displaySmall,
