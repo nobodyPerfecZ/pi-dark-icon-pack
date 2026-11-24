@@ -1578,6 +1578,7 @@
     <item component="ComponentInfo{com.ebay.kleinanzeigen/ebk.ui.bottom_nav.BottomNavigationActivity}" drawable="ic_kleinanzeigen" />
     <item component="ComponentInfo{com.ebay.kleinanzeigen/ebk.ui.splash.SplashActivity}" drawable="ic_kleinanzeigen" />
     <item component="ComponentInfo{de.knuspr.app/cz.rohlik.app.ui.RohlikActivity}" drawable="ic_knuspr" />
+    <item component="ComponentInfo{com.lego.membership/com.lego.membership.MainActivity}" drawable="ic_lego_insiders" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity}" drawable="ic_lidl_plus" />
     <item component="ComponentInfo{com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative}" drawable="ic_marktguru" />

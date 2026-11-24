@@ -1575,6 +1575,7 @@
     <AppIcon name="com.ebay.kleinanzeigen/ebk.ui.bottom_nav.BottomNavigationActivity" image="ic_kleinanzeigen" />
     <AppIcon name="com.ebay.kleinanzeigen/ebk.ui.splash.SplashActivity" image="ic_kleinanzeigen" />
     <AppIcon name="de.knuspr.app/cz.rohlik.app.ui.RohlikActivity" image="ic_knuspr" />
+    <AppIcon name="com.lego.membership/com.lego.membership.MainActivity" image="ic_lego_insiders" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher" image="ic_lidl_plus" />
     <AppIcon name="com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity" image="ic_lidl_plus" />
     <AppIcon name="com.marktguru.mg2.de/com.marktguru.app.ui.LauncherAliasAlternative" image="ic_marktguru" />
