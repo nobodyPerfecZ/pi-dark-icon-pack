@@ -818,6 +818,7 @@
     <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity}" drawable="ic_capcut" />
     <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}" drawable="ic_capcut" />
+    <item component="ComponentInfo{de.cinemaxx.CinemaxXApp/com.vue.MainActivity}" drawable="ic_cinemaxx" />
     <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.SplashActivity}" drawable="ic_crunchyroll" />
     <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activity.SplashActivity}" drawable="ic_crunchyroll" />
     <item component="ComponentInfo{com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.ui.views.activities.SplashActivity}" drawable="ic_crunchyroll" />

@@ -1,0 +1,20 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# CinemaxX (de.cinemaxx.CinemaxXApp). Requested in #498. The tile is the brand's italic X, flame
+#   orange on black, so the X alone is the whole mark. Traced from the Play Store og:image at
+#   =s512 on the R channel (ink R >= 197 against black). The long stroke is not straight: a
+#   straight-edge fit left a bowed rim (IoU 0.938), so the outline is a marching-squares contour at
+#   coverage 0.5, simplified at 0.3 px: 41 nodes, IoU 0.9963, area within 0.1%. Bbox 52..465 x
+#   80..395, centred on it. S = 0.25 gives reach 63.5; the angular tips sit high in the band, so
+#   no larger. Ink 2,126 px is under the pack median because the strokes are thin. Reads at 48 px.
+#   Component from the in-app icon request (device: SM-S931B): one LAUNCHER activity.
+category = "Media"
+components = [
+    "de.cinemaxx.CinemaxXApp/com.vue.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.25) translate(-258.5, -237.5)" fill="#D6DDF7">
+        <path d="M288.50,394.79L222.50,394.93 220.65,394.50 219.01,389.50 204.60,331.50 203.50,330.76 199.50,333.43 122.50,394.79 54.50,394.96 52.45,394.50 52.25,393.50 56.50,389.43 190.82,280.50 191.26,279.50 190.62,275.50 165.03,174.50 164.56,171.50 164.87,170.50 166.50,169.87 234.50,170.01 235.50,170.85 236.71,174.50 248.09,222.50 248.50,223.56 249.50,223.83 289.47,185.50 397.21,80.50 399.50,80.16 422.50,80.11 464.09,80.50 464.40,81.50 463.88,82.50 454.95,91.50 335.50,207.39 320.50,221.37 287.50,253.81 272.96,267.50 262.16,278.50 262.22,280.50 289.43,391.50 289.50,393.50Z"/>
+    </g>"""

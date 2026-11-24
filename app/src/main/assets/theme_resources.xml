@@ -815,6 +815,7 @@
     <AppIcon name="com.lemon.lvoverseas/com.lemon.lvoverseas.LauncherActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.launcher.precondition.PreInstallConfirmActivity" image="ic_capcut" />
     <AppIcon name="com.lemon.lvoverseas/com.vega.main.MainActivity" image="ic_capcut" />
+    <AppIcon name="de.cinemaxx.CinemaxXApp/com.vue.MainActivity" image="ic_cinemaxx" />
     <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activities.SplashActivity" image="ic_crunchyroll" />
     <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.activity.SplashActivity" image="ic_crunchyroll" />
     <AppIcon name="com.crunchyroll.crunchyroid/com.crunchyroll.crunchyroid.ui.views.activities.SplashActivity" image="ic_crunchyroll" />
