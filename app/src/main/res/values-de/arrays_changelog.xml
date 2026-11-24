@@ -7,8 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.13</item>
-        <item>• Nach einem Update zeigt ein Popup auf der Startseite, was neu ist, und bietet an, das Pack erneut anzuwenden, damit die neuen Icons erscheinen.</item>
+        <item>1.0.14</item>
+        <item>• Neue App-Icons: LEGO® Insiders und CinemaxX — 463 im Paket.</item>
     </string-array>
 
 </resources>

@@ -1,3 +1,10 @@
+## v1.0.14 (2026-11-24)
+
+### Feat
+
+- added the CinemaxX icon
+- added the LEGO® Insiders icon
+
 ## v1.0.13 (2026-11-21)
 
 ### Feat
