@@ -142,6 +142,7 @@
     <item drawable="ic_audible" />
     <item drawable="ic_bundesliga" />
     <item drawable="ic_capcut" />
+    <item drawable="ic_cinemaxx" />
     <item drawable="ic_crunchyroll" />
     <item drawable="ic_dazn" />
     <item drawable="ic_deezer" />
@@ -342,6 +343,7 @@
     <item drawable="ic_klarna" />
     <item drawable="ic_kleinanzeigen" />
     <item drawable="ic_knuspr" />
+    <item drawable="ic_lego_insiders" />
     <item drawable="ic_lidl_plus" />
     <item drawable="ic_marktguru" />
     <item drawable="ic_mediamarkt" />
