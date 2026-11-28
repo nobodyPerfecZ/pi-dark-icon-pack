@@ -170,3 +170,6 @@ gradle-app.setting
 __pycache__/
 .venv/
 .tox/
+
+# Local drafts (tickets, grill-me transcripts)
+docs/
