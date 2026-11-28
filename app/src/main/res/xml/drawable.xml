@@ -512,5 +512,6 @@
     <item drawable="ic_folder_tools" />
     <item drawable="ic_folder_video" />
     <item drawable="ic_folder_warner_bros" />
+    <item drawable="ic_folder_xbox" />
 
 </resources>
