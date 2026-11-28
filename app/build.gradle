@@ -157,6 +157,9 @@ dependencies {
     robolectricSdk36 'org.robolectric:android-all-instrumented:16-robolectric-13921718-i7'
     robolectricSdk32 'org.robolectric:android-all-instrumented:12.1-robolectric-8229987-i7'
     testImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2'
+    testImplementation composeBom
+    testImplementation 'androidx.compose.ui:ui-test-junit4'
+    testImplementation 'androidx.test.espresso:espresso-intents:3.7.0'
 
     androidTestImplementation composeBom
     androidTestImplementation 'androidx.compose.ui:ui-test-junit4'
