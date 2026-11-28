@@ -1,0 +1,24 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Microsoft logo, picker-only folder icon (#501). A company logo has no Play tile, so it is
+#   measured off Microsoft's own site header lockup (uhf.microsoft.com/images/microsoft/
+#   RE1Mu3b.png, 216 x 46). The symbol is the four-square window: column and row coverage
+#   sums give squares of 22 px with a 2 px gap on a 46 px symbol, i.e. square:gap = 11:1,
+#   and all four squares equal. Only the colours differ (orange, green, blue, yellow), and the
+#   gap already separates them, so one ink keeps every boundary the source draws.
+#   Laid out in the 512 frame as 201-unit squares with an 18-unit gap, 420 units overall,
+#   centred on 255.5. Furthest point is a corner at 210 * sqrt(2) = 297 units; scale 0.202
+#   puts it at r 60.0, a little inside the Office icons because corners reach further than
+#   round marks. Measured off the rendered PNG: reach 58.7 and 6400 lit px, against ic_word
+#   62.3 / 6683 and ic_teams 61.6 / 6955. The gap is 3.6 px in the 192 tile and still opens
+#   at 48 px.
+category = "Ordner"
+glyph = """<g transform="translate(96, 96) scale(0.202) translate(-255.5, -255.5)" fill="#D6DDF7">
+        <rect x="45.5" y="45.5" width="201" height="201"/>
+        <rect x="264.5" y="45.5" width="201" height="201"/>
+        <rect x="45.5" y="264.5" width="201" height="201"/>
+        <rect x="264.5" y="264.5" width="201" height="201"/>
+    </g>"""
