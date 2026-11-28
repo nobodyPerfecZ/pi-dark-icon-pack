@@ -1,0 +1,19 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Deutsche Telekom logo, picker-only folder icon (#507). A company logo has no Play tile, so the
+#   glyph is Telekom's own vector: the "T" symbol from the telekom.com icon sprite
+#   (clientlib-site/resources/icons/sprite/icon-sprite.svg, #icon-telekom-logo, one path of
+#   lines and cubics, bbox 40.10 x 47.75). The T and its two digit squares stand apart on their
+#   own, so nothing needs separating in monochrome. The site's favicon.svg is an auto-traced
+#   bitmap, so not used.
+#   Mapped into the 512 frame by a uniform scale of 8.7963 that makes it 420 units tall,
+#   centred on the bbox at 255.5. The converted path renders against the source at IoU 0.99998.
+#   Furthest points are the crossbar's square top corners. The mark is angular, so scale 0.22
+#   lands them at r 59.6, the reach of ic_folder_adobe (59.5) and near ic_folder_microsoft
+#   (58.7). Measured off the rendered PNG: reach 59.6 and 3311 lit px; the gaps between the T
+#   and the squares still open at 48 px.
+category = "Ordner"
+glyph = """<path transform="translate(96, 96) scale(0.22) translate(-255.5, -255.5)" fill="#D6DDF7" d="M 163.13,322.69 L 79.13,322.69 L 79.13,238.69 L 121.06,238.69 L 162.98,238.69 L 162.98,322.69 L 163.13,322.69 Z M 79.13,45.5 L 79.13,188.31 L 104.32,188.31 L 104.32,184.17 C 104.32,116.91 142.09,74.98 213.5,74.98 L 217.65,74.98 L 217.65,377.35 C 217.65,419.28 200.91,436.17 158.83,436.17 L 146.24,436.17 L 146.24,465.5 L 364.61,465.5 L 364.61,436.17 L 352.02,436.17 C 310.09,436.17 293.2,419.43 293.2,377.35 L 293.2,74.83 L 297.35,74.83 C 368.76,74.83 406.54,116.76 406.54,184.02 L 406.54,188.17 L 431.72,188.17 L 431.72,45.5 L 79.13,45.5 Z M 347.87,322.69 L 431.87,322.69 L 431.87,238.69 L 389.94,238.69 L 348.02,238.69 L 348.02,322.69 L 347.87,322.69 Z"/>"""
