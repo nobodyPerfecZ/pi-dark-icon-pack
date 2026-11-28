@@ -484,6 +484,7 @@
 
     <category title="Ordner" />
     <item drawable="ic_folder" />
+    <item drawable="ic_folder_adac" />
     <item drawable="ic_folder_adobe" />
     <item drawable="ic_folder_apple" />
     <item drawable="ic_folder_arbeit" />
