@@ -1,0 +1,19 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# ADAC logo, picker-only folder icon (#509). A company logo has no Play tile, and the brand has no
+#   symbol, so the glyph is the ADAC wordmark as ADAC's own vector: the header logo of adac.de,
+#   from its icon sprite (/assets/ui/shared-icons.svg, #Logo, 90 x 32 viewBox, one path of
+#   lines and cubics). The counters of the As and the D are subpaths cut by the path's own
+#   winding, and the letters stand apart, so nothing needs separating in monochrome. The yellow
+#   square of the site's favicon is the brand colour, not part of the mark, so it is dropped.
+#   Mapped into the 512 frame by a uniform scale of 4.6667 that makes it 420 units wide,
+#   centred on the bbox at 255.5. The converted path renders against the source at IoU 0.9999.
+#   Aspect 2.81, so it is sized on reach like the pack's other wordmarks: scale 0.28 makes it
+#   118 px wide and lands its corners at r 62.0, the reach of ic_folder_samsung (61.8) and
+#   ic_momox (62.2). Measured off the rendered PNG: reach 62.0 and 2967 lit px; the counters
+#   still open at 48 px.
+category = "Ordner"
+glyph = """<path transform="translate(96, 96) scale(0.28) translate(-255.5, -255.5)" fill="#D6DDF7" d="M 95.89,214.34 L 96.26,214.34 L 106.15,274.17 L 82.83,274.17 L 95.89,214.34 Z M 45.5,330.17 L 73.49,330.17 L 78.16,297.5 L 110.82,297.5 L 115.48,330.17 L 152.81,330.17 L 120.15,180.83 L 78.16,180.83 L 45.5,330.17 Z M 194.8,208.83 L 199.47,208.83 C 222.47,208.83 222.79,235.34 222.79,251.86 C 222.79,270.85 223.82,302.17 199.47,302.17 L 194.8,302.17 L 194.8,208.83 Z M 162.14,330.17 L 204.13,330.17 C 246.12,330.17 260.49,294.23 260.49,253.26 C 260.49,211.12 242.2,180.83 199.47,180.83 L 162.14,180.83 L 162.14,330.17 Z M 308.27,214.34 L 308.69,214.34 L 320.77,274.17 L 297.44,274.17 L 308.27,214.34 Z M 255.45,330.17 L 283.45,330.17 L 292.78,297.5 L 325.44,297.5 L 330.1,330.17 L 362.76,330.17 L 334.77,180.83 L 288.11,180.83 L 255.45,330.17 Z M 432.75,232.17 C 432.75,222.46 430.6,207.48 418.05,207.48 C 403.35,207.48 401.25,229.09 401.25,255.69 C 401.25,285.13 402.61,303.52 418.84,303.52 C 431.63,303.52 432.84,292.83 432.84,274.17 L 465.5,274.17 C 465.5,305.67 447.54,330.17 417.35,330.17 C 375.13,330.17 362.76,292.83 362.76,255.5 C 362.76,220.97 374.94,180.83 417.26,180.83 C 450.52,180.83 465.41,202.49 465.41,232.17 L 432.75,232.17 Z"/>"""
