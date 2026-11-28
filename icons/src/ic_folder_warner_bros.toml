@@ -1,0 +1,18 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Warner Bros. logo, picker-only folder icon (#516). A company logo has no Play tile, so the
+#   glyph is Warner Bros.' own vector: the WB shield from the warnerbros.com main navigation
+#   (40 x 40 viewBox, two paths: the shield outline and the WB inside it, bbox 39.35 x 37.99).
+#   The outline and the letters stand apart on their own, so nothing needs separating in
+#   monochrome.
+#   Mapped into the 512 frame by a uniform scale of 10.674 that makes it 420 units wide,
+#   centred on the bbox at 255.5. The converted path renders against the source at IoU 0.99993.
+#   Furthest points are the shield's stepped top corners, at r 226.0. The shield is angular, so
+#   scale 0.27 lands them at r 61.0, beside ic_folder_adobe (59.5) and ic_folder_telekom
+#   (59.6). Measured off the rendered PNG: reach 59.9 and 4382 lit px; the gap between the
+#   outline and the letters still opens at 48 px.
+category = "Ordner"
+glyph = """<path transform="translate(96, 96) scale(0.27) translate(-255.5, -255.5)" fill="#D6DDF7" d="M 435.62,155.38 L 435.62,134.85 L 408.16,119.98 L 408.16,98.52 L 394.08,91.83 C 354.1,72.73 309.84,59.98 258.82,53.2 L 255.49,52.74 L 252.16,53.2 C 201.13,59.97 156.87,72.72 116.87,91.8 L 102.79,98.51 L 102.79,119.97 L 75.33,134.84 L 75.33,155.39 L 45.5,171.38 L 47.86,188.42 C 55.77,245.63 76.6,297.4 109.82,342.33 C 143.38,387.73 188.67,424.87 244.45,452.74 L 255.5,458.26 L 266.55,452.74 C 322.32,424.87 367.62,387.73 401.18,342.33 C 434.39,297.42 455.22,245.64 463.14,188.42 L 465.5,171.38 Z M 438.54,185.04 C 435.75,204.12 426.79,266.45 381.19,327.63 C 334.82,390.62 273.85,421.19 255.46,430.59 C 237.07,421.18 176.1,390.62 129.73,327.63 C 84.13,266.44 75.16,204.1 72.38,185.04 L 100.08,170.18 L 100.08,149.57 L 127.52,134.7 L 127.52,114.13 C 165.5,96.01 207.33,84.12 255.48,77.72 C 303.61,84.12 345.45,96.05 383.43,114.13 L 383.43,134.72 L 410.89,149.59 L 410.89,170.2 L 438.59,185.06 Z M 214.42,127.24 L 215.7,294.79 L 214.53,295.47 C 196.8,250.63 186.22,194.7 182.87,138.58 A 219.57,219.57 0 0,0 155.45,153.34 C 159.26,204.24 167.99,248.78 183.6,291.04 L 174.75,296.17 C 151.3,263.35 135.98,223.42 125.48,176.05 A 243.98,243.98 0 0,0 104.04,198.03 C 117.78,254.89 139.42,297.94 171.04,333 L 195.41,318.43 A 280.58,280.58 0 0,0 242.55,387.48 L 242.55,122.29 A 182.74,182.74 0 0,0 214.43,127.25 Z M 371.32,213.62 C 381.26,202.61 383.37,194.63 383.37,184.93 C 383.37,171.22 372.07,159.03 355.59,148.57 C 345.65,142.24 330.43,134.56 308.23,128.38 A 186.65,186.65 0 0,0 268.43,122.27 L 268.43,387.49 C 324.16,358.8 390.45,280.16 390.79,240.14 C 390.89,227.92 384.44,219.91 371.31,213.62 M 295.84,153.98 C 309.57,153.98 353.98,168.02 353.98,185.75 C 353.98,192.14 348.34,201.29 330.78,210.52 L 295.86,229.25 Z M 330.45,301.08 C 322.6,310.12 309.76,323.93 295.84,334.67 L 295.84,258.55 C 295.84,258.55 346.23,230.19 348.09,229 C 363.17,232.81 362.4,243.91 362.4,245.06 C 362.39,259.03 348.11,280.67 330.43,301.09"/>"""
