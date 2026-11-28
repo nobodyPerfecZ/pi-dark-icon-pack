@@ -1,0 +1,31 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+# The Test workflow uploads one JaCoCo report per job, merged here under three flags.
+coverage:
+  status:
+    project:
+      default:
+        target: auto
+        threshold: 1%
+    # Most PRs only add icons and touch no Kotlin, so a patch check would only be noise.
+    patch: off
+
+flags:
+  unit:
+    carryforward: true
+  integration:
+    carryforward: true
+  e2e:
+    carryforward: true
+
+ignore:
+  - "**/BuildConfig.*"
+  - "**/R.*"
+  - "**/ComposableSingletons*"
+  - "**/ui/theme/**"
+
+comment:
+  layout: "condensed_header, diff, flags"
+  require_changes: true
