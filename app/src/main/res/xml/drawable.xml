@@ -483,6 +483,7 @@
 
     <category title="Ordner" />
     <item drawable="ic_folder" />
+    <item drawable="ic_folder_apple" />
     <item drawable="ic_folder_arbeit" />
     <item drawable="ic_folder_bildung" />
     <item drawable="ic_folder_chatbots" />

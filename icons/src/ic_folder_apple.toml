@@ -1,0 +1,17 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Apple logo, picker-only folder icon (#502). A company logo has no Play tile, so the glyph is
+#   Apple's own vector: the bitten apple from the apple.com global nav (the compact 17 x 48
+#   variant, bbox 15.11 x 18.57). It is one flat colour already, body and leaf held apart by
+#   their own gap, so nothing needs separating in monochrome.
+#   Mapped into the 512 frame by a uniform scale of 22.6215 that makes it 420 units tall,
+#   centred on the bbox at 255.5. All arcs are circular, so they carry over unchanged; the
+#   converted path renders against the source at IoU 0.99997.
+#   Furthest point is the body's lower right, at r 226.6. Scale 0.27 lands it at r 61.2, the
+#   reach of a round mark. Measured off the rendered PNG: reach 60.7 and 6595 lit px, against
+#   ic_folder_microsoft 58.7 / 6400; the leaf gap still opens at 48 px.
+category = "Ordner"
+glyph = """<path transform="translate(96, 96) scale(0.27) translate(-255.5, -255.5)" fill="#D6DDF7" d="M415.56 188.68A95.13 95.13 0 0 0 370.09 268.7A92.59 92.59 0 0 0 426.43 353.63A221.19 221.19 0 0 1 397.58 413.24C379.62 439.1 360.83 464.95 332.25 464.95C303.67 464.95 296.32 448.35 263.39 448.35C231.26 448.35 219.84 465.5 193.71 465.5C167.59 465.5 149.35 441.55 128.39 412.15A257.86 257.86 0 0 1 84.57 273.06C84.57 191.39 137.65 148.12 189.91 148.12C217.67 148.12 240.8 166.36 258.22 166.36C274.83 166.36 300.69 147.03 332.26 147.03A99.03 99.03 0 0 1 415.56 188.68ZM260.41 142.4A31.36 31.36 0 0 1 254.69 141.86A37.45 37.45 0 0 1 253.87 134.24A91.26 91.26 0 0 1 277.01 77.35A94.04 94.04 0 0 1 338.8 45.5A40.3 40.3 0 0 1 339.61 53.94A93.85 93.85 0 0 1 317.29 112.46A81.53 81.53 0 0 1 260.41 142.4Z"/>"""
