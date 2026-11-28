@@ -56,6 +56,11 @@ android {
     }
 
     buildTypes {
+        // JaCoCo coverage for the JVM and device tests, uploaded to Codecov by the Test workflow.
+        debug {
+            enableUnitTestCoverage true
+            enableAndroidTestCoverage true
+        }
         // Google Play: signed with the upload key, Play re-signs it with the app signing key.
         release {
             debuggable false
@@ -104,6 +109,17 @@ tasks.withType(Test).configureEach {
     dependsOn syncRobolectricRuntime
     systemProperty 'robolectric.offline', 'true'
     systemProperty 'robolectric.dependency.dir', robolectricRuntimeDir.get().asFile.absolutePath
+}
+
+// Robolectric loads classes without a code source, which JaCoCo skips by default. AGP applies the
+// jacoco plugin late, so its per-task extension only exists once the plugin is in.
+pluginManager.withPlugin('jacoco') {
+    tasks.withType(Test).configureEach {
+        jacoco {
+            includeNoLocationClasses = true
+            excludes = ['jdk.internal.*']
+        }
+    }
 }
 
 kotlin {
