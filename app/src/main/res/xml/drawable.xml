@@ -507,5 +507,6 @@
     <item drawable="ic_folder_system" />
     <item drawable="ic_folder_tools" />
     <item drawable="ic_folder_video" />
+    <item drawable="ic_folder_warner_bros" />
 
 </resources>
