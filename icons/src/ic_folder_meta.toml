@@ -1,0 +1,18 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Meta logo, picker-only folder icon (#504). A company logo has no Play tile, so the glyph is
+#   Meta's own vector: the infinity mark from the black "Meta" lockup that meta.com loads from
+#   static.xx.fbcdn.net (one flat path, bbox 14.00 x 9.30, holes cut by its own winding). The
+#   site's blue favicon draws the same mark as 15 gradient patches; their union matches this
+#   path at IoU 0.997 with the area within 0.01%, so the flat path is the one ink to use.
+#   Mapped into the 512 frame by a uniform scale of 30 that makes it 420 units wide, centred on
+#   the bbox at 255.5. All arcs are circular, so they carry over unchanged; the converted path
+#   renders against the source at IoU 0.9998.
+#   Furthest point is the right loop's lower edge, at r 222.8. Scale 0.275 lands it at r 61.3,
+#   the reach of ic_folder_apple. Measured off the rendered PNG: reach 60.7 and 3823 lit px, a
+#   line mark near the pack median ink of 3760; both loops stay open at 48 px.
+category = "Ordner"
+glyph = """<path transform="translate(96, 96) scale(0.275) translate(-255.5, -255.5)" fill="#D6DDF7" d="M 346.85,115.95 C 312.44,115.95 285.50,141.90 261.13,174.66 C 227.61,132.03 199.61,115.95 166.14,115.95 C 97.81,115.95 45.44,204.89 45.44,299.00 C 45.44,357.71 73.91,395.04 121.76,395.04 C 156.10,395.04 180.82,378.84 224.73,302.05 L 255.67,247.45 C 260.07,254.61 264.71,262.25 269.59,270.52 L 290.19,305.16 C 330.29,372.27 352.66,395.04 393.17,395.04 C 439.66,395.04 465.55,357.41 465.55,297.24 C 465.44,198.72 411.89,115.95 346.85,115.95 Z M 191.15,281.27 C 155.52,337.10 143.19,349.43 123.40,349.43 C 103.62,349.43 90.88,331.82 90.88,299.58 C 90.88,231.25 124.93,161.39 165.55,161.39 C 187.51,161.39 205.89,174.07 234.07,214.22 C 207.35,255.50 191.15,281.27 191.15,281.27 Z M 325.53,274.28 L 300.88,233.19 C 294.24,222.33 287.84,212.40 281.68,203.25 C 303.87,169.02 322.19,151.93 343.97,151.93 C 389.18,151.93 425.40,218.57 425.40,300.35 C 425.40,331.52 415.18,349.60 393.99,349.60 C 373.73,349.43 364.05,336.22 325.53,274.28 Z"/>"""
