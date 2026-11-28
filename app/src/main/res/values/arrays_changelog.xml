@@ -7,8 +7,9 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.14</item>
-        <item>• New app icons: LEGO® Insiders and CinemaxX — 463 in the pack.</item>
+        <item>1.0.15</item>
+        <item>• New app icon: Play Console — 480 in the pack.</item>
+        <item>• 16 new folder icons with company logos: Adobe, ADAC, Apple, Deutsche Bahn, Deutsche Telekom, Disney, FRITZ!, Meta, Microsoft, Nintendo, PlayStation, Proton, Samsung, Sony, Warner Bros. and Xbox. Pick them by hand under “Ordner”.</item>
     </string-array>
 
 </resources>

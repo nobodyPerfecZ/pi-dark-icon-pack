@@ -1,3 +1,25 @@
+## v1.0.15 (2026-11-28)
+
+### Feat
+
+- added the Deutsche Telekom logo folder icon
+- added the AVM FRITZ! logo folder icon
+- added the ADAC logo folder icon
+- added the Deutsche Bahn logo folder icon
+- added the PlayStation logo folder icon
+- added the Xbox logo folder icon
+- added the Nintendo logo folder icon
+- added the Sony logo folder icon
+- added the Disney logo folder icon
+- added the Warner Bros. logo folder icon
+- added the Play Console icon
+- added the Proton logo folder icon
+- added the Adobe logo folder icon
+- added the Meta logo folder icon
+- added the Samsung logo folder icon
+- added the Apple logo folder icon
+- added the Microsoft logo folder icon
+
 ## v1.0.14 (2026-11-24)
 
 ### Feat
