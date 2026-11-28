@@ -492,6 +492,7 @@
     <item drawable="ic_folder_fotos" />
     <item drawable="ic_folder_gaming" />
     <item drawable="ic_folder_gesundheit" />
+    <item drawable="ic_folder_meta" />
     <item drawable="ic_folder_microsoft" />
     <item drawable="ic_folder_musik" />
     <item drawable="ic_folder_navigation" />
