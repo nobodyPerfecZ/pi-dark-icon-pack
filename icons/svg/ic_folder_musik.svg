@@ -6,7 +6,10 @@
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <path d="M58 110 A38 38 0 0 1 134 110" fill="none" stroke="#D6DDF7" stroke-width="11" stroke-linecap="round"/>
-    <rect x="46" y="98" width="26" height="40" rx="11" fill="#D6DDF7"/>
-    <rect x="120" y="98" width="26" height="40" rx="11" fill="#D6DDF7"/>
+    <!-- two beamed eighth notes -->
+    <g transform="translate(96, 96) scale(0.9) translate(-96, -95)">
+        <path d="M77.1 123.9 V58 L147.1 46 V111.9 H137.1 V66.0 L87.1 80.0 V123.9 Z" fill="#D6DDF7"/>
+        <ellipse cx="66" cy="128" rx="22" ry="16" transform="rotate(-25 66 128)" fill="#D6DDF7"/>
+        <ellipse cx="126" cy="116" rx="22" ry="16" transform="rotate(-25 126 116)" fill="#D6DDF7"/>
+    </g>
 </svg>
