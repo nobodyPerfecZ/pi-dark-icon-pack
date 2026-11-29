@@ -1,3 +1,18 @@
+## v1.0.16 (2026-11-29)
+
+### Fix
+
+- redrew the Tools folder icon
+- refined the Musik folder notes
+- redrew the Musik folder icon as notes
+- added the by momox line to the medimops icon
+- enlarged the Check24 wordmark
+- retraced the Check24 wordmark
+- traced the whole TikTok note instead of the colour overlap
+- drew the TikTok note without the offset slivers
+- retraced the TikTok icon with its offset shadows
+- drew the Hornbach icon edge to edge again
+
 ## v1.0.15 (2026-11-28)
 
 ### Feat

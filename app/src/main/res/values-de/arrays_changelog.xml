@@ -7,9 +7,9 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.15</item>
-        <item>• Neues App-Icon: Play Console — 480 im Paket.</item>
-        <item>• 16 neue Ordner-Icons mit Firmenlogos: Adobe, ADAC, Apple, Deutsche Bahn, Deutsche Telekom, Disney, FRITZ!, Meta, Microsoft, Nintendo, PlayStation, Proton, Samsung, Sony, Warner Bros. und Xbox. Von Hand unter „Ordner“ auswählbar.</item>
+        <item>1.0.16</item>
+        <item>• Überarbeitete App-Icons: Check24, Hornbach, medimops und TikTok, jetzt näher an den aktuellen App-Icons.</item>
+        <item>• Überarbeitete Ordner-Icons: Musik und Tools.</item>
     </string-array>
 
 </resources>
