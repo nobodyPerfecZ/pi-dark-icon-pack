@@ -6,12 +6,14 @@
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
     <circle cx="96" cy="96" r="84" fill="#313133"/>
-    <!-- screwdriver: bottom-left handle to top-right tip -->
-    <path d="M56 136 L92 100" fill="none" stroke="#D6DDF7" stroke-width="20" stroke-linecap="round"/>
-    <path d="M92 100 L122 70" fill="none" stroke="#D6DDF7" stroke-width="8" stroke-linecap="round"/>
-    <path d="M122 70 L134 58" fill="none" stroke="#D6DDF7" stroke-width="4" stroke-linecap="round"/>
-    <!-- wrench: bottom-right handle to top-left ring head -->
-    <path d="M136 136 L78 78" fill="none" stroke="#D6DDF7" stroke-width="13" stroke-linecap="round"/>
-    <circle cx="68" cy="68" r="16" fill="#D6DDF7"/>
-    <circle cx="68" cy="68" r="7" fill="#313133"/>
+    <!-- wrench: open-end head top-right, handle to bottom-left -->
+    <path d="M58 134 L118 74" fill="none" stroke="#D6DDF7" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="126" cy="66" r="24" fill="#D6DDF7"/>
+    <path d="M126 66 L150 42" fill="none" stroke="#313133" stroke-width="16"/>
+    <circle cx="126" cy="66" r="8" fill="#313133"/>
+    <!-- screwdriver: blade top-left, handle bottom-right, held off the wrench by a seam -->
+    <path d="M80 80 L112 112" fill="none" stroke="#313133" stroke-width="19"/>
+    <path d="M56 56 L112 112" fill="none" stroke="#D6DDF7" stroke-width="9"/>
+    <path d="M52 52 L60 60" fill="none" stroke="#D6DDF7" stroke-width="13" stroke-linecap="round"/>
+    <path d="M114 114 L134 134" fill="none" stroke="#D6DDF7" stroke-width="24" stroke-linecap="round"/>
 </svg>
