@@ -5,12 +5,15 @@
 
 # Folder "Musik". Redrawn for #544: the headphones looked like an audio or podcast folder and
 #   their 11-unit band was light next to the other folder glyphs. Now two beamed eighth notes,
-#   the plain "music" sign: note heads 19 x 14 tilted -20 degrees, 10-wide stems and a 20-tall
-#   beam rising to the right. Reach about r 62. Reads at 48 px.
+#   the plain "music" sign. Note heads 22 x 16 tilted -25 degrees. Each 10-wide stem sits flush
+#   on its head's rightmost tangent, and the stems and the 22-tall rising beam are one polygon,
+#   so the beam ends square on the outer stem. Drawn on the 192 grid, then scaled 0.9 about the
+#   centre to bring it to reach r 62.9 and 3,543 lit px, the weight of the other folder glyphs.
+#   Bbox-centred. Reads at 48 px.
 category = "Ordner"
 glyph = """<!-- two beamed eighth notes -->
-    <path d="M73 67 L149 49 L149 69 L73 87 Z" fill="#D6DDF7"/>
-    <rect x="73" y="66" width="10" height="66" fill="#D6DDF7"/>
-    <rect x="139" y="50" width="10" height="70" fill="#D6DDF7"/>
-    <ellipse cx="64" cy="132" rx="19" ry="14" transform="rotate(-20 64 132)" fill="#D6DDF7"/>
-    <ellipse cx="130" cy="120" rx="19" ry="14" transform="rotate(-20 130 120)" fill="#D6DDF7"/>"""
+    <g transform="translate(96, 96) scale(0.9) translate(-96, -95)">
+        <path d="M77.1 123.9 V58 L147.1 46 V111.9 H137.1 V66.0 L87.1 80.0 V123.9 Z" fill="#D6DDF7"/>
+        <ellipse cx="66" cy="128" rx="22" ry="16" transform="rotate(-25 66 128)" fill="#D6DDF7"/>
+        <ellipse cx="126" cy="116" rx="22" ry="16" transform="rotate(-25 126 116)" fill="#D6DDF7"/>
+    </g>"""
