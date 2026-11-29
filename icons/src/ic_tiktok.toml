@@ -4,16 +4,18 @@
 # App names and logos depicted belong to their respective owners.
 
 # TikTok (com.zhiliaoapp.musically). Retraced for #540 off the Play 512 tile. The old glyph was
-#   a hand-drawn note on the 192 grid that missed the logo's proportions. The tile is three copies
-#   of the same note: white in front, cyan ~16 units up-left and red ~16 down-right, on black.
-#   Only the white note is drawn. A first pass inked all three and held the white one off with a
-#   background seam, but in one colour the visible cyan and red copies broke up into ragged
-#   slivers and looked wrong on review. The note alone is the logo's actual shape.
-#   Contour: marching squares at coverage 0.5 on min(R,G,B), which isolates the white note,
-#   then Douglas-Peucker at 0.35. IoU 0.9973 against the tile. Bbox x 91..406, y 77..440,
-#   centred at (249, 262): bbox centre in x, and in y lowered toward the ink centroid
-#   (y 274.6) because the note is bottom-heavy. Scale 0.31: reach r 61.3, 3,855 lit px.
-#   Reads at 48 px.
+#   a hand-drawn note on the 192 grid that missed the logo's proportions. The tile is two copies
+#   of one note, cyan up-left and red down-right, offset by exactly (17, 17). The white is only
+#   where they overlap, so it is NOT the note: it has bites out of the bowl and the flag.
+#   Tracing the white (an earlier pass) gave a dented note, and inking all three layers left
+#   ragged slivers. Both looked wrong on review.
+#   The note is the cyan copy (G channel: cyan + white) or, equally, the red one (R channel: red +
+#   white). The two agree at IoU 0.9979 after the shift. The glyph is their mean, placed halfway
+#   between them where the white sits, then traced by marching squares at coverage 0.5 and
+#   Douglas-Peucker at 0.35. IoU 0.9974 against the cyan copy.
+#   Bbox x 83..414, y 68..448. Centred at (249, 263): bbox centre in x, and in y lowered toward
+#   the ink centroid (y 274.8) because the note is bottom-heavy. Scale 0.29: reach r 59.5,
+#   4,479 lit px. Reads at 48 px.
 category = "Social"
 components = [
     "com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity",
@@ -21,4 +23,4 @@ components = [
     "com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity",
     "com.zhiliaoapp.musically/com.zhiliaoapp.musically.activity.SplashActivity",
 ]
-glyph = """<g transform="translate(96, 96) scale(0.31) translate(-249, -262)"><path fill="#D6DDF7" d="M203.5,440.5 L194.5,440.8 L180.5,439.8 L169.5,437.8 L155.5,433.7 L143.5,428.7 L132.5,422.6 L122.5,415.7 L116.3,409.5 L108.2,397.5 L101.2,383.5 L96.2,369.5 L93.2,356.5 L91.4,337.5 L92.0,323.5 L94.2,309.5 L97.1,298.5 L101.2,287.5 L104.5,280.6 L108.3,273.5 L114.2,264.5 L120.4,256.5 L126.5,249.9 L134.5,242.4 L142.5,236.2 L156.5,227.5 L165.5,223.2 L175.5,219.4 L192.5,215.1 L201.5,214.0 L213.0,213.5 L213.3,266.5 L212.5,267.0 L205.5,265.2 L197.5,264.6 L189.5,265.0 L182.5,266.3 L174.5,269.2 L170.5,271.2 L165.5,274.4 L159.5,279.3 L151.1,289.5 L147.2,296.5 L145.3,301.5 L143.3,309.5 L142.7,317.5 L143.0,325.5 L144.1,331.5 L146.4,338.5 L149.2,344.5 L156.3,354.5 L161.5,359.6 L167.5,364.1 L173.3,371.5 L178.5,376.7 L185.5,381.7 L193.5,385.8 L199.5,387.8 L206.5,389.1 L215.5,389.5 L223.5,388.7 L233.5,385.8 L239.5,382.9 L244.5,379.8 L251.9,373.5 L257.8,366.5 L262.8,357.5 L265.9,348.5 L267.2,339.5 L267.3,77.5 L268.5,77.0 L316.5,77.0 L317.6,77.5 L320.4,88.5 L324.3,98.5 L331.1,110.5 L338.9,120.5 L343.7,125.5 L351.8,132.5 L360.7,142.5 L370.5,150.7 L383.5,158.6 L393.5,162.8 L406.8,166.5 L406.8,215.5 L405.5,216.2 L402.5,216.2 L385.5,214.9 L373.5,212.8 L362.5,209.9 L350.5,205.8 L338.5,200.6 L327.5,194.7 L319.5,189.5 L318.9,190.5 L318.8,325.5 L317.8,335.5 L315.7,346.5 L312.9,356.5 L308.7,367.5 L300.8,382.5 L291.6,395.5 L280.4,407.5 L266.5,418.8 L253.5,426.8 L237.5,433.8 L227.5,436.8 L219.5,438.6Z"/></g>"""
+glyph = """<g transform="translate(96, 96) scale(0.29) translate(-249, -263)"><path fill="#D6DDF7" d="M217.5,448.6 L203.5,449.2 L188.5,448.1 L173.5,445.1 L159.7,440.5 L145.5,433.7 L134.5,426.7 L122.5,416.9 L112.4,406.5 L103.3,394.5 L96.3,382.5 L90.2,368.5 L86.1,354.5 L83.5,338.5 L83.0,325.5 L84.1,310.5 L87.4,294.5 L90.3,285.5 L94.4,275.5 L100.2,264.5 L106.1,255.5 L113.3,246.5 L119.9,239.5 L127.8,232.5 L137.5,225.3 L147.5,219.3 L155.5,215.4 L167.5,210.8 L177.5,208.0 L188.5,206.0 L199.5,205.0 L209.5,205.0 L220.5,205.9 L221.8,207.5 L221.8,274.5 L220.5,275.3 L213.5,273.7 L205.5,273.0 L194.5,274.1 L187.5,275.9 L181.5,278.4 L175.5,281.9 L169.5,286.4 L165.3,290.5 L161.2,295.5 L157.5,301.5 L154.4,308.5 L152.6,314.5 L151.4,321.5 L151.1,327.5 L151.6,334.5 L153.1,341.5 L155.5,348.5 L159.2,355.5 L163.5,361.4 L169.5,367.6 L174.5,371.5 L181.5,375.7 L187.5,378.1 L195.5,380.2 L202.5,381.0 L210.5,380.8 L217.5,379.6 L224.4,377.5 L230.5,374.7 L236.5,371.0 L242.5,366.0 L248.9,358.5 L253.6,350.5 L257.2,340.5 L258.8,330.5 L258.9,69.5 L260.5,68.5 L323.5,68.6 L324.3,69.5 L324.8,78.5 L326.8,89.5 L328.7,96.5 L331.8,104.5 L335.1,111.5 L339.3,118.5 L345.3,126.5 L350.5,132.3 L362.5,142.6 L370.5,147.7 L378.5,151.7 L386.5,154.8 L394.5,157.1 L401.7,158.5 L413.5,159.5 L415.2,160.5 L415.2,223.5 L414.5,224.6 L413.5,224.7 L396.5,223.6 L383.6,221.5 L371.5,218.5 L361.5,215.2 L350.5,210.7 L340.5,205.6 L328.5,198.3 L327.5,198.8 L327.2,333.5 L326.3,343.5 L324.2,354.5 L321.1,365.5 L316.9,376.5 L309.6,390.5 L300.5,403.4 L288.5,416.3 L277.4,425.5 L262.5,434.9 L247.5,441.6 L232.5,446.1Z"/></g>"""
