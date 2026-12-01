@@ -7,9 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.16</item>
-        <item>• Redrawn app icons: Check24, Hornbach, medimops and TikTok, now closer to the apps’ current icons.</item>
-        <item>• Redrawn folder icons: Musik and Tools.</item>
+        <item>1.0.17</item>
+        <item>• Redrawn app icon: komoot, now traced from the app’s own icon.</item>
     </string-array>
 
 </resources>

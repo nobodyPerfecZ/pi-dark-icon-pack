@@ -7,9 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.0.16</item>
-        <item>• Überarbeitete App-Icons: Check24, Hornbach, medimops und TikTok, jetzt näher an den aktuellen App-Icons.</item>
-        <item>• Überarbeitete Ordner-Icons: Musik und Tools.</item>
+        <item>1.0.17</item>
+        <item>• Überarbeitetes App-Icon: komoot, jetzt direkt vom App-Icon nachgezeichnet.</item>
     </string-array>
 
 </resources>

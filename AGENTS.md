@@ -104,7 +104,9 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
 ### Release
 
-- **Bump version:** `uv run cz bump --files-only --increment PATCH --yes`
+- **Bump version:** `uv run cz bump --files-only --yes`
+  - Lets commitizen pick the increment from the commits since the last tag: `fix`/`refactor` → `x.y.Z`,
+    `feat` → `x.Y.0`, a breaking change → `X.0.0`. NEVER force it with `--increment`.
   - Moves `versionName` in `app/build.gradle`, the version in `pyproject.toml` and `uv.lock`, and adds the
     new section to `CHANGELOG.md`. It neither commits nor tags; the tag comes from publishing the
     GitHub release.
