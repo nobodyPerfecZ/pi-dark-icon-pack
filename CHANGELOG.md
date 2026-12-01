@@ -1,3 +1,9 @@
+## v1.0.17 (2026-12-01)
+
+### Fix
+
+- redrew the komoot icon from the app's own vector at disc size
+
 ## v1.0.16 (2026-11-29)
 
 ### Fix

@@ -104,7 +104,7 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
 ### Release
 
-- **Bump version:** `uv run cz bump --files-only --increment PATCH --yes`
+- **Bump version:** `uv run cz bump --files-only --yes`
   - Moves `versionName` in `app/build.gradle`, the version in `pyproject.toml` and `uv.lock`, and adds the
     new section to `CHANGELOG.md`. It neither commits nor tags; the tag comes from publishing the
     GitHub release.
