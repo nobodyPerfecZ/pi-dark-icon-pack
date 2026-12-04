@@ -841,6 +841,7 @@
     <AppIcon name="deezer.android.app/dz.ApplicationScreens" image="ic_deezer" />
     <AppIcon name="com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity" image="ic_disney_plus" />
     <AppIcon name="com.disney.disneyplus/com.disney.disneyplus.MainActivity" image="ic_disney_plus" />
+    <AppIcon name="com.rothwiers.finto/com.butteredapps.finto.MainActivity" image="ic_finto" />
     <AppIcon name="com.amazon.storm.lightning.client.aosp/com.amazon.storm.lightning.client.aosp.MainActivity" image="ic_fire_tv" />
     <AppIcon name="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.MainActivity" image="ic_hbo_max" />
