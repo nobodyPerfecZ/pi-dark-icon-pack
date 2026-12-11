@@ -24,8 +24,7 @@
 
 - [ ] The title follows the convention `<type>: <summary>` in the past tense, e.g. `feat: added the Foo icon`.
 - [ ] I have linked every issue this pull request resolves.
-- [ ] `./gradlew spotlessCheck lint :app:testDebugUnitTest` passes locally.
-- [ ] `uv run tox` passes locally, if `scripts/` changed.
+- [ ] `make check` passes locally.
 - [ ] I have added or updated tests covering these changes.
 - [ ] I have added every new user-facing string to `values/` and `values-de/`.
 - [ ] I have updated the documentation where needed, e.g. `README.md`, `AGENTS.md`.

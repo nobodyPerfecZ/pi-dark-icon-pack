@@ -22,9 +22,9 @@ dev = [
     "bandit>=1.9.4",
     "commitizen>=4.19.3",
     "deptry>=0.25.1",
+    "prek>=0.6.0",
     "ruff>=0.17.3",
     "rumdl>=0.3.2",
-    "tox-uv>=1.37.3",
     "ty>=0.0.95",
 ]
 
@@ -39,6 +39,8 @@ version_provider = "uv"
 tag_format = "v$version"
 update_changelog_on_bump = true
 ignored_tag_formats = ["backup/*"]
+# `minor` is a project type outside Conventional Commits; it stays out of the changelog.
+allowed_prefixes = ["Merge", "Revert", "Pull request", "fixup!", "squash!", "amend!", "minor:"]
 version_files = [
     "pyproject.toml:^version = ",
     "app/build.gradle:versionName",
