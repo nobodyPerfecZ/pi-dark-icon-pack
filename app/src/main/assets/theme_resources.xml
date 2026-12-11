@@ -243,6 +243,7 @@
     <AppIcon name="com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity" image="ic_uber_eats" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.LauncherActivity" image="ic_wolt" />
     <AppIcon name="com.wolt.android/com.wolt.android.activities.MainActivity" image="ic_wolt" />
+    <AppIcon name="com.yazio.android/yazio.feature.MainActivity" image="ic_yazio" />
 
     <!-- Education -->
     <AppIcon name="com.ichi2.anki/com.ichi2.anki.DeckPicker" image="ic_ankidroid" />
@@ -1613,6 +1614,7 @@
     <AppIcon name="com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityV2" image="ic_mydealz" />
     <AppIcon name="com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity" image="ic_mydealz" />
     <AppIcon name="com.tippingcanoe.mydealz/com.tippingcanoe.launchpad.Launcher" image="ic_mydealz" />
+    <AppIcon name="com.kik.deu.loyaltyapplication/com.kik.deu.loyaltyapplication.MainActivity" image="ic_mykik" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.FragmentActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity" image="ic_netto_plus" />
