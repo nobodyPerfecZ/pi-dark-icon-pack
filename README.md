@@ -27,41 +27,25 @@
 ---
 
 <div align="center">
-  <p>Flat charcoal circles with soft periwinkle glyphs, designed to keep your home screen calm and consistent.
-Every icon is drawn by hand as a vector, so it stays crisp at any size.</p>
+  <p>Flat charcoal circles with soft periwinkle glyphs, each traced by hand from the app's own icon.</p>
 </div>
 
 ## Features ✨
 
-- **450+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
-- **Searchable icon browser** — every icon sorted into 16 categories (Google, AI, Social, Finance,
-  Tools, …), with a full-size preview
+- **480+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
+- **Searchable icon browser** — every icon sorted into 16 categories, with a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
   instructions for Lawnchair, Microsoft Launcher, One UI Home and POCO Launcher
-- **Update reminder** — after an update, a notification and a banner on the start page offer to
-  re-apply the pack in your launcher, so the new icons show up
-- **Icon requests from inside the app** — missing an icon? Pick the apps and the app opens a
-  prefilled GitHub issue for you
-- **Change requests** — not happy with an icon? Its preview opens a prefilled issue for a redraw
-- **Device stats on the start page** — what percentage of your apps are themed, and how many are
-  still missing
-- **Light, dark or follow-system** theming, plus an icon-shape preview (circle, squircle, rounded
-  square, square, teardrop)
-- **App shortcuts** — long-press the app icon to jump straight to Apply or Request
-- **Built-in FAQs and changelog** — answers to common questions and what changed in each release
-- **English and German** localization, switchable in the app's settings independently of the
-  phone's language
-- Supports Android 7.0 (API 24) and up
+- **Icon and change requests** — pick missing apps or an icon to redraw, and the app opens a
+  prefilled GitHub issue
+- **English and German**, switchable in the app independently of the phone's language
 
 ## Installation ⚙️
 
 Download the signed APK from the
 [latest release](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/releases/latest).
 
-> ⚠️ **Important**: the app ID changed to `com.nobodyperfecz.pidarkiconpack` after v1.0.6, so older versions
-> do not update. Install the new version separately, apply the pack again, then uninstall the old app.
-
-Or build the APK yourself with Gradle:
+Or build it yourself with JDK 21 and the Android SDK (target SDK 36):
 
 ```bash
 ./gradlew assembleDebug
@@ -69,14 +53,12 @@ Or build the APK yourself with Gradle:
 
 The APK lands in `app/build/outputs/apk/debug/`.
 
-> ⚠️ **Important**: Building requires JDK 21 and the Android SDK (target SDK 36).
-
 ## Usage 🚀
 
-1. Install the APK on your device
+1. Install the APK on your device.
 2. Open your launcher's settings and select **Pi Dark - Icon Pack** as the icon pack.
-3. Missing an icon? Open the app, pick the apps under **Request**, and it opens a prefilled
-   [icon request issue](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues/new?template=icon_request.md) for you
+3. To request missing icons, open the app, pick the apps under **Request**, and send the prefilled
+   [icon request issue](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues/new?template=icon_request.md).
 
 ## Icon Workflow 🎨
 
@@ -91,21 +73,17 @@ uv run python scripts/convert_icons.py ic_foo
 uv run python scripts/generate_xmls.py
 ```
 
-| Script                                | Purpose                                                                                                          |
-| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `generate_svgs.py`                    | Generates the icon SVGs into `icons/svg/`                                                                        |
-| `convert_icons.py`                    | Renders the SVGs to PNG drawables for the app (requires `cairosvg`)                                              |
-| `generate_xmls.py`                    | Regenerates `drawable.xml`, `appfilter.xml`, and the launcher asset files in `res/xml/` and `assets/`            |
+| Script             | Purpose                                                                                        |
+| ------------------ | ---------------------------------------------------------------------------------------------- |
+| `generate_svgs.py` | Generates the icon SVGs into `icons/svg/`                                                      |
+| `convert_icons.py` | Renders the SVGs to PNG drawables for the app                                                  |
+| `generate_xmls.py` | Regenerates `drawable.xml`, `appfilter.xml` and the launcher files in `res/xml/` and `assets/` |
 
 ## Development 🔧
 
-Contributions are welcome!
-
-Please fork the repository and submit a pull request.
-
-Make sure to follow the coding standards in [AGENTS.md](AGENTS.md) and test your changes on a real
-device or emulator before submitting. The checks from the
-[pull request template](.github/pull_request_template.md) run with:
+Contributions are welcome: fork the repository and open a pull request. Follow the coding standards
+in [AGENTS.md](AGENTS.md) and test your changes on a real device or emulator before submitting. The
+checks from the [pull request template](.github/pull_request_template.md) run with:
 
 ```bash
 make check
