@@ -26,15 +26,9 @@ jobs:
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
-    - name: Check Java and Gradle formatting (Spotless)
-      run: ./gradlew spotlessCheck --stacktrace
-
-    - name: Lint Python scripts (ruff check)
-      uses: astral-sh/ruff-action@v3
-      with:
-        src: scripts
-    - name: Check Python formatting (ruff format)
-      uses: astral-sh/ruff-action@v3
-      with:
-        src: scripts
-        args: format --check
+    - name: Install uv
+      uses: astral-sh/setup-uv@v5
+    - name: Install dependencies
+      run: uv sync --group dev
+    - name: Run the prek hooks
+      run: uv run prek run --all-files --show-diff-on-failure

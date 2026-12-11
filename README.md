@@ -105,11 +105,17 @@ Please fork the repository and submit a pull request.
 
 Make sure to follow the coding standards in [AGENTS.md](AGENTS.md) and test your changes on a real
 device or emulator before submitting. The checks from the
-[pull request template](.github/pull_request_template.md) are:
+[pull request template](.github/pull_request_template.md) run with:
 
 ```bash
-./gradlew spotlessCheck lint :app:testDebugUnitTest
-uv run tox  # if scripts/ changed
+make check
+```
+
+Install the [prek](https://prek.j178.dev/) git hooks to run the formatters, linters and security scans
+before every commit:
+
+```bash
+make install hooks
 ```
 
 ## License 📜
