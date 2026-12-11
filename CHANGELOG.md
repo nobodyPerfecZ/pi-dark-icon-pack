@@ -1,3 +1,10 @@
+## v1.1.0 (2026-12-11)
+
+### Feat
+
+- added the myKiK and Yazio icons
+- added the Finto icon
+
 ## v1.0.17 (2026-12-01)
 
 ### Fix
