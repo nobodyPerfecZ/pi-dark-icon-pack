@@ -246,6 +246,7 @@
     <item component="ComponentInfo{com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity}" drawable="ic_uber_eats" />
     <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.LauncherActivity}" drawable="ic_wolt" />
     <item component="ComponentInfo{com.wolt.android/com.wolt.android.activities.MainActivity}" drawable="ic_wolt" />
+    <item component="ComponentInfo{com.yazio.android/yazio.feature.MainActivity}" drawable="ic_yazio" />
 
     <!-- Education -->
     <item component="ComponentInfo{com.ichi2.anki/com.ichi2.anki.DeckPicker}" drawable="ic_ankidroid" />
@@ -1616,6 +1617,7 @@
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.apps.android.presentation.MainActivityV2}" drawable="ic_mydealz" />
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.pepper.presentation.dispatch.DispatchActivity}" drawable="ic_mydealz" />
     <item component="ComponentInfo{com.tippingcanoe.mydealz/com.tippingcanoe.launchpad.Launcher}" drawable="ic_mydealz" />
+    <item component="ComponentInfo{com.kik.deu.loyaltyapplication/com.kik.deu.loyaltyapplication.MainActivity}" drawable="ic_mykik" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.FragmentActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.MainActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity}" drawable="ic_netto_plus" />

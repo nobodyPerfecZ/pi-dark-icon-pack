@@ -70,6 +70,7 @@
     <item drawable="ic_trivago" />
     <item drawable="ic_uber_eats" />
     <item drawable="ic_wolt" />
+    <item drawable="ic_yazio" />
 
     <category title="Education" />
     <item drawable="ic_ankidroid" />
@@ -358,6 +359,7 @@
     <item drawable="ic_momox_shop" />
     <item drawable="ic_mueller" />
     <item drawable="ic_mydealz" />
+    <item drawable="ic_mykik" />
     <item drawable="ic_netto_plus" />
     <item drawable="ic_notino" />
     <item drawable="ic_obi" />
