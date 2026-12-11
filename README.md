@@ -7,11 +7,11 @@
 
 <div align="center">
     <h4> A hand-crafted dark icon pack for Android </h4>
-    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yml">
-        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yml/badge.svg" alt="Build">
+    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yaml">
+        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yaml/badge.svg" alt="Build">
     </a>
-    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yml">
-        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yml/badge.svg" alt="Lint">
+    <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yaml">
+        <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/lint.yaml/badge.svg" alt="Lint">
     </a>
     <a href="https://codecov.io/gh/nobodyPerfecZ/pi-dark-icon-pack">
         <img src="https://codecov.io/gh/nobodyPerfecZ/pi-dark-icon-pack/graph/badge.svg?token=Bxhyf4lpXM" alt="Coverage">

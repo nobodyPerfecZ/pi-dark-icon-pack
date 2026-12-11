@@ -132,9 +132,9 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 
 ## CI/CD Pipelines
 
-- [Building](.github/workflows/build.yml)
-- [Linting](.github/workflows/lint.yml)
-- [Release](.github/workflows/release.yml)
+- [Building](.github/workflows/build.yaml)
+- [Linting](.github/workflows/lint.yaml)
+- [Release](.github/workflows/release.yaml)
 
 ## Templates
 
