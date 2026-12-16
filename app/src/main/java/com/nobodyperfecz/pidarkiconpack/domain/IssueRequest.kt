@@ -9,13 +9,10 @@ package com.nobodyperfecz.pidarkiconpack.domain
 import android.net.Uri
 
 /**
- * One prefilled GitHub issue, addressed to each of the two places that can open it.
+ * One prefilled GitHub issue, as a URL for the GitHub app and one for the browser.
  *
- * The two need different URLs because they treat the `template` parameter differently. The browser
- * lets `body` replace the template's text, and needs `template` to pick up the template's label and
- * to get past the disabled blank-issue form. The GitHub app does the opposite: given `template` it
- * loads the template and throws `body` away, leaving every placeholder in place — so [appUrl] goes
- * without it. The app ignores `labels` too, so an issue filed through it arrives unlabelled.
+ * The browser needs `template` to get past the disabled blank-issue form. The GitHub app, given
+ * `template`, discards `body`, so [appUrl] goes without it.
  */
 data class IssueRequest(val appUrl: String, val browserUrl: String) {
 

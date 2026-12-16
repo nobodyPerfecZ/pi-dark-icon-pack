@@ -80,8 +80,7 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
                 state.loading ->
                     CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
                 state.apps.isEmpty() ->
-                    // Scrollable only so the pull-to-refresh gesture has something to pull on —
-                    // this is exactly the state a user refreshes from after installing an app.
+                    // Scrollable only so pull-to-refresh works.
                     Box(
                         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
                         contentAlignment = Alignment.Center,
@@ -149,7 +148,6 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
             }
         }
 
-        // Kept mounted so the button grows and fades rather than popping in on the first tick.
         AnimatedVisibility(
             visible = state.selected != null,
             enter = scaleIn(initialScale = 0.8f) + fadeIn(),

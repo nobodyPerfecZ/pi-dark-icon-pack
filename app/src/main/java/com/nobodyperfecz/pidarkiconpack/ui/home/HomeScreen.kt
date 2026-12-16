@@ -72,7 +72,7 @@ fun HomeScreen(
 ) {
     val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
-    // Held here, not in the popup: applying hides the popup, and the instructions must outlive it.
+    // Held here because applying hides the popup and the instructions must outlive it.
     var instructions by remember { mutableStateOf<Instructions?>(null) }
 
     fun reapply(entry: LauncherEntry) {

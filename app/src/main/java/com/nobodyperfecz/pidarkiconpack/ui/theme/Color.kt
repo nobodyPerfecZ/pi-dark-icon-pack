@@ -10,8 +10,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-// The pack palette. These are the exact values the old XML dashboard theme carried, so the
-// app keeps looking like itself after the Compose rewrite.
+// The pack palette, mapped to Material roles:
 //
 //   Background     -> background / surface
 //   Surface        -> surfaceContainer / surfaceVariant
@@ -36,7 +35,7 @@ private val DarkSecondaryText = Color(0xFF9BA1AF)
 private val DarkDivider = Color(0xFF1E2026)
 private val DarkSelected = Color(0x1FD6DDF7)
 
-/** The charcoal circle every pack glyph is drawn on — used as the icon-tile backdrop. */
+/** The charcoal circle every pack glyph is drawn on, used as the icon-tile backdrop. */
 val IconTileCharcoal = Color(0xFF313133)
 
 /** Official flag colours for the language previews in Settings; fixed in both themes. */

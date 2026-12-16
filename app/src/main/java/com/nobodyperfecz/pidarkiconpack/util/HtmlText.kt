@@ -13,14 +13,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.AnnotatedString
 import androidx.core.text.HtmlCompat
 
-/**
- * The home and about copy are authored as HTML (a leftover of the old CDATA config strings). This
- * renders the inline markup without pulling in a WebView or a TextView.
- */
+/** Renders a string resource written as HTML to plain text, without a WebView or TextView. */
 @Composable
 fun rememberHtmlText(resId: Int): AnnotatedString {
     val context = LocalContext.current
-    // Keyed on the configuration too: a language switch updates it in place without a recreate.
+    // A language switch changes the configuration in place, without a recreate.
     val configuration = LocalConfiguration.current
     return remember(resId, configuration) {
         val spanned =

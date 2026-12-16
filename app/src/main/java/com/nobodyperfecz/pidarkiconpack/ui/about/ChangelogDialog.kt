@@ -33,8 +33,7 @@ fun ChangelogDialog(onDismiss: () -> Unit) {
         },
         title = { Text(stringResource(R.string.about_changelog)) },
         text = {
-            // An entry is either a version heading or one of its bullets; the bullet is what
-            // tells them apart, so the array stays a flat list of lines.
+            // Lines starting with a bullet belong to the heading above them.
             Column(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(6.dp),

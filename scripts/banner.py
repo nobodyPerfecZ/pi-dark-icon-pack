@@ -2,13 +2,6 @@
 # Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
 # SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-"""Startup banner for the scripts in this directory.
-
-Block letters under a horizontal gradient in the app's two accent colours, with a
-pi mark in front. Standard library only. The scripts import it as a sibling module
-(`python3 scripts/<name>.py` puts this directory on sys.path). Run this file
-directly to preview the banner.
-"""
 
 import os
 import shutil

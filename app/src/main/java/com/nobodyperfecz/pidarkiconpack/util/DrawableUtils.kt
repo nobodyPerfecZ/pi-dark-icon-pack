@@ -17,11 +17,9 @@ import androidx.compose.ui.graphics.asImageBitmap
 private val drawableIds = HashMap<String, Int>()
 
 /**
- * Resolves `ic_foo` to `R.drawable.ic_foo`. The pack's icon list lives in a generated XML file that
- * only carries names, so the lookup has to go through the resource table by name; results are
- * cached because the icon grid asks for hundreds of them.
+ * Resolves `ic_foo` to `R.drawable.ic_foo`, cached because the icon grid asks for hundreds.
  *
- * `-keep class **.R$* { <fields>; }` in proguard-rules.pro is what keeps this working in release.
+ * Needs `-keep class **.R$* { <fields>; }` in proguard-rules.pro to work in release builds.
  */
 fun drawableIdByName(context: Context, name: String): Int =
     drawableIds.getOrPut(name) {

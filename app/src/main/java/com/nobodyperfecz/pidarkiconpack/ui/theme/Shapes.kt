@@ -10,8 +10,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
 import androidx.compose.ui.unit.dp
 
-// `card_corner_radius` was 24dp and `card_elevation` 0dp in the old dimens.xml overrides —
-// flat, generously rounded surfaces. Carried over here.
 val AppShapes =
     Shapes(
         extraSmall = RoundedCornerShape(8.dp),

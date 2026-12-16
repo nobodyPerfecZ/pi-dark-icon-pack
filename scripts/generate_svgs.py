@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 import argparse
 import sys
 from pathlib import Path
@@ -74,7 +78,7 @@ def main(requested: list[str]) -> None:
     glyphs = load_glyphs()
     names = select_names(requested, glyphs)
     write_svgs(names, glyphs)
-    logger.success(f"{len(names)} SVG icons successfully generated!")
+    logger.success(f"Generated {len(names)} SVG icons")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 from pathlib import Path
 
 from loguru import logger
@@ -10,7 +14,6 @@ MAIN_DIR = Path(__file__).resolve().parent.parent / "app" / "src" / "main"
 XML_DIR = MAIN_DIR / "res" / "xml"
 ASSETS_DIR = MAIN_DIR / "assets"
 
-
 LICENSE_COMMENT = """<!--
     Copyright (c) 2026 nobodyPerfecZ
     Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
@@ -20,12 +23,19 @@ LICENSE_COMMENT = """<!--
 
 
 def write_both(filename: str, content: str) -> None:
+    """Write an XML file with the licence header into res/xml/ and assets/.
+
+    Args:
+        filename: The file name, e.g. appfilter.xml.
+        content: The XML, starting with its declaration.
+    """
     content = content.replace("?>\n", f"?>\n{LICENSE_COMMENT}", 1)
     for directory in (XML_DIR, ASSETS_DIR):
         (directory / filename).write_text(content)
 
 
 def main() -> None:
+    """Generate appfilter.xml, drawable.xml and theme_resources.xml from icons/src/."""
     print_banner(
         "~ PI DARK",
         subtitle="generate_xmls.py - appfilter, drawable, theme_resources",
@@ -33,19 +43,18 @@ def main() -> None:
     XML_DIR.mkdir(parents=True, exist_ok=True)
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Every row is sorted, not appended: two PRs that each add an icon then touch
-    # different lines of these files instead of both growing the end of a category.
-    drawables = {category: [] for category in CATEGORIES}
-    components = {category: [] for category in CATEGORIES}
+    # Sorted rows keep two PRs that each add an icon from conflicting.
+    drawables: dict[str, list[str]] = {category: [] for category in CATEGORIES}
+    components: dict[str, list[tuple[str, str]]] = {
+        category: [] for category in CATEGORIES
+    }
     for drawable, icon in load_icons().items():
         if "category" in icon:
             drawables[icon["category"]].append(drawable)
             for component in sorted(icon.get("components", [])):
                 components[icon["category"]].append((drawable, component))
-    # Picker-only categories have no mapping to write.
     mapped = [category for category in CATEGORIES if components[category]]
 
-    # 1. Generate appfilter.xml
     appfilter_content = """<?xml version="1.0" encoding="UTF-8"?>
 <resources>
 
@@ -65,7 +74,6 @@ def main() -> None:
     appfilter_content += "</resources>\n"
     write_both("appfilter.xml", appfilter_content)
 
-    # 2. Generate drawable.xml
     drawable_content = """<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <version>1</version>
@@ -79,7 +87,6 @@ def main() -> None:
     drawable_content += "</resources>\n"
     write_both("drawable.xml", drawable_content)
 
-    # 3. Generate theme_resources.xml
     theme_resources_content = """<?xml version="1.0" encoding="utf-8"?>
 <Theme version="1">
     <Label value="Pi Dark - Icon Pack" />
@@ -95,9 +102,7 @@ def main() -> None:
     theme_resources_content += "</Theme>\n"
     write_both("theme_resources.xml", theme_resources_content)
 
-    logger.success(
-        "Successfully generated appfilter.xml, drawable.xml, and theme_resources.xml!"
-    )
+    logger.success("Generated appfilter.xml, drawable.xml and theme_resources.xml")
 
 
 if __name__ == "__main__":

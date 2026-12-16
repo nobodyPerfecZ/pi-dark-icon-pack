@@ -12,7 +12,7 @@ import com.nobodyperfecz.pidarkiconpack.R
 enum class ApplyStrategy {
     /** The launcher publishes an intent that switches the icon pack directly. */
     DIRECT_INTENT,
-    /** No apply intent — open the launcher and tell the user where the setting lives. */
+    /** No apply intent: the user is told where the setting lives. */
     MANUAL,
 }
 
@@ -21,10 +21,7 @@ enum class ApplyStrategy {
  *   counts as installed if any of them resolves.
  * @param intentFactory built with the icon pack's own package name; only for
  *   [ApplyStrategy.DIRECT_INTENT].
- * @param iconRes the pack's own icon for this launcher, shown on the Apply screen. It is the pack
- *   drawable and not the launcher's real app icon on purpose: an installed launcher would then draw
- *   in full colour next to a monochrome stand-in for every launcher the user does not have, and the
- *   list would read as two different things. Every launcher here has one.
+ * @param iconRes the pack's own icon for this launcher, shown on the Apply screen.
  */
 data class LauncherEntry(
     val id: String,
@@ -39,12 +36,9 @@ data class LauncherEntry(
 /**
  * The launchers offered on the Apply screen.
  *
- * The action and extra names below are each launcher's own published integration API — they are not
- * guesses, and they are not lifted from another dashboard. A wrong action string fails *silently*
- * (the launcher accepts the intent and does nothing), which reads to a user as a broken icon pack,
- * so this list is deliberately shorter than the 38-entry array the old dashboard shipped: it holds
- * only launchers whose apply path has been checked on a device. Anything unverified belongs in
- * [ApplyStrategy.MANUAL], where the worst case is an extra tap.
+ * A wrong action string fails without an error, so only launchers whose apply intent was checked on
+ * a device use [ApplyStrategy.DIRECT_INTENT]. Anything unverified belongs in
+ * [ApplyStrategy.MANUAL].
  */
 object LauncherCatalog {
 

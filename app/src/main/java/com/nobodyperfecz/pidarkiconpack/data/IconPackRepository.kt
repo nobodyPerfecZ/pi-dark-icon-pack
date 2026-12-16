@@ -19,12 +19,8 @@ import kotlinx.coroutines.withContext
 import org.xmlpull.v1.XmlPullParser
 
 /**
- * Reads the two generated mapping files that *are* the icon pack: `res/xml/drawable.xml` (the
- * categorised icon list) and `res/xml/appfilter.xml` (the component -> drawable map).
- *
- * Both are produced by `scripts/generate_xmls.py` and must never be hand-edited, so this class only
- * ever reads them. Parsing is cheap but not free (appfilter.xml has ~1300 entries), so results are
- * parsed once and cached for the process lifetime.
+ * Reads the generated `res/xml/drawable.xml` (the categorised icon list) and
+ * `res/xml/appfilter.xml` (the component -> drawable map), each parsed once and cached.
  */
 class IconPackRepository(private val context: Context) {
 
@@ -58,13 +54,12 @@ class IconPackRepository(private val context: Context) {
         var title: String? = null
         var icons = mutableListOf<IconItem>()
 
-        readXml(R.xml.drawable, Unit) { parser ->
+        readXml(R.xml.drawable) { parser ->
             var event = parser.eventType
             while (event != XmlPullParser.END_DOCUMENT) {
                 if (event == XmlPullParser.START_TAG) {
                     when (parser.name) {
                         "category" -> {
-                            // A new header closes the previous block.
                             title?.let { categories += IconCategory(it, icons) }
                             title = parser.getAttributeValue(null, "title")
                             icons = mutableListOf()
@@ -87,9 +82,8 @@ class IconPackRepository(private val context: Context) {
 
     /** `package/activity` -> drawable name, in file order. */
     private fun parseAppfilterXml(): Map<String, String> {
-        // Entries look like: component="ComponentInfo{package/activity}" drawable="ic_foo"
         val components = linkedMapOf<String, String>()
-        readXml(R.xml.appfilter, Unit) { parser ->
+        readXml(R.xml.appfilter) { parser ->
             var event = parser.eventType
             while (event != XmlPullParser.END_DOCUMENT) {
                 if (event == XmlPullParser.START_TAG && parser.name == "item") {
@@ -111,17 +105,12 @@ class IconPackRepository(private val context: Context) {
         return components
     }
 
-    /**
-     * Runs [block] over a resource parser and always closes it. A malformed mapping file degrades
-     * to whatever was collected so far rather than crashing the app.
-     */
-    private fun <T> readXml(resId: Int, empty: T, block: (XmlResourceParser) -> T): T {
+    /** Runs [block] over a resource parser. A malformed file keeps what was read so far. */
+    private fun readXml(resId: Int, block: (XmlResourceParser) -> Unit) {
         val parser = context.resources.getXml(resId)
-        return try {
+        try {
             block(parser)
-        } catch (ignored: Exception) {
-            empty
-        } finally {
+        } catch (ignored: Exception) {} finally {
             parser.close()
         }
     }

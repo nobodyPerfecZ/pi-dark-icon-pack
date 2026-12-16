@@ -18,11 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-/**
- * The flat rounded surface every screen is built out of — the Compose replacement for the old
- * `rounded_tile.xml` / `rounded_tile_ripple.xml` drawables. Flat by design: the pack's dimens set
- * `card_elevation` to 0dp.
- */
+/** The flat rounded surface every screen is built from. */
 @Composable
 fun Tile(
     modifier: Modifier = Modifier,

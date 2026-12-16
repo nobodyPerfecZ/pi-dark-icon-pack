@@ -18,10 +18,8 @@ import kotlinx.coroutines.withContext
 /**
  * Diffs the launcher activities installed on this device against the pack's appfilter.
  *
- * This is the source of both the start page's coverage percentage and the icon-request list, so the
- * two can never disagree. The `<queries>` element in AndroidManifest.xml is load-bearing here: on
- * API 30+ without it, [PackageManager.queryIntentActivities] returns a filtered subset and the
- * coverage number silently collapses.
+ * Needs the MAIN/LAUNCHER entry of `<queries>` in AndroidManifest.xml: without it, API 30+ returns
+ * only a subset from [PackageManager.queryIntentActivities].
  */
 class InstalledAppsRepository(private val context: Context, private val pack: IconPackRepository) {
 
@@ -51,11 +49,7 @@ class InstalledAppsRepository(private val context: Context, private val pack: Ic
                 .toList()
         }
 
-    /**
-     * Coverage is counted per *package*, not per activity: an app counts as covered if any one of
-     * its launcher activities is themed. Changing this changes the headline number on the start
-     * page.
-     */
+    /** Counted per package: an app is covered if any of its launcher activities is themed. */
     suspend fun coverage(): CoverageStats {
         val apps = launcherApps()
         val coveredByPackage = mutableMapOf<String, Boolean>()
@@ -73,6 +67,6 @@ class InstalledAppsRepository(private val context: Context, private val pack: Ic
         )
     }
 
-    /** The apps an icon request would be about — unthemed launcher activities. */
+    /** The unthemed launcher activities. */
     suspend fun missingApps(): List<InstalledApp> = launcherApps().filterNot { it.themed }
 }
