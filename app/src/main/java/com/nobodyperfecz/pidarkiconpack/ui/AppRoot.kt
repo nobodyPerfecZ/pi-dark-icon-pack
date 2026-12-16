@@ -105,7 +105,6 @@ fun AppRoot(
                         expanded = moreExpanded,
                         onDismissRequest = { moreExpanded = false },
                     ) {
-                        // Settings is the hub: FAQs and About are reached from inside it.
                         DropdownMenuItem(
                             text = { Text(stringResource(Destination.SETTINGS.titleRes)) },
                             onClick = {
@@ -135,8 +134,7 @@ fun AppRoot(
             }
         },
     ) { padding ->
-        // The NavHost always starts at Home; a launcher shortcut then jumps straight to its tab, so
-        // that Back from the shortcut still lands on Home rather than leaving the app.
+        // Start at Home and jump to the shortcut's tab, so Back lands on Home.
         LaunchedEffect(startDestination) {
             if (startDestination != Destination.HOME)
                 navController.navigateSingleTop(startDestination)
@@ -193,10 +191,7 @@ fun AppRoot(
     }
 }
 
-/**
- * Tapping the same tab twice should be a no-op, not a growing back stack. Drill-downs (Settings →
- * About → Licenses) navigate plainly instead, so Back walks back up to the parent screen.
- */
+/** Navigates without stacking a tab on itself. Drill-downs navigate plainly instead. */
 private fun androidx.navigation.NavHostController.navigateSingleTop(destination: Destination) {
     navigate(destination.route) {
         launchSingleTop = true

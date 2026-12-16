@@ -23,7 +23,7 @@ data class HomeUiState(
     val coverage: CoverageStats? = null,
     val refreshing: Boolean = false,
 ) {
-    /** Both numbers are in — the splash screen waits for this on a cold start. */
+    /** Both numbers are in. The splash screen waits for this on a cold start. */
     val loaded: Boolean
         get() = iconCount > 0 && coverage != null
 }
@@ -43,22 +43,19 @@ class HomeViewModel(
             val count = iconPack.iconCount()
             _state.update { it.copy(iconCount = count) }
         }
-        // Coverage needs the full appfilter plus a PackageManager query, so it lands second.
         refresh()
     }
 
     /**
-     * Recounts coverage against the apps installed right now. Called on every resume, so an app
-     * installed while the pack was in the background shows up without a restart; [showIndicator] is
-     * set only for a pull-to-refresh, so the resume reload stays silent.
+     * Recounts coverage against the installed apps. Called on every resume; [showIndicator] is set
+     * only for a pull-to-refresh.
      */
     fun refresh(showIndicator: Boolean = false) {
         if (coverageJob?.isActive == true) return
         if (showIndicator) _state.update { it.copy(refreshing = true) }
         coverageJob =
             viewModelScope.launch {
-                // Suspend first, then merge into the state as it is *now*: the icon count loads in
-                // parallel, and a copy taken before this suspends would write it back as 0.
+                // Merge after suspending: the icon count loads in parallel.
                 val coverage = installedApps.coverage()
                 _state.update { it.copy(coverage = coverage, refreshing = false) }
             }

@@ -55,9 +55,7 @@ fun AboutScreen(contentPadding: PaddingValues) {
                 .padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(24.dp),
     ) {
-        // The pi wallpaper used to be a banner above this card. It is the author's mark, so it now
-        // sits behind the author block itself instead of taking a strip of its own. The artwork is
-        // dark: on a light theme it drops to a watermark rather than swallowing the text on it.
+        // The wallpaper is dark, so on a light theme it drops to a watermark.
         val onDarkSurface = MaterialTheme.colorScheme.surface.luminance() < 0.5f
         Surface(
             modifier = Modifier.fillMaxWidth(),

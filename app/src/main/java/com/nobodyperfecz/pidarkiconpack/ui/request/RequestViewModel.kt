@@ -43,10 +43,8 @@ class RequestViewModel(
     }
 
     /**
-     * Reloads the unthemed apps. Called on every resume, so an app installed while the pack was in
-     * the background shows up without a restart; [showIndicator] is set only for a pull-to-refresh,
-     * so the resume reload stays silent. The selection survives unless that app has since been
-     * uninstalled or themed.
+     * Reloads the unthemed apps. Called on every resume; [showIndicator] is set only for a
+     * pull-to-refresh. The selection survives unless that app is gone or now themed.
      */
     fun refresh(showIndicator: Boolean = false) {
         if (loadJob?.isActive == true) return
@@ -65,19 +63,14 @@ class RequestViewModel(
             }
     }
 
-    /**
-     * One app per request: selecting an app replaces the previous one, tapping it again clears it.
-     */
+    /** Selects [app], or clears the selection when it is already selected. */
     fun toggle(app: InstalledApp) {
         _state.update {
             it.copy(selected = if (app.component == it.selected) null else app.component)
         }
     }
 
-    /**
-     * Clears the selection once the request is open in the browser. Otherwise the app is still
-     * selected when the user comes back, and the next tap files the same request a second time.
-     */
+    /** Clears the selection, so coming back does not file the same request twice. */
     fun onRequestSent() {
         _state.update { it.copy(selected = null) }
     }
@@ -85,9 +78,7 @@ class RequestViewModel(
     /**
      * A GitHub issue prefilled with the selected app, or null if nothing is selected.
      *
-     * The list shows one row per launcher activity, but the request is per app: every unthemed
-     * activity of the selected package goes along, because a missing one means the icon silently
-     * does not apply there.
+     * The request is per app, so every unthemed activity of the selected package goes along.
      */
     fun issueRequest(): IssueRequest? {
         val current = _state.value

@@ -24,10 +24,7 @@ import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
 import com.nobodyperfecz.pidarkiconpack.ui.theme.IconTileCharcoal
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
 
-/**
- * One cell of the icon browser. [shape] masks the tile *behind* the glyph — the pack's own icons
- * are already charcoal circles, so this previews how they sit inside a launcher's icon mask.
- */
+/** One cell of the icon browser. [shape] masks the tile behind the glyph. */
 @Composable
 fun IconGridItem(
     icon: IconItem,

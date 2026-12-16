@@ -44,7 +44,6 @@ enum class ThemeMode(val labelRes: Int) {
     DARK(R.string.theme_dark);
 
     companion object {
-        /** The pack shipped `default_theme=dark`; keep that. */
         val DEFAULT = DARK
 
         fun fromName(name: String?): ThemeMode = entries.firstOrNull { it.name == name } ?: DEFAULT
@@ -54,7 +53,7 @@ enum class ThemeMode(val labelRes: Int) {
 /** The launcher the pack was last applied to, and the app version that was current then. */
 data class AppliedPack(val launcherId: String, val version: String)
 
-/** A few scalars in SharedPreferences — DataStore would be more machinery than this needs. */
+/** The user's settings, stored in SharedPreferences. */
 class SettingsRepository(private val context: Context) {
 
     private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -82,21 +81,18 @@ class SettingsRepository(private val context: Context) {
         set(value) = prefs.edit { putBoolean(KEY_NOTIFICATIONS_ASKED, value) }
 
     init {
-        // Also catches up installs that picked their theme before the splash followed it.
         syncSplashNightMode(_themeMode.value)
     }
 
     fun setThemeMode(mode: ThemeMode) {
-        prefs.edit().putString(KEY_THEME, mode.name).apply()
+        prefs.edit { putString(KEY_THEME, mode.name) }
         _themeMode.value = mode
         syncSplashNightMode(mode)
     }
 
     /**
-     * The splash is drawn before any app code runs, so it picks values/ or values-night/ by the
-     * *system* setting — Dark in the app on a light phone flashed a light splash first. On API 31+
-     * the app's own choice can be handed to the system, which persists it and uses it for the next
-     * splash. Older versions have no equivalent and keep following the system.
+     * The splash is drawn before any app code runs and follows the system's night mode. On API 31+
+     * the app's choice is handed to the system so the next splash matches it.
      */
     private fun syncSplashNightMode(mode: ThemeMode) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
@@ -111,18 +107,17 @@ class SettingsRepository(private val context: Context) {
     }
 
     fun setIconShape(shape: IconShape) {
-        prefs.edit().putString(KEY_SHAPE, shape.name).apply()
+        prefs.edit { putString(KEY_SHAPE, shape.name) }
         _iconShape.value = shape
     }
 
     /**
-     * On API 33+ the choice goes to the system's per-app language, which persists it, hands the
-     * activity the new locale (it declares `locale` in configChanges, so Compose just recomposes)
-     * and shows it under the app's language in system settings. Older versions only store it; the
-     * caller recreates the activity and [localizedContext] applies it.
+     * On API 33+ the choice goes to the system's per-app language and the activity recomposes in
+     * place. Older versions only store it; the caller recreates the activity and [localizedContext]
+     * applies it.
      */
     fun setLanguage(language: AppLanguage) {
-        prefs.edit().putString(KEY_LANGUAGE, language.tag).apply()
+        prefs.edit { putString(KEY_LANGUAGE, language.tag) }
         _language.value = language
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             context.getSystemService(LocaleManager::class.java)?.applicationLocales =

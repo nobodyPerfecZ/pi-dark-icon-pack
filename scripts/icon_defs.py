@@ -2,19 +2,12 @@
 # Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
 # SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-"""Loads the per-icon source files in icons/src/, shared by both generators.
-
-One file, icons/src/<drawable>.toml, describes one icon:
-
-    category    picker heading, one of CATEGORIES. Absent: the icon is in no XML.
-    components  list of "package/activity" strings. Absent: the icon is picker-only.
-    glyph       SVG markup for make_svg(). Absent: the PNG has no SVG source.
-"""
-
 import re
 import sys
 import tomllib
+from collections.abc import Iterator
 from pathlib import Path
+from typing import Any
 
 # Picker order. A new category is the one icon change that touches a shared file.
 CATEGORIES = (
@@ -41,7 +34,16 @@ KNOWN_KEYS = {"category", "components", "glyph"}
 SRC_DIR = Path(__file__).resolve().parent.parent / "icons" / "src"
 
 
-def _problems(name, icon):
+def _problems(name: str, icon: dict[str, Any]) -> Iterator[str]:
+    """Yield what is wrong with one icon source.
+
+    Args:
+        name: The drawable name, taken from the file name.
+        icon: The parsed TOML.
+
+    Yields:
+        One message per problem.
+    """
     if not re.fullmatch(r"ic_[a-z0-9_]+", name):
         yield "file name is not a valid drawable name"
     for key in icon.keys() - KNOWN_KEYS:
@@ -55,15 +57,23 @@ def _problems(name, icon):
             yield f"'{component}' is not package/activity"
 
 
-def load_icons():
-    """Returns {drawable: icon}, sorted by drawable, so output order is stable."""
-    icons = {}
+def load_icons() -> dict[str, dict[str, Any]]:
+    """Load and validate every icons/src/<drawable>.toml, exiting on invalid sources.
+
+    Each file may hold `category` (one of CATEGORIES, absent: in no XML), `components`
+    ("package/activity" strings, absent: picker-only) and `glyph` (SVG markup for
+    make_svg(), absent: the PNG has no SVG source).
+
+    Returns:
+        {drawable: icon}, sorted by drawable.
+    """
+    icons: dict[str, dict[str, Any]] = {}
     for path in sorted(SRC_DIR.glob("*.toml")):
         with path.open("rb") as f:
             icons[path.stem] = tomllib.load(f)
 
     problems = [f"{n}: {p}" for n, icon in icons.items() for p in _problems(n, icon)]
-    owners = {}
+    owners: dict[str, str] = {}
     for name, icon in icons.items():
         for component in icon.get("components", []):
             if component in owners:

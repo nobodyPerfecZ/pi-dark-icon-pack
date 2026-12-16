@@ -74,13 +74,7 @@ import com.nobodyperfecz.pidarkiconpack.ui.theme.LightColors
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
 import com.nobodyperfecz.pidarkiconpack.util.openUrl
 
-/**
- * A grouped settings list: every entry sits under the heading it belongs to, carries its own icon
- * and shows its current value as the subtitle. The pickers open as dialogs rather than as
- * sub-screens — with a handful of options each, a screen per setting would be emptier than the row
- * that led to it. About holds only the author and the build; the project links and the legal ones
- * live here, one tap from anywhere in the app rather than two.
- */
+/** The grouped settings list. Pickers open as dialogs. */
 @Composable
 fun SettingsScreen(
     settings: SettingsRepository,
@@ -91,7 +85,6 @@ fun SettingsScreen(
 ) {
     val context = LocalContext.current
 
-    // The Play Store links are templates; the old dashboard expanded {{packageName}} itself.
     val rateLink = stringResource(R.string.rate_and_review_link, BuildConfig.APPLICATION_ID)
     val shareLink = stringResource(R.string.share_link, BuildConfig.APPLICATION_ID)
     val githubUrl = stringResource(R.string.about_github_url)
@@ -154,8 +147,6 @@ fun SettingsScreen(
             )
         }
 
-        // Rate and Share are one tap each and ask nothing of the reader; GitHub is for the few who
-        // want the source or an issue tracker, so it goes last.
         PreferenceGroup(stringResource(R.string.group_project)) {
             PreferenceRow(
                 iconRes = R.drawable.ic_about_rate,
@@ -171,8 +162,6 @@ fun SettingsScreen(
                 onClick = { context.openUrl(shareLink) },
             )
             PreferenceDivider()
-            // Was a tile on the start page; it reads as an ask, and an ask belongs next to the
-            // other ways to give something back rather than under the coverage numbers.
             PreferenceRow(
                 iconRes = R.drawable.ic_settings_donate,
                 title = stringResource(R.string.donate_title),
@@ -188,7 +177,6 @@ fun SettingsScreen(
             )
         }
 
-        // Privacy is what someone opens this group looking for; the licence list is reference.
         PreferenceGroup(stringResource(R.string.group_legal)) {
             PreferenceRow(
                 iconRes = R.drawable.ic_about_privacy,
@@ -334,10 +322,7 @@ private fun OptionRow(
     }
 }
 
-/**
- * One pack glyph on the charcoal tile, masked with [shape] — the same composition the icon browser
- * draws, just small enough to sit at the end of the row.
- */
+/** One pack glyph on the charcoal tile, masked with [shape], as in the icon browser. */
 @Composable
 private fun IconShapePreview(shape: IconShape) {
     Box(
@@ -375,7 +360,7 @@ private fun ThemePreview(mode: ThemeMode) {
 
 /**
  * The flag of [language], cropped to the preview square. SYSTEM shows the Union Jack on the left
- * and the German flag on the right, because that mode can be either — like [ThemePreview].
+ * and the German flag on the right, like [ThemePreview].
  */
 @Composable
 private fun LanguagePreview(language: AppLanguage) {

@@ -54,8 +54,7 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
         instructions = Instructions.from(entry, ReapplyReminder.apply(context, entry))
     }
 
-    // Asked once, on the first apply: that is when a reminder after the next update makes sense.
-    // Whatever the answer, the apply the user tapped goes ahead.
+    // Asked once, on the first apply. Whatever the answer, the apply goes ahead.
     val askForNotifications =
         rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
             awaitingPermission?.let(::apply)
@@ -135,11 +134,7 @@ fun ApplyScreen(viewModel: ApplyViewModel, contentPadding: PaddingValues) {
     instructions?.let { InstructionsDialog(it, onDismiss = { instructions = null }) }
 }
 
-/**
- * The pack's own icon for this launcher. Not installed launchers get the same treatment as
- * installed ones, only dimmed, so the list reads as one set rather than a mix of full-colour app
- * icons and stand-ins.
- */
+/** The pack's own icon for this launcher, dimmed when it is not installed. */
 @Composable
 private fun LauncherIcon(row: LauncherRow) {
     Image(

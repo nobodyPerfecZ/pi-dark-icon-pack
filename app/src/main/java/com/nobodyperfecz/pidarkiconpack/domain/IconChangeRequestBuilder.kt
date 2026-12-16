@@ -11,17 +11,10 @@ import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
 
 /**
- * Builds the links that open a prefilled change request on GitHub for an icon already in the pack —
- * typically because the brand has redesigned its logo and the glyph no longer matches it.
+ * Builds the links that open a prefilled change request on GitHub for an icon already in the pack.
  *
- * The sibling of [IconRequestBuilder], and handed over the same way: the app has no network access,
- * so the whole issue travels as the `body` of an `issues/new` URL and the user presses Submit. The
- * headings mirror `.github/ISSUE_TEMPLATE/icon_change.md` for the same reason the add request
- * mirrors `icon_request.md`.
- *
- * What the app cannot know is *what* is wrong, so that section is left as an HTML comment for the
- * user to replace in the browser. Everything else — the drawable, the apps it themes, their Play
- * listings to retrace from — is filled in from the pack's own mapping files.
+ * Works like [IconRequestBuilder]; the headings mirror `.github/ISSUE_TEMPLATE/icon_change.md`. The
+ * "What does not match" section is left as an HTML comment for the user to fill in.
  */
 object IconChangeRequestBuilder {
 
@@ -46,7 +39,6 @@ object IconChangeRequestBuilder {
             appendLine()
             val packages = components.map { it.substringBefore('/') }.distinct()
             if (packages.isEmpty()) {
-                // Picker-only icons (folders) are in drawable.xml but theme no app.
                 appendLine("_Not mapped to any app — picker-only icon._")
             } else {
                 appendLine("| Package | Play Store |")
@@ -73,8 +65,7 @@ object IconChangeRequestBuilder {
             appendLine()
             appendLine("- This request was auto-generated with the $appName app.")
             appendLine()
-            // Repeated for the same reason as in the add request: the body replaces the template.
-            // Only the version box arrives ticked — the app cannot know about existing issues.
+            // The body replaces the template, so the checklist is repeated here.
             appendLine("## Checklist")
             appendLine()
             appendLine(

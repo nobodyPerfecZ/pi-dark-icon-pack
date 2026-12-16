@@ -11,10 +11,7 @@ import com.nobodyperfecz.pidarkiconpack.data.IconPackRepository
 import com.nobodyperfecz.pidarkiconpack.data.InstalledAppsRepository
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 
-/**
- * Hand-rolled dependency holder. The app has three repositories, so a DI framework would be more
- * moving parts than it removes.
- */
+/** Holds the app's repositories. */
 class AppContainer(context: Context) {
     val appContext: Context = context.applicationContext
 

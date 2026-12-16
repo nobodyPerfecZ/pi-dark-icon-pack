@@ -29,11 +29,8 @@ import com.nobodyperfecz.pidarkiconpack.ui.Destination
 import com.nobodyperfecz.pidarkiconpack.ui.theme.PiDarkTheme
 
 /**
- * The single activity.
- *
- * Its fully-qualified name is part of the icon pack's public contract: every launcher intent filter
- * in AndroidManifest.xml hangs off it, and launchers that have already applied the pack remember it
- * by component. It must stay `com.nobodyperfecz.pidarkiconpack.activities.MainActivity`.
+ * The single activity. Launchers find the pack through its intent filters, so it must stay
+ * `com.nobodyperfecz.pidarkiconpack.activities.MainActivity`.
  */
 class MainActivity : ComponentActivity() {
 
@@ -42,10 +39,7 @@ class MainActivity : ComponentActivity() {
     /** Set when the update notification opened the app, cleared once Home has acted on it. */
     private var reapplyRequested by mutableStateOf(false)
 
-    /**
-     * Holds the splash until Home has its numbers, so the first frame is not a row of zeros. Read
-     * on every frame by the splash, written from the main thread only.
-     */
+    /** Holds the splash until Home has its numbers. */
     private var keepSplash = true
 
     override fun attachBaseContext(newBase: Context) {
@@ -63,10 +57,8 @@ class MainActivity : ComponentActivity() {
         // A language change recreates the activity; the repository outlives it and may be stale.
         settings.refreshLanguage()
 
-        // A shortcut into another tab has nothing on Home to wait for; everything else waits, but
-        // never past the timeout — a slow PackageManager must not strand the user on the splash.
-        // A recreate (e.g. the language change below API 33) shows no splash, but the condition
-        // would still hold back the first frame — a black screen until the timeout.
+        // A shortcut to another tab and a recreate have nothing to wait for. A recreate shows no
+        // splash, but the condition would still hold back the first frame until the timeout.
         if (startDestination != Destination.HOME || savedInstanceState != null) keepSplash = false
         window.decorView.postDelayed({ keepSplash = false }, SPLASH_TIMEOUT_MS)
         splash.setKeepOnScreenCondition { keepSplash }
@@ -114,8 +106,7 @@ class MainActivity : ComponentActivity() {
 
     /** Shrinks the icon and fades the splash out, so Home is revealed rather than cut to. */
     private fun animateSplashExit(provider: SplashScreenViewProvider) {
-        // The system can show the splash without an icon (e.g. a launch from a notification), and
-        // iconView throws then — fade the background alone.
+        // iconView throws when the splash has no icon, e.g. on a launch from a notification.
         runCatching { provider.iconView }
             .getOrNull()
             ?.animate()

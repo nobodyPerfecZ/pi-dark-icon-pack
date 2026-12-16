@@ -29,11 +29,9 @@ import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 data class UpdateNotice(val version: String, val launcher: LauncherEntry?)
 
 /**
- * Launchers cache an icon pack, and many keep the old icons after the pack updates. The pack cannot
- * make them reload, so it remembers which launcher it was applied to and, after an update, asks the
- * user to apply it there again: as a notification right after the update, and as a popup on Home
- * the next time the app is opened. A pack applied from the launcher's own settings is unknown here,
- * so that popup points to the Apply screen instead.
+ * Many launchers keep the old icons after the pack updates. The pack remembers the launcher it was
+ * applied to and, after an update, asks the user to apply it again: by notification and by a popup
+ * on Home. Without a known launcher the popup points to the Apply screen.
  */
 object ReapplyReminder {
 
@@ -54,8 +52,7 @@ object ReapplyReminder {
 
     /**
      * The popup to show on Home, or null. It shows while the known launcher still has the old
-     * icons, or once per update that has not been answered yet. A fresh install has nothing new to
-     * tell.
+     * icons, or once per unanswered update. Never on a fresh install.
      */
     fun pendingNotice(
         applied: AppliedPack?,

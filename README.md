@@ -6,7 +6,7 @@
 ---
 
 <div align="center">
-    <h4> A hand-crafted dark icon pack for Android </h4>
+    <h4>A dark icon pack for Android</h4>
     <a href="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yaml">
         <img src="https://github.com/nobodyPerfecZ/pi-dark-icon-pack/actions/workflows/build.yaml/badge.svg" alt="Build">
     </a>
@@ -32,13 +32,12 @@
 
 ## Features ✨
 
-- **480+ hand-drawn icons** covering 1,600+ app activities, with new ones added by request
-- **Searchable icon browser** — every icon sorted into 16 categories, with a full-size preview
+- **480+ icons** covering 1,800+ app activities, with new ones added on request
+- **Icon browser** with search, 16 categories and a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
   instructions for Lawnchair, Microsoft Launcher, One UI Home and POCO Launcher
-- **Icon and change requests** — pick missing apps or an icon to redraw, and the app opens a
-  prefilled GitHub issue
-- **English and German**, switchable in the app independently of the phone's language
+- **Icon and change requests** as prefilled GitHub issues, for a missing app or an outdated icon
+- **English and German**, independent of the phone's language
 
 ## Installation ⚙️
 
@@ -81,16 +80,16 @@ uv run python scripts/generate_xmls.py
 
 ## Development 🔧
 
-Contributions are welcome: fork the repository and open a pull request. Follow the coding standards
-in [AGENTS.md](AGENTS.md) and test your changes on a real device or emulator before submitting. The
-checks from the [pull request template](.github/pull_request_template.md) run with:
+Fork the repository and open a pull request. Follow the coding standards in [AGENTS.md](AGENTS.md)
+and test on a device or emulator. The checks from the
+[pull request template](.github/pull_request_template.md) run with:
 
 ```bash
 make check
 ```
 
-Install the [prek](https://prek.j178.dev/) git hooks to run the formatters, linters and security scans
-before every commit:
+To run the formatters, linters and security scans before every commit, install the
+[prek](https://prek.j178.dev/) git hooks:
 
 ```bash
 make install hooks
