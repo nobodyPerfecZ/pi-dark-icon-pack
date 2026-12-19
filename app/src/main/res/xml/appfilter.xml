@@ -1621,6 +1621,7 @@
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.FragmentActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.MainActivity}" drawable="ic_netto_plus" />
     <item component="ComponentInfo{com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity}" drawable="ic_netto_plus" />
+    <item component="ComponentInfo{com.nbb.app/com.nbb.app.MainActivity}" drawable="ic_notebooksbilliger_de" />
     <item component="ComponentInfo{com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity}" drawable="ic_notino" />
     <item component="ComponentInfo{com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity}" drawable="ic_notino" />
     <item component="ComponentInfo{de.obi.app/de.obi.app.CustomerMainActivity}" drawable="ic_obi" />

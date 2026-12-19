@@ -1618,6 +1618,7 @@
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.FragmentActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.MainActivity" image="ic_netto_plus" />
     <AppIcon name="com.valuephone.vpnetto/de.netto.b2c.activity.FragmentActivity" image="ic_netto_plus" />
+    <AppIcon name="com.nbb.app/com.nbb.app.MainActivity" image="ic_notebooksbilliger_de" />
     <AppIcon name="com.pragonauts.notino/com.pragonauts.notino.feature.main.presentation.CoreActivity" image="ic_notino" />
     <AppIcon name="com.pragonauts.notino/com.pragonauts.notino.feature.splash.presentation.LauncherActivity" image="ic_notino" />
     <AppIcon name="de.obi.app/de.obi.app.CustomerMainActivity" image="ic_obi" />
