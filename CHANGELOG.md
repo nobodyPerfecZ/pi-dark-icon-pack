@@ -1,3 +1,13 @@
+## v1.2.0 (2026-12-19)
+
+### Feat
+
+- added the notebooksbilliger.de icon
+
+### Refactor
+
+- trimmed AI-sounding comments and aligned the scripts with the coding standards
+
 ## v1.1.0 (2026-12-11)
 
 ### Feat
