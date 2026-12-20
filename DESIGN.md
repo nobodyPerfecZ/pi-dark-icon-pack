@@ -28,8 +28,8 @@ width is 412 dp, checked down to 360 dp.
 
 ### Home
 
-1. **Figures:** coverage as the largest number on the left. Icon count and missing apps stacked on the right. Coverage
-   opens Apply, the icon count opens Icons, the missing apps open Request.
+1. **Figures:** coverage as the largest number on its own line, icon count and missing apps side by side below it.
+   Coverage opens Apply, the icon count opens Icons, the missing apps open Request.
 2. **Field:** one tile per installed app in ten columns, covered apps first, then one dashed ring per missing app. The
    whole field is a single touch target that opens Request.
 
@@ -90,8 +90,9 @@ the page, so there the shape only shows in the popup.
 
 ### Narrow and wide screens
 
-- **Below 385 dp:** the coverage figure shrinks from 172 to 148 sp and launcher names from 57 to 48 sp.
-- **100% state:** the figure is half as large as the content is wide, at most 196 sp, so it never reaches the edge.
+- **Below 385 dp:** launcher names shrink from 57 to 48 sp.
+- **Coverage and 100% state:** the figure is half as large as the content is wide, at most 172 and 196 sp, so "100%"
+  never reaches the edge.
 - **Above 600 dp:** not sketched. Use a navigation rail instead of the bar and let the icon grid add columns.
 
 ## Typography
@@ -105,7 +106,7 @@ Two families, both under the SIL Open Font License. They replace Space Grotesk.
 | Use                         | Family       | Size / line height | Weight |
 |-----------------------------|--------------|--------------------|--------|
 | 100% state                  | Sofia Sans   | up to 196 / 150    | 800    |
-| Coverage                    | Sofia Sans   | 172 / 128          | 800    |
+| Coverage                    | Sofia Sans   | up to 172 / 128    | 800    |
 | Counter                     | Sofia Sans   | 120 / 96           | 800    |
 | Launcher name               | Sofia Sans   | 57 / 52            | 800    |
 | Secondary figures on Home   | Sofia Sans   | 56 / 43            | 800    |

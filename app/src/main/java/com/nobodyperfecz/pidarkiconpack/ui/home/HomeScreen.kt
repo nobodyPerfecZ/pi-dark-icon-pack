@@ -10,14 +10,12 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -32,7 +30,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
@@ -121,7 +118,7 @@ fun HomeScreen(
     instructions?.let { InstructionsSheet(it, onDismiss = { instructions = null }) }
 }
 
-/** Coverage as the largest number, with the icon count and the missing apps stacked beside it. */
+/** Coverage as the largest number, with the icon count and the missing apps side by side below. */
 @Composable
 private fun Figures(
     state: HomeUiState,
@@ -129,55 +126,44 @@ private fun Figures(
     onOpenIcons: () -> Unit,
     onOpenRequest: () -> Unit,
 ) {
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
-        val percent = state.coverage?.percent
-        // "100%" has a digit more and has to leave the same room for the column beside it.
-        val full = percent == 100
-        val (size, lineHeight) =
-            when {
-                maxWidth < NARROW_CONTENT -> if (full) 112.dp to 86.dp else 148.dp to 112.dp
-                else -> if (full) 136.dp to 104.dp else 172.dp to 128.dp
-            }
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(16.dp),
-            verticalAlignment = Alignment.Bottom,
-        ) {
-            if (percent != null) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        state.coverage?.let {
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                // Half the width as the font size is what "100%" needs to stay on the screen.
+                val size = minOf(maxWidth * 0.5f, 172.dp)
                 Figure(
-                    value = "$percent%",
+                    value = "${it.percent}%",
                     label = stringResource(R.string.start_coverage),
                     size = size,
-                    height = lineHeight,
+                    height = size * 0.75f,
                     onClick = onOpenApply,
-                    labelFollowsValue = true,
                 )
             }
-            Column(modifier = Modifier.weight(1f)) {
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            Figure(
+                value = state.iconCount.toString(),
+                label = stringResource(R.string.start_icon_count),
+                size = 56.dp,
+                height = 43.dp,
+                onClick = onOpenIcons,
+                modifier = Modifier.weight(1f),
+            )
+            state.coverage?.let {
                 Figure(
-                    value = state.iconCount.toString(),
-                    label = stringResource(R.string.start_icon_count),
+                    value = it.missing.toString(),
+                    label = stringResource(R.string.start_missing_apps),
                     size = 56.dp,
                     height = 43.dp,
-                    onClick = onOpenIcons,
+                    onClick = onOpenRequest,
+                    modifier = Modifier.weight(1f),
                 )
-                state.coverage?.let {
-                    Figure(
-                        value = it.missing.toString(),
-                        label = stringResource(R.string.start_missing_apps),
-                        size = 56.dp,
-                        height = 43.dp,
-                        onClick = onOpenRequest,
-                    )
-                }
             }
         }
     }
 }
 
-/**
- * A number over its label, both one button. With [labelFollowsValue] the label wraps at the width
- * of the number instead of widening the button.
- */
+/** A number over its label, both one button. */
 @Composable
 private fun Figure(
     value: String,
@@ -185,14 +171,14 @@ private fun Figure(
     size: Dp,
     height: Dp,
     onClick: () -> Unit,
-    labelFollowsValue: Boolean = false,
+    modifier: Modifier = Modifier,
 ) {
     Column(
         modifier =
-            Modifier.clip(RoundedCornerShape(12.dp))
+            modifier
+                .clip(RoundedCornerShape(12.dp))
                 .clickable(onClick = onClick)
                 .heightIn(min = 48.dp)
-                .then(if (labelFollowsValue) Modifier.width(IntrinsicSize.Min) else Modifier)
                 .padding(vertical = 4.dp)
     ) {
         FigureText(value, size, height)
@@ -204,6 +190,3 @@ private fun Figure(
         )
     }
 }
-
-/** The content width of a screen narrower than 385 dp. */
-private val NARROW_CONTENT: Dp = 353.dp
