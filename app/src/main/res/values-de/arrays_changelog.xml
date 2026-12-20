@@ -7,8 +7,11 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.2.0</item>
-        <item>• Neues App-Icon: notebooksbilliger.de — 484 im Paket.</item>
+        <item>1.3.0</item>
+        <item>• Neuer Look: Die ganze App nutzt jetzt die zwei Farben der Icons, Anthrazit und Pastellblau, in Dunkel und Hell.</item>
+        <item>• Die Startseite zeigt alle Apps auf deinem Gerät auf einen Blick: abgedeckte mit ihrem Icon, fehlende als gestrichelten Ring.</item>
+        <item>• Anfragen hat jetzt eine Suche und ein Raster und markiert Anfragen, die du schon geöffnet hast.</item>
+        <item>• Tippe ein Icon oder eine fehlende App an, um Details zu sehen, auch die Gerätedaten, die mit einer Anfrage gesendet werden.</item>
     </string-array>
 
 </resources>
