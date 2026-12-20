@@ -10,7 +10,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.pidarkiconpack.R
 
 /**
@@ -29,7 +28,7 @@ enum class IconShape(val labelRes: Int) {
             when (this) {
                 CIRCLE -> CircleShape
                 SQUIRCLE -> RoundedCornerShape(percent = 32)
-                ROUNDED -> RoundedCornerShape(16.dp)
+                ROUNDED -> RoundedCornerShape(percent = 20)
                 SQUARE -> RectangleShape
                 TEARDROP ->
                     RoundedCornerShape(

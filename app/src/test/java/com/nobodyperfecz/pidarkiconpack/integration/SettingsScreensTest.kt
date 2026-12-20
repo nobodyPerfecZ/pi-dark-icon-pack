@@ -129,17 +129,13 @@ class SettingsScreensTest {
     }
 
     @Test
-    fun aboutShowsTheVersionAndTheChangelog() {
-        robot.tapInColumn(robot.text(R.string.nav_about))
-        robot.waitForText(robot.text(R.string.about_title))
+    fun settingsShowTheVersionAndTheChangelog() {
         robot.waitForText(BuildConfig.VERSION_NAME)
 
         robot.tapInColumn(robot.text(R.string.about_changelog_desc))
         robot.waitForText(robot.text(R.string.close))
         robot.tap(robot.text(R.string.close))
         robot.waitForGone(robot.text(R.string.close))
-
-        pressBack()
     }
 
     @Test
@@ -147,7 +143,7 @@ class SettingsScreensTest {
         robot.tapInColumn(robot.text(R.string.nav_licenses))
 
         robot.waitForText(robot.text(R.string.licenses_description))
-        robot.waitForListed("Space Grotesk")
+        robot.waitForListed("M PLUS Rounded 1c")
         pressBack()
     }
 

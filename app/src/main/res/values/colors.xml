@@ -10,12 +10,9 @@
 -->
 <resources>
     <!-- Splash / window background -->
-    <color name="splashColor">#F4F5FB</color>
+    <color name="splashColor">#E4E9FB</color>
 
     <!-- Launcher shortcut icons -->
     <color name="shortcutIconBackground">#313133</color>
     <color name="shortcutIconForeground">#D6DDF7</color>
-
-    <!-- The pack's glyph colour, used by the app's own vector drawables -->
-    <color name="glyph">#5867B5</color>
 </resources>

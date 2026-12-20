@@ -65,10 +65,13 @@ class InstalledAppsRepositoryTest {
         device.addLauncherActivity("Chrome Extra", THEMED_PACKAGE, "$THEMED_PACKAGE.Unmapped")
         device.addLauncherActivity("Unthemed", UNTHEMED_PACKAGE, UNTHEMED_ACTIVITY)
 
+        val coverage = repository.coverage()
+
         assertEquals(
             CoverageStats(total = 2, covered = 1, missing = 1, percent = 50),
-            repository.coverage(),
+            coverage.copy(icons = emptyList()),
         )
+        assertEquals(listOf("ic_chrome"), coverage.icons.map { it.drawableName })
     }
 
     @Test
@@ -91,6 +94,20 @@ class InstalledAppsRepositoryTest {
         device.addLauncherActivity("Chrome Extra", THEMED_PACKAGE, "$THEMED_PACKAGE.Unmapped")
 
         assertEquals(listOf("Chrome Extra"), repository.missingApps().map { it.label })
+    }
+
+    @Test
+    fun anAppWithSeveralUnthemedActivitiesIsListedOnce() = runBlocking {
+        device.addLauncherActivity("One", "org.one", "org.one.Main")
+        device.addLauncherActivity("One Extra", "org.one", "org.one.Extra")
+
+        val app = repository.missingApps().single()
+
+        assertEquals("One", app.label)
+        assertEquals(
+            listOf("org.one.Main", "org.one.Extra"),
+            app.activities.map { it.activityName },
+        )
     }
 
     private companion object {

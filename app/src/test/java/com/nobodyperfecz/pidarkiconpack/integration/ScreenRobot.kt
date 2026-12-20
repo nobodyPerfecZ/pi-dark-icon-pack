@@ -49,8 +49,7 @@ class ScreenRobot(private val rule: ComposeTestRule, private val context: () -> 
     }
 
     fun openSettings() {
-        rule.onNodeWithContentDescription(text(R.string.start_more)).performClick()
-        rule.onNodeWithText(text(R.string.nav_settings)).performClick()
+        rule.onNodeWithContentDescription(text(R.string.nav_settings)).performClick()
         waitForText(text(R.string.settings_theme))
     }
 
@@ -77,6 +76,13 @@ class ScreenRobot(private val rule: ComposeTestRule, private val context: () -> 
         waitFor(hasScrollToNodeAction())
         rule.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(value))
         waitForText(value)
+    }
+
+    /** Closes the open popup the way a screen reader does, through its dismiss action. */
+    fun dismissSheet() {
+        rule
+            .onNode(SemanticsMatcher.keyIsDefined(SemanticsActions.Dismiss))
+            .performSemanticsAction(SemanticsActions.Dismiss)
     }
 
     private companion object {

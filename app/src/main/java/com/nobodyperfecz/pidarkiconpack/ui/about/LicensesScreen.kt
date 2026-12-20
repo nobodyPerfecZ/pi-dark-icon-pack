@@ -6,12 +6,8 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.about
 
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -22,14 +18,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.pidarkiconpack.R
-import com.nobodyperfecz.pidarkiconpack.ui.components.Tile
+import com.nobodyperfecz.pidarkiconpack.ui.components.TextBlock
 
 private data class Attribution(val name: String, val license: String, val url: String)
 
-/**
- * Everything the app ships that someone else wrote. Short and hand-kept — the dependency list is
- * small enough that a license-scanner plugin would be more machinery than it saves.
- */
 private val attributions =
     listOf(
         Attribution(
@@ -42,11 +34,17 @@ private val attributions =
             "Apache License 2.0",
             "https://m3.material.io",
         ),
+        Attribution("Material Symbols", "Apache License 2.0", "https://fonts.google.com/icons"),
         Attribution("Kotlin Standard Library", "Apache License 2.0", "https://kotlinlang.org"),
         Attribution(
-            "Space Grotesk",
+            "M PLUS Rounded 1c",
             "SIL Open Font License 1.1",
-            "https://floriankarsten.github.io/space-grotesk/",
+            "https://fonts.google.com/specimen/M+PLUS+Rounded+1c",
+        ),
+        Attribution(
+            "Sofia Sans Extra Condensed",
+            "SIL Open Font License 1.1",
+            "https://github.com/lettersoup/Sofia-Sans",
         ),
     )
 
@@ -54,35 +52,16 @@ private val attributions =
 fun LicensesScreen(contentPadding: PaddingValues) {
     LazyColumn(
         modifier = Modifier.fillMaxSize().padding(contentPadding),
-        contentPadding = PaddingValues(20.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        contentPadding = PaddingValues(bottom = 16.dp),
     ) {
         item {
             Text(
                 text = stringResource(R.string.licenses_description),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
             )
         }
-        items(attributions) { attribution ->
-            Tile(modifier = Modifier.fillMaxWidth()) {
-                Text(
-                    text = attribution.name,
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
-                Spacer(Modifier.height(2.dp))
-                Text(
-                    text = attribution.license,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.primary,
-                )
-                Text(
-                    text = attribution.url,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-        }
+        items(attributions) { TextBlock(title = it.name, text = "${it.license}\n${it.url}") }
     }
 }

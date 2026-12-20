@@ -173,3 +173,6 @@ __pycache__/
 
 # Local drafts (tickets, grill-me transcripts)
 docs/
+
+# Design sketches from design-me rounds
+.design-me/

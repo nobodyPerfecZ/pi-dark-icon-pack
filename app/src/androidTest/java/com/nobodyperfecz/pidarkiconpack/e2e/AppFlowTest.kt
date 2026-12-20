@@ -11,10 +11,10 @@ import android.app.Instrumentation
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
@@ -57,6 +57,7 @@ class AppFlowTest {
     private var originalAppliedPack: AppliedPack? = null
     private var originalPermissionAsked = false
     private var originalSeenVersion: String? = null
+    private var originalOpenedRequests = emptySet<String>()
 
     private val updateTitle
         get() = rule.activity.getString(R.string.reapply_title, BuildConfig.VERSION_NAME)
@@ -67,6 +68,7 @@ class AppFlowTest {
         originalAppliedPack = settings.appliedPack.value
         originalPermissionAsked = settings.notificationPermissionAsked
         originalSeenVersion = settings.seenVersion.value
+        originalOpenedRequests = settings.openedRequests.value
         // The system permission dialog is not part of the app and would block every apply tap.
         settings.notificationPermissionAsked = true
         // A phone that was updated would open on the update popup, covering every other screen.
@@ -87,6 +89,7 @@ class AppFlowTest {
         settings.setAppliedPack(originalAppliedPack)
         settings.notificationPermissionAsked = originalPermissionAsked
         settings.setSeenVersion(originalSeenVersion)
+        settings.setOpenedRequests(originalOpenedRequests)
     }
 
     private fun lastIssueUrl(): Uri {
@@ -107,7 +110,7 @@ class AppFlowTest {
         robot.waitForText(robot.text(R.string.icons_search_hint))
 
         robot.openTab(R.string.nav_apply)
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
 
         robot.openTab(R.string.nav_request)
         robot.waitForListed(UnthemedActivity.LABEL)
@@ -120,7 +123,7 @@ class AppFlowTest {
     fun theCoverageTileOpensTheApplyTab() {
         robot.tapOnHome(robot.text(R.string.start_coverage))
 
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
     }
 
     @Test
@@ -145,11 +148,6 @@ class AppFlowTest {
         robot.waitForText(robot.text(R.string.faq_apply_question))
         pressBack()
         robot.waitForText(robot.text(R.string.settings_theme))
-
-        robot.tap(robot.text(R.string.nav_about))
-        robot.waitForText(robot.text(R.string.about_title))
-        pressBack()
-        robot.waitForText(robot.text(R.string.settings_theme))
     }
 
     @Test
@@ -159,7 +157,7 @@ class AppFlowTest {
 
         val field = rule.onNode(hasSetTextAction())
         field.performTextInput("spotify")
-        rule.onNodeWithContentDescription("Spotify").assertIsDisplayed()
+        rule.onNode(hasText("Spotify") and hasClickAction()).assertIsDisplayed()
 
         field.performTextClearance()
         field.performTextInput("no such icon")
@@ -169,10 +167,11 @@ class AppFlowTest {
     @Test
     fun theIconPreviewOpensAndCloses() {
         openIconPreview()
+        robot.waitForText(robot.text(R.string.icons_request_change))
 
-        robot.waitForText("ic_spotify")
-        robot.tap(robot.text(R.string.close))
-        robot.waitForGone("ic_spotify")
+        robot.dismissSheet()
+
+        robot.waitForGone(robot.text(R.string.icons_request_change))
     }
 
     @Test
@@ -180,7 +179,7 @@ class AppFlowTest {
         openIconPreview()
 
         robot.tap(robot.text(R.string.icons_request_change))
-        robot.waitForGone("ic_spotify")
+        robot.waitForGone(robot.text(R.string.icons_request_change))
 
         val url = lastIssueUrl()
         assertEquals("[ICON] Change app icon 'Spotify'", url.getQueryParameter("title"))
@@ -191,11 +190,11 @@ class AppFlowTest {
         robot.openTab(R.string.nav_icons)
         robot.waitForText(robot.text(R.string.icons_search_hint))
         rule.onNode(hasSetTextAction()).performTextInput("spotify")
-        rule.onNodeWithContentDescription("Spotify").performClick()
+        rule.onNode(hasText("Spotify") and hasClickAction()).performClick()
     }
 
     @Test
-    fun anIconRequestCarriesTheSelectedAppAndClearsTheSelection() {
+    fun anIconRequestCarriesTheAppAndIsMarkedAsOpened() {
         robot.openTab(R.string.nav_request)
         robot.tapInList(UnthemedActivity.LABEL)
 
@@ -252,7 +251,7 @@ class AppFlowTest {
         robot.tap(robot.text(R.string.reapply_open_apply))
 
         robot.waitForGone(updateTitle)
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
         assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
     }
 

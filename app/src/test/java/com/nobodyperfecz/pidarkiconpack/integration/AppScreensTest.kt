@@ -12,9 +12,10 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
@@ -73,8 +74,8 @@ class AppScreensTest {
         robot.openTab(R.string.nav_icons)
         robot.waitForText(robot.text(R.string.icons_search_hint))
         rule.onNode(hasSetTextAction()).performTextInput("spotify")
-        rule.onNodeWithContentDescription("Spotify").performClick()
-        robot.waitForText("ic_spotify")
+        rule.onNode(hasText("Spotify") and hasClickAction()).performClick()
+        robot.waitForText(robot.text(R.string.icons_request_change))
     }
 
     @Test
@@ -91,7 +92,7 @@ class AppScreensTest {
         robot.waitForText(robot.text(R.string.icons_search_hint))
 
         robot.openTab(R.string.nav_apply)
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
 
         robot.openTab(R.string.nav_request)
         robot.waitForListed("Unthemed")
@@ -104,7 +105,7 @@ class AppScreensTest {
     fun theCoverageTileOpensTheApplyTab() {
         robot.tapInColumn(robot.text(R.string.start_coverage))
 
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
     }
 
     @Test
@@ -128,7 +129,7 @@ class AppScreensTest {
 
         val field = rule.onNode(hasSetTextAction())
         field.performTextInput("spotify")
-        rule.onNodeWithContentDescription("Spotify").assertIsDisplayed()
+        rule.onNode(hasText("Spotify") and hasClickAction()).assertIsDisplayed()
 
         field.performTextClearance()
         field.performTextInput("no such icon")
@@ -138,10 +139,11 @@ class AppScreensTest {
     @Test
     fun theIconPreviewOpensAndCloses() {
         openIconPreview()
+        robot.waitForText(robot.text(R.string.icons_request_change))
 
-        robot.tap(robot.text(R.string.close))
+        robot.dismissSheet()
 
-        robot.waitForGone("ic_spotify")
+        robot.waitForGone(robot.text(R.string.icons_request_change))
     }
 
     @Test
@@ -149,7 +151,7 @@ class AppScreensTest {
         openIconPreview()
 
         robot.tap(robot.text(R.string.icons_request_change))
-        robot.waitForGone("ic_spotify")
+        robot.waitForGone(robot.text(R.string.icons_request_change))
 
         val intent = startedIntents().single()
         assertEquals("com.github.android", intent.`package`)
@@ -167,7 +169,7 @@ class AppScreensTest {
     }
 
     @Test
-    fun anIconRequestCarriesTheSelectedAppAndClearsTheSelection() {
+    fun anIconRequestCarriesTheAppAndIsMarkedAsOpened() {
         robot.openTab(R.string.nav_request)
         robot.tapInList("Unthemed")
 
@@ -177,6 +179,12 @@ class AppScreensTest {
 
         val url = Uri.parse(startedIntents().single().dataString)
         assertTrue(url.toString().contains(UNTHEMED_PACKAGE))
+        assertEquals(setOf(UNTHEMED_PACKAGE), settings.openedRequests.value)
+
+        robot.waitForListed(robot.text(R.string.request_opened))
+        robot.tapInList("Unthemed")
+        robot.waitForText(robot.text(R.string.request_status_opened))
+        robot.waitForText(robot.text(R.string.request_send_again))
     }
 
     @Test
@@ -188,6 +196,39 @@ class AppScreensTest {
         robot.tap(robot.text(R.string.request_send))
 
         robot.waitForText(robot.text(R.string.request_send_failed))
+        assertTrue(settings.openedRequests.value.isEmpty())
+    }
+
+    @Test
+    fun theMissingAppsCanBeSearchedByPackageName() {
+        robot.openTab(R.string.nav_request)
+        robot.waitForListed("Unthemed")
+
+        val field = rule.onNode(hasSetTextAction())
+        field.performTextInput(UNTHEMED_PACKAGE)
+        robot.waitForListed("Unthemed")
+
+        field.performTextClearance()
+        field.performTextInput("no such app")
+        robot.waitForText(robot.text(R.string.request_no_results))
+    }
+
+    @Test
+    fun aCategoryChipNarrowsTheIcons() {
+        val category = runBlocking { app.appContainer.iconPack.categories() }[1]
+        robot.openTab(R.string.nav_icons)
+        robot.waitForText(robot.text(R.string.icons_search_hint))
+
+        robot.tapInColumn(category.title)
+
+        val text =
+            app.resources.getQuantityString(
+                R.plurals.icons_count_category,
+                category.icons.size,
+                category.title,
+            )
+        robot.waitForText(text)
+        robot.waitForText(category.icons.size.toString())
     }
 
     @Test
@@ -196,6 +237,8 @@ class AppScreensTest {
         robot.openTab(R.string.nav_request)
 
         robot.waitForText(robot.text(R.string.request_all_covered))
+        robot.tap(robot.text(R.string.request_see_icons))
+        robot.waitForText(robot.text(R.string.icons_search_hint))
     }
 
     @Test
@@ -218,8 +261,7 @@ class AppScreensTest {
         device.addLauncherActivity(nothing.name, pkg, "$pkg.Home")
         robot.openTab(R.string.nav_apply)
 
-        robot.tapInList(nothing.name)
-        robot.waitForText(robot.text(R.string.apply_installed))
+        robot.tapInList(robot.text(R.string.apply_to, nothing.name))
         robot.tap(robot.text(R.string.apply_open_launcher))
 
         robot.waitForGone(robot.text(R.string.apply_how_to))
@@ -232,7 +274,7 @@ class AppScreensTest {
         device.installPackage(niagara.packages.first())
         robot.openTab(R.string.nav_apply)
 
-        robot.tapInList(niagara.name)
+        robot.tapInList(robot.text(R.string.apply_to, niagara.name))
 
         rule.waitForIdle()
         assertFalse(robot.exists(robot.text(R.string.apply_how_to)))
@@ -284,7 +326,7 @@ class AppScreensTest {
         robot.tap(robot.text(R.string.reapply_open_apply))
 
         robot.waitForGone(updateTitle)
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
         assertEquals(BuildConfig.VERSION_NAME, settings.seenVersion.value)
         assertNull(settings.appliedPack.value)
     }

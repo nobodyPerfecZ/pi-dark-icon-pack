@@ -6,37 +6,19 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.theme
 
+import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-// The pack palette, mapped to Material roles:
-//
-//   Background     -> background / surface
-//   Surface        -> surfaceContainer / surfaceVariant
-//   Accent         -> primary
-//   PrimaryText    -> onBackground / onSurface
-//   SecondaryText  -> onSurfaceVariant
-//   Divider        -> outlineVariant
+// The app uses the pack's two colours and shades of them. Light and dark swap the two, and there is
+// no accent besides them.
 
-private val LightBackground = Color(0xFFF4F5FB)
-private val LightSurface = Color(0xFFFFFFFF)
-private val LightAccent = Color(0xFF5867B5)
-private val LightPrimaryText = Color(0xFF1D1F24)
-private val LightSecondaryText = Color(0xFF5F6470)
-private val LightDivider = Color(0xFFE4E6F0)
-private val LightSelected = Color(0x1F5867B5)
-
-private val DarkBackground = Color(0xFF0B0C0F)
-private val DarkSurface = Color(0xFF16171C)
-private val DarkAccent = Color(0xFFD6DDF7)
-private val DarkPrimaryText = Color(0xFFF2F3FA)
-private val DarkSecondaryText = Color(0xFF9BA1AF)
-private val DarkDivider = Color(0xFF1E2026)
-private val DarkSelected = Color(0x1FD6DDF7)
-
-/** The charcoal circle every pack glyph is drawn on, used as the icon-tile backdrop. */
+/** The charcoal circle every pack glyph is drawn on. */
 val IconTileCharcoal = Color(0xFF313133)
+
+/** The pack's glyph colour. */
+private val Periwinkle = Color(0xFFD6DDF7)
 
 /** Official flag colours for the language previews in Settings; fixed in both themes. */
 val FlagUkBlue = Color(0xFF012169)
@@ -46,52 +28,83 @@ val FlagGermanyBlack = Color(0xFF000000)
 val FlagGermanyRed = Color(0xFFDD0000)
 val FlagGermanyGold = Color(0xFFFFCE00)
 
-val LightColors =
+private val LightPage = Color(0xFFE4E9FB)
+private val LightVariantText = Color(0xFF4C5063)
+private val LightSheet = Color(0xFFF1F3FD)
+private val LightRaised = Color(0xFFF8F9FF)
+private val LightTonal = Color(0xFFCDD6F5)
+private val LightOutline = Color(0xFF767A8C)
+
+private val DarkVariantText = Color(0xFFC3C9DE)
+private val DarkSheet = Color(0xFF3D3D40)
+private val DarkRaised = Color(0xFF47474B)
+private val DarkOutline = Color(0xFF8F94A6)
+
+/**
+ * Roles as the screens use them: `surfaceContainerLow` is the bottom sheet, `surfaceContainer` the
+ * navigation bar, `surfaceContainerHigh` the search field and dialogs, `secondaryContainer` the
+ * tonal button.
+ */
+val LightColors: ColorScheme =
     lightColorScheme(
-        primary = LightAccent,
+        primary = IconTileCharcoal,
         onPrimary = Color.White,
-        primaryContainer = LightSelected,
-        onPrimaryContainer = LightAccent,
-        secondary = LightAccent,
+        primaryContainer = IconTileCharcoal,
+        onPrimaryContainer = Color.White,
+        secondary = IconTileCharcoal,
         onSecondary = Color.White,
-        secondaryContainer = LightSelected,
-        onSecondaryContainer = LightAccent,
-        background = LightBackground,
-        onBackground = LightPrimaryText,
-        surface = LightBackground,
-        onSurface = LightPrimaryText,
-        surfaceVariant = LightSurface,
-        onSurfaceVariant = LightSecondaryText,
-        surfaceContainer = LightSurface,
-        surfaceContainerHigh = LightSurface,
-        surfaceContainerHighest = LightSurface,
-        surfaceContainerLow = LightSurface,
-        surfaceContainerLowest = LightSurface,
-        outline = LightSecondaryText,
-        outlineVariant = LightDivider,
+        secondaryContainer = LightTonal,
+        onSecondaryContainer = IconTileCharcoal,
+        tertiary = IconTileCharcoal,
+        onTertiary = Color.White,
+        tertiaryContainer = LightTonal,
+        onTertiaryContainer = IconTileCharcoal,
+        background = LightPage,
+        onBackground = IconTileCharcoal,
+        surface = LightPage,
+        onSurface = IconTileCharcoal,
+        surfaceVariant = LightSheet,
+        onSurfaceVariant = LightVariantText,
+        surfaceContainerLowest = LightPage,
+        surfaceContainerLow = LightSheet,
+        surfaceContainer = Periwinkle,
+        surfaceContainerHigh = LightRaised,
+        surfaceContainerHighest = LightRaised,
+        inverseSurface = IconTileCharcoal,
+        inverseOnSurface = LightPage,
+        inversePrimary = Periwinkle,
+        outline = LightOutline,
+        outlineVariant = LightOutline,
     )
 
-val DarkColors =
+val DarkColors: ColorScheme =
     darkColorScheme(
-        primary = DarkAccent,
-        onPrimary = Color(0xFF0B0C0F),
-        primaryContainer = DarkSelected,
-        onPrimaryContainer = DarkAccent,
-        secondary = DarkAccent,
-        onSecondary = Color(0xFF0B0C0F),
-        secondaryContainer = DarkSelected,
-        onSecondaryContainer = DarkAccent,
-        background = DarkBackground,
-        onBackground = DarkPrimaryText,
-        surface = DarkBackground,
-        onSurface = DarkPrimaryText,
-        surfaceVariant = DarkSurface,
-        onSurfaceVariant = DarkSecondaryText,
-        surfaceContainer = DarkSurface,
-        surfaceContainerHigh = DarkSurface,
-        surfaceContainerHighest = DarkSurface,
-        surfaceContainerLow = DarkSurface,
-        surfaceContainerLowest = DarkSurface,
-        outline = DarkSecondaryText,
-        outlineVariant = DarkDivider,
+        primary = Periwinkle,
+        onPrimary = IconTileCharcoal,
+        primaryContainer = Periwinkle,
+        onPrimaryContainer = IconTileCharcoal,
+        secondary = Periwinkle,
+        onSecondary = IconTileCharcoal,
+        secondaryContainer = DarkRaised,
+        onSecondaryContainer = Periwinkle,
+        tertiary = Periwinkle,
+        onTertiary = IconTileCharcoal,
+        tertiaryContainer = DarkRaised,
+        onTertiaryContainer = Periwinkle,
+        background = IconTileCharcoal,
+        onBackground = Periwinkle,
+        surface = IconTileCharcoal,
+        onSurface = Periwinkle,
+        surfaceVariant = DarkSheet,
+        onSurfaceVariant = DarkVariantText,
+        surfaceContainerLowest = IconTileCharcoal,
+        surfaceContainerLow = DarkSheet,
+        surfaceContainer = DarkSheet,
+        surfaceContainerHigh = DarkRaised,
+        surfaceContainerHighest = DarkRaised,
+        inverseSurface = Periwinkle,
+        inverseOnSurface = IconTileCharcoal,
+        inversePrimary = IconTileCharcoal,
+        outline = DarkOutline,
+        outlineVariant = DarkOutline,
     )

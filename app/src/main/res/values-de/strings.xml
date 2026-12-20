@@ -17,26 +17,53 @@
     <string name="nav_request">Anfragen</string>
     <string name="nav_settings">Einstellungen</string>
     <string name="nav_faqs">Häufige Fragen</string>
-    <string name="nav_about">Über</string>
     <string name="nav_licenses">Open-Source-Lizenzen</string>
-    <string name="start_more">Mehr</string>
+    <string name="nav_back">Zurück</string>
     <string name="close">Schließen</string>
 
     <!-- ==== Start ==== -->
-    <string name="home_description">Ein elegantes, dunkles Icon Pack für Android mit einem markanten blauen Unterton.</string>
     <string name="start_icon_count">Icons im Pack</string>
-    <string name="start_coverage">deiner installierten Apps sind abgedeckt</string>
-    <string name="start_missing_apps">deiner installierten Apps sind noch nicht abgedeckt</string>
+    <string name="start_coverage">deiner Apps sind abgedeckt</string>
+    <string name="start_missing_apps">Apps noch nicht abgedeckt</string>
+    <string name="home_field_description">%1$d Apps abgedeckt, %2$d fehlen. Öffnet Anfragen.</string>
     <string name="donate_title">Unterstützen</string>
     <string name="donate_desc">Unterstütze die Entwicklung mit einem Kaffee auf Ko-fi</string>
 
     <!-- ==== Icons ==== -->
     <string name="icons_search_hint">Icons suchen</string>
+    <string name="icons_all">Alle</string>
+    <plurals name="icons_count">
+        <item quantity="one">Icon im Pack. Tippe es an, um es größer zu sehen oder eine Änderung anzufragen.</item>
+        <item quantity="other">Icons im Pack. Tippe eins an, um es größer zu sehen oder eine Änderung anzufragen.</item>
+    </plurals>
+    <plurals name="icons_count_category">
+        <item quantity="one">Icon in %1$s. Tippe es an, um es größer zu sehen.</item>
+        <item quantity="other">Icons in %1$s. Tippe eins an, um es größer zu sehen.</item>
+    </plurals>
+    <plurals name="icons_count_query">
+        <item quantity="one">Icon passt zu „%1$s“.</item>
+        <item quantity="other">Icons passen zu „%1$s“.</item>
+    </plurals>
+    <plurals name="icons_count_query_category">
+        <item quantity="one">Icon passt zu „%1$s“ in %2$s.</item>
+        <item quantity="other">Icons passen zu „%1$s“ in %2$s.</item>
+    </plurals>
     <string name="icons_no_results">Keine Icons passen zu dieser Suche.</string>
     <string name="icons_request_change">Änderung anfragen</string>
 
+    <!-- ==== Detail-Popup ==== -->
+    <string name="details_package">Paket</string>
+    <string name="details_packages">Pakete</string>
+    <string name="details_activity">Launcher-Activity</string>
+    <string name="details_activities">Launcher-Activities</string>
+    <string name="details_no_package">Keins. Wähle dieses Icon in deinem Launcher von Hand aus.</string>
+    <string name="details_show_more">%1$d weitere anzeigen</string>
+    <string name="details_device">Gerät</string>
+    <string name="details_android_version">Android-Version</string>
+    <string name="details_pack_version">Icon-Pack-Version</string>
+
     <!-- ==== Anwenden ==== -->
-    <string name="apply_description">Wähle deinen Launcher, um das Icon Pack anzuwenden. Bei Launchern, die als installiert markiert sind, genügt meist ein Tippen.</string>
+    <string name="apply_to">In %1$s anwenden</string>
     <string name="apply_installed">Installiert</string>
     <string name="apply_not_installed">Nicht installiert</string>
     <string name="apply_how_to">So wendest du es an</string>
@@ -63,16 +90,31 @@
     <string name="reapply_notification_text">Tippe, um das Pack in %1$s erneut anzuwenden.</string>
 
     <!-- ==== Icon-Anfrage ==== -->
+    <plurals name="request_count">
+        <item quantity="one">App auf deinem Gerät ist noch nicht abgedeckt. Tippe sie an, um Details zu sehen und ein Icon anzufragen.</item>
+        <item quantity="other">Apps auf deinem Gerät sind noch nicht abgedeckt. Tippe eine an, um Details zu sehen und ein Icon anzufragen.</item>
+    </plurals>
+    <plurals name="request_count_query">
+        <item quantity="one">App passt zu „%1$s“.</item>
+        <item quantity="other">Apps passen zu „%1$s“.</item>
+    </plurals>
+    <string name="request_search_hint">Apps suchen</string>
+    <string name="request_no_results">Keine Apps passen zu dieser Suche.</string>
+    <string name="request_opened">Geöffnet</string>
+    <string name="request_status_missing">Noch nicht abgedeckt</string>
+    <string name="request_status_opened">Du hast diese Anfrage schon auf GitHub geöffnet.</string>
     <string name="request_send">Icon anfragen</string>
+    <string name="request_send_again">Anfrage erneut öffnen</string>
     <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>
     <string name="request_all_covered">Jede App auf deinem Gerät hat bereits ein Icon. Es gibt nichts anzufragen.</string>
+    <string name="request_see_icons">Alle Icons ansehen</string>
 
     <!-- ==== Einstellungen ==== -->
     <string name="group_appearance">Darstellung</string>
     <string name="group_help">Hilfe &amp; Info</string>
-    <string name="group_app">App</string>
     <string name="group_project">Projekt</string>
     <string name="group_legal">Rechtliches</string>
+    <string name="group_app">App</string>
     <string name="settings_faqs_desc">Antworten auf häufige Fragen</string>
     <string name="settings_theme">Design</string>
     <string name="theme_system">Systemeinstellung</string>
@@ -90,7 +132,6 @@
     <string name="language_english">Englisch</string>
     <string name="language_german">Deutsch</string>
     <string name="settings_version">Version</string>
-    <string name="settings_about_desc">Infos zur App</string>
 
     <!-- ==== Häufige Fragen ==== -->
     <string name="faq_apply_question">Wie wende ich das Icon Pack an?</string>
@@ -104,20 +145,7 @@
     <string name="faq_launcher_support_question">Funktioniert das Pack mit meinem Launcher?</string>
     <string name="faq_launcher_support_answer">Ja, wenn dein Launcher Icon Packs von Drittanbietern unterstützt, etwa Nova, Lawnchair oder Niagara. Der Pixel- und der Nothing-Launcher können das nicht.</string>
 
-    <!-- ==== Über ==== -->
-    <string name="about_desc">
-        <![CDATA[
-            Hi, ich bin <b>nobodyPerfecZ</b>! 👋<br/>
-            Ich bin ein leidenschaftlicher Entwickler und baue in meiner Freizeit am liebsten klare,
-            nützliche und intuitive Tools.<br/><br/>
-            Ich glaube, dass die beste Software auf Zusammenarbeit und Vertrauen aufbaut. Deshalb ist
-            meine Philosophie einfach: Open Source und Spenden statt Closed Source und bezahlter Abos.
-            Meine Tools sollen echte Probleme lösen, und ich halte sie kostenlos, damit jeder sie nutzen
-            kann.<br/><br/>
-            Wenn dir meine Arbeit den Tag ein bisschen leichter gemacht hat, freue ich mich über deine
-            Unterstützung! ☕
-        ]]>
-    </string>
+    <!-- ==== Projekt, Rechtliches und Änderungsverlauf ==== -->
     <string name="about_github">GitHub</string>
     <string name="about_github_desc">Projekt auf GitHub ansehen</string>
     <string name="about_rate">Bewerten</string>

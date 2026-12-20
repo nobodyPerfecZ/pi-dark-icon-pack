@@ -75,6 +75,14 @@ class SettingsRepository(private val context: Context) {
     /** The last version whose update popup was answered, or null if none ever was. */
     val seenVersion: StateFlow<String?> = _seenVersion.asStateFlow()
 
+    private val _openedRequests =
+        MutableStateFlow(prefs.getStringSet(KEY_OPENED_REQUESTS, null).orEmpty().toSet())
+
+    /**
+     * Packages whose icon request was opened on GitHub. Whether it was submitted there is unknown.
+     */
+    val openedRequests: StateFlow<Set<String>> = _openedRequests.asStateFlow()
+
     /** Set once the pack has asked for the notification permission, so it never asks twice. */
     var notificationPermissionAsked: Boolean
         get() = prefs.getBoolean(KEY_NOTIFICATIONS_ASKED, false)
@@ -145,6 +153,11 @@ class SettingsRepository(private val context: Context) {
         _seenVersion.value = version
     }
 
+    fun setOpenedRequests(packageNames: Set<String>) {
+        prefs.edit { putStringSet(KEY_OPENED_REQUESTS, packageNames) }
+        _openedRequests.value = packageNames
+    }
+
     private fun readAppliedPack(): AppliedPack? {
         val launcherId = prefs.getString(KEY_APPLIED_LAUNCHER, null) ?: return null
         val version = prefs.getString(KEY_APPLIED_VERSION, null) ?: return null
@@ -175,6 +188,7 @@ class SettingsRepository(private val context: Context) {
         private const val KEY_APPLIED_VERSION = "applied_version"
         private const val KEY_NOTIFICATIONS_ASKED = "notifications_asked"
         private const val KEY_SEEN_VERSION = "seen_version"
+        private const val KEY_OPENED_REQUESTS = "opened_requests"
 
         /**
          * Below API 33 there is no per-app language, so the activity wraps its base context in the

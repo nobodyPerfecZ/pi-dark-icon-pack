@@ -18,8 +18,10 @@ project URL above, link to the license, and state whether you made changes.
 THIRD-PARTY MATERIAL
 
 The license above does not cover material owned by others, which remains subject to
-its own terms. This includes third-party libraries, the Gradle wrapper, and the Space
-Grotesk font, which is licensed under the SIL Open Font License 1.1.
+its own terms. This includes third-party libraries, the Gradle wrapper, the Material
+Symbols in the app's interface, which are licensed under the Apache License 2.0, and the
+M PLUS Rounded 1c and Sofia Sans Extra Condensed fonts, which are licensed under the
+SIL Open Font License 1.1.
 
 App names, logos, and trademarks depicted in the icons belong to their respective
 owners. No rights in them are claimed or granted, and their appearance does not imply

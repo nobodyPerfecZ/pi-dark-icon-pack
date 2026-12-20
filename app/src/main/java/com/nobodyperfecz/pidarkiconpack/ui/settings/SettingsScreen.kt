@@ -13,7 +13,7 @@ import android.os.Build
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -42,16 +43,17 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nobodyperfecz.pidarkiconpack.BuildConfig
@@ -59,7 +61,8 @@ import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.AppLanguage
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.ThemeMode
-import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceDivider
+import com.nobodyperfecz.pidarkiconpack.ui.about.ChangelogDialog
+import com.nobodyperfecz.pidarkiconpack.ui.components.ICON_FILL
 import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceGroup
 import com.nobodyperfecz.pidarkiconpack.ui.components.PreferenceRow
 import com.nobodyperfecz.pidarkiconpack.ui.theme.DarkColors
@@ -80,7 +83,6 @@ fun SettingsScreen(
     settings: SettingsRepository,
     contentPadding: PaddingValues,
     onOpenFaqs: () -> Unit,
-    onOpenAbout: () -> Unit,
     onOpenLicenses: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -96,14 +98,14 @@ fun SettingsScreen(
     val language by settings.language.collectAsStateWithLifecycle()
 
     var picker by remember { mutableStateOf<Picker?>(null) }
+    var showChangelog by remember { mutableStateOf(false) }
 
     Column(
         modifier =
             Modifier.fillMaxWidth()
-                .verticalScroll(rememberScrollState())
                 .padding(contentPadding)
-                .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(24.dp),
+                .verticalScroll(rememberScrollState())
+                .padding(bottom = 16.dp)
     ) {
         PreferenceGroup(stringResource(R.string.group_appearance)) {
             PreferenceRow(
@@ -111,23 +113,18 @@ fun SettingsScreen(
                 title = stringResource(R.string.settings_theme),
                 subtitle = stringResource(themeMode.labelRes),
                 onClick = { picker = Picker.THEME },
-                trailing = { ThemePreview(themeMode) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_settings_shape,
                 title = stringResource(R.string.settings_icon_shape),
                 subtitle = stringResource(iconShape.labelRes),
                 onClick = { picker = Picker.SHAPE },
-                trailing = { IconShapePreview(iconShape) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_settings_language,
                 title = stringResource(R.string.settings_language),
                 subtitle = stringResource(language.labelRes),
                 onClick = { picker = Picker.LANGUAGE },
-                trailing = { LanguagePreview(language) },
             )
         }
 
@@ -138,13 +135,6 @@ fun SettingsScreen(
                 subtitle = stringResource(R.string.settings_faqs_desc),
                 onClick = onOpenFaqs,
             )
-            PreferenceDivider()
-            PreferenceRow(
-                iconRes = R.drawable.ic_settings_about,
-                title = stringResource(R.string.nav_about),
-                subtitle = stringResource(R.string.settings_about_desc),
-                onClick = onOpenAbout,
-            )
         }
 
         PreferenceGroup(stringResource(R.string.group_project)) {
@@ -154,21 +144,18 @@ fun SettingsScreen(
                 subtitle = stringResource(R.string.about_rate_desc),
                 onClick = { context.openUrl(rateLink) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_about_share,
                 title = stringResource(R.string.about_share),
                 subtitle = stringResource(R.string.about_share_desc),
                 onClick = { context.openUrl(shareLink) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_settings_donate,
                 title = stringResource(R.string.donate_title),
                 subtitle = stringResource(R.string.donate_desc),
                 onClick = { context.openUrl(donateUrl) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_about_github,
                 title = stringResource(R.string.about_github),
@@ -184,7 +171,6 @@ fun SettingsScreen(
                 subtitle = stringResource(R.string.about_privacy_desc),
                 onClick = { context.openUrl(privacyLink) },
             )
-            PreferenceDivider()
             PreferenceRow(
                 iconRes = R.drawable.ic_about_licenses,
                 title = stringResource(R.string.nav_licenses),
@@ -192,7 +178,23 @@ fun SettingsScreen(
                 onClick = onOpenLicenses,
             )
         }
+
+        PreferenceGroup(stringResource(R.string.group_app)) {
+            PreferenceRow(
+                iconRes = R.drawable.ic_about_changelog,
+                title = stringResource(R.string.about_changelog),
+                subtitle = stringResource(R.string.about_changelog_desc),
+                onClick = { showChangelog = true },
+            )
+            PreferenceRow(
+                iconRes = R.drawable.ic_settings_version,
+                title = stringResource(R.string.settings_version),
+                subtitle = BuildConfig.VERSION_NAME,
+            )
+        }
     }
+
+    if (showChangelog) ChangelogDialog(onDismiss = { showChangelog = false })
 
     when (picker) {
         Picker.THEME ->
@@ -281,7 +283,7 @@ private fun PickerDialog(
                 if (description != null) {
                     Text(
                         text = description,
-                        style = MaterialTheme.typography.bodySmall,
+                        style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.height(8.dp))
@@ -303,15 +305,16 @@ private fun OptionRow(
     Row(
         modifier =
             Modifier.fillMaxWidth()
-                .selectable(selected = selected, onClick = onClick)
-                .padding(vertical = 6.dp),
+                .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
+                .heightIn(min = 60.dp)
+                .padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         RadioButton(selected = selected, onClick = null)
-        Spacer(Modifier.width(12.dp))
+        Spacer(Modifier.width(16.dp))
         Text(
             text = label,
-            style = MaterialTheme.typography.bodyLarge,
+            style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.weight(1f),
         )
@@ -332,20 +335,18 @@ private fun IconShapePreview(shape: IconShape) {
         Image(
             painter = painterResource(R.drawable.ic_settings),
             contentDescription = null,
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier.fillMaxSize().scale(ICON_FILL),
         )
     }
 }
 
 /**
- * A miniature of the app itself in [mode]'s palette: background, a card, an accent dot and two text
- * bars. SYSTEM shows the light palette on the left and the dark one on the right, because that mode
- * can be either.
+ * A miniature in [mode]'s palette: a raised surface with a dot and two text bars. SYSTEM shows the
+ * light palette on the left and the dark one on the right, because that mode can be either.
  */
 @Composable
 private fun ThemePreview(mode: ThemeMode) {
-    val outline = MaterialTheme.colorScheme.outlineVariant
-    Canvas(modifier = Modifier.size(PREVIEW_SIZE).clip(MaterialTheme.shapes.small)) {
+    Canvas(modifier = Modifier.preview()) {
         when (mode) {
             ThemeMode.LIGHT -> drawThemeSample(LightColors)
             ThemeMode.DARK -> drawThemeSample(DarkColors)
@@ -354,7 +355,6 @@ private fun ThemePreview(mode: ThemeMode) {
                 clipRect(left = size.width / 2f) { drawThemeSample(DarkColors) }
             }
         }
-        drawRect(color = outline, style = Stroke(width = 1.dp.toPx()))
     }
 }
 
@@ -364,8 +364,7 @@ private fun ThemePreview(mode: ThemeMode) {
  */
 @Composable
 private fun LanguagePreview(language: AppLanguage) {
-    val outline = MaterialTheme.colorScheme.outlineVariant
-    Canvas(modifier = Modifier.size(PREVIEW_SIZE).clip(MaterialTheme.shapes.small)) {
+    Canvas(modifier = Modifier.preview()) {
         when (language) {
             AppLanguage.ENGLISH -> drawUnionJack()
             AppLanguage.GERMAN -> drawGermanFlag()
@@ -374,7 +373,6 @@ private fun LanguagePreview(language: AppLanguage) {
                 clipRect(left = size.width / 2f) { drawGermanFlag() }
             }
         }
-        drawRect(color = outline, style = Stroke(width = 1.dp.toPx()))
     }
 }
 
@@ -406,9 +404,9 @@ private fun DrawScope.drawGermanFlag() {
 private fun DrawScope.drawThemeSample(colors: ColorScheme) {
     val w = size.width
     val h = size.height
-    drawRect(color = colors.surface)
+    drawRect(color = colors.surfaceContainer)
     drawRoundRect(
-        color = colors.surfaceVariant,
+        color = colors.surfaceContainerHigh,
         topLeft = Offset(w * 0.14f, h * 0.20f),
         size = Size(w * 0.72f, h * 0.60f),
         cornerRadius = CornerRadius(w * 0.10f),
@@ -426,5 +424,12 @@ private fun DrawScope.drawBar(color: Color, x: Float, y: Float, width: Float, he
         cornerRadius = CornerRadius(height / 2f),
     )
 }
+
+/** The outlined square the theme and language previews are drawn in. */
+@Composable
+private fun Modifier.preview(): Modifier =
+    size(PREVIEW_SIZE)
+        .clip(MaterialTheme.shapes.small)
+        .border(1.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.small)
 
 private val PREVIEW_SIZE = 40.dp

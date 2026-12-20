@@ -6,16 +6,19 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.home
 
-import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
@@ -27,11 +30,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -40,22 +43,8 @@ import com.nobodyperfecz.pidarkiconpack.data.LauncherEntry
 import com.nobodyperfecz.pidarkiconpack.domain.ReapplyReminder
 import com.nobodyperfecz.pidarkiconpack.domain.UpdateNotice
 import com.nobodyperfecz.pidarkiconpack.ui.apply.Instructions
-import com.nobodyperfecz.pidarkiconpack.ui.apply.InstructionsDialog
-import com.nobodyperfecz.pidarkiconpack.ui.components.StatTile
-import com.nobodyperfecz.pidarkiconpack.util.rememberHtmlText
-
-/** A taste of the pack, shown above the numbers. */
-private val showcase =
-    listOf(
-        R.drawable.ic_claude,
-        R.drawable.ic_spotify,
-        R.drawable.ic_whatsapp,
-        R.drawable.ic_github,
-        R.drawable.ic_gmail,
-        R.drawable.ic_netflix,
-        R.drawable.ic_instagram,
-        R.drawable.ic_steam,
-    )
+import com.nobodyperfecz.pidarkiconpack.ui.apply.InstructionsSheet
+import com.nobodyperfecz.pidarkiconpack.ui.components.FigureText
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -96,65 +85,19 @@ fun HomeScreen(
     PullToRefreshBox(
         isRefreshing = state.refreshing,
         onRefresh = { viewModel.refresh(showIndicator = true) },
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier.fillMaxSize().padding(contentPadding),
     ) {
         Column(
+            verticalArrangement = Arrangement.spacedBy(16.dp),
             modifier =
                 Modifier.fillMaxSize()
                     .verticalScroll(rememberScrollState())
-                    .padding(contentPadding)
-                    .padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp),
+                    .padding(horizontal = 16.dp)
+                    .padding(bottom = 24.dp)
+                    .widthIn(max = 560.dp),
         ) {
-            Text(
-                text = stringResource(R.string.home_title),
-                style = MaterialTheme.typography.headlineMedium,
-                color = MaterialTheme.colorScheme.primary,
-            )
-            Text(
-                text = rememberHtmlText(R.string.home_description),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                for (icon in showcase) {
-                    Image(
-                        painter = painterResource(icon),
-                        contentDescription = null,
-                        modifier = Modifier.size(36.dp),
-                    )
-                }
-            }
-
-            state.coverage?.let { coverage ->
-                StatTile(
-                    value = "${coverage.percent}%",
-                    description = stringResource(R.string.start_coverage),
-                    modifier = Modifier.fillMaxWidth(),
-                    onClick = onOpenApply,
-                )
-            }
-
-            StatTile(
-                value = state.iconCount.toString(),
-                description = stringResource(R.string.start_icon_count),
-                modifier = Modifier.fillMaxWidth(),
-                onClick = onOpenIcons,
-            )
-
-            state.coverage?.let { coverage ->
-                StatTile(
-                    value = coverage.missing.toString(),
-                    description = stringResource(R.string.start_missing_apps),
-                    modifier = Modifier.fillMaxWidth(),
-                    onClick = onOpenRequest,
-                )
-            }
+            Figures(state, onOpenApply, onOpenIcons, onOpenRequest)
+            state.coverage?.let { AppField(it, onClick = onOpenRequest) }
         }
     }
 
@@ -172,5 +115,78 @@ fun HomeScreen(
             )
         }
     }
-    instructions?.let { InstructionsDialog(it, onDismiss = { instructions = null }) }
+    instructions?.let { InstructionsSheet(it, onDismiss = { instructions = null }) }
+}
+
+/** Coverage as the largest number, with the icon count and the missing apps side by side below. */
+@Composable
+private fun Figures(
+    state: HomeUiState,
+    onOpenApply: () -> Unit,
+    onOpenIcons: () -> Unit,
+    onOpenRequest: () -> Unit,
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        state.coverage?.let {
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                // Half the width as the font size is what "100%" needs to stay on the screen.
+                val size = minOf(maxWidth * 0.5f, 172.dp)
+                Figure(
+                    value = "${it.percent}%",
+                    label = stringResource(R.string.start_coverage),
+                    size = size,
+                    height = size * 0.75f,
+                    onClick = onOpenApply,
+                )
+            }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            Figure(
+                value = state.iconCount.toString(),
+                label = stringResource(R.string.start_icon_count),
+                size = 56.dp,
+                height = 43.dp,
+                onClick = onOpenIcons,
+                modifier = Modifier.weight(1f),
+            )
+            state.coverage?.let {
+                Figure(
+                    value = it.missing.toString(),
+                    label = stringResource(R.string.start_missing_apps),
+                    size = 56.dp,
+                    height = 43.dp,
+                    onClick = onOpenRequest,
+                    modifier = Modifier.weight(1f),
+                )
+            }
+        }
+    }
+}
+
+/** A number over its label, both one button. */
+@Composable
+private fun Figure(
+    value: String,
+    label: String,
+    size: Dp,
+    height: Dp,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier =
+            modifier
+                .clip(RoundedCornerShape(12.dp))
+                .clickable(onClick = onClick)
+                .heightIn(min = 48.dp)
+                .padding(vertical = 4.dp)
+    ) {
+        FigureText(value, size, height)
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier.padding(top = 4.dp),
+        )
+    }
 }

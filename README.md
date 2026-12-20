@@ -103,4 +103,4 @@ See [NOTICE](NOTICE) for attribution details and exclusions.
 App names and logos shown in the icons belong to their respective owners and are not covered by this license.
 
 The app is built with [Jetpack Compose](https://developer.android.com/jetpack/compose) and [Material 3](https://m3.material.io), licensed under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
-It uses [Space Grotesk](https://floriankarsten.github.io/space-grotesk/), licensed under the [SIL Open Font License 1.1](docs/fonts).
+It uses [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) and [Sofia Sans Extra Condensed](https://github.com/lettersoup/Sofia-Sans), licensed under the [SIL Open Font License 1.1](docs/fonts), and [Material Symbols](https://fonts.google.com/icons), licensed under the Apache License 2.0.
