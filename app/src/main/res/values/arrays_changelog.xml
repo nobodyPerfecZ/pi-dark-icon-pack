@@ -7,11 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.3.0</item>
-        <item>• A new look: the whole app now uses the two colours of the icons, charcoal and periwinkle, in dark and light.</item>
-        <item>• Home shows every app on your device at a glance: covered ones with their icon, missing ones as a dashed ring.</item>
-        <item>• Request now has a search and a grid, and marks the requests you already opened.</item>
-        <item>• Tap an icon or a missing app to see its details, including the device details sent with a request.</item>
+        <item>1.3.1</item>
+        <item>• The app is now signed with a new long-term key, in preparation for Google Play. Nothing else changed.</item>
     </string-array>
 
 </resources>
