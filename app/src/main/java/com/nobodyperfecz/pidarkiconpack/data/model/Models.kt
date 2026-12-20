@@ -28,6 +28,8 @@ data class InstalledApp(
     val packageName: String,
     val activityName: String,
     val themed: Boolean,
+    /** The pack's drawable for this activity, or null when it has none. */
+    val drawableName: String? = null,
 ) {
     val component: String = "$packageName/$activityName"
 
@@ -43,7 +45,20 @@ data class InstalledApp(
 }
 
 /** The themed-coverage summary shown on the start page. */
-data class CoverageStats(val total: Int, val covered: Int, val missing: Int, val percent: Int) {
+/** An app with at least one launcher activity the pack has no icon for. */
+data class MissingApp(val packageName: String, val activities: List<InstalledApp>) {
+    val label: String
+        get() = activities.first().label
+}
+
+data class CoverageStats(
+    val total: Int,
+    val covered: Int,
+    val missing: Int,
+    val percent: Int,
+    /** One pack icon per covered app, sorted by app name. */
+    val icons: List<IconItem> = emptyList(),
+) {
     companion object {
         val EMPTY = CoverageStats(0, 0, 0, 0)
     }

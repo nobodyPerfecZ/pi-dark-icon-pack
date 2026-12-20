@@ -5,6 +5,5 @@
     SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 <resources>
-    <color name="splashColor">#0B0C0F</color>
-    <color name="glyph">#D6DDF7</color>
+    <color name="splashColor">#313133</color>
 </resources>

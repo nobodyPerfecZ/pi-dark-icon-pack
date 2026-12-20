@@ -39,11 +39,18 @@ class IconPackRepository(private val context: Context) {
     /** Every `package/activity` the pack themes. */
     suspend fun themedComponents(): Set<String> = componentDrawables().keys
 
+    /** The icon called [drawableName], or null when the app does not carry it. */
+    fun icon(drawableName: String): IconItem? =
+        drawableIdByName(context, drawableName)
+            .takeIf { it != 0 }
+            ?.let { IconItem(drawableName, it) }
+
     /** Every `package/activity` that [drawableName] is mapped to, in appfilter order. */
     suspend fun componentsFor(drawableName: String): List<String> =
         componentDrawables().filterValues { it == drawableName }.keys.toList()
 
-    private suspend fun componentDrawables(): Map<String, String> =
+    /** `package/activity` -> drawable name, for every component the pack themes. */
+    suspend fun componentDrawables(): Map<String, String> =
         mutex.withLock {
             componentsCache
                 ?: withContext(Dispatchers.IO) { parseAppfilterXml() }.also { componentsCache = it }

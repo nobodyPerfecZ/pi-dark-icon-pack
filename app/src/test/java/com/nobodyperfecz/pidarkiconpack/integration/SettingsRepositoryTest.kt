@@ -17,6 +17,7 @@ import com.nobodyperfecz.pidarkiconpack.util.IconShape
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -70,6 +71,15 @@ class SettingsRepositoryTest {
         SettingsRepository(context).setSeenVersion("1.0.12")
 
         assertEquals("1.0.12", SettingsRepository(context).seenVersion.value)
+    }
+
+    @Test
+    fun openedRequestsSurviveARestart() {
+        assertTrue(SettingsRepository(context).openedRequests.value.isEmpty())
+
+        SettingsRepository(context).setOpenedRequests(setOf("org.one", "org.two"))
+
+        assertEquals(setOf("org.one", "org.two"), SettingsRepository(context).openedRequests.value)
     }
 
     @Test

@@ -75,8 +75,9 @@ Icons and Request share one bottom sheet. Only the status line and the button di
 
 ### Settings
 
-A plain list under the headings Appearance, Help & info, Project and Legal. Every entry has a leading icon, a title
-and a line with its current value or purpose. FAQs, About and Licenses use the same list style.
+A plain list under the headings Appearance, Help & info, Project, Legal and App. Every entry has a leading icon, a title
+and a line with its current value or purpose. FAQs and Licenses use the same list style.
+There is no About page: the changelog and the app version are the last entries, under App.
 
 Theme, Icon shape and Language open a dialog with radio buttons and a 40 dp preview at the end of each row:
 
@@ -90,6 +91,7 @@ the page, so there the shape only shows in the popup.
 ### Narrow and wide screens
 
 - **Below 385 dp:** the coverage figure shrinks from 172 to 148 sp and launcher names from 57 to 48 sp.
+- **100% state:** the figure is half as large as the content is wide, at most 196 sp, so it never reaches the edge.
 - **Above 600 dp:** not sketched. Use a navigation rail instead of the bar and let the icon grid add columns.
 
 ## Typography
@@ -102,7 +104,7 @@ Two families, both under the SIL Open Font License. They replace Space Grotesk.
 
 | Use                         | Family       | Size / line height | Weight |
 |-----------------------------|--------------|--------------------|--------|
-| 100% state                  | Sofia Sans   | 196 / 150          | 800    |
+| 100% state                  | Sofia Sans   | up to 196 / 150    | 800    |
 | Coverage                    | Sofia Sans   | 172 / 128          | 800    |
 | Counter                     | Sofia Sans   | 120 / 96           | 800    |
 | Launcher name               | Sofia Sans   | 57 / 52            | 800    |

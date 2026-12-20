@@ -83,7 +83,7 @@ class MainActivityTest {
 
         controller!!.newIntent(shortcut(Destination.APPLY))
 
-        robot.waitForText(robot.text(R.string.apply_description))
+        robot.waitForListed(robot.text(R.string.apply_other_title))
     }
 
     @Test

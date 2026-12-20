@@ -25,7 +25,6 @@ import com.nobodyperfecz.pidarkiconpack.ui.request.RequestViewModel
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
-import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -40,11 +39,12 @@ class ViewModelsTest {
     private val device = TestDevice(context)
     private val iconPack = IconPackRepository(context)
     private val installedApps = InstalledAppsRepository(context, iconPack)
+    private val settings = SettingsRepository(context)
 
-    private fun iconsViewModel() = IconsViewModel(context, iconPack, SettingsRepository(context))
+    private fun iconsViewModel() = IconsViewModel(context, iconPack, settings)
 
     private fun loadedRequestViewModel(): RequestViewModel {
-        val viewModel = RequestViewModel(context, installedApps)
+        val viewModel = RequestViewModel(context, installedApps, settings)
         viewModel.state.await { !it.loading }
         viewModel.awaitIdle()
         return viewModel
@@ -80,37 +80,49 @@ class ViewModelsTest {
         assertEquals(2, state.coverage?.total)
     }
 
+    private fun loadedIconsViewModel() =
+        iconsViewModel().also { vm -> vm.state.await { it.categories.isNotEmpty() } }
+
     @Test
-    fun iconSearchIgnoresCaseAndDropsEmptyCategories() {
-        val viewModel = iconsViewModel()
-        viewModel.categories.await { it.isNotEmpty() }
+    fun iconSearchIgnoresCase() {
+        val viewModel = loadedIconsViewModel()
 
         viewModel.onQueryChange("SPOTIFY")
 
-        val categories = viewModel.categories.await { it.size == 1 }
-        assertEquals(listOf("Spotify"), categories.single().icons.map { it.displayName })
+        assertEquals(listOf("Spotify"), viewModel.state.value.icons.map { it.displayName })
     }
 
     @Test
-    fun aBlankSearchShowsEverything() {
-        val viewModel = iconsViewModel()
-        val all = viewModel.categories.await { it.isNotEmpty() }
+    fun aBlankSearchShowsEveryIconSortedByName() {
+        val viewModel = loadedIconsViewModel()
 
-        viewModel.onQueryChange("spotify")
-        viewModel.categories.await { it.size == 1 }
         viewModel.onQueryChange("   ")
 
-        assertEquals(all, viewModel.categories.await { it.size == all.size })
+        val names = viewModel.state.value.icons.map { it.displayName.lowercase() }
+        assertEquals(runBlocking { iconPack.iconCount() }, names.size)
+        assertEquals(names.sorted(), names)
     }
 
     @Test
     fun aSearchWithNoMatchIsEmpty() {
-        val viewModel = iconsViewModel()
-        viewModel.categories.await { it.isNotEmpty() }
+        val viewModel = loadedIconsViewModel()
 
         viewModel.onQueryChange("no such icon")
 
-        assertTrue(viewModel.categories.await { it.isEmpty() }.isEmpty())
+        assertTrue(viewModel.state.value.icons.isEmpty())
+    }
+
+    @Test
+    fun aCategoryShowsOnlyItsIconsAndNullShowsAllAgain() {
+        val viewModel = loadedIconsViewModel()
+        val category = viewModel.state.value.categories.first()
+
+        viewModel.onCategoryChange(category.title)
+        assertEquals(category.icons.toSet(), viewModel.state.value.icons.toSet())
+        assertEquals(category.title, viewModel.state.value.categoryOf(category.icons.first()))
+
+        viewModel.onCategoryChange(null)
+        assertEquals(runBlocking { iconPack.iconCount() }, viewModel.state.value.icons.size)
     }
 
     @Test
@@ -132,24 +144,19 @@ class ViewModelsTest {
     }
 
     @Test
-    fun selectingAnAppReplacesThePreviousOneAndTappingAgainClearsIt() {
+    fun theRequestSearchMatchesNamesAndPackages() {
         addUnthemedApp()
+        device.addLauncherActivity("Other", "org.other", "org.other.Main")
         val viewModel = loadedRequestViewModel()
-        val (first, second) = viewModel.state.value.apps
 
-        viewModel.toggle(first)
-        viewModel.toggle(second)
-        assertEquals(second.component, viewModel.state.value.selected)
+        viewModel.onQueryChange("OTHER")
+        assertEquals(listOf("Other"), viewModel.state.value.matches.map { it.label })
 
-        viewModel.toggle(second)
-        assertNull(viewModel.state.value.selected)
-    }
+        viewModel.onQueryChange(UNTHEMED_PACKAGE)
+        assertEquals(listOf("Unthemed"), viewModel.state.value.matches.map { it.label })
 
-    @Test
-    fun nothingSelectedBuildsNoRequest() {
-        addUnthemedApp()
-
-        assertNull(loadedRequestViewModel().issueRequest())
+        viewModel.onQueryChange("nothing like it")
+        assertTrue(viewModel.state.value.matches.isEmpty())
     }
 
     @Test
@@ -157,9 +164,9 @@ class ViewModelsTest {
         addUnthemedApp()
         device.addLauncherActivity("Other", "org.other", "org.other.Main")
         val viewModel = loadedRequestViewModel()
-        viewModel.toggle(viewModel.state.value.apps.first { it.label == "Unthemed" })
 
-        val request = viewModel.issueRequest()!!
+        val request =
+            viewModel.issueRequest(viewModel.state.value.apps.first { it.label == "Unthemed" })
 
         val body = Uri.parse(request.browserUrl).getQueryParameter("body")!!
         assertTrue(body.contains("\"$UNTHEMED_PACKAGE/$UNTHEMED_ACTIVITY\","))
@@ -168,41 +175,25 @@ class ViewModelsTest {
     }
 
     @Test
-    fun sendingARequestClearsTheSelection() {
+    fun anOpenedRequestIsRemembered() {
         addUnthemedApp()
         val viewModel = loadedRequestViewModel()
-        viewModel.toggle(viewModel.state.value.apps.first())
 
-        viewModel.onRequestSent()
+        viewModel.onRequestOpened(viewModel.state.value.apps.first())
 
-        assertNull(viewModel.state.value.selected)
+        assertEquals(setOf(UNTHEMED_PACKAGE), viewModel.opened.value)
+        assertEquals(setOf(UNTHEMED_PACKAGE), SettingsRepository(context).openedRequests.value)
     }
 
     @Test
-    fun theSelectionSurvivesARefreshWhileTheAppIsStillInstalled() {
+    fun uninstallingAnAppTakesItOffTheRequestList() {
         addUnthemedApp()
-        device.addLauncherActivity("Other", "org.other", "org.other.Main")
         val viewModel = loadedRequestViewModel()
-        val selected = viewModel.state.value.apps.first { it.label == "Other" }
-        viewModel.toggle(selected)
 
         device.removeLauncherActivities(UNTHEMED_PACKAGE)
         viewModel.refresh()
 
-        val state = viewModel.state.await { it.apps.size == 1 }
-        assertEquals(selected.component, state.selected)
-    }
-
-    @Test
-    fun uninstallingTheSelectedAppClearsTheSelection() {
-        addUnthemedApp()
-        val viewModel = loadedRequestViewModel()
-        viewModel.toggle(viewModel.state.value.apps.first())
-
-        device.removeLauncherActivities(UNTHEMED_PACKAGE)
-        viewModel.refresh()
-
-        assertNull(viewModel.state.await { it.apps.isEmpty() }.selected)
+        assertTrue(viewModel.state.await { it.apps.isEmpty() }.matches.isEmpty())
     }
 
     @Test
