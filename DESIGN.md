@@ -62,12 +62,12 @@ the request was submitted.
 
 Icons and Request share one bottom sheet. Only the status line and the button differ.
 
-| Part    | Icons                                           | Request                                    |
-|---------|-------------------------------------------------|--------------------------------------------|
-| Head    | Pack icon and name                              | The app's own icon and name                |
-| Status  | Category                                        | Not covered yet, or that it was opened     |
-| Details | Package, launcher activity, device and versions | Package, launcher activity, device and versions |
-| Button  | Request change                                  | Request icon, or Open request again        |
+| Part    | Icons                                                                  | Request                                                                |
+|---------|------------------------------------------------------------------------|------------------------------------------------------------------------|
+| Head    | Pack icon and name                                                     | The app's own icon and name                                            |
+| Status  | Category                                                               | Not covered yet, or that it was opened                                 |
+| Details | Package, launcher activity, device, Android version, icon pack version | Package, launcher activity, device, Android version, icon pack version |
+| Button  | Request change                                                         | Request icon, or Open request again                                    |
 
 - With several packages or activities the first one shows, "Show 7 more" reveals the rest.
 - The details scroll when they are long, the button always stays visible.

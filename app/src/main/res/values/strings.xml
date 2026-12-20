@@ -58,8 +58,9 @@
     <string name="details_activities">Launcher activities</string>
     <string name="details_no_package">None. Pick this icon by hand in your launcher.</string>
     <string name="details_show_more">Show %1$d more</string>
-    <string name="details_sent">Sent with the request</string>
-    <string name="details_device">%1$s %2$s, Android %3$s, Pi Dark %4$s</string>
+    <string name="details_device">Device</string>
+    <string name="details_android_version">Android version</string>
+    <string name="details_pack_version">Icon pack version</string>
 
     <!-- ==== Apply ==== -->
     <string name="apply_to">Apply to %1$s</string>

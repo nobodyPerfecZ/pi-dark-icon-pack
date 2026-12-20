@@ -6,6 +6,7 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.components
 
+import android.os.Build
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -35,8 +36,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.nobodyperfecz.pidarkiconpack.BuildConfig
 import com.nobodyperfecz.pidarkiconpack.R
-import com.nobodyperfecz.pidarkiconpack.util.deviceSummary
+import com.nobodyperfecz.pidarkiconpack.util.deviceName
 import kotlinx.coroutines.launch
 
 /**
@@ -128,7 +130,9 @@ fun RequestDetails(components: List<String>) {
             activities.map(::breakable),
         )
     }
-    Detail(stringResource(R.string.details_sent), listOf(deviceSummary()))
+    Detail(stringResource(R.string.details_device), listOf(deviceName()))
+    Detail(stringResource(R.string.details_android_version), listOf(Build.VERSION.RELEASE))
+    Detail(stringResource(R.string.details_pack_version), listOf(BuildConfig.VERSION_NAME))
 }
 
 /** A label over its values. Only the first value shows until the user asks for the rest. */
