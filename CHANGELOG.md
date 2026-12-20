@@ -1,3 +1,14 @@
+## v1.3.0 (2026-12-20)
+
+### Feat
+
+- split the device details in the popup into separate fields
+- redesigned the app around the pack's two colours
+
+### Fix
+
+- closed the gap beside the coverage figure on Home
+
 ## v1.2.0 (2026-12-19)
 
 ### Feat
