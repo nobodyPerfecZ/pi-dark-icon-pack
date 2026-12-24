@@ -77,7 +77,7 @@ Icons and Request share one bottom sheet. Only the status line and the button di
 
 A plain list under the headings Appearance, Help & info, Project, Legal and App. Every entry has a leading icon, a title
 and a line with its current value or purpose. FAQs and Licenses use the same list style.
-There is no About page: the changelog and the app version are the last entries, under App.
+There is no About page: the app version is the last entry, under App. Tapping it opens the changelog.
 
 Theme, Icon shape and Language open a dialog with radio buttons and a 40 dp preview at the end of each row:
 

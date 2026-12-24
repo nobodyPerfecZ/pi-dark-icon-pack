@@ -129,11 +129,10 @@ class SettingsScreensTest {
     }
 
     @Test
-    fun settingsShowTheVersionAndTheChangelog() {
-        robot.waitForText(BuildConfig.VERSION_NAME)
+    fun tappingTheVersionOpensTheChangelog() {
+        robot.tapInColumn(BuildConfig.VERSION_NAME)
 
-        robot.tapInColumn(robot.text(R.string.about_changelog_desc))
-        robot.waitForText(robot.text(R.string.close))
+        robot.waitForText(robot.text(R.string.about_changelog))
         robot.tap(robot.text(R.string.close))
         robot.waitForGone(robot.text(R.string.close))
     }

@@ -181,15 +181,10 @@ fun SettingsScreen(
 
         PreferenceGroup(stringResource(R.string.group_app)) {
             PreferenceRow(
-                iconRes = R.drawable.ic_about_changelog,
-                title = stringResource(R.string.about_changelog),
-                subtitle = stringResource(R.string.about_changelog_desc),
-                onClick = { showChangelog = true },
-            )
-            PreferenceRow(
                 iconRes = R.drawable.ic_settings_version,
                 title = stringResource(R.string.settings_version),
                 subtitle = BuildConfig.VERSION_NAME,
+                onClick = { showChangelog = true },
             )
         }
     }
