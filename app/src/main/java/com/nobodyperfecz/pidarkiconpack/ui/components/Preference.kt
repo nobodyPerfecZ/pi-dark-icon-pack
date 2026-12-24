@@ -44,13 +44,13 @@ fun PreferenceGroup(title: String, content: @Composable ColumnScope.() -> Unit) 
     }
 }
 
-/** One row: a symbol, a title and its value or purpose. A row without [onClick] is read-only. */
+/** One row: a symbol, a title and its value or purpose. */
 @Composable
-fun PreferenceRow(iconRes: Int, title: String, subtitle: String, onClick: (() -> Unit)? = null) {
+fun PreferenceRow(iconRes: Int, title: String, subtitle: String, onClick: () -> Unit) {
     Row(
         modifier =
             Modifier.fillMaxWidth()
-                .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
+                .clickable(onClick = onClick)
                 .heightIn(min = 72.dp)
                 .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
