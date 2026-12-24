@@ -1,3 +1,10 @@
+## v1.4.0 (2026-12-24)
+
+### Feat
+
+- added the Muse icon
+- moved the changelog to the version entry in the settings
+
 ## v1.3.1 (2026-12-20)
 
 ## v1.3.0 (2026-12-20)
