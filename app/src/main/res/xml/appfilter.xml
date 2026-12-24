@@ -504,6 +504,7 @@
     <item component="ComponentInfo{ai.x.grok/ai.x.grok.main.GrokActivity}" drawable="ic_grok" />
     <item component="ComponentInfo{me.proton.android.lumo/me.proton.android.lumo.MainActivity}" drawable="ic_lumo" />
     <item component="ComponentInfo{ai.mistral.chat/ai.mistral.chat.MainActivity}" drawable="ic_mistral" />
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.main.AuraMainActivity}" drawable="ic_muse" />
     <item component="ComponentInfo{com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity}" drawable="ic_notebooklm" />
     <item component="ComponentInfo{com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev}" drawable="ic_notebooklm" />
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity}" drawable="ic_openai" />

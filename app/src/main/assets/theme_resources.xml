@@ -501,6 +501,7 @@
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
     <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
     <AppIcon name="ai.mistral.chat/ai.mistral.chat.MainActivity" image="ic_mistral" />
+    <AppIcon name="com.facebook.aura/com.facebook.aura.main.AuraMainActivity" image="ic_muse" />
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity" image="ic_notebooklm" />
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev" image="ic_notebooklm" />
     <AppIcon name="com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity" image="ic_openai" />
