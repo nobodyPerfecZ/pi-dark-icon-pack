@@ -1,3 +1,11 @@
+## v1.5.0 (2026-12-26)
+
+### Feat
+
+- added the PUBG MOBILE icon
+- turned Home into a stats page and simplified the Icons and Request pages
+- added the PS App and Fortnite icons
+
 ## v1.4.0 (2026-12-24)
 
 ### Feat

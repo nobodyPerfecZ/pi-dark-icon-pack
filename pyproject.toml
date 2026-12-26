@@ -4,7 +4,7 @@
 
 [project]
 name = "pi-dark-icon-pack"
-version = "1.4.0"
+version = "1.5.0"
 description = "A hand-crafted dark icon pack for Android"
 authors = [{ name = "Dennis Jabs" }]
 requires-python = ">=3.12"
