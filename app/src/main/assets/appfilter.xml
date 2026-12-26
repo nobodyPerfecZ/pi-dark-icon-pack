@@ -887,6 +887,7 @@
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="ic_prime_video" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="ic_prime_video" />
     <item component="ComponentInfo{com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity}" drawable="ic_ps_app" />
+    <item component="ComponentInfo{com.tencent.ig/com.epicgames.ue4.SplashActivity}" drawable="ic_pubg_mobile" />
     <item component="ComponentInfo{de.radio.android.prime/de.radio.android.AppActivity}" drawable="ic_radio_de" />
     <item component="ComponentInfo{de.radio.android.prime/de.radio.android.activity.SplashActivity}" drawable="ic_radio_de" />
     <item component="ComponentInfo{de.radio.android.prime/de.radio.android.ui.AppActivity}" drawable="ic_radio_de" />
