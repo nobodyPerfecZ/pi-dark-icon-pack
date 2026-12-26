@@ -884,6 +884,7 @@
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
     <AppIcon name="com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity" image="ic_ps_app" />
+    <AppIcon name="com.tencent.ig/com.epicgames.ue4.SplashActivity" image="ic_pubg_mobile" />
     <AppIcon name="de.radio.android.prime/de.radio.android.AppActivity" image="ic_radio_de" />
     <AppIcon name="de.radio.android.prime/de.radio.android.activity.SplashActivity" image="ic_radio_de" />
     <AppIcon name="de.radio.android.prime/de.radio.android.ui.AppActivity" image="ic_radio_de" />
