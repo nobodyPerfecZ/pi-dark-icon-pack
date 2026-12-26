@@ -9,10 +9,10 @@ package com.nobodyperfecz.pidarkiconpack.data
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import com.nobodyperfecz.pidarkiconpack.data.model.CoverageStats
+import com.nobodyperfecz.pidarkiconpack.data.model.CoveredApp
 import com.nobodyperfecz.pidarkiconpack.data.model.InstalledApp
+import com.nobodyperfecz.pidarkiconpack.data.model.InstalledApps
 import com.nobodyperfecz.pidarkiconpack.data.model.MissingApp
-import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -50,27 +50,21 @@ class InstalledAppsRepository(private val context: Context, private val pack: Ic
                 .toList()
         }
 
-    /** Counted per package: an app is covered if any of its launcher activities is themed. */
-    suspend fun coverage(): CoverageStats {
-        val packages = launcherApps().groupBy { it.packageName }.values
-        val total = packages.size
-        if (total == 0) return CoverageStats.EMPTY
-        val drawables =
-            packages.mapNotNull { apps -> apps.firstNotNullOfOrNull { it.drawableName } }
-        val covered = drawables.size
-        return CoverageStats(
-            total = total,
-            covered = covered,
-            missing = total - covered,
-            percent = (100f * covered / total).roundToInt(),
-            icons = withContext(Dispatchers.IO) { drawables.mapNotNull(pack::icon) },
-        )
-    }
-
-    /** Every app with unthemed launcher activities, a covered one included. */
-    suspend fun missingApps(): List<MissingApp> =
-        launcherApps()
-            .filterNot { it.themed }
-            .groupBy { it.packageName }
-            .map { (packageName, activities) -> MissingApp(packageName, activities) }
+    /** One entry per package. An app with any unthemed launcher activity is missing. */
+    suspend fun apps(): InstalledApps =
+        withContext(Dispatchers.IO) {
+            val missing = mutableListOf<MissingApp>()
+            val covered = mutableListOf<CoveredApp>()
+            for ((packageName, activities) in launcherApps().groupBy { it.packageName }) {
+                val unthemed = activities.filterNot { it.themed }
+                if (unthemed.isNotEmpty()) {
+                    missing += MissingApp(packageName, unthemed)
+                } else {
+                    activities
+                        .firstNotNullOfOrNull { app -> app.drawableName?.let(pack::icon) }
+                        ?.let { covered += CoveredApp(packageName, activities.first().label, it) }
+                }
+            }
+            InstalledApps(missing, covered)
+        }
 }

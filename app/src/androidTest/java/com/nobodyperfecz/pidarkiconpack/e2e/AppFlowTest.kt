@@ -32,7 +32,6 @@ import com.nobodyperfecz.pidarkiconpack.data.LauncherCatalog
 import com.nobodyperfecz.pidarkiconpack.domain.LauncherApplier
 import com.nobodyperfecz.pidarkiconpack.fixture.UnthemedActivity
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
-import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -98,16 +97,9 @@ class AppFlowTest {
     }
 
     @Test
-    fun homeShowsTheNumberOfIcons() {
-        val count = runBlocking { rule.activity.appContainer.iconPack.iconCount() }
-
-        robot.waitForText(count.toString())
-    }
-
-    @Test
     fun theBottomBarReachesEveryTab() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
 
         robot.openTab(R.string.nav_apply)
         robot.waitForListed(robot.text(R.string.apply_other_title))
@@ -120,22 +112,9 @@ class AppFlowTest {
     }
 
     @Test
-    fun theCoverageTileOpensTheApplyTab() {
-        robot.tapOnHome(robot.text(R.string.start_coverage))
-
-        robot.waitForListed(robot.text(R.string.apply_other_title))
-    }
-
-    @Test
-    fun theIconCountTileOpensTheIconList() {
-        robot.tapOnHome(robot.text(R.string.start_icon_count))
-
-        robot.waitForText(robot.text(R.string.icons_search_hint))
-    }
-
-    @Test
-    fun theMissingAppsTileOpensTheRequestList() {
-        robot.tapOnHome(robot.text(R.string.start_missing_apps))
+    fun theMissingCountOnHomeOpensTheRequestList() {
+        robot.waitForText(robot.text(R.string.home_not_covered))
+        robot.tap(robot.text(R.string.home_not_covered))
 
         robot.waitForListed(UnthemedActivity.LABEL)
     }
@@ -153,7 +132,7 @@ class AppFlowTest {
     @Test
     fun searchNarrowsTheIconsAndSaysWhenNothingMatches() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
 
         val field = rule.onNode(hasSetTextAction())
         field.performTextInput("spotify")
@@ -161,7 +140,7 @@ class AppFlowTest {
 
         field.performTextClearance()
         field.performTextInput("no such icon")
-        robot.waitForText(robot.text(R.string.icons_no_results))
+        robot.waitForText(robot.text(R.string.search_no_results))
     }
 
     @Test
@@ -188,7 +167,7 @@ class AppFlowTest {
 
     private fun openIconPreview() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
         rule.onNode(hasSetTextAction()).performTextInput("spotify")
         rule.onNode(hasText("Spotify") and hasClickAction()).performClick()
     }

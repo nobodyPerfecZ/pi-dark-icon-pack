@@ -34,8 +34,6 @@ class IconPackRepository(private val context: Context) {
                 ?: withContext(Dispatchers.IO) { parseDrawableXml() }.also { categoriesCache = it }
         }
 
-    suspend fun iconCount(): Int = categories().sumOf { it.icons.size }
-
     /** Every `package/activity` the pack themes. */
     suspend fun themedComponents(): Set<String> = componentDrawables().keys
 

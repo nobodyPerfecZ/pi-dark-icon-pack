@@ -11,7 +11,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nobodyperfecz.pidarkiconpack.data.IconPackRepository
 import com.nobodyperfecz.pidarkiconpack.data.InstalledAppsRepository
-import com.nobodyperfecz.pidarkiconpack.data.model.CoverageStats
+import com.nobodyperfecz.pidarkiconpack.data.model.InstalledApps
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_ACTIVITY
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_PACKAGE
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.UNTHEMED_ACTIVITY
@@ -60,40 +60,29 @@ class InstalledAppsRepositoryTest {
     }
 
     @Test
-    fun coverageCountsPackagesNotActivities() = runBlocking {
+    fun appsAreSplitIntoMissingAndCovered() = runBlocking {
         device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
-        device.addLauncherActivity("Chrome Extra", THEMED_PACKAGE, "$THEMED_PACKAGE.Unmapped")
         device.addLauncherActivity("Unthemed", UNTHEMED_PACKAGE, UNTHEMED_ACTIVITY)
 
-        val coverage = repository.coverage()
+        val apps = repository.apps()
 
-        assertEquals(
-            CoverageStats(total = 2, covered = 1, missing = 1, percent = 50),
-            coverage.copy(icons = emptyList()),
-        )
-        assertEquals(listOf("ic_chrome"), coverage.icons.map { it.drawableName })
+        assertEquals(listOf("Unthemed"), apps.missing.map { it.label })
+        assertEquals(listOf("Chrome"), apps.covered.map { it.label })
+        assertEquals("ic_chrome", apps.covered.single().icon.drawableName)
     }
 
     @Test
-    fun coverageRoundsToTheNearestPercent() = runBlocking {
-        device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
-        device.addLauncherActivity("One", "org.one", "org.one.Main")
-        device.addLauncherActivity("Two", "org.two", "org.two.Main")
-
-        assertEquals(33, repository.coverage().percent)
-    }
+    fun noInstalledAppsIsEmpty() = runBlocking { assertEquals(InstalledApps(), repository.apps()) }
 
     @Test
-    fun noInstalledAppsIsEmptyCoverageRatherThanADivisionByZero() = runBlocking {
-        assertEquals(CoverageStats.EMPTY, repository.coverage())
-    }
-
-    @Test
-    fun missingAppsListEveryUnthemedActivityEvenOfACoveredPackage() = runBlocking {
+    fun anAppWithAnyUnthemedActivityIsMissingAndNotCovered() = runBlocking {
         device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
         device.addLauncherActivity("Chrome Extra", THEMED_PACKAGE, "$THEMED_PACKAGE.Unmapped")
 
-        assertEquals(listOf("Chrome Extra"), repository.missingApps().map { it.label })
+        val apps = repository.apps()
+
+        assertEquals(listOf("Chrome Extra"), apps.missing.map { it.label })
+        assertTrue(apps.covered.isEmpty())
     }
 
     @Test
@@ -101,7 +90,7 @@ class InstalledAppsRepositoryTest {
         device.addLauncherActivity("One", "org.one", "org.one.Main")
         device.addLauncherActivity("One Extra", "org.one", "org.one.Extra")
 
-        val app = repository.missingApps().single()
+        val app = repository.apps().missing.single()
 
         assertEquals("One", app.label)
         assertEquals(

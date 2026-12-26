@@ -33,7 +33,7 @@
 ## Features ✨
 
 - **480+ icons** covering 1,800+ app activities, with new ones added on request
-- **Icon browser** with search, 16 categories and a full-size preview
+- **Icon browser** with search and a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
   instructions for Lawnchair, Microsoft Launcher, One UI Home and POCO Launcher
 - **Icon and change requests** as prefilled GitHub issues, for a missing app or an outdated icon

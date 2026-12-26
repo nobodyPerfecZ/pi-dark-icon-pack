@@ -22,33 +22,21 @@
     <string name="close">Schließen</string>
 
     <!-- ==== Start ==== -->
-    <string name="start_icon_count">Icons im Pack</string>
-    <string name="start_coverage">deiner Apps sind abgedeckt</string>
-    <string name="start_missing_apps">Apps noch nicht abgedeckt</string>
-    <string name="home_field_description">%1$d Apps abgedeckt, %2$d fehlen. Öffnet Anfragen.</string>
+    <string name="home_percent_label">deiner Apps\nsind abgedeckt</string>
+    <plurals name="home_covered_apps">
+        <item quantity="one">App\nist abgedeckt</item>
+        <item quantity="other">Apps\nsind abgedeckt</item>
+    </plurals>
+    <plurals name="home_missing_apps">
+        <item quantity="one">App ist\nnicht abgedeckt</item>
+        <item quantity="other">Apps sind\nnicht abgedeckt</item>
+    </plurals>
+    <string name="home_covered">Abgedeckt</string>
+    <string name="home_not_covered">Nicht abgedeckt</string>
     <string name="donate_title">Unterstützen</string>
     <string name="donate_desc">Unterstütze die Entwicklung mit einem Kaffee auf Ko-fi</string>
 
     <!-- ==== Icons ==== -->
-    <string name="icons_search_hint">Icons suchen</string>
-    <string name="icons_all">Alle</string>
-    <plurals name="icons_count">
-        <item quantity="one">Icon im Pack. Tippe es an, um es größer zu sehen oder eine Änderung anzufragen.</item>
-        <item quantity="other">Icons im Pack. Tippe eins an, um es größer zu sehen oder eine Änderung anzufragen.</item>
-    </plurals>
-    <plurals name="icons_count_category">
-        <item quantity="one">Icon in %1$s. Tippe es an, um es größer zu sehen.</item>
-        <item quantity="other">Icons in %1$s. Tippe eins an, um es größer zu sehen.</item>
-    </plurals>
-    <plurals name="icons_count_query">
-        <item quantity="one">Icon passt zu „%1$s“.</item>
-        <item quantity="other">Icons passen zu „%1$s“.</item>
-    </plurals>
-    <plurals name="icons_count_query_category">
-        <item quantity="one">Icon passt zu „%1$s“ in %2$s.</item>
-        <item quantity="other">Icons passen zu „%1$s“ in %2$s.</item>
-    </plurals>
-    <string name="icons_no_results">Keine Icons passen zu dieser Suche.</string>
     <string name="icons_request_change">Änderung anfragen</string>
 
     <!-- ==== Detail-Popup ==== -->
@@ -90,24 +78,15 @@
     <string name="reapply_notification_text">Tippe, um das Pack in %1$s erneut anzuwenden.</string>
 
     <!-- ==== Icon-Anfrage ==== -->
-    <plurals name="request_count">
-        <item quantity="one">App auf deinem Gerät ist noch nicht abgedeckt. Tippe sie an, um Details zu sehen und ein Icon anzufragen.</item>
-        <item quantity="other">Apps auf deinem Gerät sind noch nicht abgedeckt. Tippe eine an, um Details zu sehen und ein Icon anzufragen.</item>
-    </plurals>
-    <plurals name="request_count_query">
-        <item quantity="one">App passt zu „%1$s“.</item>
-        <item quantity="other">Apps passen zu „%1$s“.</item>
-    </plurals>
-    <string name="request_search_hint">Apps suchen</string>
-    <string name="request_no_results">Keine Apps passen zu dieser Suche.</string>
+    <string name="search_hint">Apps suchen</string>
+    <string name="search_no_results">Keine Apps passen zu dieser Suche.</string>
     <string name="request_opened">Geöffnet</string>
     <string name="request_status_missing">Noch nicht abgedeckt</string>
     <string name="request_status_opened">Du hast diese Anfrage schon auf GitHub geöffnet.</string>
+    <string name="request_status_covered">Hat ein Icon</string>
     <string name="request_send">Icon anfragen</string>
     <string name="request_send_again">Anfrage erneut öffnen</string>
     <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>
-    <string name="request_all_covered">Jede App auf deinem Gerät hat bereits ein Icon. Es gibt nichts anzufragen.</string>
-    <string name="request_see_icons">Alle Icons ansehen</string>
 
     <!-- ==== Einstellungen ==== -->
     <string name="group_appearance">Darstellung</string>

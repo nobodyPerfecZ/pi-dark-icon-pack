@@ -14,6 +14,7 @@ import com.nobodyperfecz.pidarkiconpack.data.IconPackRepository
 import com.nobodyperfecz.pidarkiconpack.data.InstalledAppsRepository
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
 import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
+import com.nobodyperfecz.pidarkiconpack.domain.IconRequests
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_ACTIVITY
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_PACKAGE
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.UNTHEMED_ACTIVITY
@@ -40,11 +41,12 @@ class ViewModelsTest {
     private val iconPack = IconPackRepository(context)
     private val installedApps = InstalledAppsRepository(context, iconPack)
     private val settings = SettingsRepository(context)
+    private val requests = IconRequests(context, iconPack, settings)
 
-    private fun iconsViewModel() = IconsViewModel(context, iconPack, settings)
+    private fun iconsViewModel() = IconsViewModel(iconPack, requests, settings)
 
     private fun loadedRequestViewModel(): RequestViewModel {
-        val viewModel = RequestViewModel(context, installedApps, settings)
+        val viewModel = RequestViewModel(installedApps, requests, settings)
         viewModel.state.await { !it.loading }
         viewModel.awaitIdle()
         return viewModel
@@ -55,29 +57,33 @@ class ViewModelsTest {
         device.addLauncherActivity("Unthemed Two", UNTHEMED_PACKAGE, "$UNTHEMED_PACKAGE.Two")
     }
 
+    private fun homeViewModel() = HomeViewModel(installedApps)
+
+    private fun iconCount() = runBlocking { iconPack.categories().sumOf { it.icons.size } }
+
     @Test
-    fun homeLoadsBothNumbers() {
+    fun homeLoadsTheMissingAndTheCoveredApps() {
         device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
         device.addLauncherActivity("Unthemed", UNTHEMED_PACKAGE, UNTHEMED_ACTIVITY)
 
-        val state = HomeViewModel(iconPack, installedApps).state.await { it.loaded }
+        val apps = homeViewModel().state.await { it.apps != null }.apps!!
 
-        assertEquals(runBlocking { iconPack.iconCount() }, state.iconCount)
-        assertEquals(50, state.coverage?.percent)
+        assertEquals(listOf("Unthemed"), apps.missing.map { it.label })
+        assertEquals(listOf("Chrome"), apps.covered.map { it.label })
     }
 
     @Test
     fun homeRefreshPicksUpANewlyInstalledApp() {
         device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
-        val viewModel = HomeViewModel(iconPack, installedApps)
-        viewModel.state.await { it.loaded }
+        val viewModel = homeViewModel()
+        viewModel.state.await { it.apps != null }
         viewModel.awaitIdle()
 
         device.addLauncherActivity("Unthemed", UNTHEMED_PACKAGE, UNTHEMED_ACTIVITY)
         viewModel.refresh(showIndicator = true)
 
-        val state = viewModel.state.await { it.coverage?.missing == 1 && !it.refreshing }
-        assertEquals(2, state.coverage?.total)
+        val state = viewModel.state.await { it.apps?.missing?.size == 1 && !it.refreshing }
+        assertEquals(1, state.apps?.covered?.size)
     }
 
     private fun loadedIconsViewModel() =
@@ -99,7 +105,7 @@ class ViewModelsTest {
         viewModel.onQueryChange("   ")
 
         val names = viewModel.state.value.icons.map { it.displayName.lowercase() }
-        assertEquals(runBlocking { iconPack.iconCount() }, names.size)
+        assertEquals(iconCount(), names.size)
         assertEquals(names.sorted(), names)
     }
 
@@ -113,21 +119,16 @@ class ViewModelsTest {
     }
 
     @Test
-    fun aCategoryShowsOnlyItsIconsAndNullShowsAllAgain() {
-        val viewModel = loadedIconsViewModel()
-        val category = viewModel.state.value.categories.first()
+    fun everyIconKnowsItsCategory() {
+        val state = loadedIconsViewModel().state.value
+        val category = state.categories.first()
 
-        viewModel.onCategoryChange(category.title)
-        assertEquals(category.icons.toSet(), viewModel.state.value.icons.toSet())
-        assertEquals(category.title, viewModel.state.value.categoryOf(category.icons.first()))
-
-        viewModel.onCategoryChange(null)
-        assertEquals(runBlocking { iconPack.iconCount() }, viewModel.state.value.icons.size)
+        assertEquals(category.title, state.categoryOf(category.icons.first()))
     }
 
     @Test
     fun aChangeRequestListsTheAppsTheIconThemes() {
-        val request = runBlocking { iconsViewModel().changeRequest(IconItem("ic_chrome", 1)) }
+        val request = runBlocking { requests.changeRequest(IconItem("ic_chrome", 1)) }
 
         val body = Uri.parse(request.browserUrl).getQueryParameter("body")!!
         assertTrue(body.contains("`com.android.chrome`"))
@@ -140,7 +141,7 @@ class ViewModelsTest {
 
         val state = loadedRequestViewModel().state.value
 
-        assertEquals(listOf("Unthemed"), state.apps.map { it.label })
+        assertEquals(listOf("Unthemed"), state.apps.missing.map { it.label })
     }
 
     @Test
@@ -150,13 +151,13 @@ class ViewModelsTest {
         val viewModel = loadedRequestViewModel()
 
         viewModel.onQueryChange("OTHER")
-        assertEquals(listOf("Other"), viewModel.state.value.matches.map { it.label })
+        assertEquals(listOf("Other"), viewModel.state.value.missing.map { it.label })
 
         viewModel.onQueryChange(UNTHEMED_PACKAGE)
-        assertEquals(listOf("Unthemed"), viewModel.state.value.matches.map { it.label })
+        assertEquals(listOf("Unthemed"), viewModel.state.value.missing.map { it.label })
 
         viewModel.onQueryChange("nothing like it")
-        assertTrue(viewModel.state.value.matches.isEmpty())
+        assertTrue(viewModel.state.value.missing.isEmpty())
     }
 
     @Test
@@ -166,7 +167,9 @@ class ViewModelsTest {
         val viewModel = loadedRequestViewModel()
 
         val request =
-            viewModel.issueRequest(viewModel.state.value.apps.first { it.label == "Unthemed" })
+            requests.issueRequest(
+                viewModel.state.value.apps.missing.first { it.label == "Unthemed" }
+            )
 
         val body = Uri.parse(request.browserUrl).getQueryParameter("body")!!
         assertTrue(body.contains("\"$UNTHEMED_PACKAGE/$UNTHEMED_ACTIVITY\","))
@@ -179,9 +182,9 @@ class ViewModelsTest {
         addUnthemedApp()
         val viewModel = loadedRequestViewModel()
 
-        viewModel.onRequestOpened(viewModel.state.value.apps.first())
+        requests.onOpened(viewModel.state.value.apps.missing.first())
 
-        assertEquals(setOf(UNTHEMED_PACKAGE), viewModel.opened.value)
+        assertEquals(setOf(UNTHEMED_PACKAGE), requests.opened.value)
         assertEquals(setOf(UNTHEMED_PACKAGE), SettingsRepository(context).openedRequests.value)
     }
 
@@ -193,7 +196,7 @@ class ViewModelsTest {
         device.removeLauncherActivities(UNTHEMED_PACKAGE)
         viewModel.refresh()
 
-        assertTrue(viewModel.state.await { it.apps.isEmpty() }.matches.isEmpty())
+        assertTrue(viewModel.state.await { it.apps.missing.isEmpty() }.missing.isEmpty())
     }
 
     @Test

@@ -7,6 +7,7 @@
 package com.nobodyperfecz.pidarkiconpack.data.model
 
 import androidx.annotation.DrawableRes
+import kotlin.math.roundToInt
 
 /** One icon in the pack, as listed by `res/xml/drawable.xml`. */
 data class IconItem(val drawableName: String, @param:DrawableRes val resId: Int) {
@@ -44,22 +45,28 @@ data class InstalledApp(
                 .trim('_')
 }
 
-/** The themed-coverage summary shown on the start page. */
 /** An app with at least one launcher activity the pack has no icon for. */
 data class MissingApp(val packageName: String, val activities: List<InstalledApp>) {
     val label: String
         get() = activities.first().label
 }
 
-data class CoverageStats(
-    val total: Int,
-    val covered: Int,
-    val missing: Int,
-    val percent: Int,
-    /** One pack icon per covered app, sorted by app name. */
-    val icons: List<IconItem> = emptyList(),
+/** An app whose launcher activities all have an icon in the pack. */
+data class CoveredApp(val packageName: String, val label: String, val icon: IconItem)
+
+/** Every installed app, split by whether the pack still misses an icon for it. */
+data class InstalledApps(
+    val missing: List<MissingApp> = emptyList(),
+    val covered: List<CoveredApp> = emptyList(),
 ) {
-    companion object {
-        val EMPTY = CoverageStats(0, 0, 0, 0)
-    }
+    /**
+     * The covered share, rounded. Only 100 when nothing is missing, only 0 without covered apps.
+     */
+    val percent: Int
+        get() {
+            if (covered.isEmpty()) return 0
+            if (missing.isEmpty()) return 100
+            val share = 100f * covered.size / (covered.size + missing.size)
+            return share.roundToInt().coerceIn(1, 99)
+        }
 }

@@ -12,13 +12,17 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.percentOffset
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTouchInput
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nobodyperfecz.pidarkiconpack.BuildConfig
@@ -27,9 +31,11 @@ import com.nobodyperfecz.pidarkiconpack.activities.MainActivity
 import com.nobodyperfecz.pidarkiconpack.appContainer
 import com.nobodyperfecz.pidarkiconpack.data.AppliedPack
 import com.nobodyperfecz.pidarkiconpack.data.LauncherCatalog
+import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_ACTIVITY
+import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.THEMED_PACKAGE
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.UNTHEMED_ACTIVITY
 import com.nobodyperfecz.pidarkiconpack.integration.TestDevice.Companion.UNTHEMED_PACKAGE
-import kotlinx.coroutines.runBlocking
+import com.nobodyperfecz.pidarkiconpack.ui.home.RING_TAG
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -70,26 +76,47 @@ class AppScreensTest {
         return generateSequence { shadowOf(app).nextStartedActivity }.toList()
     }
 
+    /** Home is on screen before a test installs anything, so it has to look again. */
+    private fun reopenHome() {
+        rule.activityRule.scenario.recreate()
+    }
+
+    private fun coverEveryApp() {
+        device.removeLauncherActivities(UNTHEMED_PACKAGE)
+        device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
+        reopenHome()
+    }
+
     private fun openIconPreview() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
         rule.onNode(hasSetTextAction()).performTextInput("spotify")
         rule.onNode(hasText("Spotify") and hasClickAction()).performClick()
         robot.waitForText(robot.text(R.string.icons_request_change))
     }
 
     @Test
-    fun homeShowsTheNumberOfIcons() {
-        val count = runBlocking { app.appContainer.iconPack.iconCount() }
+    fun homeShowsTheCoveredShareAndBothCounts() {
+        device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
+        reopenHome()
 
-        robot.waitForText(count.toString())
-        robot.waitForText(robot.text(R.string.home_title))
+        robot.waitForText("50%")
+        robot.waitForText(robot.text(R.string.home_covered))
+        robot.waitForText(robot.text(R.string.home_not_covered))
+    }
+
+    @Test
+    fun withEveryAppThemedHomeLeavesOutTheMissingCount() {
+        coverEveryApp()
+
+        robot.waitForText("100%")
+        assertFalse(robot.exists(robot.text(R.string.home_not_covered)))
     }
 
     @Test
     fun theBottomBarReachesEveryTab() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
 
         robot.openTab(R.string.nav_apply)
         robot.waitForListed(robot.text(R.string.apply_other_title))
@@ -102,22 +129,39 @@ class AppScreensTest {
     }
 
     @Test
-    fun theCoverageTileOpensTheApplyTab() {
-        robot.tapInColumn(robot.text(R.string.start_coverage))
+    fun tappingAPartOfTheRingShowsItsNumberOfApps() {
+        device.addLauncherActivity("Chrome", THEMED_PACKAGE, THEMED_ACTIVITY)
+        device.addLauncherActivity("Other", "org.other", "org.other.Main")
+        reopenHome()
+        robot.waitForText("33%")
+        val ring = rule.onNodeWithTag(RING_TAG)
+        val covered = app.resources.getQuantityString(R.plurals.home_covered_apps, 1)
+        val missing = app.resources.getQuantityString(R.plurals.home_missing_apps, 2)
 
-        robot.waitForListed(robot.text(R.string.apply_other_title))
+        ring.performTouchInput { click(percentOffset(0.94f, 0.45f)) }
+        robot.waitForText(covered)
+
+        ring.performTouchInput { click(percentOffset(0.06f, 0.5f)) }
+        robot.waitForText(missing)
+
+        ring.performTouchInput { click(center) }
+        robot.waitForText("33%")
     }
 
     @Test
-    fun theIconCountTileOpensTheIconList() {
-        robot.tapInColumn(robot.text(R.string.start_icon_count))
+    fun theCoveredCountOnHomeOpensTheIcons() {
+        coverEveryApp()
 
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.tapInColumn(robot.text(R.string.home_covered))
+
+        robot.waitForListed("1password")
     }
 
     @Test
-    fun theMissingAppsTileOpensTheRequestList() {
-        robot.tapInColumn(robot.text(R.string.start_missing_apps))
+    fun theMissingCountOnHomeOpensTheRequestList() {
+        reopenHome()
+
+        robot.tapInColumn(robot.text(R.string.home_not_covered))
 
         robot.waitForListed("Unthemed")
     }
@@ -125,7 +169,7 @@ class AppScreensTest {
     @Test
     fun searchNarrowsTheIconsAndSaysWhenNothingMatches() {
         robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForText(robot.text(R.string.search_hint))
 
         val field = rule.onNode(hasSetTextAction())
         field.performTextInput("spotify")
@@ -133,7 +177,7 @@ class AppScreensTest {
 
         field.performTextClearance()
         field.performTextInput("no such icon")
-        robot.waitForText(robot.text(R.string.icons_no_results))
+        robot.waitForText(robot.text(R.string.search_no_results))
     }
 
     @Test
@@ -210,35 +254,23 @@ class AppScreensTest {
 
         field.performTextClearance()
         field.performTextInput("no such app")
-        robot.waitForText(robot.text(R.string.request_no_results))
+        robot.waitForText(robot.text(R.string.search_no_results))
     }
 
     @Test
-    fun aCategoryChipNarrowsTheIcons() {
-        val category = runBlocking { app.appContainer.iconPack.categories() }[1]
-        robot.openTab(R.string.nav_icons)
-        robot.waitForText(robot.text(R.string.icons_search_hint))
-
-        robot.tapInColumn(category.title)
-
-        val text =
-            app.resources.getQuantityString(
-                R.plurals.icons_count_category,
-                category.icons.size,
-                category.title,
-            )
-        robot.waitForText(text)
-        robot.waitForText(category.icons.size.toString())
-    }
-
-    @Test
-    fun withEveryAppThemedTheRequestListSaysSo() {
-        device.removeLauncherActivities(UNTHEMED_PACKAGE)
+    fun withEveryAppThemedRequestListsTheCoveredApps() {
+        coverEveryApp()
         robot.openTab(R.string.nav_request)
+        robot.waitForListed("Chrome")
 
-        robot.waitForText(robot.text(R.string.request_all_covered))
-        robot.tap(robot.text(R.string.request_see_icons))
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        val field = rule.onNode(hasSetTextAction())
+        field.performTextInput("no such app")
+        robot.waitForText(robot.text(R.string.search_no_results))
+        field.performTextClearance()
+
+        robot.tapInList("Chrome")
+        robot.waitForText(robot.text(R.string.request_status_covered))
+        robot.waitForText(robot.text(R.string.icons_request_change))
     }
 
     @Test
