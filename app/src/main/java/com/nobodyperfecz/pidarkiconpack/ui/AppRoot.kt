@@ -83,9 +83,9 @@ fun AppRoot(
 
     val factory = remember {
         viewModelFactory {
-            initializer { HomeViewModel(container.iconPack, container.installedApps) }
+            initializer { HomeViewModel(container.installedApps) }
             initializer {
-                IconsViewModel(container.appContext, container.iconPack, container.settings)
+                IconsViewModel(container.iconPack, container.requests, container.settings)
             }
         }
     }
@@ -186,18 +186,14 @@ fun AppRoot(
                     viewModelFactory {
                         initializer {
                             RequestViewModel(
-                                container.appContext,
                                 container.installedApps,
+                                container.requests,
                                 container.settings,
                             )
                         }
                     }
                 }
-                RequestScreen(
-                    viewModel = viewModel(factory = requestFactory),
-                    contentPadding = padding,
-                    onOpenIcons = { navController.navigateSingleTop(Destination.ICONS) },
-                )
+                RequestScreen(viewModel(factory = requestFactory), padding)
             }
             composable(Destination.SETTINGS.route) {
                 SettingsScreen(

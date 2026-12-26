@@ -11,10 +11,9 @@ import androidx.annotation.StringRes
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
-import androidx.compose.ui.test.hasClickAction
-import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isSelectable
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
@@ -48,8 +47,8 @@ class AppRobot(private val rule: ComposeTestRule) {
     }
 
     fun openTab(@StringRes title: Int) {
-        // Only the tab is clickable: the top bar shows the same text as a plain title.
-        val tab = hasText(text(title)) and hasClickAction()
+        // Only tabs are selectable: titles and buttons can have the same text.
+        val tab = hasText(text(title)) and isSelectable()
         waitFor(tab)
         rule.onNode(tab).performClick()
     }
@@ -60,19 +59,6 @@ class AppRobot(private val rule: ComposeTestRule) {
     }
 
     fun tap(value: String) {
-        rule.onNodeWithText(value).performClick()
-    }
-
-    /**
-     * Taps a tile on the scrolling home screen once it has loaded. Home scrolls behind the bottom
-     * bar, so `performScrollTo` alone can leave the last tile under it, and a swipe starting there
-     * misses the column. Scrolling to the very end lifts every tile clear, as it would for a user.
-     */
-    fun tapOnHome(value: String) {
-        waitForText(value)
-        rule.onNode(hasScrollAction()).performSemanticsAction(SemanticsActions.ScrollBy) {
-            it(0f, Float.MAX_VALUE)
-        }
         rule.onNodeWithText(value).performClick()
     }
 

@@ -36,7 +36,7 @@ class ShortcutTest {
     @Test
     fun aShortcutOpensItsTabAndBackLandsOnHome() {
         launch("icons").use {
-            robot.waitForText(robot.text(R.string.icons_search_hint))
+            robot.waitForListed("1password")
 
             pressBack()
 

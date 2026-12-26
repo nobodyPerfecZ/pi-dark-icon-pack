@@ -66,7 +66,7 @@ class MainActivityTest {
     fun aShortcutOpensItsTab() {
         launch(shortcut(Destination.ICONS))
 
-        robot.waitForText(robot.text(R.string.icons_search_hint))
+        robot.waitForListed("1password")
     }
 
     @Test

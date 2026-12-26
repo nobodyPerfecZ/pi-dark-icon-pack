@@ -10,6 +10,7 @@ import android.content.Context
 import com.nobodyperfecz.pidarkiconpack.data.IconPackRepository
 import com.nobodyperfecz.pidarkiconpack.data.InstalledAppsRepository
 import com.nobodyperfecz.pidarkiconpack.data.SettingsRepository
+import com.nobodyperfecz.pidarkiconpack.domain.IconRequests
 
 /** Holds the app's repositories. */
 class AppContainer(context: Context) {
@@ -20,6 +21,7 @@ class AppContainer(context: Context) {
     val installedApps: InstalledAppsRepository by lazy {
         InstalledAppsRepository(appContext, iconPack)
     }
+    val requests: IconRequests by lazy { IconRequests(appContext, iconPack, settings) }
 }
 
 val Context.appContainer: AppContainer

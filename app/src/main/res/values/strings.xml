@@ -19,34 +19,23 @@
 
     <!-- ==== Home ==== -->
     <string name="home_title" translatable="false">Pi Dark</string>
-    <string name="start_icon_count">icons in the pack</string>
-    <string name="start_coverage">of the apps on your device are covered</string>
-    <string name="start_missing_apps">apps not covered yet</string>
-    <string name="home_field_description">%1$d apps covered, %2$d missing. Opens Request.</string>
+    <string name="home_percent" translatable="false">%1$d%%</string>
+    <string name="home_percent_label">of your apps\nare covered</string>
+    <plurals name="home_covered_apps">
+        <item quantity="one">app\nis covered</item>
+        <item quantity="other">apps\nare covered</item>
+    </plurals>
+    <plurals name="home_missing_apps">
+        <item quantity="one">app is\nnot covered</item>
+        <item quantity="other">apps are\nnot covered</item>
+    </plurals>
+    <string name="home_covered">Covered</string>
+    <string name="home_not_covered">Not covered</string>
     <string name="donate_title">Support the pack</string>
     <string name="donate_desc">Support development with a coffee on Ko-fi</string>
     <string name="donate_url" translatable="false">https://ko-fi.com/nobodyperfecz</string>
 
     <!-- ==== Icons ==== -->
-    <string name="icons_search_hint">Search icons</string>
-    <string name="icons_all">All</string>
-    <plurals name="icons_count">
-        <item quantity="one">icon in the pack. Tap it to see it larger or request a change.</item>
-        <item quantity="other">icons in the pack. Tap one to see it larger or request a change.</item>
-    </plurals>
-    <plurals name="icons_count_category">
-        <item quantity="one">icon in %1$s. Tap it to see it larger.</item>
-        <item quantity="other">icons in %1$s. Tap one to see it larger.</item>
-    </plurals>
-    <plurals name="icons_count_query">
-        <item quantity="one">icon matches “%1$s”.</item>
-        <item quantity="other">icons match “%1$s”.</item>
-    </plurals>
-    <plurals name="icons_count_query_category">
-        <item quantity="one">icon matches “%1$s” in %2$s.</item>
-        <item quantity="other">icons match “%1$s” in %2$s.</item>
-    </plurals>
-    <string name="icons_no_results">No icons match that search.</string>
     <string name="icons_request_change">Request change</string>
     <!-- Mirrors the title in .github/ISSUE_TEMPLATE/icon_change.md. -->
     <string name="icon_change_issue_title" translatable="false">[ICON] Change app icon \'%1$s\'</string>
@@ -92,24 +81,15 @@
     <!-- ==== Icon request ==== -->
     <!-- The issue title stays English in every locale, like the template it mirrors. -->
     <string name="request_issue_title" translatable="false">[ICON] Add app icon \'%1$s\'</string>
-    <plurals name="request_count">
-        <item quantity="one">app on your device is not covered yet. Tap it to see its details and request an icon.</item>
-        <item quantity="other">apps on your device are not covered yet. Tap one to see its details and request an icon.</item>
-    </plurals>
-    <plurals name="request_count_query">
-        <item quantity="one">app matches “%1$s”.</item>
-        <item quantity="other">apps match “%1$s”.</item>
-    </plurals>
-    <string name="request_search_hint">Search apps</string>
-    <string name="request_no_results">No apps match that search.</string>
+    <string name="search_hint">Search apps</string>
+    <string name="search_no_results">No apps match that search.</string>
     <string name="request_opened">Opened</string>
     <string name="request_status_missing">Not covered yet</string>
     <string name="request_status_opened">You already opened this request on GitHub.</string>
+    <string name="request_status_covered">Has its icon</string>
     <string name="request_send">Request icon</string>
     <string name="request_send_again">Open request again</string>
     <string name="request_send_failed">No browser found to open the request.</string>
-    <string name="request_all_covered">Every app on your device already has an icon. Nothing to request.</string>
-    <string name="request_see_icons">See all icons</string>
 
     <!-- ==== Settings ==== -->
     <string name="group_appearance">Appearance</string>

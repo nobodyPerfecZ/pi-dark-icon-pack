@@ -11,9 +11,9 @@ import androidx.annotation.StringRes
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
-import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isSelectable
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
@@ -42,8 +42,8 @@ class ScreenRobot(private val rule: ComposeTestRule, private val context: () -> 
         rule.onAllNodes(hasText(value)).fetchSemanticsNodes().isNotEmpty()
 
     fun openTab(@StringRes title: Int) {
-        // Only the tab is clickable: the top bar shows the same text as a plain title.
-        val tab = hasText(text(title)) and hasClickAction()
+        // Only tabs are selectable: titles and buttons can have the same text.
+        val tab = hasText(text(title)) and isSelectable()
         waitFor(tab)
         rule.onNode(tab).performClick()
     }
@@ -58,8 +58,8 @@ class ScreenRobot(private val rule: ComposeTestRule, private val context: () -> 
     }
 
     /**
-     * Clicks a tile on a scrolling column through its semantics. Home's content scrolls under both
-     * bars, so a touch could land on a bar instead, depending on the screen size.
+     * Clicks something that may be scrolled out of sight through its semantics, where a touch would
+     * miss it, depending on the screen size.
      */
     fun tapInColumn(value: String) {
         waitForText(value)

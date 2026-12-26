@@ -45,12 +45,14 @@ class DeviceInstalledAppsTest {
     }
 
     @Test
-    fun coverageAddsUp() = runBlocking {
-        val coverage = container.installedApps.coverage()
+    fun everyAppIsEitherMissingOrCovered() = runBlocking {
+        val apps = container.installedApps.apps()
+        val packages = container.installedApps.launcherApps().map { it.packageName }
 
-        assertTrue(coverage.total > 0)
-        assertEquals(coverage.total, coverage.covered + coverage.missing)
-        assertTrue(coverage.percent in 0..100)
+        assertEquals(
+            packages.distinct().sorted(),
+            (apps.missing.map { it.packageName } + apps.covered.map { it.packageName }).sorted(),
+        )
     }
 
     @Test

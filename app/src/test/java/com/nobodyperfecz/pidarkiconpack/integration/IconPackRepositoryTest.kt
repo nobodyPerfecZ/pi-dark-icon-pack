@@ -28,7 +28,10 @@ class IconPackRepositoryTest {
 
     @Test
     fun everyListedIconIsLoaded() = runBlocking {
-        assertEquals(drawableXml.elements("item").size, repository.iconCount())
+        assertEquals(
+            drawableXml.elements("item").size,
+            repository.categories().sumOf { it.icons.size },
+        )
     }
 
     @Test
