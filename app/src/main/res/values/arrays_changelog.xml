@@ -7,9 +7,11 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.4.0</item>
-        <item>• New icon: Muse.</item>
-        <item>• The changelog now opens from the version entry in the settings.</item>
+        <item>1.5.0</item>
+        <item>• New icons: PS App, Fortnite and PUBG MOBILE.</item>
+        <item>• Home is now a stats page: a ring shows how many of your apps are covered. Tap a part to see its number of apps.</item>
+        <item>• Icons and Request are simpler and now start with the search.</item>
+        <item>• When nothing is missing, Request lists your covered apps, so you can request a change.</item>
     </string-array>
 
 </resources>
