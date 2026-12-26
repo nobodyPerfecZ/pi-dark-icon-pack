@@ -152,6 +152,7 @@
     <item drawable="ic_disney_plus" />
     <item drawable="ic_finto" />
     <item drawable="ic_fire_tv" />
+    <item drawable="ic_fortnite" />
     <item drawable="ic_hbo_max" />
     <item drawable="ic_joyn" />
     <item drawable="ic_karpador" />
@@ -168,6 +169,7 @@
     <item drawable="ic_pokemon_tcgp" />
     <item drawable="ic_premiere" />
     <item drawable="ic_prime_video" />
+    <item drawable="ic_ps_app" />
     <item drawable="ic_radio_de" />
     <item drawable="ic_rtl_plus" />
     <item drawable="ic_schach" />

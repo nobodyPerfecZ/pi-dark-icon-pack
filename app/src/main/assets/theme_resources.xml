@@ -845,6 +845,7 @@
     <AppIcon name="com.disney.disneyplus/com.disney.disneyplus.MainActivity" image="ic_disney_plus" />
     <AppIcon name="com.rothwiers.finto/com.butteredapps.finto.MainActivity" image="ic_finto" />
     <AppIcon name="com.amazon.storm.lightning.client.aosp/com.amazon.storm.lightning.client.aosp.MainActivity" image="ic_fire_tv" />
+    <AppIcon name="com.epicgames.fortnite/com.epicgames.unreal.SplashActivity" image="ic_fortnite" />
     <AppIcon name="com.wbd.stream/com.wbd.fuse.appcore.FuseActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.MainActivity" image="ic_hbo_max" />
     <AppIcon name="com.wbd.stream/com.wbd.stream.SplashActivity" image="ic_hbo_max" />
@@ -882,6 +883,7 @@
     <AppIcon name="com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity" image="ic_premiere" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
+    <AppIcon name="com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity" image="ic_ps_app" />
     <AppIcon name="de.radio.android.prime/de.radio.android.AppActivity" image="ic_radio_de" />
     <AppIcon name="de.radio.android.prime/de.radio.android.activity.SplashActivity" image="ic_radio_de" />
     <AppIcon name="de.radio.android.prime/de.radio.android.ui.AppActivity" image="ic_radio_de" />
