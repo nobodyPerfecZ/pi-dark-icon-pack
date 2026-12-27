@@ -1,3 +1,9 @@
+## v1.6.0 (2026-12-27)
+
+### Feat
+
+- added the Proxer.Me, Lichess and Tenhou icons
+
 ## v1.5.0 (2026-12-26)
 
 ### Feat

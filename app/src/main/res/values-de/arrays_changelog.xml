@@ -7,11 +7,8 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.5.0</item>
-        <item>• Neue Icons: PS App, Fortnite und PUBG MOBILE.</item>
-        <item>• Start ist jetzt eine Statistikseite: Ein Ring zeigt, wie viele deiner Apps abgedeckt sind. Tippe auf einen Teil, um die Anzahl der Apps zu sehen.</item>
-        <item>• Icons und Anfragen sind einfacher und beginnen jetzt mit der Suche.</item>
-        <item>• Wenn nichts fehlt, zeigt Anfragen deine abgedeckten Apps, damit du eine Änderung anfragen kannst.</item>
+        <item>1.6.0</item>
+        <item>• Neue Icons: Proxer.Me, Lichess und Tenhou.</item>
     </string-array>
 
 </resources>
