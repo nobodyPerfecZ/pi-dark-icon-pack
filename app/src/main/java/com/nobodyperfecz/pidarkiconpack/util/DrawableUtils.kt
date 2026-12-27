@@ -19,7 +19,8 @@ private val drawableIds = HashMap<String, Int>()
 /**
  * Resolves `ic_foo` to `R.drawable.ic_foo`, cached because the icon grid asks for hundreds.
  *
- * Needs `-keep class **.R$* { <fields>; }` in proguard-rules.pro to work in release builds.
+ * The lookup by name is invisible to the resource shrinker, so enabling `shrinkResources` would
+ * need a `res/raw/keep.xml` that covers these drawables.
  */
 fun drawableIdByName(context: Context, name: String): Int =
     drawableIds.getOrPut(name) {
