@@ -9,6 +9,7 @@
     <string-array name="changelog">
         <item>1.6.0</item>
         <item>• New icons: Proxer.Me, Lichess and Tenhou.</item>
+        <item>• The title of the Licenses page is no longer cut off.</item>
     </string-array>
 
 </resources>
