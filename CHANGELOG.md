@@ -1,3 +1,13 @@
+## v1.6.0 (2026-12-27)
+
+### Feat
+
+- added the Proxer.Me, Lichess and Tenhou icons
+
+### Fix
+
+- shortened the title of the Licenses page so it is no longer cut off
+
 ## v1.5.0 (2026-12-26)
 
 ### Feat
