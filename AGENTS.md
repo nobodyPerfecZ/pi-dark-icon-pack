@@ -49,10 +49,10 @@ glyphs, Android 7.0+ (API 24), targeting SDK 36.
 ├── icons/
 │   ├── src/                    # SOURCE OF TRUTH, one ic_<app>.toml per icon
 │   ├── svg/                    # GENERATED
-│   ├── brand/                  # Hand-authored dashboard artwork
+│   ├── brand/                  # Hand-authored dashboard and store artwork
 │   └── ic_launcher.svg
 ├── docs/
-│   ├── images/                 # README logo and preview
+│   ├── images/                 # README logo and preview, Play Store feature graphic
 │   └── fonts/                  # Licences of the two app fonts
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Issue templates, headings are a contract with the app
