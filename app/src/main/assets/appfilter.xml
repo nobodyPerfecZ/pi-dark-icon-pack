@@ -870,6 +870,7 @@
     <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.MainActivity}" drawable="ic_kodi" />
     <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Splash}" drawable="ic_kodi" />
     <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.SplashActivity}" drawable="ic_kodi" />
+    <item component="ComponentInfo{org.lichess.mobileV2/org.lichess.mobileV2.MainActivity}" drawable="ic_lichess" />
     <item component="ComponentInfo{com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity}" drawable="ic_lightroom" />
     <item component="ComponentInfo{de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity}" drawable="ic_magentatv" />
     <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity}" drawable="ic_netflix" />
@@ -886,6 +887,7 @@
     <item component="ComponentInfo{com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity}" drawable="ic_premiere" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="ic_prime_video" />
     <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="ic_prime_video" />
+    <item component="ComponentInfo{me.proxer.app/me.proxer.app.MainActivity}" drawable="ic_proxer_me" />
     <item component="ComponentInfo{com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity}" drawable="ic_ps_app" />
     <item component="ComponentInfo{com.tencent.ig/com.epicgames.ue4.SplashActivity}" drawable="ic_pubg_mobile" />
     <item component="ComponentInfo{de.radio.android.prime/de.radio.android.AppActivity}" drawable="ic_radio_de" />
@@ -927,6 +929,7 @@
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity}" drawable="ic_steam" />
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity}" drawable="ic_steam" />
     <item component="ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity}" drawable="ic_steam" />
+    <item component="ComponentInfo{net.tenhou.WebBrowser20161220/net.tenhou.WebBrowser20161220.MainActivity}" drawable="ic_tenhou" />
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}" drawable="ic_twitch" />
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.LandingActivity}" drawable="ic_twitch" />
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity}" drawable="ic_twitch" />

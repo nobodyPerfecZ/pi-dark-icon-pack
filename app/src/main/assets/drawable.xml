@@ -159,6 +159,7 @@
     <item drawable="ic_kicker" />
     <item drawable="ic_kindle" />
     <item drawable="ic_kodi" />
+    <item drawable="ic_lichess" />
     <item drawable="ic_lightroom" />
     <item drawable="ic_magentatv" />
     <item drawable="ic_netflix" />
@@ -169,6 +170,7 @@
     <item drawable="ic_pokemon_tcgp" />
     <item drawable="ic_premiere" />
     <item drawable="ic_prime_video" />
+    <item drawable="ic_proxer_me" />
     <item drawable="ic_ps_app" />
     <item drawable="ic_pubg_mobile" />
     <item drawable="ic_radio_de" />
@@ -179,6 +181,7 @@
     <item drawable="ic_sportschau" />
     <item drawable="ic_spotify" />
     <item drawable="ic_steam" />
+    <item drawable="ic_tenhou" />
     <item drawable="ic_twitch" />
     <item drawable="ic_waipu_tv" />
     <item drawable="ic_wikipedia" />

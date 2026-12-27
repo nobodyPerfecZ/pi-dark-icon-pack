@@ -867,6 +867,7 @@
     <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.MainActivity" image="ic_kodi" />
     <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.Splash" image="ic_kodi" />
     <AppIcon name="org.xbmc.kodi/org.xbmc.kodi.SplashActivity" image="ic_kodi" />
+    <AppIcon name="org.lichess.mobileV2/org.lichess.mobileV2.MainActivity" image="ic_lichess" />
     <AppIcon name="com.adobe.lrmobile/com.adobe.lrmobile.StorageCheckActivity" image="ic_lightroom" />
     <AppIcon name="de.telekom.magentatv.mobile/de.telekom.magentatv.androidtv.ApplicationMainActivity" image="ic_magentatv" />
     <AppIcon name="com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity" image="ic_netflix" />
@@ -883,6 +884,7 @@
     <AppIcon name="com.adobe.premiere/com.adobe.premiere.ui.activity.MainActivity" image="ic_premiere" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.client.activity.HomeScreenActivity" image="ic_prime_video" />
     <AppIcon name="com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity" image="ic_prime_video" />
+    <AppIcon name="me.proxer.app/me.proxer.app.MainActivity" image="ic_proxer_me" />
     <AppIcon name="com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity" image="ic_ps_app" />
     <AppIcon name="com.tencent.ig/com.epicgames.ue4.SplashActivity" image="ic_pubg_mobile" />
     <AppIcon name="de.radio.android.prime/de.radio.android.AppActivity" image="ic_radio_de" />
@@ -924,6 +926,7 @@
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.CommunityActivity" image="ic_steam" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.MainActivity" image="ic_steam" />
     <AppIcon name="com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.activity.SteamGuardActivity" image="ic_steam" />
+    <AppIcon name="net.tenhou.WebBrowser20161220/net.tenhou.WebBrowser20161220.MainActivity" image="ic_tenhou" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity" image="ic_twitch" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.LandingActivity" image="ic_twitch" />
     <AppIcon name="tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity" image="ic_twitch" />
