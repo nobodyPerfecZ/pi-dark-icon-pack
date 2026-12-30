@@ -269,7 +269,7 @@ class AppScreensTest {
         field.performTextClearance()
 
         robot.tapInList("Chrome")
-        robot.waitForText(robot.text(R.string.request_status_covered))
+        robot.waitForText("Google")
         robot.waitForText(robot.text(R.string.icons_request_change))
     }
 

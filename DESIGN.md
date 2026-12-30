@@ -69,7 +69,7 @@ the request was submitted.
 ### Details popup
 
 Icons and Request share one bottom sheet. Only the status line and the button differ. A covered app on
-Request looks like the Icons column, with the app's name and "Has its icon" as the status.
+Request looks like the Icons column, with the app's name and the category as the status.
 
 | Part    | Icons                                                                  | Request                                                                |
 |---------|------------------------------------------------------------------------|------------------------------------------------------------------------|

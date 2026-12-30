@@ -34,6 +34,10 @@ class IconPackRepository(private val context: Context) {
                 ?: withContext(Dispatchers.IO) { parseDrawableXml() }.also { categoriesCache = it }
         }
 
+    /** The title of the category that lists [icon], or empty when none does. */
+    suspend fun categoryOf(icon: IconItem): String =
+        categories().firstOrNull { icon in it.icons }?.title.orEmpty()
+
     /** Every `package/activity` the pack themes. */
     suspend fun themedComponents(): Set<String> = componentDrawables().keys
 

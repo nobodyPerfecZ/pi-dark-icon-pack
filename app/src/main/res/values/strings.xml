@@ -86,7 +86,6 @@
     <string name="request_opened">Opened</string>
     <string name="request_status_missing">Not covered yet</string>
     <string name="request_status_opened">You already opened this request on GitHub.</string>
-    <string name="request_status_covered">Has its icon</string>
     <string name="request_send">Request icon</string>
     <string name="request_send_again">Open request again</string>
     <string name="request_send_failed">No browser found to open the request.</string>

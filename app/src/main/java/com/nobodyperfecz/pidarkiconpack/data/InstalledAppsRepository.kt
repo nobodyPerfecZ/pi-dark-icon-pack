@@ -62,7 +62,15 @@ class InstalledAppsRepository(private val context: Context, private val pack: Ic
                 } else {
                     activities
                         .firstNotNullOfOrNull { app -> app.drawableName?.let(pack::icon) }
-                        ?.let { covered += CoveredApp(packageName, activities.first().label, it) }
+                        ?.let { icon ->
+                            covered +=
+                                CoveredApp(
+                                    packageName,
+                                    activities.first().label,
+                                    icon,
+                                    pack.categoryOf(icon),
+                                )
+                        }
                 }
             }
             InstalledApps(missing, covered)

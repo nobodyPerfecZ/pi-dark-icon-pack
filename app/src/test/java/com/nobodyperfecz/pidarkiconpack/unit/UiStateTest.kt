@@ -17,7 +17,8 @@ import org.junit.Test
 
 class UiStateTest {
 
-    private val chrome = CoveredApp("com.android.chrome", "Chrome", IconItem("ic_chrome", 1))
+    private val chrome =
+        CoveredApp("com.android.chrome", "Chrome", IconItem("ic_chrome", 1), "Google")
 
     private fun percent(covered: Int, missing: Int): Int =
         InstalledApps(
