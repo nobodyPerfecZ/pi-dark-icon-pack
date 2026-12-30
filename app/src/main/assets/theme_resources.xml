@@ -935,6 +935,7 @@
     <AppIcon name="tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity" image="ic_twitch" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity" image="ic_waipu_tv" />
     <AppIcon name="de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity" image="ic_waipu_tv" />
+    <AppIcon name="com.naver.linewebtoon/com.naver.linewebtoon.splash.SplashActivity" image="ic_webtoon" />
     <AppIcon name="org.wikipedia/org.wikipedia.DefaultIcon" image="ic_wikipedia" />
     <AppIcon name="org.wikipedia/org.wikipedia.MainActivity" image="ic_wikipedia" />
     <AppIcon name="org.wikipedia/org.wikipedia.PageActivity" image="ic_wikipedia" />
