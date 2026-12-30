@@ -7,9 +7,9 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.6.0</item>
-        <item>• New icons: Proxer.Me, Lichess and Tenhou.</item>
-        <item>• The title of the Licenses page is no longer cut off.</item>
+        <item>1.7.0</item>
+        <item>• New icon: WEBTOON.</item>
+        <item>• Request: the details of an app that has its icon now show the category.</item>
     </string-array>
 
 </resources>
