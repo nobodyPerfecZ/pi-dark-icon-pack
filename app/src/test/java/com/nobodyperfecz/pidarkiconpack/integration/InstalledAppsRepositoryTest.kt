@@ -69,6 +69,7 @@ class InstalledAppsRepositoryTest {
         assertEquals(listOf("Unthemed"), apps.missing.map { it.label })
         assertEquals(listOf("Chrome"), apps.covered.map { it.label })
         assertEquals("ic_chrome", apps.covered.single().icon.drawableName)
+        assertEquals("Google", apps.covered.single().category)
     }
 
     @Test

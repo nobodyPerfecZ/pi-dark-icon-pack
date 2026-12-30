@@ -83,7 +83,6 @@
     <string name="request_opened">Geöffnet</string>
     <string name="request_status_missing">Noch nicht abgedeckt</string>
     <string name="request_status_opened">Du hast diese Anfrage schon auf GitHub geöffnet.</string>
-    <string name="request_status_covered">Hat ein Icon</string>
     <string name="request_send">Icon anfragen</string>
     <string name="request_send_again">Anfrage erneut öffnen</string>
     <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>

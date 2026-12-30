@@ -52,7 +52,13 @@ data class MissingApp(val packageName: String, val activities: List<InstalledApp
 }
 
 /** An app whose launcher activities all have an icon in the pack. */
-data class CoveredApp(val packageName: String, val label: String, val icon: IconItem)
+data class CoveredApp(
+    val packageName: String,
+    val label: String,
+    val icon: IconItem,
+    /** The title of the category that lists [icon]. */
+    val category: String,
+)
 
 /** Every installed app, split by whether the pack still misses an icon for it. */
 data class InstalledApps(

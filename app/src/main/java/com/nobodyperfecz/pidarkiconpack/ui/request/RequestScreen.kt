@@ -120,7 +120,7 @@ fun RequestScreen(viewModel: RequestViewModel, contentPadding: PaddingValues) {
         IconSheet(
             icon = app.icon,
             title = app.label,
-            status = stringResource(R.string.request_status_covered),
+            status = app.category,
             shape = shape,
             requests = viewModel.requests,
             onFailed = onFailed,
