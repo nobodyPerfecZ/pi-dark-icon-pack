@@ -1,3 +1,13 @@
+## v1.7.0 (2026-12-30)
+
+### Feat
+
+- added the WEBTOON icon
+
+### Fix
+
+- showed the category of covered apps on the Request page
+
 ## v1.6.0 (2026-12-27)
 
 ### Feat
