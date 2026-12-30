@@ -938,6 +938,7 @@
     <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity}" drawable="ic_twitch" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.login.LoginActivity}" drawable="ic_waipu_tv" />
     <item component="ComponentInfo{de.exaring.waipu/de.exaring.waipu.ui.start.StartUpActivity}" drawable="ic_waipu_tv" />
+    <item component="ComponentInfo{com.naver.linewebtoon/com.naver.linewebtoon.splash.SplashActivity}" drawable="ic_webtoon" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.DefaultIcon}" drawable="ic_wikipedia" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.MainActivity}" drawable="ic_wikipedia" />
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.PageActivity}" drawable="ic_wikipedia" />
