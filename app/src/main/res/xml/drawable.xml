@@ -220,6 +220,7 @@
     <category title="System" />
     <item drawable="ic_alibaba" />
     <item drawable="ic_aliexpress" />
+    <item drawable="ic_appgallery" />
     <item drawable="ic_ausweisapp" />
     <item drawable="ic_ba_mobil" />
     <item drawable="ic_bahnbonus" />
@@ -408,6 +409,7 @@
     <item drawable="ic_aegis" />
     <item drawable="ic_aldi_talk" />
     <item drawable="ic_amazon_alexa" />
+    <item drawable="ic_appassistant" />
     <item drawable="ic_authenticator" />
     <item drawable="ic_benzinpreis_blitz" />
     <item drawable="ic_bitwarden" />

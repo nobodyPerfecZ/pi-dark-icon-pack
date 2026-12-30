@@ -1068,6 +1068,7 @@
     <AppIcon name="com.alibaba.aliexpresshd/com.alibaba.aliexpresshd.module.home.SplashActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.aliexpress.app.FirstActivity" image="ic_aliexpress" />
     <AppIcon name="com.alibaba.aliexpresshd/com.aliexpress.module.home.MainActivity" image="ic_aliexpress" />
+    <AppIcon name="com.huawei.appmarket/com.huawei.appmarket.MainActivity" image="ic_appgallery" />
     <AppIcon name="com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity" image="ic_ausweisapp" />
     <AppIcon name="de.arbeitsagentur.bka/de.arbeitsagentur.bka.landing.LandingActivity" image="ic_ba_mobil" />
     <AppIcon name="com.deutschebahn.bahnbonus/com.deutschebahn.bahnbonus.ui.LauncherActivity" image="ic_bahnbonus" />
@@ -1723,6 +1724,7 @@
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.Launcher" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.app.ui.main.MainActivity" image="ic_amazon_alexa" />
     <AppIcon name="com.amazon.dee.app/com.amazon.dee.webapp.activity.AlexaWebAppActivity" image="ic_amazon_alexa" />
+    <AppIcon name="com.huawei.gameassistant/com.huawei.gameassistant.views.GameassistantMainActivity" image="ic_appassistant" />
     <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity" image="ic_authenticator" />
     <AppIcon name="com.azure.authenticator/com.azure.authenticator.ui.MainActivity" image="ic_authenticator" />
     <AppIcon name="de.mwwebwork.benzinpreisblitz/de.mwwebwork.benzinpreisblitz.MainActivity" image="ic_benzinpreis_blitz" />
