@@ -81,6 +81,7 @@
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.dittosatellite.impl.DittoWebActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" image="ic_google_messages" />
+    <AppIcon name="com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity" image="ic_google_one" />
     <AppIcon name="com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity" image="ic_google_photos" />
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.DocumentOpenerActivityProxy" image="ic_google_sheets" />
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity" image="ic_google_sheets" />

@@ -1,0 +1,21 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Google One (com.google.android.apps.subscriptions.red), #624. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Two round-capped strokes, 78.26 wide: stem x 284.12 and a flag. Fitted to the tile, IoU 0.998.
+#   Monochrome: 9-unit seams where the flag folds over the stem and where blue meets green. The
+#   yellow/red split inside the flag is dropped.
+#   Scale 0.355, centred (267, 256): furthest point at r 63.
+category = "Google"
+components = [
+    "com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.355) translate(-267, -256)">
+    <path fill="none" stroke="#D6DDF7" stroke-width="78.26" stroke-linecap="round" d="M284.12 119.04V393.04"/>
+    <path fill="none" stroke="#313133" stroke-width="9" d="M235 290.5L335 363"/>
+    <path fill="none" stroke="#313133" stroke-width="96.26" stroke-linecap="round" d="M187.18 199.35L284.12 119.04"/>
+    <path fill="none" stroke="#D6DDF7" stroke-width="78.26" stroke-linecap="round" d="M187.18 199.35L284.12 119.04"/>
+    </g>"""
