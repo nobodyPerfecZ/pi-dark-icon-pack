@@ -1,0 +1,17 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Moto Secure (com.motorola.securityhub), #633. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Shield outline, one 28.45 wide stroke with round joins, symmetric about x 256. Fitted to the
+#   tile, IoU 0.992.
+#   Scale 0.435, centred (256, 256): furthest point at r 65.
+category = "System"
+components = [
+    "com.motorola.securityhub/com.motorola.securityhub.ui.view.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.435) translate(-256, -256)">
+    <path fill="none" stroke="#D6DDF7" stroke-width="28.45" stroke-linecap="butt" stroke-linejoin="round" d="M256 129.15L148.34 173.51C122.16 292.68 183.51 355.15 256 383.78C328.49 355.15 389.84 292.68 363.66 173.51Z"/>
+    </g>"""

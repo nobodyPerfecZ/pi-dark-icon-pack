@@ -1,0 +1,17 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Google Home (com.google.android.apps.chromecast.app), #628. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Label on the device: Home. Filleted house (roof r 56.63, shoulders r 56.18, base r 43.54) with a
+#   sharp-cornered cutout, fitted to the tile, IoU 0.999. The rainbow gradient is dropped.
+#   Scale 0.31, centred (256, 266): furthest point at r 65.
+category = "Google"
+components = [
+    "com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.31) translate(-256, -266)">
+    <path fill="#D6DDF7" fill-rule="evenodd" d="M216.04 107.16A56.63 56.63 0 0 1 295.96 107.16L404.79 215.54A56.18 56.18 0 0 1 421.33 255.35L421.33 377.81A43.54 43.54 0 0 1 377.79 421.35L134.21 421.35A43.54 43.54 0 0 1 90.67 377.81L90.67 255.35A56.18 56.18 0 0 1 107.21 215.54ZM256 175.5L167.27 263.77V344.73H344.73V263.77Z"/>
+    </g>"""

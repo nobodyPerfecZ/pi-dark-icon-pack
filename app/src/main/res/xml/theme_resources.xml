@@ -58,6 +58,8 @@
     <AppIcon name="com.google.android.apps.docs/com.google.android.apps.docs.drive.startup.StartupActivity" image="ic_google_drive" />
     <AppIcon name="com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity" image="ic_google_files" />
     <AppIcon name="com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity" image="ic_google_fit" />
+    <AppIcon name="com.fitbit.FitbitMobile/com.fitbit.HealthBrandedAlias" image="ic_google_health" />
+    <AppIcon name="com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity" image="ic_google_home" />
     <AppIcon name="com.google.android.keep/com.google.android.keep.activities.AnimatingListDetailsEditActivity" image="ic_google_keep" />
     <AppIcon name="com.google.android.keep/com.google.android.keep.activities.Br" image="ic_google_keep" />
     <AppIcon name="com.google.android.keep/com.google.android.keep.activities.BrowseActivity" image="ic_google_keep" />
@@ -81,6 +83,7 @@
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.dittosatellite.impl.DittoWebActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity" image="ic_google_messages" />
     <AppIcon name="com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity" image="ic_google_messages" />
+    <AppIcon name="com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity" image="ic_google_one" />
     <AppIcon name="com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity" image="ic_google_photos" />
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.DocumentOpenerActivityProxy" image="ic_google_sheets" />
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity" image="ic_google_sheets" />
@@ -89,6 +92,9 @@
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixEditorActivity" image="ic_google_sheets" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity" image="ic_google_translate" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint" image="ic_google_tv" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.activity.HomeActivity" image="ic_google_tv" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.activity.LauncherActivity" image="ic_google_tv" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity" image="ic_google_wallet" />
@@ -214,6 +220,7 @@
     <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity" image="ic_mcdonalds" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity" image="ic_mi_fitness" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity" image="ic_mi_fitness" />
+    <AppIcon name="com.motorola.om/com.motorola.om.presentation.LauncherActivity" image="ic_moto_unplugged" />
     <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
     <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity" image="ic_omio" />
     <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity" image="ic_omio" />
@@ -501,6 +508,7 @@
     <AppIcon name="ai.x.grok/ai.x.grok.main.GrokActivity" image="ic_grok" />
     <AppIcon name="me.proton.android.lumo/me.proton.android.lumo.MainActivity" image="ic_lumo" />
     <AppIcon name="ai.mistral.chat/ai.mistral.chat.MainActivity" image="ic_mistral" />
+    <AppIcon name="com.motorola.uxcore/com.motorola.eldin.launcher.MotoAIDashboardActivity" image="ic_moto_ai" />
     <AppIcon name="com.facebook.aura/com.facebook.aura.main.AuraMainActivity" image="ic_muse" />
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity" image="ic_notebooklm" />
     <AppIcon name="com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev" image="ic_notebooklm" />
@@ -1193,6 +1201,14 @@
     <AppIcon name="de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.hafas.j2me.Hafas" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.hafas.main.HafasApp" image="ic_db_navigator" />
+    <AppIcon name="com.motorola.genie/com.motorola.genie.app.DashboardActivity" image="ic_device_help" />
+    <AppIcon name="com.motorola.genie/com.motorola.genie.home.DashboardActivity" image="ic_device_help" />
+    <AppIcon name="com.motorola.genie/com.motorola.genie.main.start.LaunchActivity" image="ic_device_help" />
+    <AppIcon name="com.motorola.genie/com.motorola.genie.view.start.LaunchActivity" image="ic_device_help" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.LauncherActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.introduction.IntroductionActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.sst.SSTActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.welcome.WelcomeActivity" image="ic_dolby_atmos" />
     <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity" image="ic_elstersecure" />
@@ -1206,6 +1222,9 @@
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.MainActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity" image="ic_geraet_finden" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.EngageActivity" image="ic_hello_you" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity" image="ic_hello_you" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloYouActivity" image="ic_hello_you" />
     <AppIcon name="com.joom/com.joom.ui.main.MainActivity" image="ic_joom" />
     <AppIcon name="de.combirisk.katwarn/de.combirisk.katwarn.MainActivity" image="ic_katwarn" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />
@@ -1221,6 +1240,15 @@
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivity" image="ic_microg" />
     <AppIcon name="com.google.android.gms/org.microg.gms.ui.SettingsActivityLauncher" image="ic_microg" />
     <AppIcon name="com.google.android.gms/org.microg.nlp.ui.SettingsLauncherActivity" image="ic_microg" />
+    <AppIcon name="com.motorola.moto/com.motorola.assist.LauncherActivity" image="ic_moto" />
+    <AppIcon name="com.motorola.moto/com.motorola.assist.ui.screens.MainActivity" image="ic_moto" />
+    <AppIcon name="com.motorola.camera5/com.motorola.camera.Camera" image="ic_moto_camera" />
+    <AppIcon name="com.motorola.help/com.motorola.feedback.HomeScreenActivityLauncher" image="ic_moto_feedback" />
+    <AppIcon name="com.motorola.help/com.motorola.feedback.v2.ui.homescreen.HomeScreenActivity" image="ic_moto_feedback" />
+    <AppIcon name="com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuActivity" image="ic_moto_interactive_wallpaper" />
+    <AppIcon name="com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity" image="ic_moto_interactive_wallpaper" />
+    <AppIcon name="com.motorola.audiorecorder/com.motorola.audiorecorder.ui.main.MainActivity" image="ic_moto_recorder" />
+    <AppIcon name="com.motorola.securityhub/com.motorola.securityhub.ui.view.MainActivity" image="ic_moto_secure" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity" image="ic_nina" />
@@ -1363,6 +1391,7 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="com.motorola.journal/com.motorola.journal.manager.NoteManagerActivity" image="ic_moto_notes" />
     <AppIcon name="com.nextcloud.client/com.nmc.android.ui.LauncherActivity" image="ic_nextcloud" />
     <AppIcon name="com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity" image="ic_nextcloud" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
@@ -1758,6 +1787,8 @@
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity" image="ic_dpd" />
     <AppIcon name="net.easypark.android/net.easypark.android.mvp.splash.SplashActivity" image="ic_easypark" />
+    <AppIcon name="com.motorola.spaces/com.motorola.spaces.presentation.LauncherActivity" image="ic_family_space" />
+    <AppIcon name="com.motorola.spaces/com.motorola.spaces.presentation.router.OnBoardRouterActivity" image="ic_family_space" />
     <AppIcon name="taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity" image="ic_freenow" />
     <AppIcon name="taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity" image="ic_freenow" />
     <AppIcon name="de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity" image="ic_fritz_fon" />
@@ -1806,6 +1837,8 @@
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.ui.MainActivity" image="ic_miles" />
+    <AppIcon name="com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity" image="ic_moto_gametime" />
+    <AppIcon name="com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.PRCGameCenterActivity" image="ic_moto_gametime" />
     <AppIcon name="de.mvg.more/de.swm.mvgo.main.MainActivity" image="ic_mvgo" />
     <AppIcon name="de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity" image="ic_myfritz" />
     <AppIcon name="com.nect.app.prod/com.nect.app.MainActivity" image="ic_nect_wallet" />
@@ -1856,6 +1889,7 @@
     <AppIcon name="com.sixt.reservation/com.sixt.reservation.SplashActivity" image="ic_sixt" />
     <AppIcon name="com.sixt.reservation/com.sixt.reservation.ui.MainActivity" image="ic_sixt" />
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
+    <AppIcon name="com.motorola.mobiledesktop/com.motorola.mobiledesktop.desktop.MainActivity" image="ic_smart_connect" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />

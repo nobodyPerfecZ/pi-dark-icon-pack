@@ -1,0 +1,26 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Moto Notes (com.motorola.journal), #635. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Label on the device: Notizen. Two 278.2 cards, r 58, the rear one shifted by (-28.8, 29).
+#   Measured off the tile, silhouette IoU 0.995.
+#   Monochrome: the blue note tiles are cutouts, a 10-unit gap separates the cards and an 8-unit seam
+#   the bookmark.
+#   Scale 0.31, centred (256, 256): furthest point at r 59.
+category = "Productivity"
+components = [
+    "com.motorola.journal/com.motorola.journal.manager.NoteManagerActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.31) translate(-256, -256)">
+    <rect x="102.5" y="131.3" width="278.2" height="278.2" rx="58" fill="#D6DDF7"/>
+    <rect x="121.3" y="92.3" width="298.2" height="298.2" rx="68" fill="#313133"/>
+    <rect x="131.3" y="102.3" width="278.2" height="278.2" rx="58" fill="#D6DDF7"/>
+    <rect x="160.5" y="131.5" width="102.8" height="79.8" rx="29" fill="#313133"/>
+    <rect x="160.5" y="226.8" width="102.8" height="124.6" rx="29" fill="#313133"/>
+    <rect x="277.6" y="131.5" width="103" height="161" rx="29" fill="#313133"/>
+    <path fill="none" stroke="#313133" stroke-width="16" d="M292.7 102.3H366.2V211.5A4 4 0 0 1 359.4 214.3L329.45 184.4L299.5 214.3A4 4 0 0 1 292.7 211.5Z"/>
+    <path fill="#D6DDF7" d="M292.7 102.3H366.2V211.5A4 4 0 0 1 359.4 214.3L329.45 184.4L299.5 214.3A4 4 0 0 1 292.7 211.5Z"/>
+    </g>"""

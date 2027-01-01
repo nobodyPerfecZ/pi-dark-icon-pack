@@ -1,0 +1,29 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Moto Interactive Wallpaper (com.motorola.livewallpaper3), #629. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Frame and both mountains are 29.4 wide strokes,
+#   cut flat at y 432.2, sun r 29.3. Measured off the tile, IoU 0.980 before the seams.
+#   Monochrome: 10-unit seams where the front mountain crosses the frame and the rear one.
+#   Scale 0.3, centred (262, 256): the mountain's foot is the furthest point, r 67.
+category = "System"
+components = [
+    "com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity",
+    "com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuActivity",
+]
+glyph = """<clipPath id="bounds"><rect x="120" y="70" width="300" height="362.2"/></clipPath>
+    <g transform="translate(96, 96) scale(0.3) translate(-262, -256)">
+    <g clip-path="url(#bounds)">
+    <path fill="none" stroke="#D6DDF7" stroke-width="29.4" d="M138.7 325V138.4A44 44 0 0 1 182.7 94.4H329.3A44 44 0 0 1 373.3 138.4V300"/>
+    <path fill="none" stroke="#313133" stroke-width="49.4" d="M256.5 306.5L308.5 254.5A19 19 0 0 1 335.2 254.5L400 319.7"/>
+    <path fill="none" stroke="#D6DDF7" stroke-width="29.4" d="M256.5 306.5L308.5 254.5A19 19 0 0 1 335.2 254.5L400 319.7"/>
+    <rect x="388.1" y="220" width="40" height="120" fill="#313133"/>
+    <path fill="none" stroke="#313133" stroke-width="49.4" d="M138.7 350.8L204.2 285.3A21 21 0 0 1 233.5 285L420 464.3"/>
+    <path fill="none" stroke="#D6DDF7" stroke-width="29.4" d="M294.6 417.5H182.7A44 44 0 0 1 138.7 373.5V350.8L204.2 285.3A21 21 0 0 1 233.5 285L420 464.3"/>
+    <path fill="#D6DDF7" d="M285 402.8H294.6L324.8 432.2H285Z"/>
+    </g>
+    <circle cx="212" cy="190" r="29.3" fill="#D6DDF7"/>
+    </g>"""

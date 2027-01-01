@@ -1,0 +1,21 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Dolby Atmos (com.motorola.dolby.dolbyui), #620. Component from the issue, matches Arcticons' appfilter.
+#   Not on the Play Store. Exact paths of the app's own ic_launcher_foreground vector (APK 07.01.1836,
+#   108-unit canvas), not a trace. That APK's manifest confirms the launcher activity.
+#   The gradient is dropped.
+#   Scale 2.6, centred (54, 54): corners at r 63.
+category = "System"
+components = [
+    "com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.LauncherActivity",
+    "com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.introduction.IntroductionActivity",
+    "com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.sst.SSTActivity",
+    "com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.welcome.WelcomeActivity",
+]
+glyph = """<g fill="#D6DDF7" transform="translate(96, 96) scale(2.6) translate(-54, -54)">
+    <path d="M34 40H38.33C45.38 40 52 45.38 52 54C52 62.62 45.38 68 38.33 68H34V40Z"/>
+    <path d="M74 40H69.67C62.62 40 56 45.38 56 54C56 62.62 62.62 68 69.67 68H74V40Z"/>
+    </g>"""

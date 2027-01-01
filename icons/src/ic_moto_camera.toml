@@ -1,0 +1,22 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Moto Camera Pro (com.motorola.camera5), #630. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Label on the device: Kamera. Body silhouette measured off the tile, IoU 0.997. Lens ring
+#   r 71.8..92.4 about (256, 263), highlight is a half disc r 41.
+#   Monochrome: a 10.6-unit gap holds the ring off the body, lens and flash are cutouts.
+#   Scale 0.325, centred (256, 252.5): furthest point at r 62.
+category = "System"
+components = [
+    "com.motorola.camera5/com.motorola.camera.Camera",
+]
+glyph = """<g transform="translate(96, 96) scale(0.325) translate(-256, -252.5)">
+    <path fill="#D6DDF7" d="M106.4 149.3A14 14 0 0 1 120.4 135.2H178.3A14 14 0 0 1 192.3 149.3H205.8A14 14 0 0 1 219.8 135.2H380.7A46 46 0 0 1 426.7 181.2V323.8A46 46 0 0 1 380.7 369.8H131.3A46 46 0 0 1 85.3 323.8V195.3A46 46 0 0 1 106.4 156.6Z"/>
+    <circle cx="256" cy="263" r="103" fill="#313133"/>
+    <path fill="none" stroke="#D6DDF7" stroke-width="20.6" d="M173.9 263A82.1 82.1 0 0 1 338.1 263A82.1 82.1 0 0 1 173.9 263Z"/>
+    <path fill="#D6DDF7" d="M285 234A41 41 0 0 1 227 292Z"/>
+    <rect x="341.2" y="156.5" width="57.3" height="35.5" rx="13" fill="#313133"/>
+    </g>"""
