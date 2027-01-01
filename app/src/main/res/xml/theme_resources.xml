@@ -1219,6 +1219,9 @@
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.MainActivity" image="ic_geraet_finden" />
     <AppIcon name="com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity" image="ic_geraet_finden" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.EngageActivity" image="ic_hello_you" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity" image="ic_hello_you" />
+    <AppIcon name="com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloYouActivity" image="ic_hello_you" />
     <AppIcon name="com.joom/com.joom.ui.main.MainActivity" image="ic_joom" />
     <AppIcon name="de.combirisk.katwarn/de.combirisk.katwarn.MainActivity" image="ic_katwarn" />
     <AppIcon name="de.elster.elsterapp.release/de.elster.elsterapp.MainActivity" image="ic_meinelster" />

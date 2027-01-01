@@ -1,0 +1,16 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.455) translate(-256, -254)">
+    <path fill="none" stroke="#D6DDF7" stroke-width="16" d="M228.28 333.34H179.29A43.29 43.29 0 0 1 136 290.05V211.29A43.29 43.29 0 0 1 179.29 168H332.71A43.29 43.29 0 0 1 376 211.29V290.05A43.29 43.29 0 0 1 332.71 333.34H283.72L256.33 374.38A0.6 0.6 0 0 1 255.67 374.38Z"/>
+    <circle cx="208" cy="250.7" r="42.67" fill="#D6DDF7"/>
+    <rect x="266.7" y="208" width="80" height="16" rx="8" fill="#D6DDF7"/>
+    <rect x="266.7" y="242.7" width="80" height="16" rx="8" fill="#D6DDF7"/>
+    <rect x="266.7" y="277.3" width="80" height="16" rx="8" fill="#D6DDF7"/>
+    </g>
+</svg>

@@ -1222,6 +1222,9 @@
     <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.LicenseActivity}" drawable="ic_geraet_finden" />
     <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.MainActivity}" drawable="ic_geraet_finden" />
     <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="ic_geraet_finden" />
+    <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.engageapp.ui.EngageActivity}" drawable="ic_hello_you" />
+    <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloFeedActivity}" drawable="ic_hello_you" />
+    <item component="ComponentInfo{com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloYouActivity}" drawable="ic_hello_you" />
     <item component="ComponentInfo{com.joom/com.joom.ui.main.MainActivity}" drawable="ic_joom" />
     <item component="ComponentInfo{de.combirisk.katwarn/de.combirisk.katwarn.MainActivity}" drawable="ic_katwarn" />
     <item component="ComponentInfo{de.elster.elsterapp.release/de.elster.elsterapp.MainActivity}" drawable="ic_meinelster" />
