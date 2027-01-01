@@ -1,0 +1,17 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Moto Recorder (com.motorola.audiorecorder), #636. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Label on the device: Rekorder. Nine round-ended bars, 29.38 wide at a pitch of 51.3, centred on
+#   y 256. Fitted to the tile, IoU 0.995. White and navy bars share the one ink.
+#   Scale 0.29, centred (256, 256): furthest point at r 64.
+category = "System"
+components = [
+    "com.motorola.audiorecorder/com.motorola.audiorecorder.ui.main.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.29) translate(-256, -256)">
+    <rect x="36.11" y="234" width="29.38" height="44" rx="14.69" fill="#D6DDF7"/><rect x="87.41" y="197.3" width="29.38" height="117.4" rx="14.69" fill="#D6DDF7"/><rect x="138.71" y="145.75" width="29.38" height="220.5" rx="14.69" fill="#D6DDF7"/><rect x="190.01" y="197.3" width="29.38" height="117.4" rx="14.69" fill="#D6DDF7"/><rect x="241.31" y="79.75" width="29.38" height="352.5" rx="14.69" fill="#D6DDF7"/><rect x="292.61" y="226.65" width="29.38" height="58.7" rx="14.69" fill="#D6DDF7"/><rect x="343.91" y="182.8" width="29.38" height="146.4" rx="14.69" fill="#D6DDF7"/><rect x="395.21" y="219" width="29.38" height="74" rx="14.69" fill="#D6DDF7"/><rect x="446.51" y="234" width="29.38" height="44" rx="14.69" fill="#D6DDF7"/>
+    </g>"""
