@@ -90,6 +90,9 @@
     <AppIcon name="com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.kix.KixEditorActivity" image="ic_google_sheets" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.HomeActivity" image="ic_google_translate" />
     <AppIcon name="com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity" image="ic_google_translate" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint" image="ic_google_tv" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.activity.HomeActivity" image="ic_google_tv" />
+    <AppIcon name="com.google.android.videos/com.google.android.videos.activity.LauncherActivity" image="ic_google_tv" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity" image="ic_google_wallet" />
     <AppIcon name="com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity" image="ic_google_wallet" />
