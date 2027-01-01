@@ -223,6 +223,7 @@
     <item component="ComponentInfo{de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity}" drawable="ic_mcdonalds" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity}" drawable="ic_mi_fitness" />
     <item component="ComponentInfo{com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity}" drawable="ic_mi_fitness" />
+    <item component="ComponentInfo{com.motorola.om/com.motorola.om.presentation.LauncherActivity}" drawable="ic_moto_unplugged" />
     <item component="ComponentInfo{com.nike.plusgps/com.nike.plusgps.SplashActivity}" drawable="ic_nike_run_club" />
     <item component="ComponentInfo{com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity}" drawable="ic_omio" />
     <item component="ComponentInfo{com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity}" drawable="ic_omio" />

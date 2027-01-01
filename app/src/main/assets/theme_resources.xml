@@ -220,6 +220,7 @@
     <AppIcon name="de.mcdonalds.mcdonaldsinfoapp/de.mcdonalds.mcdonaldsinfoapp.SplashActivity" image="ic_mcdonalds" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.fitness.login.SplashActivity" image="ic_mi_fitness" />
     <AppIcon name="com.xiaomi.wearable/com.xiaomi.wearable.start.privacy.PrivacyActivity" image="ic_mi_fitness" />
+    <AppIcon name="com.motorola.om/com.motorola.om.presentation.LauncherActivity" image="ic_moto_unplugged" />
     <AppIcon name="com.nike.plusgps/com.nike.plusgps.SplashActivity" image="ic_nike_run_club" />
     <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.activity.SplashScreenActivity" image="ic_omio" />
     <AppIcon name="com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity" image="ic_omio" />
