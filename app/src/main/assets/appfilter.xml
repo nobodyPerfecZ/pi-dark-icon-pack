@@ -1840,6 +1840,8 @@
     <item component="ComponentInfo{com.driveby.app/com.driveby.app.SplashActivity}" drawable="ic_miles" />
     <item component="ComponentInfo{com.driveby.app/com.driveby.app.presentation.MainActivity}" drawable="ic_miles" />
     <item component="ComponentInfo{com.driveby.app/com.driveby.app.ui.MainActivity}" drawable="ic_miles" />
+    <item component="ComponentInfo{com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity}" drawable="ic_moto_gametime" />
+    <item component="ComponentInfo{com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.PRCGameCenterActivity}" drawable="ic_moto_gametime" />
     <item component="ComponentInfo{de.mvg.more/de.swm.mvgo.main.MainActivity}" drawable="ic_mvgo" />
     <item component="ComponentInfo{de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity}" drawable="ic_myfritz" />
     <item component="ComponentInfo{com.nect.app.prod/com.nect.app.MainActivity}" drawable="ic_nect_wallet" />

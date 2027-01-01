@@ -1837,6 +1837,8 @@
     <AppIcon name="com.driveby.app/com.driveby.app.SplashActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.presentation.MainActivity" image="ic_miles" />
     <AppIcon name="com.driveby.app/com.driveby.app.ui.MainActivity" image="ic_miles" />
+    <AppIcon name="com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity" image="ic_moto_gametime" />
+    <AppIcon name="com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.PRCGameCenterActivity" image="ic_moto_gametime" />
     <AppIcon name="de.mvg.more/de.swm.mvgo.main.MainActivity" image="ic_mvgo" />
     <AppIcon name="de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity" image="ic_myfritz" />
     <AppIcon name="com.nect.app.prod/com.nect.app.MainActivity" image="ic_nect_wallet" />
