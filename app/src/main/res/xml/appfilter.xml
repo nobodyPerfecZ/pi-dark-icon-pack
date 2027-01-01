@@ -1196,6 +1196,10 @@
     <item component="ComponentInfo{de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.j2me.Hafas}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.main.HafasApp}" drawable="ic_db_navigator" />
+    <item component="ComponentInfo{com.motorola.genie/com.motorola.genie.app.DashboardActivity}" drawable="ic_device_help" />
+    <item component="ComponentInfo{com.motorola.genie/com.motorola.genie.home.DashboardActivity}" drawable="ic_device_help" />
+    <item component="ComponentInfo{com.motorola.genie/com.motorola.genie.main.start.LaunchActivity}" drawable="ic_device_help" />
+    <item component="ComponentInfo{com.motorola.genie/com.motorola.genie.view.start.LaunchActivity}" drawable="ic_device_help" />
     <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.LauncherActivity}" drawable="ic_dolby_atmos" />
     <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.introduction.IntroductionActivity}" drawable="ic_dolby_atmos" />
     <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.sst.SSTActivity}" drawable="ic_dolby_atmos" />
