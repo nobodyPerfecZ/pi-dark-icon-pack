@@ -99,8 +99,8 @@ fun AppSheet(
 }
 
 /**
- * What a request on GitHub is about: the same rows for an icon of the pack and for an app without
- * one. [components] are `package/activity` names.
+ * What a request is about: the same rows for an icon of the pack and for an app without one.
+ * [components] are `package/activity` names.
  */
 @Composable
 fun RequestDetails(components: List<String>) {

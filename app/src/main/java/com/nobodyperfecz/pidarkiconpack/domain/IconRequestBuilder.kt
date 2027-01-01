@@ -13,7 +13,8 @@ import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.model.InstalledApp
 
 /**
- * Builds the links that open a prefilled icon request on GitHub, one app per request.
+ * Builds the links that open a prefilled icon request on GitHub or as an email, one app per
+ * request.
  *
  * The app has no network access, so the issue is opened as a prefilled `issues/new` form and the
  * user submits it (see [IssueRequest]). The whole body replaces the text of
@@ -36,6 +37,27 @@ object IconRequestBuilder {
         val appName = context.getString(R.string.app_name)
         val body = issueBody(appName, app, activities)
         return IssueRequest.of(base, "icon_request.md", title, body)
+    }
+
+    /** The same request as [issueRequest] as an email, in plain text instead of Markdown. */
+    fun emailRequest(
+        context: Context,
+        app: InstalledApp,
+        activities: List<InstalledApp>,
+    ): EmailRequest {
+        val contactLink = context.getString(R.string.contact_link)
+        val subject = context.getString(R.string.request_issue_title, app.label)
+        return EmailRequest.of(contactLink, subject, emailBody(app, activities))
+    }
+
+    private fun emailBody(app: InstalledApp, activities: List<InstalledApp>): String = buildString {
+        appendLine("App: ${app.label}")
+        appendLine("Package: ${app.packageName}")
+        appendLine("Play Store: ${playStoreUrl(app.packageName)}")
+        appendLine()
+        append(componentsFragment(app, activities))
+        appendLine()
+        append(deviceInfo())
     }
 
     private fun issueBody(

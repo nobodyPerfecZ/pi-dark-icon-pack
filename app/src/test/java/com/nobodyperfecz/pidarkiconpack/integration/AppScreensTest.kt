@@ -23,6 +23,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
+import androidx.core.net.MailTo
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.nobodyperfecz.pidarkiconpack.BuildConfig
@@ -229,6 +230,44 @@ class AppScreensTest {
         robot.tapInList("Unthemed")
         robot.waitForText(robot.text(R.string.request_status_opened))
         robot.waitForText(robot.text(R.string.request_send_again))
+    }
+
+    @Test
+    fun anIconRequestCanBeSentByEmailAndIsMarkedAsOpened() {
+        robot.openTab(R.string.nav_request)
+        robot.tapInList("Unthemed")
+
+        robot.tap(robot.text(R.string.request_send_email))
+        robot.waitForGone(robot.text(R.string.request_send_email))
+
+        val intent = startedIntents().single()
+        assertEquals(Intent.ACTION_SENDTO, intent.action)
+        assertTrue(MailTo.parse(intent.dataString!!).body!!.contains(UNTHEMED_PACKAGE))
+        assertEquals(setOf(UNTHEMED_PACKAGE), settings.openedRequests.value)
+    }
+
+    @Test
+    fun aChangeRequestCanBeSentByEmail() {
+        openIconPreview()
+
+        robot.tap(robot.text(R.string.request_send_email))
+        robot.waitForGone(robot.text(R.string.request_send_email))
+
+        val intent = startedIntents().single()
+        assertEquals(Intent.ACTION_SENDTO, intent.action)
+        assertTrue(MailTo.parse(intent.dataString!!).body!!.contains("ic_spotify"))
+    }
+
+    @Test
+    fun anEmailWithNoAppToWriteItSaysSo() {
+        shadowOf(app).checkActivities(true)
+        robot.openTab(R.string.nav_request)
+        robot.tapInList("Unthemed")
+
+        robot.tap(robot.text(R.string.request_send_email))
+
+        robot.waitForText(robot.text(R.string.request_send_failed))
+        assertTrue(settings.openedRequests.value.isEmpty())
     }
 
     @Test

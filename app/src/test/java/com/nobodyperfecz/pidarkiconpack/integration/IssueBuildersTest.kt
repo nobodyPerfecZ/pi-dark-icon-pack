@@ -8,8 +8,10 @@ package com.nobodyperfecz.pidarkiconpack.integration
 
 import android.content.Context
 import android.net.Uri
+import androidx.core.net.MailTo
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
 import com.nobodyperfecz.pidarkiconpack.data.model.InstalledApp
 import com.nobodyperfecz.pidarkiconpack.domain.IconChangeRequestBuilder
@@ -94,6 +96,35 @@ class IssueBuildersTest {
     fun theChangeRequestListsEachPackageOnce() {
         val body = changeRequest("org.foo/org.foo.Main", "org.foo/org.foo.Extra").param("body")
         assertEquals(1, Regex("""\| `org\.foo` \|""").findAll(body).count())
+    }
+
+    @Test
+    fun theAddEmailCarriesTheAppAndItsComponentsInPlainText() {
+        val mail =
+            MailTo.parse(IconRequestBuilder.emailRequest(context, main, listOf(main, second)).url)
+        assertEquals("kontakt@nobodyperfecz.de", mail.to)
+        assertEquals("[ICON] Add app icon 'Foo | Bar'", mail.subject)
+        assertTrue(mail.body!!.contains("Package: org.foo\r\n"))
+        assertTrue(mail.body!!.contains("\"org.foo/org.foo.Extra\","))
+        assertFalse(mail.body!!.contains("| --- |"))
+    }
+
+    @Test
+    fun theChangeEmailStartsWithWhatTheUserHasToFillIn() {
+        val components = listOf("org.foo/org.foo.Main", "org.foo/org.foo.Extra")
+        val mail =
+            MailTo.parse(
+                IconChangeRequestBuilder.emailRequest(
+                        context,
+                        IconItem("ic_foo_bar", 1),
+                        components,
+                    )
+                    .url
+            )
+        assertEquals("[ICON] Change app icon 'Foo Bar'", mail.subject)
+        assertTrue(mail.body!!.startsWith(context.getString(R.string.email_change_prompt)))
+        assertTrue(mail.body!!.contains("(ic_foo_bar)"))
+        assertEquals(1, Regex("Package: org\\.foo").findAll(mail.body!!).count())
     }
 
     @Test

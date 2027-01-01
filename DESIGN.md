@@ -63,8 +63,8 @@ nothing is missing. An app is missing if any of its launcher activities has no i
 3. **Nothing missing:** the covered apps in the same grid, without any text above the search. Tapping one opens the
    details popup with Request change.
 
-Remembering opened requests is new, the app does not store them yet. "Opened" means that GitHub was opened, not that
-the request was submitted.
+Remembering opened requests is new, the app does not store them yet. "Opened" means that GitHub or the
+email app was opened, not that the request was submitted.
 
 ### Details popup
 
@@ -79,7 +79,8 @@ Request looks like the Icons column, with the app's name and the category as the
 | Button  | Request change                                                         | Request icon, or Open request again                                    |
 
 - With several packages or activities the first one shows, "Show 7 more" reveals the rest.
-- The details scroll when they are long, the button always stays visible.
+- The details scroll when they are long, the buttons always stay visible.
+- A text button "Send by email instead" sits below the button, for users without a GitHub account.
 - Icons without an app, mostly folders, say "None. Pick this icon by hand in your launcher."
 
 ### Settings

@@ -11,7 +11,8 @@ import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
 
 /**
- * Builds the links that open a prefilled change request on GitHub for an icon already in the pack.
+ * Builds the links that open a prefilled change request, on GitHub or as an email, for an icon
+ * already in the pack.
  *
  * Works like [IconRequestBuilder]; the headings mirror `.github/ISSUE_TEMPLATE/icon_change.md`. The
  * "What does not match" section is left as an HTML comment for the user to fill in.
@@ -26,6 +27,28 @@ object IconChangeRequestBuilder {
         val body = issueBody(appName, icon, components)
         return IssueRequest.of(base, "icon_change.md", title, body)
     }
+
+    /** The same request as [issueRequest] as an email, in plain text instead of Markdown. */
+    fun emailRequest(context: Context, icon: IconItem, components: List<String>): EmailRequest {
+        val contactLink = context.getString(R.string.contact_link)
+        val subject = context.getString(R.string.icon_change_issue_title, icon.displayName)
+        val prompt = context.getString(R.string.email_change_prompt)
+        return EmailRequest.of(contactLink, subject, emailBody(prompt, icon, components))
+    }
+
+    /** [prompt] comes first, so the user sees what to fill in without scrolling. */
+    private fun emailBody(prompt: String, icon: IconItem, components: List<String>): String =
+        buildString {
+            appendLine(prompt)
+            appendLine()
+            appendLine()
+            appendLine("Icon: ${icon.displayName} (${icon.drawableName})")
+            for (pkg in components.map { it.substringBefore('/') }.distinct()) {
+                appendLine("Package: $pkg")
+            }
+            appendLine()
+            append(IconRequestBuilder.deviceInfo())
+        }
 
     private fun issueBody(appName: String, icon: IconItem, components: List<String>): String =
         buildString {
