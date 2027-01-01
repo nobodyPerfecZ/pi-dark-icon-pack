@@ -1249,6 +1249,7 @@
     <item component="ComponentInfo{com.motorola.help/com.motorola.feedback.v2.ui.homescreen.HomeScreenActivity}" drawable="ic_moto_feedback" />
     <item component="ComponentInfo{com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuActivity}" drawable="ic_moto_interactive_wallpaper" />
     <item component="ComponentInfo{com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity}" drawable="ic_moto_interactive_wallpaper" />
+    <item component="ComponentInfo{com.motorola.securityhub/com.motorola.securityhub.ui.view.MainActivity}" drawable="ic_moto_secure" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity}" drawable="ic_nina" />
     <item component="ComponentInfo{de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity}" drawable="ic_nina" />

@@ -1246,6 +1246,7 @@
     <AppIcon name="com.motorola.help/com.motorola.feedback.v2.ui.homescreen.HomeScreenActivity" image="ic_moto_feedback" />
     <AppIcon name="com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuActivity" image="ic_moto_interactive_wallpaper" />
     <AppIcon name="com.motorola.livewallpaper3/com.motorola.livewallpaper3.ui.menu.WallpaperMenuTrampolineActivity" image="ic_moto_interactive_wallpaper" />
+    <AppIcon name="com.motorola.securityhub/com.motorola.securityhub.ui.view.MainActivity" image="ic_moto_secure" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.MainActivity" image="ic_nina" />
     <AppIcon name="de.materna.bbk.mobile.app/de.materna.bbk.mobile.app.ui.SplashScreenActivity" image="ic_nina" />
