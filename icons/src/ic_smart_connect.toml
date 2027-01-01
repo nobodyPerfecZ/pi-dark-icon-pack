@@ -1,0 +1,23 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Smart Connect (com.motorola.mobiledesktop), #637. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Two rounded rectangles 113.81 x 165.94, r 27.59, 18.86 wide, point-symmetric and turned by 45
+#   degrees. Fitted to the tile, IoU 0.987.
+#   Monochrome: the links are told apart by colour only, so the lower one is broken by 7 units on
+#   either side of both crossings, keeping the source's over and under.
+#   Scale 0.475, centred (256, 256): furthest point at r 61.
+category = "Tools"
+components = [
+    "com.motorola.mobiledesktop/com.motorola.mobiledesktop.desktop.MainActivity",
+]
+glyph = """<g transform="translate(96, 96) scale(0.475) translate(-256, -256)">
+    <g transform="rotate(45 256 256)">
+    <g fill="none" stroke="#D6DDF7" stroke-width="18.86"><rect x="170.66" y="156.43" width="113.81" height="165.94" rx="27.59"/><rect x="227.53" y="189.63" width="113.81" height="165.94" rx="27.59"/></g>
+    <path fill="none" stroke="#313133" stroke-width="32.86" d="M276.38 164.51A27.59 27.59 0 0 1 284.47 184.02V200.06M235.62 347.49A27.59 27.59 0 0 1 227.53 327.98V311.94"/>
+    <path fill="none" stroke="#D6DDF7" stroke-width="18.86" d="M256.88 156.43A27.59 27.59 0 0 1 284.47 184.02V202.06M255.12 355.57A27.59 27.59 0 0 1 227.53 327.98V309.94"/>
+    </g>
+    </g>"""

@@ -1890,6 +1890,7 @@
     <item component="ComponentInfo{com.sixt.reservation/com.sixt.reservation.SplashActivity}" drawable="ic_sixt" />
     <item component="ComponentInfo{com.sixt.reservation/com.sixt.reservation.ui.MainActivity}" drawable="ic_sixt" />
     <item component="ComponentInfo{com.adsk.sketchbook/com.adsk.sketchbook.SketchBook}" drawable="ic_sketchbook" />
+    <item component="ComponentInfo{com.motorola.mobiledesktop/com.motorola.mobiledesktop.desktop.MainActivity}" drawable="ic_smart_connect" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity}" drawable="ic_smartthings" />
     <item component="ComponentInfo{com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity}" drawable="ic_spritpreise" />

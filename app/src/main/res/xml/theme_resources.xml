@@ -1887,6 +1887,7 @@
     <AppIcon name="com.sixt.reservation/com.sixt.reservation.SplashActivity" image="ic_sixt" />
     <AppIcon name="com.sixt.reservation/com.sixt.reservation.ui.MainActivity" image="ic_sixt" />
     <AppIcon name="com.adsk.sketchbook/com.adsk.sketchbook.SketchBook" image="ic_sketchbook" />
+    <AppIcon name="com.motorola.mobiledesktop/com.motorola.mobiledesktop.desktop.MainActivity" image="ic_smart_connect" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity" image="ic_smartthings" />
     <AppIcon name="com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.launcher.LauncherActivity" image="ic_smartthings" />
     <AppIcon name="com.braffdev.fuelprice/com.braffdev.fuelprice.frontend.ui.splash.view.SplashActivity" image="ic_spritpreise" />
