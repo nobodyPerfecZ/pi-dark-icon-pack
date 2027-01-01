@@ -1193,6 +1193,10 @@
     <AppIcon name="de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.hafas.j2me.Hafas" image="ic_db_navigator" />
     <AppIcon name="de.hafas.android.db/de.hafas.main.HafasApp" image="ic_db_navigator" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.LauncherActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.introduction.IntroductionActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.sst.SSTActivity" image="ic_dolby_atmos" />
+    <AppIcon name="com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.welcome.WelcomeActivity" image="ic_dolby_atmos" />
     <AppIcon name="de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.MainActivity" image="ic_elstersecure" />
     <AppIcon name="de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity" image="ic_elstersecure" />

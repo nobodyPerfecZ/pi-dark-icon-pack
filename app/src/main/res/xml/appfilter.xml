@@ -1196,6 +1196,10 @@
     <item component="ComponentInfo{de.hafas.android.db/de.bahn.dbtickets.ui.DBNavLauncherActivity}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.j2me.Hafas}" drawable="ic_db_navigator" />
     <item component="ComponentInfo{de.hafas.android.db/de.hafas.main.HafasApp}" drawable="ic_db_navigator" />
+    <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.LauncherActivity}" drawable="ic_dolby_atmos" />
+    <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.introduction.IntroductionActivity}" drawable="ic_dolby_atmos" />
+    <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.sst.SSTActivity}" drawable="ic_dolby_atmos" />
+    <item component="ComponentInfo{com.motorola.dolby.dolbyui/com.motorola.dolby.dolbyui.ui.welcome.WelcomeActivity}" drawable="ic_dolby_atmos" />
     <item component="ComponentInfo{de.elster.elstersecure.app/com.secunet.protect4use.app.JniActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.MainActivity}" drawable="ic_elstersecure" />
     <item component="ComponentInfo{de.elster.elstersecure.app/de.elster.elstersecure.app.MainActivity}" drawable="ic_elstersecure" />
