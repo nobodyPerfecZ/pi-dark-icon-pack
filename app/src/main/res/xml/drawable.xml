@@ -19,6 +19,7 @@
     <item drawable="ic_google_files" />
     <item drawable="ic_google_fit" />
     <item drawable="ic_google_health" />
+    <item drawable="ic_google_home" />
     <item drawable="ic_google_keep" />
     <item drawable="ic_google_lens" />
     <item drawable="ic_google_maps" />
