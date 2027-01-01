@@ -1762,6 +1762,8 @@
     <AppIcon name="com.ridedott.rider/com.ridedott.rider.ui.MainActivity" image="ic_dott" />
     <AppIcon name="de.dpd.mobile/com.dpd.navigator.ui.splashscreen.SplashScreenActivity" image="ic_dpd" />
     <AppIcon name="net.easypark.android/net.easypark.android.mvp.splash.SplashActivity" image="ic_easypark" />
+    <AppIcon name="com.motorola.spaces/com.motorola.spaces.presentation.LauncherActivity" image="ic_family_space" />
+    <AppIcon name="com.motorola.spaces/com.motorola.spaces.presentation.router.OnBoardRouterActivity" image="ic_family_space" />
     <AppIcon name="taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity" image="ic_freenow" />
     <AppIcon name="taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity" image="ic_freenow" />
     <AppIcon name="de.avm.android.fritzapp/de.avm.android.fritzapp.StartActivity" image="ic_fritz_fon" />

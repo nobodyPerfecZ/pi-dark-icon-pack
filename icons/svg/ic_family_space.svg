@@ -1,0 +1,17 @@
+<!--
+    Copyright (c) 2026 nobodyPerfecZ
+    Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+    SPDX-License-Identifier: CC-BY-NC-SA-4.0
+    App names and logos depicted belong to their respective owners.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+    <circle cx="96" cy="96" r="84" fill="#313133"/>
+    <g transform="translate(96, 96) scale(0.37) translate(-256, -256)">
+    <path fill="none" stroke="#D6DDF7" stroke-width="12.36" stroke-linecap="round" d="M203.34 117.74A147.95 147.95 0 0 1 380.35 175.84A147.95 147.95 0 0 1 360.18 361.05M284.03 401.27A147.95 147.95 0 0 1 131.52 335.96A147.95 147.95 0 0 1 135.54 170.11M363.96 239.46A109.22 109.22 0 0 1 294.58 358.18A109.22 109.22 0 0 1 164.05 314.95A109.22 109.22 0 0 1 179.25 178.29A109.22 109.22 0 0 1 316.09 164.8"/>
+    <circle cx="165.25" cy="137" r="22.67" fill="#D6DDF7"/>
+    <circle cx="342.5" cy="201.5" r="22.67" fill="#D6DDF7"/>
+    <circle cx="326.75" cy="389.1" r="22.67" fill="#D6DDF7"/>
+    <circle cx="256" cy="232.7" r="21.9" fill="#D6DDF7"/>
+    <path fill="#D6DDF7" d="M294.36 300.78L218.73 300.88L214.03 299.54C209.2 296.65 209.51 290.62 209.9 285.68C210.37 279.79 213.9 275.23 218.98 272.4C229.01 266.83 241.58 263.96 252.95 263.3C264.65 262.61 287.65 266.99 296.6 274.86C299.99 277.84 301.83 281.6 302.12 286.08C302.54 292.4 302.03 299.63 294.36 300.78Z"/>
+    </g>
+</svg>
