@@ -1,0 +1,22 @@
+# Copyright (c) 2026 nobodyPerfecZ
+# Licensed under CC BY-NC-SA 4.0, see the LICENSE and NOTICE files.
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+# App names and logos depicted belong to their respective owners.
+
+# Google Health (com.fitbit.FitbitMobile), #626. Component from the issue, matches Arcticons' appfilter.
+#   Traced from the current Play 512 tile.
+#   Label on the device: Health. Outline traced off the tile, IoU 0.997.
+#   Monochrome: the stripe and the heart only touch in colour, so a 9-unit seam follows the measured
+#   colour edge and stops where the source fades out. Both white slits are widened to 7 units to
+#   survive 48 px.
+#   Scale 0.315, centred (256, 238): furthest point at r 64.
+category = "Google"
+components = [
+    "com.fitbit.FitbitMobile/com.fitbit.HealthBrandedAlias",
+]
+glyph = """<g transform="translate(96, 96) scale(0.315) translate(-256, -238)">
+    <path fill="#D6DDF7" d="M320.24 226.04L319.42 225.52L308.86 236.77C279.77 269.26 253.27 303.86 229.52 340.45C224.99 347.42 207.83 376.47 203.71 380.07C199.26 383.96 192.78 384.93 187.44 382.36C180.98 379.26 149.81 345.25 142.68 337.68L108.94 301.61C100.87 292.79 92.56 284.12 85.71 274.28C57.78 234.17 48.69 178.51 78.72 136.87C108.24 95.94 166.86 81.52 213.45 97.71C221.08 100.36 230.88 103.08 232.59 112.19C233.17 115.31 232.67 118.53 231.28 121.38L216.45 142.61C210.85 150.66 172.61 209.41 171.98 214.13L172.49 215.9L173.89 215.81L197.45 186.13C209.21 171.9 221.26 157.93 233.83 144.42C259.73 116.61 285.61 95.88 324.79 91.69C341.46 89.9 358.16 91.62 374.14 96.65C401.47 105.23 426.31 122.49 439.94 148.16C460.88 187.6 451.79 235.74 427.72 271.64C419.19 284.36 408.4 295.35 398.06 306.58L347.98 359.45L301.65 406.34C294.3 413.54 287.3 422.09 278.4 427.4C269.18 432.89 257.75 435.42 247.21 432.9C237.26 430.51 221.91 423.54 220.24 412.08L220.58 406.16L232.52 379.85C250.38 342.69 269.79 306.34 291.63 271.34L320.66 227.78C320.78 227.2 320.22 226.14 320.24 226.04Z"/>
+    <path fill="none" stroke="#313133" stroke-width="9" stroke-linecap="round" d="M319 228C348 193 384 158 430 157.5"/>
+    <path fill="none" stroke="#313133" stroke-width="7" stroke-linecap="round" d="M171.5 216.5Q199 168 237 124"/>
+    <path fill="none" stroke="#313133" stroke-width="7" stroke-linecap="round" d="M330 215.5Q262 290 212 388"/>
+    </g>"""
