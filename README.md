@@ -36,7 +36,7 @@
 - **Icon browser** with search and a full-size preview
 - **One-tap apply** for Nova, Apex, Action, ADW, Solo, Smart and Niagara Launcher, and step-by-step
   instructions for Lawnchair, Microsoft Launcher, One UI Home and POCO Launcher
-- **Icon and change requests** as prefilled GitHub issues, for a missing app or an outdated icon
+- **Icon and change requests** as prefilled GitHub issues or emails, for a missing app or an outdated icon
 - **English and German**, independent of the phone's language
 
 ## Installation ⚙️
@@ -57,7 +57,8 @@ The APK lands in `app/build/outputs/apk/debug/`.
 1. Install the APK on your device.
 2. Open your launcher's settings and select **Pi Dark - Icon Pack** as the icon pack.
 3. To request missing icons, open the app, pick the apps under **Request**, and send the prefilled
-   [icon request issue](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues/new?template=icon_request.md).
+   [icon request issue](https://github.com/nobodyPerfecZ/pi-dark-icon-pack/issues/new?template=icon_request.md)
+   or email.
 
 ## Icon Workflow 🎨
 

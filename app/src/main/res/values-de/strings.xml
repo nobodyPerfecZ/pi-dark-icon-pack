@@ -82,10 +82,12 @@
     <string name="search_no_results">Keine Apps passen zu dieser Suche.</string>
     <string name="request_opened">Geöffnet</string>
     <string name="request_status_missing">Noch nicht abgedeckt</string>
-    <string name="request_status_opened">Du hast diese Anfrage schon auf GitHub geöffnet.</string>
+    <string name="request_status_opened">Du hast diese Anfrage schon geöffnet.</string>
     <string name="request_send">Icon anfragen</string>
     <string name="request_send_again">Anfrage erneut öffnen</string>
-    <string name="request_send_failed">Kein Browser gefunden, um die Anfrage zu öffnen.</string>
+    <string name="request_send_email">Stattdessen per E-Mail senden</string>
+    <string name="email_change_prompt">Was passt nicht zum aktuellen Icon der App?</string>
+    <string name="request_send_failed">Keine App gefunden, um die Anfrage zu öffnen.</string>
 
     <!-- ==== Einstellungen ==== -->
     <string name="group_appearance">Darstellung</string>
@@ -117,9 +119,9 @@
     <string name="faq_old_icon_question">Warum haben manche Apps nach dem Anwenden noch ihr altes Icon?</string>
     <string name="faq_old_icon_answer">Für diese App gibt es noch kein Icon, oder sie hat ihren Startbildschirm-Eintrag geändert. Frag sie im Tab „Anfragen“ an. Steht sie dort nicht, wende das Pack erneut an.</string>
     <string name="faq_missing_app_question">Wie fordere ich ein Icon für eine fehlende App an?</string>
-    <string name="faq_missing_app_answer">Öffne den Tab „Anfragen“, wähle die App aus und tippe auf „Icon anfragen“. Prüfe das vorausgefüllte GitHub-Issue und sende es ab.</string>
+    <string name="faq_missing_app_answer">Öffne den Tab „Anfragen“, wähle die App aus und tippe auf „Icon anfragen“. Prüfe das vorausgefüllte GitHub-Issue und sende es ab. Ohne GitHub-Konto tippe auf „Stattdessen per E-Mail senden“.</string>
     <string name="faq_logo_mismatch_question">Ein Icon passt nicht zum aktuellen Logo der App.</string>
-    <string name="faq_logo_mismatch_answer">Tippe im Tab „Icons“ auf das Icon und wähle „Änderung anfragen“. Beschreibe im vorausgefüllten GitHub-Issue, was abweicht, und sende es ab.</string>
+    <string name="faq_logo_mismatch_answer">Tippe im Tab „Icons“ auf das Icon und wähle „Änderung anfragen“. Beschreibe im vorausgefüllten GitHub-Issue, was abweicht, und sende es ab. Ohne GitHub-Konto tippe auf „Stattdessen per E-Mail senden“.</string>
     <string name="faq_launcher_support_question">Funktioniert das Pack mit meinem Launcher?</string>
     <string name="faq_launcher_support_answer">Ja, wenn dein Launcher Icon Packs von Drittanbietern unterstützt, etwa Nova, Lawnchair oder Niagara. Der Pixel- und der Nothing-Launcher können das nicht.</string>
 

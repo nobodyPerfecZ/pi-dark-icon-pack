@@ -10,6 +10,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import com.nobodyperfecz.pidarkiconpack.domain.EmailRequest
 import com.nobodyperfecz.pidarkiconpack.domain.IssueRequest
 
 private const val GITHUB_APP = "com.github.android"
@@ -32,6 +33,12 @@ fun Context.openIssueRequest(request: IssueRequest): Boolean {
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     return startSafely(inApp) || openInBrowser(request.browserUrl)
 }
+
+/** Opens a prefilled email. Only email apps handle `SENDTO` with a `mailto:` link. */
+fun Context.openEmailRequest(request: EmailRequest): Boolean =
+    startSafely(
+        Intent(Intent.ACTION_SENDTO, Uri.parse(request.url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    )
 
 /**
  * Opens a URL in the browser, even when an installed app has claimed its host.

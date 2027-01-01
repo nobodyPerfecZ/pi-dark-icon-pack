@@ -19,7 +19,7 @@ class IconRequests(
     private val iconPack: IconPackRepository,
     private val settings: SettingsRepository,
 ) {
-    /** The packages whose request was already opened on GitHub. */
+    /** The packages whose request was already opened, on GitHub or as an email. */
     val opened: StateFlow<Set<String>> = settings.openedRequests
 
     /** Every `package/activity` that [icon] themes. */
@@ -33,7 +33,15 @@ class IconRequests(
     fun issueRequest(app: MissingApp): IssueRequest =
         IconRequestBuilder.issueRequest(context, app.activities.first(), app.activities)
 
-    /** Remembers that the request for [app] was opened on GitHub. */
+    /** [changeRequest] as an email. */
+    suspend fun changeEmail(icon: IconItem): EmailRequest =
+        IconChangeRequestBuilder.emailRequest(context, icon, components(icon))
+
+    /** [issueRequest] as an email. */
+    fun requestEmail(app: MissingApp): EmailRequest =
+        IconRequestBuilder.emailRequest(context, app.activities.first(), app.activities)
+
+    /** Remembers that the request for [app] was opened, on GitHub or as an email. */
     fun onOpened(app: MissingApp) {
         settings.setOpenedRequests(settings.openedRequests.value + app.packageName)
     }

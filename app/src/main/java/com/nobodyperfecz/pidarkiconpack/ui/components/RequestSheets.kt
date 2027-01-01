@@ -6,19 +6,28 @@
 
 package com.nobodyperfecz.pidarkiconpack.ui.components
 
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
 import com.nobodyperfecz.pidarkiconpack.R
 import com.nobodyperfecz.pidarkiconpack.data.model.IconItem
 import com.nobodyperfecz.pidarkiconpack.data.model.MissingApp
 import com.nobodyperfecz.pidarkiconpack.domain.IconRequests
 import com.nobodyperfecz.pidarkiconpack.util.IconShape
+import com.nobodyperfecz.pidarkiconpack.util.openEmailRequest
 import com.nobodyperfecz.pidarkiconpack.util.openIssueRequest
 import kotlinx.coroutines.launch
 
@@ -54,6 +63,11 @@ fun MissingAppSheet(
                     else onFailed()
                 },
             )
+            EmailButton {
+                close()
+                if (context.openEmailRequest(requests.requestEmail(app))) requests.onOpened(app)
+                else onFailed()
+            }
         },
     ) {
         RequestDetails(app.activities.map { it.component })
@@ -91,9 +105,30 @@ fun IconSheet(
                     }
                 },
             )
+            EmailButton {
+                scope.launch {
+                    val opened = context.openEmailRequest(requests.changeEmail(icon))
+                    close()
+                    if (!opened) onFailed()
+                }
+            }
         },
     ) {
         components?.let { RequestDetails(it) }
+    }
+}
+
+/** The quieter second way to send a request, for users without a GitHub account. */
+@Composable
+private fun EmailButton(onClick: () -> Unit) {
+    TextButton(
+        onClick = onClick,
+        modifier = Modifier.padding(top = 8.dp).fillMaxWidth().heightIn(min = 48.dp),
+    ) {
+        Text(
+            text = stringResource(R.string.request_send_email),
+            style = MaterialTheme.typography.titleMedium,
+        )
     }
 }
 

@@ -155,7 +155,7 @@ class SettingsScreensTest {
                 R.string.about_share to robot.text(R.string.share_link, BuildConfig.APPLICATION_ID),
                 R.string.donate_title to robot.text(R.string.donate_url),
                 R.string.about_github to robot.text(R.string.about_github_url),
-                R.string.about_privacy to robot.text(R.string.privacy_policy_link),
+                R.string.about_privacy to robot.text(R.string.contact_link),
             )
         for ((row, url) in links) {
             robot.tapInColumn(robot.text(row))

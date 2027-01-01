@@ -90,7 +90,7 @@ fun SettingsScreen(
     val rateLink = stringResource(R.string.rate_and_review_link, BuildConfig.APPLICATION_ID)
     val shareLink = stringResource(R.string.share_link, BuildConfig.APPLICATION_ID)
     val githubUrl = stringResource(R.string.about_github_url)
-    val privacyLink = stringResource(R.string.privacy_policy_link)
+    val privacyLink = stringResource(R.string.contact_link)
     val donateUrl = stringResource(R.string.donate_url)
 
     val themeMode by settings.themeMode.collectAsStateWithLifecycle()
