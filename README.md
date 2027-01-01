@@ -17,7 +17,7 @@
         <img src="https://codecov.io/gh/nobodyPerfecZ/pi-dark-icon-pack/graph/badge.svg?token=Bxhyf4lpXM" alt="Coverage">
     </a>
     <img src="https://img.shields.io/badge/android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white" alt="Android Version">
-    <img src="https://img.shields.io/badge/icons-492-d6def8" alt="Icon Count">
+    <img src="https://img.shields.io/badge/icons-513-d6def8" alt="Icon Count">
     <img src="https://img.shields.io/badge/built%20with-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Built with Jetpack Compose">
 </div>
 <div align="center">

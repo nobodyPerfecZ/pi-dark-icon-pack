@@ -7,9 +7,9 @@
 <resources>
 
     <string-array name="changelog">
-        <item>1.7.0</item>
-        <item>• Neues Icon: WEBTOON.</item>
-        <item>• Anfragen: Die Details einer App mit Icon zeigen jetzt die Kategorie.</item>
+        <item>1.8.0</item>
+        <item>• 21 neue Icons, z. B. Google Home, Google One, Google TV, Google Health, Dolby Atmos, Moto und AppGallery.</item>
+        <item>• Icon-Anfragen und Icon-Änderungen lassen sich jetzt per E-Mail senden.</item>
     </string-array>
 
 </resources>

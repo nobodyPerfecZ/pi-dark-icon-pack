@@ -18,8 +18,8 @@ android {
         applicationId 'com.nobodyperfecz.pidarkiconpack'
         minSdkVersion rootProject.ext.MinSdk
         targetSdkVersion rootProject.ext.TargetSdk
-        versionCode 4
-        versionName '1.7.0'
+        versionCode 5
+        versionName '1.8.0'
 
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }

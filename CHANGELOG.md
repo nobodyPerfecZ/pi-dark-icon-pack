@@ -1,3 +1,29 @@
+## v1.8.0 (2027-01-01)
+
+### Feat
+
+- added the Moto Gametime icon
+- added the Smart Connect icon
+- added the Moto Recorder icon
+- added the Moto Notes icon
+- added the Moto Unplugged icon
+- added the Moto Secure icon
+- added the Moto AI icon
+- added the Moto icon
+- added the Moto Camera Pro icon
+- added the Moto Interactive Wallpaper icon
+- added the Google Home icon
+- added the Hello You icon
+- added the Google Health icon
+- added the Google TV icon
+- added the Google One icon
+- added the Device Help icon
+- added the Moto Feedback icon
+- added the Family Space icon
+- added the Dolby Atmos icon
+- added icon and change requests by email
+- added the AppGallery and AppAssistant icons
+
 ## v1.7.0 (2026-12-30)
 
 ### Feat
