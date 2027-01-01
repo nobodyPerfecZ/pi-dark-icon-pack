@@ -1390,6 +1390,7 @@
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.LaunchActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.MainActivity" image="ic_indeed" />
     <AppIcon name="com.indeed.android.jobsearch/com.indeed.android.jobsearch.launch.LaunchActivity" image="ic_indeed" />
+    <AppIcon name="com.motorola.journal/com.motorola.journal.manager.NoteManagerActivity" image="ic_moto_notes" />
     <AppIcon name="com.nextcloud.client/com.nmc.android.ui.LauncherActivity" image="ic_nextcloud" />
     <AppIcon name="com.nextcloud.client/com.owncloud.android.ui.activity.FileDisplayActivity" image="ic_nextcloud" />
     <AppIcon name="notion.id/notion.id.MainActivity" image="ic_notion" />
